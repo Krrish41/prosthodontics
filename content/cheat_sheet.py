@@ -1,0 +1,74 @@
+# -*- coding: utf-8 -*-
+"""
+Prosthodontics Pro: Rapid Revision Master Cheat Sheet
+High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
+(Current coverage: Complete Dentures Ch 2 Pilot)
+"""
+
+CHAPTERS = [
+    {
+        "id": "chap_rapid_revision_cheat_sheet",
+        "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
+        "badge": "Rapid Revision Master Cheat Sheet",
+        "category": "Rapid Revision & Cheat Sheet",
+        "reading_time": "8 min read",
+        "key_points": [
+            "Verbatim Diagnosis (p68): Determination of the nature of a disease; clinically, the examination and evaluation of the physical and psychological state and understanding the needs of each patient to ensure a predictable result.",
+            "Verbatim Treatment Planning (Zarb & Bolender, 12th edn, p99): The process of matching possible treatment options with patient needs and systematically arranging the treatment in order of priority but in keeping with a logical or technically necessary sequence.",
+            "House Mental Attitude (1950): Class I Philosophical (best), Class II Exacting (good if intelligent), Class III Indifferent (questionable/unfavourable), Class IV Hysterical (unfavourable; psychiatric counselling first).",
+            "Resorption vectors: Maxilla resorbs upwards and inwards; Mandible resorbs downwards, forwards, and laterally.",
+            "Wical & Swoope (p97): Original alveolar crest height = 3 x distance from inferior mandibular border to inferior margin of mental foramen.",
+            "ACP PDI mandibular height (measured at least vertical height): Class I >= 21 mm, Class II 16-20 mm, Class III 11-15 mm, Class IV <= 10 mm."
+        ],
+        "clinical_pearl": "For rapid viva recall: keep the 4-3-6-3-3-4 numerical grid sharp — House Attitude (4), Soft Palate angles (<10 / 45 / 70 deg), Atwood Orders (I-VI), Neil Throat Form (I-III), Wright Tongue (I-III), and ACP PDI (I-IV: >=21, 16-20, 11-15, <=10 mm).",
+        "viva_questions": [
+            "Quote the two definitions of diagnosis from TPR Reference. (Answer: 'Determination of the nature of a disease' and 'the examination and evaluation of the physical and psychological state and understanding the needs of each patient to ensure a predictable result' [p68].)",
+            "Quote Zarb and Bolender's definition of treatment planning. (Answer: 'Treatment planning is the process of matching possible treatment options with patient needs and systematically arranging the treatment in order of priority but in keeping with a logical or technically necessary sequence' [p99].)",
+            "What is the nutritional history recording window? (Answer: 3 to 5 days of food intake [p73].)",
+            "What is House Class 1 mucosal thickness? (Answer: Approximately 1 mm uniform density forming an ideal cushion [p82].)",
+            "Which Atwood ridge order carries the poorest prognosis? (Answer: Order IV, knife-edge ridge [p85].)",
+            "Which frena are most commonly corrected surgically? (Answer: Maxillary labial frenum and mandibular lingual frenum [p88].)",
+            "Give the angles and seal widths for Soft Palate Classes I, II, and III. (Answer: Class I <10 deg (>5 mm), Class II 45 deg (3-5 mm), Class III 70 deg (<3 mm) [p90-91].)",
+            "State Wical and Swoope's radiographic formula. (Answer: Original ridge height = 3 x distance from inferior mandibular border to inferior margin of mental foramen [p97].)",
+            "List the 5 steps of mouth preparation in order. (Answer: 1. Elimination of infection, 2. Elimination of pathology, 3. Conditioning of tissues, 4. Nutritional counselling, 5. Preprosthetic surgery [p99].)",
+            "Give the 4 ACP PDI mandibular bone height thresholds. (Answer: Class I >= 21 mm, Class II 16-20 mm, Class III 11-15 mm, Class IV <= 10 mm [p100-102].)",
+            "Which drug classes cause xerostomia vs uncontrollable tongue/facial movements? (Answer: Antihypertensives & antidepressants = xerostomia; psychotropic drugs = uncontrollable tongue/facial movements [p75-76].)",
+            "What does rapid wear of denture teeth signify? (Answer: Bruxism [p77].)"
+        ],
+        "sections": [
+            {
+                "title": "1. Master Classification Matrix (Chapter 2)",
+                "content": """| Classification | Author / Body | Classes / Categories | Highest-Yield Clinical Note |
+| :--- | :--- | :--- | :--- |
+| **Mental Attitude** | M.M. House (1950) | I Philosophical, II Exacting, III Indifferent, IV Hysterical | Class I best; Class IV needs psychiatric counselling |
+| **Face Form** | Leon Williams | Square, Square-tapering, Tapering, Ovoid | Temporal, zygomatic & mandibular angle points guide tooth shape |
+| **Facial Profile** | Standard | I Straight, II Retrognathic (convex), III Prognathic (concave) | Forehead, nose base & chin points guide tooth arrangement |
+| **Muscle Tone** | M.M. House | Class 1 normal, Class 2 mildly reduced, Class 3 reduced | Class 3 shows drooping commissures & exaggerated nasolabial fold |
+| **Mucosa Thickness** | M.M. House | Class 1 (~1 mm), Class 2 (thin or 2x thick), Class 3 (redundant) | Class 3 requires tissue conditioning / surgery |
+| **Mucosa Condition** | M.M. House | Class I Healthy, Class II Irritated, Class III Pathological | Eliminate denture/systemic irritation before impressions |
+| **Ridge Contour** | Atwood | I Pre-ext, II Post-ext, III High well rounded, IV Knife-edge, V Low well rounded, VI Depressed | Order IV knife-edge has poorest prognosis & needs relief |
+| **Hard Palate** | Standard | U-shaped, V-shaped, Flat | U-shaped best; V-shaped least retention |
+| **Soft Palate** | Standard | I (<10°, >5 mm), II (45°, 3-5 mm), III (70°, <3 mm) | Class I widest posterior palatal seal; Class III paired with V-palate |
+| **Palatal Sensitivity** | M.M. House | I Normal, II Hyposensitive, III Hypersensitive | Class III gag reflex needs clinical/psych/pharmacological control |
+| **Lateral Throat Form** | Neil | I Deep, II Moderate, III Shallow | Palpate retromylohyoid region while tongue protrudes |
+| **Tongue Position** | Wright | I Tip forward/high floor, II Flattened/broadened, III Retracted/depressed | Class I gives best lingual flange border seal |
+| **Saliva Amount** | Standard | I Normal, II Excessive, III Xerostomia | Thin serous ideal; thick ropy breaks intimate contact |
+| **Bone Resorption** | Wical & Swoope | I Mild (<=1/3), II Moderate (1/3-2/3), III Severe (>2/3) | Original height = 3 x (inferior border to mental foramen) |
+| **Complete Edentulism** | ACP (PDI) | I (>=21 mm), II (16-20 mm), III (11-15 mm), IV (<=10 mm) | Measured at least vertical mandibular bone height |"""
+            },
+            {
+                "title": "2. High-Yield Numbers, Named Signs & Chairside Cutoffs",
+                "content": """* **Nutritional food log:** **3 to 5 days** (p73).
+* **House Class 1 mucosa thickness:** **~1 mm** (p82).
+* **Soft palate flexure angles & seal widths:** Class I **< 10° (> 5 mm)**, Class II **45° (3–5 mm)**, Class III **70° (< 3 mm)** (p90-91).
+* **Wical and Swoope constant:** **3x** distance from inferior border of mandible to inferior margin of mental foramen (p97).
+* **ACP PDI mandibular height:** Class I **>= 21 mm**, Class II **16–20 mm**, Class III **11–15 mm**, Class IV **<= 10 mm** (p100-102).
+* **Complexion clues:** Pale = anaemia; Ruddy = polycythaemia / alcoholism; Bronze = radiation / Addison disease; Bluish-purple = vitamin deficiency / cyanosis; Lemon-yellow = jaundice (p69).
+* **Hyperplastic tissue 4-step sequence:** Tissue rest -> Oral hygiene & massage -> Tissue conditioning -> Surgery last (p88)."""
+            }
+        ],
+        "comparisons": [],
+        "must_draw": "One-page summary grid pairing Atwood Orders (I-VI), Soft Palate Classes (I-III), Wright Tongue Positions (I-III), and Wical-Swoope 3x Mandibular Bone Bands.",
+        "viva_questions": []
+    }
+]

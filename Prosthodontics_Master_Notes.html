@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%230369a1'/%3E%3Cstop offset='100%25' stop-color='%230f172a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23bg)' stroke='rgba(255,255,255,0.22)' stroke-width='16'/%3E%3Cg fill='none' stroke='%23f8fafc' stroke-linecap='round' stroke-linejoin='round' stroke-width='22'%3E%3Cpath d='M136 330 C136 165 188 110 256 110 C324 110 376 165 376 330'/%3E%3Cpath d='M174 322 C174 195 210 148 256 148 C302 148 338 195 338 322' stroke='%237dd3fc' stroke-width='14'/%3E%3Cline x1='112' y1='246' x2='400' y2='246' stroke='%2338bdf8' stroke-width='14'/%3E%3Ccircle cx='256' cy='110' r='14' fill='%2338bdf8' stroke='none'/%3E%3C/g%3E%3C/svg%3E">
+<title>Prosthodontics Master Compendium - 15-Mark University Examination Monograph</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap');
+
+@page {
+    size: A4;
+    margin: 18mm 15mm 20mm 15mm;
+    @bottom-right {
+        content: counter(page);
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-size: 8.5pt;
+        color: #64748b;
+    }
+    @bottom-left {
+        content: "Prosthodontics Master Monograph | Year IV University Exam Preparation";
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-size: 8.5pt;
+        color: #64748b;
+    }
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #1e293b;
+    background: #ffffff;
+    line-height: 1.6;
+    font-size: 9.5pt;
+}
+
+.cover-page {
+    page-break-after: always;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+    border-left: 8px solid #059669;
+    background: #fafaf9;
+}
+
+.cover-title {
+    font-family: 'Newsreader', serif;
+    font-size: 32pt;
+    font-weight: 700;
+    color: #064e3b;
+    line-height: 1.15;
+    margin-bottom: 8px;
+}
+
+.cover-subtitle {
+    font-size: 13pt;
+    color: #047857;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.cover-meta {
+    font-size: 9.5pt;
+    color: #475569;
+    line-height: 1.8;
+}
+
+.chapter-container {
+    page-break-before: always;
+    margin-bottom: 25px;
+}
+
+.chapter-badge {
+    display: inline-block;
+    background: #ecfdf5;
+    color: #065f46;
+    border: 1px solid #a7f3d0;
+    font-size: 7.5pt;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+}
+
+.chapter-title {
+    font-family: 'Newsreader', serif;
+    font-size: 20pt;
+    font-weight: 700;
+    color: #0f172a;
+    margin-top: 0;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #059669;
+    padding-bottom: 6px;
+}
+
+.pearl-box {
+    background: #f0fdf4;
+    border-left: 4px solid #10b981;
+    padding: 10px 14px;
+    margin: 14px 0;
+    font-size: 9pt;
+    color: #064e3b;
+    border-radius: 0 6px 6px 0;
+}
+
+.layman-box {
+    background: #f8fafc;
+    border-left: 4px solid #0284c7;
+    padding: 10px 14px;
+    margin: 14px 0;
+    font-size: 8.8pt;
+    color: #0f172a;
+    border-radius: 0 6px 6px 0;
+}
+
+.section-title {
+    font-size: 11.5pt;
+    font-weight: 700;
+    color: #0f172a;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 4px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0;
+    font-size: 8.8pt;
+    page-break-inside: avoid;
+}
+
+th, td {
+    border: 1px solid #cbd5e1;
+    padding: 7px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background-color: #f8fafc;
+    color: #0f172a;
+    font-weight: 700;
+}
+
+tr:nth-child(even) {
+    background-color: #f1f5f9;
+}
+
+code, pre {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 8.5pt;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    padding: 2px 6px;
+}
+
+pre {
+    padding: 12px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    line-height: 1.4;
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+.clinical-flowchart-card, .formula-card, .pearl-box, .layman-box, table, tr, pre, code {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+}
+
+ul, ol {
+    padding-left: 20px;
+    margin-top: 6px;
+    margin-bottom: 10px;
+}
+
+li {
+    margin-bottom: 4px;
+}
+</style>
+</head>
+<body>
+<div class="cover-page">
+    <div style="width: 50px; height: 50px; background: #059669; border-radius: 12px; margin-bottom: 20px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 24pt; font-weight: 800;">M</div>
+    <div class="cover-title">Prosthodontics Pro</div>
+    <div class="cover-subtitle">15-Mark University Examination Master Monograph</div>
+    <div class="cover-meta">
+        <strong>Curriculum:</strong> Final-Year BDS (Year IV · Prosthodontics)<br>
+        <strong>Primary Reference:</strong> TPR Reference (Textbook of Prosthodontics, 2nd Edition)<br>
+        <strong>Core Inclusions:</strong> Complete Dentures, Removable &amp; Fixed Partial Dentures, Maxillofacial Prosthetics &amp; 10-Tier Exam Blueprints
+    </div>
+</div>
+
+<div class="chapter-container" id="cd_ch02_diagnosis_evaluation_history">
+        <span class="chapter-badge">Complete Dentures: Diagnosis and Treatment Planning • 15-Mark Essay Model</span>
+        <h1 class="chapter-title">Diagnosis, Patient Evaluation & Case History in Complete Dentures</h1>
+        
+        <div class="pearl-box">
+            <strong>Clinical Pearl:</strong> Evaluation starts before the patient ever sits in the dental chair: observing gait (e.g., stooped spine, parkinsonian head tremor, hemiplegic leg drag), physiologic age, speech, breathing, and complexion immediately alerts the clinician to systemic disease, neuromuscular risk, and mental attitude.
+        </div>
+        
+<div class="layman-box">
+                <strong style="color: #0369a1;">Layman's Intuition — Inspecting the Terrain and Driver Before Building the Bridge:</strong><br>
+                Fabricating a complete denture without thorough diagnosis and history is like building a highway bridge without testing the soil or interviewing the drivers. Observing gait, complexion, and House's mental attitude reveals who will drive smoothly (Philosophical), who wants every blueprint checked (Exacting), and who needs counselling before construction even starts (Hysterical).
+            </div>
+<h3 class="section-title">1. Likely Exam Questions, Definitions & Terminology</h3>
+<h4 class="sub-heading">Likely Questions (Predicted — No Past University Papers in Workspace)</h4>
+<ul class="content-list">
+<li><strong>Long Essay (15 Marks):</strong> Classify mental attitude of completely edentulous patients according to M.M. House and discuss in detail patient evaluation, systemic medical history, and dental history prior to complete denture fabrication.</li>
+<li><strong>Short Notes (5 Marks each):</strong> (a) House classification of mental attitude and its prosthodontic management; (b) Role of systemic medical diseases and medications in complete denture prognosis; (c) Value of pre-extraction records and mounted diagnostic casts.</li>
+<li><strong>Brief Answers (2 Marks each):</strong> (1) Define diagnosis; (2) What is the duration of a nutritional history food record? (3) How is the chief complaint recorded? (4) Name three skin complexions and their systemic significance; (5) Why are diagnostic casts mounted with a facebow?</li>
+</ul>
+<h4 class="sub-heading">Formal Verbatim Definitions</h4>
+<blockquote style="margin: 10px 0; padding: 10px 14px; background: #f0f9ff; border-left: 4px solid #0284c7; border-radius: 0 6px 6px 0; color: #082f49;"><strong>Diagnosis:</strong> "Determination of the nature of a disease." <em>(TPR Reference, p68)</em></blockquote>
+<blockquote style="margin: 10px 0; padding: 10px 14px; background: #f0f9ff; border-left: 4px solid #0284c7; border-radius: 0 6px 6px 0; color: #082f49;"><strong>Diagnosis (Clinical Prosthodontic Definition):</strong> "Diagnosis is the examination and evaluation of the physical and psychological state and understanding the needs of each patient to ensure a predictable result." <em>(TPR Reference, p68)</em></blockquote>
+<p class="content-para">Diagnosis comprises three integrated phases: <strong>patient evaluation</strong>, <strong>history taking</strong>, and <strong>examination</strong> <em>(TPR Reference, p68)</em>.</p>
+<h3 class="section-title">2. Classification: House's Classification of Mental Attitude (1950)</h3>
+<p class="content-para">Proposed by <strong>Dr M.M. House (1950)</strong>, this remains the most widely used psychological classification in complete denture prosthodontics <em>(TPR Reference, p70-71)</em>:</p>
+<div class="table-responsive"><table class="data-table"><thead><tr><th>House Class</th><th>Attitude Type</th><th>Defining Patient Traits</th><th>Clinical Management & Prognosis</th></tr></thead><tbody><tr><td><strong>Class I</strong></td><td><strong>Philosophical</strong></td><td>Rational, well-balanced, and composed in difficult situations; seeks treatment to maintain health and appearance; accepts complete denture therapy as a normal procedure; adapts rapidly.</td><td><strong>Best mental attitude</strong> and most favourable prognosis; routine education suffices.</td></tr><tr><td><strong>Class II</strong></td><td><strong>Exacting</strong></td><td>Methodical, precise, accurate, and makes severe demands; comfortable only when every procedural step is explained and discussed in detail.</td><td><strong>Good prognosis</strong> in the intelligent and understanding subtype; requires extreme care, effort, and patience. If lacking understanding, invest extra pre-treatment education and start only after mutual agreement is reached.</td></tr><tr><td><strong>Class III</strong></td><td><strong>Indifferent</strong></td><td>Unconcerned, unmotivated, apathetic; ignores instructions, fails to cooperate, and blames others (including the dentist) for poor oral health. Often edentulous due to neglect.</td><td><strong>Questionable or unfavourable prognosis.</strong> Recommend a structured patient education programme first; if motivation cannot be stimulated, refusal of treatment may be best.</td></tr><tr><td><strong>Class IV</strong></td><td><strong>Hysterical</strong></td><td>Emotionally unstable, excitable, overly apprehensive; often unaware that complaints stem from systemic health rather than dental issues.</td><td><strong>Unfavourable prognosis.</strong> Requires <strong>psychiatric counselling</strong> prior to initiating prosthodontic treatment.</td></tr></tbody></table></div>
+<h3 class="section-title">3. Governing Principles: Initial Patient Evaluation (Chairside Observation)</h3>
+<p class="content-para">Patient evaluation begins as the patient walks toward the dental chair and continues during the introductory conversation <em>(TPR Reference, p68-70)</em>:</p>
+<div class="table-responsive"><table class="data-table"><thead><tr><th>Observed Parameter</th><th>Clinical Presentation & Systemic/Prosthodontic Significance</th></tr></thead><tbody><tr><td><strong>Gait</strong></td><td>Reflects motor coordination and systemic disorders: <strong>Stooped shoulders</strong> = spinal changes; <strong>Head tremor</strong> = Parkinson disease or tranquillizer side effects; <strong>Dragging one leg</strong> = stroke (CVA); <strong>Staggering</strong> = excessive alcohol/medication, hyperventilation, or brain/spinal cord damage.</td></tr><tr><td><strong>Physiologic Age</strong></td><td>Reflects adaptability and expectations rather than chronological years: a young patient appearing prematurely aged suggests disinterest, whereas an older patient appearing youthful signals high motivation to adapt and maintain appearance.</td></tr><tr><td><strong>Facial Expression</strong></td><td>Reveals mental attitude and neuromuscular status; <strong>absence of expression</strong> indicates loss of muscle tone, trigeminal neuralgia, plastic surgery, or central nervous system disorders.</td></tr><tr><td><strong>Complexion</strong></td><td>Guides artificial tooth shade selection and flags systemic pathology: <strong>Pale</strong> = anaemia or malnutrition; <strong>Ruddy</strong> = polycythaemia or chronic alcoholism; <strong>Bronze</strong> = radiation therapy or Addison disease; <strong>Bluish-purple</strong> = vitamin deficiency or cyanosis; <strong>Lemon-yellow</strong> = jaundice.</td></tr><tr><td><strong>Speech</strong></td><td>Fluency and clarity guide anterior tooth arrangement and palatal contour. Pre-existing faulty denture speech must be corrected. <strong>Hypernasality</strong> = palatal musculature paralysis; <strong>Hoarseness</strong> = bilateral vocal cord paralysis or excessive smoking.</td></tr><tr><td><strong>Breathing Pattern</strong></td><td><strong>Heavy sighing</strong> = emotional disturbance; <strong>Wheezing</strong> = asthma; <strong>Shortness of breath</strong> = pulmonary disease or heart failure; <strong>Shallow rapid breathing</strong> = pulmonary fibrosis; <strong>Erratic breathing</strong> = continuous hyperventilation.</td></tr><tr><td><strong>Personality</strong></td><td>Categorized broadly as <strong>vigorous</strong> or <strong>delicate</strong>; guides tooth mould selection and arrangement (dentogenic concept).</td></tr></tbody></table></div>
+<h3 class="section-title">4. Objectives & Requirements of Systematic Case History</h3>
+<p class="content-para">A permanent written health and dental record must be compiled using a <strong>combination of a structured questionnaire and direct verbal interrogation</strong> <em>(TPR Reference, p71-72)</em>.</p>
+<h4 class="sub-heading">Objectives</h4>
+<ul class="content-list">
+<li>Establish systemic medical safety before any clinical or preprosthetic surgical procedure.</li>
+<li>Identify medications, nutritional deficits, and parafunctional habits that alter tissue tolerance or retention.</li>
+<li>Capture realistic patient expectations and prior prosthetic failures to prevent repeat errors.</li>
+</ul>
+<h4 class="sub-heading">General Demographic & Social History <em>(p72-73)</em></h4>
+<ul class="content-list">
+<li><strong>Name:</strong> Enables record maintenance, builds patient confidence when addressed personally, and notes community-linked systemic predispositions.</li>
+<li><strong>Age:</strong> Younger patients heal faster and adapt readily, though they can be exacting about aesthetics. Older patients demand greater patience, present with systemic illnesses/polypharmacy, carry apprehension from prior dental trauma, and need careful nutritional attention.</li>
+<li><strong>Sex:</strong> Women often prioritize aesthetics and require consideration of menopausal hormonal/emotional shifts; men frequently emphasize comfort and chewing efficiency.</li>
+<li><strong>Occupation / Social Status:</strong></li>
+<li>High-stress executives: prone to nocturnal/diurnal <strong>bruxism</strong>.</li>
+<li>Heavy physical labourers & dusty-factory workers: require <strong>rugged, wear-resistant teeth</strong>.</li>
+<li>Professionals: prioritize aesthetics and retention over pure masticatory efficiency.</li>
+<li><strong>Public speakers & singers:</strong> require precise <strong>palatal contour, controlled palatal thickness, and superior retention</strong>.</li>
+<li><strong>Wind-instrument players:</strong> require customized <strong>anterior tooth positioning</strong>.</li>
+<li>Socioeconomic extremes: higher groups may be hypercritical; lower socioeconomic patients may need reinforcement on hygiene and follow-up.</li>
+<li><strong>Location / Address:</strong> Alerts clinician to geographically endemic disorders.</li>
+<li><strong>Habits:</strong></li>
+<li><strong>Pan chewing, smoking, chronic alcoholism:</strong> modify systemic health, stain/wear acrylic bases, and impair mucosal hygiene.</li>
+<li><strong>Pencil biting / nail biting:</strong> induce localized tipping forces and denture instability.</li>
+<li><strong>Clenching & bruxism:</strong> influence occlusal scheme, tooth material selection, and overall prognosis.</li>
+</ul>
+<h4 class="sub-heading">Nutritional History <em>(p73)</em></h4>
+<ul class="content-list">
+<li>Obtain a <strong>3 to 5 day food intake record</strong>.</li>
+<li>Well-nourished mucosa resists functional denture loading far better than malnourished tissues; institute <strong>dietary counselling</strong> when deficits are found.</li>
+</ul>
+<h3 class="section-title">5. Medical History: Systemic Conditions & Drug Effects on Complete Dentures</h3>
+<p class="content-para">No prosthodontic treatment should begin until the patient's systemic status is evaluated and medically stabilized <em>(TPR Reference, p73-76)</em>.</p>
+<div class="table-responsive"><table class="data-table"><thead><tr><th>Systemic Category</th><th>Clinical Risks & Prosthodontic Implications</th><th>Required Precautions / Modifications</th></tr></thead><tbody><tr><td><strong>Diabetes Mellitus</strong></td><td>High risk of <strong>opportunistic candidiasis</strong>, delayed wound healing, and impaired salivary flow.</td><td>Ensure medical control; schedule appointments around medication and mealtimes; stress strict denture hygiene and regular recall.</td></tr><tr><td><strong>Tuberculosis</strong></td><td>Contagious airborne risk; long-term anti-TB regimens cause nausea.</td><td>Strict infection control precautions; ensure active disease is medically managed.</td></tr><tr><td><strong>Blood Dyscrasias</strong></td><td>Bleeding/infection risk during preprosthetic surgery; oral mucosa is more sensitive to denture pressure.</td><td>Obtain medical clearance and haematological workup before surgery; minimize mucosal trauma.</td></tr><tr><td><strong>Joint Diseases (RA / OA)</strong></td><td>Finger arthritis impairs denture insertion and hygiene; <strong>TMJ arthritis</strong> restricts mouth opening and causes painful mandibular movement.</td><td>Use <strong>special/sectional trays</strong> for limited opening; anticipate frequent occlusal corrections due to difficult jaw relation records.</td></tr><tr><td><strong>Cardiovascular Disease</strong></td><td>Stable cardiac disease under cardiologist care is not a contraindication.</td><td>Keep appointments <strong>short</strong> to minimize stress; consult physician before invasive preprosthetic surgery regarding premedication and <strong>anticoagulant management</strong>.</td></tr><tr><td><strong>Neurological (Bell palsy, Parkinson)</strong></td><td>Compromised denture retention, inconsistent maxillomandibular records, and poor muscular stabilization.</td><td>Educate the patient early regarding realistic retention and control limitations.</td></tr><tr><td><strong>Oral Malignancies</strong></td><td>Prosthetic feasibility depends on tumour prognosis, tissue healing, and radiation dose.</td><td>Monitor continuously for <strong>osteoradionecrosis / radiation necrosis</strong>; advise <strong>limited daily denture wear</strong>.</td></tr><tr><td><strong>Epilepsy</strong></td><td>Risk of <strong>denture aspiration or fracture</strong> during seizures.</td><td>Influences choice of base and tooth material (high-impact / radiopaque considerations); train patient and close relatives in <strong>rapid denture removal</strong> before or during seizures.</td></tr><tr><td><strong>Skin Diseases (Pemphigus)</strong></td><td>Painful intraoral bullae and ulcerations even with medical therapy.</td><td><strong>Discourage constant denture wear</strong>; prioritize atraumatic hygiene and palliative care.</td></tr><tr><td><strong>Menopause</strong></td><td><strong>Osteoporosis</strong>, <strong>burning mouth syndrome</strong>, and mood changes ranging from mild irritability to nervous breakdown.</td><td>May require medical/psychiatric counselling; inform patient pre-treatment about possible adjustment difficulties.</td></tr></tbody></table></div>
+<h4 class="sub-heading">Pharmacological Considerations <em>(p75-76)</em></h4>
+<ul class="content-list">
+<li><strong>Antihypertensives & Antidepressants:</strong> Cause <strong>xerostomia</strong>, reducing physical retention and increasing mucosal soreness.</li>
+<li><strong>Diuretics:</strong> Alter tissue fluid volume and mucosal resiliency, directly affecting denture retention and stability.</li>
+<li><strong>Psychotropic Drugs:</strong> Induce tardive dyskinesia / uncontrollable tongue and facial movements that dislodge dentures.</li>
+<li><strong>Drug Interactions:</strong> Multiple prescriptions may act synergistically or antagonistically; document every medication name and purpose.</li>
+</ul>
+<h3 class="section-title">6. Dental History, Pre-Extraction Records, Diagnostic Casts & Case Sheet Protocol</h3>
+<h4 class="sub-heading">Step-by-Step Dental History Sequence <em>(TPR Reference, p76-78, p103-104)</em></h4>
+<ol class="content-list-ordered" start="1">
+<li value="1"><strong>Chief Complaint:</strong> Record verbatim in the <strong>patient's own words</strong>; verify whether complaints are clinically justified and realistic.</li>
+<li value="2"><strong>Desires & Expectations:</strong> Uncover unrealistic aesthetic or functional goals early and address them with honest patient education.</li>
+<li value="3"><strong>Past Dental History:</strong></li>
+<ul class="content-list nested-list" style="margin-top: 4px; margin-bottom: 8px; padding-left: 20px;">
+<li><strong>Reason for tooth loss</strong> (Maxillary & Mandibular: 1. Caries, 2. Periodontal disease, 3. Congenital, 4. Others): periodontal loss predicts advanced alveolar bone resorption and guarded ridge prognosis.</li>
+<li><strong>Sequence & Duration of Edentulousness:</strong> Record anterior vs posterior loss sequence and total duration of complete edentulousness; longer duration correlates with greater resorption, while sequence reveals resorption vectors.</li>
+<li><strong>Previous Denture Experience:</strong> Document number and type of previous maxillary/mandibular dentures; traumatic past experiences create anxiety requiring extra counselling.</li>
+</ul>
+<li value="4"><strong>Current Denture Evaluation (Objective + Patient Feedback):</strong></li>
+<ul class="content-list nested-list" style="margin-top: 4px; margin-bottom: 8px; padding-left: 20px;">
+<li><strong>Objective checks:</strong> Flange extension (maxilla: vestibule, hamular notch, vibrating line; mandible: vestibule, retromolar pad, retromylohyoid area, buccal shelf); vertical dimension & centric/horizontal jaw relation; occlusion (balance and premature contacts); artificial teeth (type, wear/breakage — <strong>rapid severe wear indicates bruxism</strong>); retention & stability; aesthetics; denture hygiene/maintenance; reasons for replacement.</li>
+<li><strong>Patient's comments on present denture:</strong> Comfort, chewing efficiency, aesthetics, speech, soreness, and other complaints.</li>
+</ul>
+<li value="5"><strong>Pre-Extraction Records:</strong></li>
+<ul class="content-list nested-list" style="margin-top: 4px; margin-bottom: 8px; padding-left: 20px;">
+<li><strong>Old diagnostic casts:</strong> Reveal original tooth size, arch position, and arrangement.</li>
+<li><strong>Old radiographs:</strong> Show previous tooth dimensions and sequential bony changes.</li>
+<li><strong>Photographs:</strong> Preserve natural tooth size, incisal display, and smile line.</li>
+</ul>
+<li value="6"><strong>Diagnostic Casts & Mounted Evaluation <em>(p78)</em>:</strong></li>
+<ul class="content-list nested-list" style="margin-top: 4px; margin-bottom: 8px; padding-left: 20px;">
+<li>Confirm intraoral findings and reveal hidden anatomical constraints.</li>
+<li>Mount casts on an articulator after a <strong>facebow transfer</strong> to dynamically assess <strong>interarch space (interridge distance)</strong> for tooth placement.</li>
+<li>Analyze <strong>undercuts</strong> using a <strong>dental surveyor</strong>.</li>
+<li>Plan preprosthetic surgery and fabricate <strong>surgical templates</strong> directly on the diagnostic casts.</li>
+</ul>
+</ol>
+<h3 class="section-title">7. Errors, Failures & Preventive Clinical Actions</h3>
+<div class="table-responsive"><table class="data-table"><thead><tr><th>Diagnostic Omission / Error</th><th>Clinical Manifestation</th><th>Prevention / Correction</th></tr></thead><tbody><tr><td><strong>Ignoring House Class III / IV attitude</strong></td><td>Repeated post-insertion complaints, refusal to wear denture, or clinician blame despite technically sound prosthesis.</td><td>Identify mental attitude during initial interview; educate Class II/III early; refer Class IV for psychiatric counselling before fabrication.</td></tr><tr><td><strong>Unchecked xerostomic / psychotropic drugs</strong></td><td>Sudden loss of retention, mucosal burning, or denture dislodgement from dyskinetic tongue movements.</td><td>Complete medication reconciliation (name + purpose) before quoting prognosis; counsel patient and plan salivary/occlusal modifications.</td></tr><tr><td><strong>Paraphrasing or ignoring chief complaint</strong></td><td>Denture satisfies dentist's criteria but fails the patient's primary concern (e.g., lip support or speech).</td><td>Record chief complaint in patient's exact words and align expectations pre-treatment.</td></tr><tr><td><strong>Unmounted diagnostic casts</strong></td><td>Surprise lack of interridge space during teeth arrangement or missed tuberosity/mylohyoid undercuts.</td><td>Mount diagnostic casts via facebow transfer and survey undercuts prior to final treatment planning.</td></tr></tbody></table></div>
+<h3 class="section-title">8. Comparison: Young vs Geriatric Edentulous Patient Evaluation</h3>
+<div class="table-responsive"><table class="data-table"><thead><tr><th>Parameter</th><th>Younger Edentulous Patient</th><th>Geriatric / Older Edentulous Patient</th></tr></thead><tbody><tr><td><strong>Healing & Adaptation</strong></td><td>Rapid mucosal healing and faster neuromuscular adaptation.</td><td>Slower tissue healing; requires greater patience and step-by-step adaptation support.</td></tr><tr><td><strong>Primary Expectation</strong></td><td>Frequently exacting regarding natural aesthetics and tooth appearance.</td><td>Often concerned with comfort, masticatory stability, and systemic tolerance.</td></tr><tr><td><strong>Systemic & Drug Burden</strong></td><td>Fewer chronic systemic illnesses and medications (unless congenital/trauma).</td><td>Higher prevalence of diabetes, cardiovascular disease, arthritis, osteoporosis, and xerostomic polypharmacy.</td></tr><tr><td><strong>Nutritional & Mucosal Risk</strong></td><td>Generally better mucosal turgor if well-nourished.</td><td>Higher nutritional vulnerability; 3–5 day diet record and dietary counselling often needed.</td></tr></tbody></table></div>
+<h3 class="section-title">9. High-Yield Viva Pearls & Rapid Review</h3>
+<ul class="content-list">
+<li><strong>First rule of prognosis (p105):</strong> Inadequate and inappropriate diagnosis and treatment planning is a major cause of prosthetic failure.</li>
+<li><strong>Complexion clue:</strong> Bronze = radiation / Addison disease; Lemon-yellow = jaundice; Ruddy = polycythaemia / chronic alcoholism.</li>
+<li><strong>Speech clue:</strong> Hypernasality = palatal muscle paralysis; Hoarseness = bilateral vocal cord paralysis or smoking.</li>
+<li><strong>House (1950) best vs worst:</strong> Class I Philosophical (best); Class IV Hysterical (worst, needs psychiatric counselling).</li>
+<li><strong>Nutritional record window:</strong> 3 to 5 days.</li>
+<li><strong>Rapid denture tooth wear:</strong> Indicates parafunctional <strong>bruxism</strong>.</li>
+<li><strong>Diagnostic cast mounting:</strong> Always use a <strong>facebow transfer</strong> to evaluate dynamic <strong>interarch space</strong>; use a <strong>dental surveyor</strong> for undercuts.</li>
+</ul>
+<h3 class="section-title">10. Must-Draw Diagram: Diagnostic Workflow & House Attitude Matrix</h3>
+<p class="content-para">In a 15-mark answer, draw a vertical decision flowchart linking <strong>Chairside Observation (Gait, Age, Expression, Complexion, Speech, Breathing)</strong> -> <strong>House Attitude Triage (Classes I-IV)</strong> -> <strong>History (3-5 Day Diet, Systemic/Drug Screen, Verbatim Chief Complaint, Current Denture Check)</strong> -> <strong>Facebow-Mounted & Surveyed Diagnostic Casts</strong>. View the interactive vector diagram in the <strong>Diagrams & Spotters</strong> tab.</p>
+<h4 style="margin-top: 14px; font-weight: 700; color: #065f46;">House Classification of Mental Attitude (1950) — Quick Comparison</h4>
+<table><thead><tr>
+<th>Class</th>
+<th>Type</th>
+<th>Key Behaviour</th>
+<th>Prosthodontic Action & Prognosis</th>
+</tr></thead><tbody>
+<tr>
+<td>Class I</td>
+<td>Philosophical</td>
+<td>Rational, composed, accepts treatment as normal, adapts fast</td>
+<td>Best prognosis; routine care</td>
+</tr>
+<tr>
+<td>Class II</td>
+<td>Exacting</td>
+<td>Methodical, precise, demands detailed explanation</td>
+<td>Good if intelligent; extra explanation and patience needed</td>
+</tr>
+<tr>
+<td>Class III</td>
+<td>Indifferent</td>
+<td>Apathetic, unmotivated, blames others, ignores instructions</td>
+<td>Questionable/unfavourable; educate first or refuse if unmotivated</td>
+</tr>
+<tr>
+<td>Class IV</td>
+<td>Hysterical</td>
+<td>Emotionally unstable, excitable, apprehensive</td>
+<td>Unfavourable; psychiatric counselling before treatment</td>
+</tr>
+</tbody></table>
+<div style="background: #fafafa; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; margin-top: 16px;">
+                <h4 style="margin: 0 0 8px 0; color: #047857; font-size: 9.5pt; text-transform: uppercase;">High-Yield Clinical &amp; Viva Voce Pearls</h4>
+                <ul style="margin: 0; padding-left: 20px;">
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Define diagnosis according to TPR Reference. (Answer: Determination of the nature of a disease; clinically, the examination and evaluation of the physical and psychological state and understanding the needs of each patient to ensure a predictable result [p68].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">What are the three components of prosthodontic diagnosis? (Answer: Patient evaluation, history taking, and clinical/radiographic examination [p68].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">When does patient evaluation begin? (Answer: The moment the patient walks toward the dental chair and during the introductory conversation [p68].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">What systemic conditions are suggested by a bronze, ruddy, or lemon-yellow complexion? (Answer: Bronze = radiation therapy or Addison disease; Ruddy = polycythaemia or chronic alcoholism; Lemon-yellow = jaundice [p69].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">What does hypernasality versus hoarseness of speech indicate? (Answer: Hypernasality indicates paralysis of palatal musculature; hoarseness indicates paralysis of both vocal cords or excessive smoking [p69].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Name the four classes of M.M. House's (1950) classification of mental attitude. (Answer: Class I Philosophical, Class II Exacting, Class III Indifferent, and Class IV Hysterical [p70-71].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Which House mental attitude class requires psychiatric counselling before denture fabrication? (Answer: Class IV Hysterical patients [p71].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">How many days of food intake are recorded in the nutritional history, and why? (Answer: 3 to 5 days; well-nourished oral tissues tolerate denture stress better [p73].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">How should the patient's chief complaint be recorded? (Answer: Verbatim in the patient's own words [p76].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Which drug classes cause xerostomia versus uncontrollable tongue movements? (Answer: Antihypertensives and antidepressants cause xerostomia; psychotropic drugs cause uncontrollable tongue/facial movements [p75-76].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">What does rapid, severe wear of artificial teeth on a current denture indicate? (Answer: Parafunctional bruxism [p77].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Why are diagnostic casts mounted on an articulator with a facebow transfer? (Answer: To dynamically evaluate interarch space/interridge distance, assess undercuts with a surveyor, and fabricate surgical templates [p78].)</li>
+</ul></div>
+</div>
+<div class="chapter-container" id="cd_ch02_clinical_examination">
+        <span class="chapter-badge">Complete Dentures: Diagnosis and Treatment Planning • 15-Mark Essay Model</span>
+        <h1 class="chapter-title">Clinical Examination: Extraoral & Intraoral Evaluation for Complete Dentures</h1>
+        
+        <div class="pearl-box">
+            <strong>Clinical Pearl:</strong> A knife-edge ridge (Atwood Order IV) has the poorest prognosis because sharp crestal bone under thin mucosa concentrates occlusal load and causes pain; always relieve it during final impression making. Similarly, never rely on maxillary anterior or tuberosity bony undercuts for retention — they destroy the peripheral seal during insertion.
+        </div>
+        
+<div class="layman-box">
+                <strong style="color: #0369a1;">Layman's Intuition — Reading the Foundation, Curbs, and Anchor Walls:</strong><br>
+                Think of the edentulous mouth as a harbour dock. The residual ridge and U-shaped palate are the foundation piers; a knife-edge ridge is a razor rail that hurts under load. The soft palate curtain, lateral throat pocket, and Wright's tongue position act like harbour floodgates — if they stay high and sealed (Class I), the denture stays locked in place; if they drop away (Class III), the seal leaks.
+            </div>
+<h3 class="section-title">1. Likely Exam Questions, Scope & Definitions</h3>
+<h4 class="sub-heading">Likely Questions (Predicted — No Past University Papers in Workspace)</h4>
+<ul class="content-list">
+<li><strong>Long Essay (15 Marks):</strong> Describe in detail the systematic extraoral and intraoral clinical examination of a completely edentulous patient, citing all named classifications (Leon Williams, House, Atwood, Neil, Wright) and their prosthodontic significance.</li>
+<li><strong>Short Notes (5 Marks each):</strong> (a) Atwood's classification of residual alveolar ridges and resorption patterns; (b) Neil's lateral throat form and Wright's tongue position classification; (c) Evaluation of palatal morphology, soft palate flexure, and House's mucosal/muscular classifications; (d) Management of flabby tissue, hyperplastic tissue, bony undercuts, and tori.</li>
+<li><strong>Brief Answers (2 Marks each):</strong> (1) State the direction of resorption in maxilla and mandible; (2) What are the landmarks for Leon Williams face form? (3) Name the frena most frequently corrected surgically; (4) Define House Class 1 mucosal thickness; (5) Why is a Class III soft palate unfavourable?</li>
+</ul>
+<h4 class="sub-heading">Clinical Examination Overview <em>(TPR Reference, p78-96)</em></h4>
+<p class="content-para">Clinical examination systematically evaluates extraoral structures (head/neck, facial form and profile, complexion, lips, perioral musculature, and TMJ) followed by intraoral denture-bearing and limiting tissues (present teeth, mucosa, residual alveolar ridge, ridge relations, palate, lateral throat form, tongue, tori, and saliva).</p>
+<h3 class="section-title">2. Complete Classification Systems in Extraoral & Intraoral Examination</h3>
+<h4 class="sub-heading">A. Extraoral Classifications <em>(p79-81)</em></h4>
+<ul class="content-list">
+<li><strong>Face Form — Leon Williams Classification:</strong> Uses reference points on the <strong>temporal region, zygomatic arch, and angle of the mandible</strong> to classify faces into: (1) <strong>Square</strong>, (2) <strong>Square-tapering</strong>, (3) <strong>Tapering</strong>, and (4) <strong>Ovoid</strong> — guides selection of artificial anterior tooth shape.</li>
+<li><strong>Facial Profile:</strong> Uses points on the <strong>forehead, base of the nose, and chin</strong>:</li>
+<li><strong>Class I:</strong> Straight profile.</li>
+<li><strong>Class II:</strong> Retrognathic (convex) profile.</li>
+<li><strong>Class III:</strong> Prognathic (concave) profile.</li>
+<li><strong>Lip Length:</strong> Classified as <strong>Long</strong>, <strong>Medium (Normal)</strong>, or <strong>Short</strong>.</li>
+<li><strong>Muscular Examination — M.M. House Classification:</strong></li>
+<li><strong>Class 1:</strong> Normal muscle function and tone with no degeneration (most common in recent extractions).</li>
+<li><strong>Class 2:</strong> Normal muscle function with mildly decreased muscle tone.</li>
+<li><strong>Class 3:</strong> Decreased muscle tone and function (drooping commissures, exaggerated nasolabial fold, loss of vertical dimension).</li>
+</ul>
+<h4 class="sub-heading">B. Intraoral Mucosal & Palatal Classifications <em>(p82-83, p89-91)</em></h4>
+<ul class="content-list">
+<li><strong>Mucosa Thickness — M.M. House Classification:</strong></li>
+<li><strong>Class 1:</strong> Normal uniform density (~<strong>1 mm thick</strong>), firm yet not tense — forms the ideal cushion for the basal seat.</li>
+<li><strong>Class 2:</strong> Either thin investing membrane highly susceptible to pressure irritation, OR mucous membrane twice normal thickness.</li>
+<li><strong>Class 3:</strong> Excessively thick investing membrane filled with redundant tissue — requires tissue conditioning and often surgical correction.</li>
+<li><strong>Mucosa Condition — House Classification:</strong> <strong>Class I</strong> Healthy, <strong>Class II</strong> Irritated, <strong>Class III</strong> Pathological (assessed across buccal mucosa, floor of mouth, hard palate, and soft palate).</li>
+<li><strong>Hard Palate Shape:</strong> <strong>U-shaped</strong> (best retention and stability), <strong>V-shaped</strong> (least retention), <strong>Flat</strong> (poor retention and stability).</li>
+<li><strong>Soft Palate Configuration (Angle with Hard Palate):</strong></li>
+<li><strong>Class I:</strong> Almost horizontal, <strong>< 10°</strong> flexure; most favourable, permits <strong>> 5 mm</strong> tissue coverage and wide posterior palatal seal.</li>
+<li><strong>Class II:</strong> <strong>45°</strong> angle with hard palate; moderate <strong>3–5 mm</strong> coverage.</li>
+<li><strong>Class III:</strong> <strong>70°</strong> angle; least favourable, <strong>< 3 mm</strong> coverage (usually associated with a V-shaped hard palate).</li>
+<li><strong>Palatal Sensitivity / Gag Reflex — House Classification:</strong> <strong>Class I</strong> Normal, <strong>Class II</strong> Hyposensitive, <strong>Class III</strong> Hypersensitive.</li>
+</ul>
+<h4 class="sub-heading">C. Residual Ridge, Throat Form, Tongue & Saliva Classifications <em>(p83-96)</em></h4>
+<ul class="content-list">
+<li><strong>Arch Size:</strong> <strong>Small</strong>, <strong>Medium</strong>, <strong>Large</strong> (assessed separately for maxilla and mandible).</li>
+<li><strong>Arch Form:</strong> <strong>Square</strong>, <strong>Tapering</strong>, <strong>Ovoid</strong>.</li>
+<li><strong>Ridge Contour — Atwood's Classification:</strong></li>
+<li><strong>Order I:</strong> Pre-extraction.</li>
+<li><strong>Order II:</strong> Post-extraction.</li>
+<li><strong>Order III:</strong> High well rounded.</li>
+<li><strong>Order IV:</strong> Knife-edge (poorest prognosis; cannot withstand occlusal load, causes soreness, needs impression relief).</li>
+<li><strong>Order V:</strong> Low well rounded.</li>
+<li><strong>Order VI:</strong> Depressed.</li>
+<li><strong>Ridge Relations:</strong></li>
+<li><strong>Interridge Distance (Interarch Space):</strong> Normal, Excessive, Reduced.</li>
+<li><strong>Parallelism:</strong> Parallel, Non-parallel.</li>
+<li><strong>Positional Relation:</strong> Class I (Normal), Class II (Retrognathic), Class III (Prognathic).</li>
+<li><strong>Lateral Throat Form — Neil's Classification <em>(p92)</em>:</strong> Evaluated by placing a finger in the retromylohyoid region while the patient protrudes the tongue anteriorly:</li>
+<li><strong>Class I (Deep):</strong> Marked change in configuration; places <strong>heavy pressure</strong> on the examining finger.</li>
+<li><strong>Class II (Moderate):</strong> Intermediate between Class I and III.</li>
+<li><strong>Class III (Shallow):</strong> <strong>Minimal pressure</strong> on the finger.</li>
+<li><strong>Tongue Position — Wright's Classification <em>(p94)</em>:</strong></li>
+<li><strong>Class I:</strong> Tongue rests on floor of mouth with tip forwards and slightly below mandibular anterior incisal edges (<strong>best prognosis</strong> — high floor of mouth seals the lingual flange).</li>
+<li><strong>Class II:</strong> Tongue is flattened and broadened, tip remains in normal position (unfavourable).</li>
+<li><strong>Class III:</strong> Tongue is retracted and depressed into floor of mouth with tip curled upwards, downwards, or assimilated into body of tongue (unfavourable; floor drops and loses lingual seal).</li>
+<li><strong>Tongue Size:</strong> Normal, Enlarged, Small.</li>
+<li><strong>Saliva Amount & Consistency <em>(p96)</em>:</strong> Amount: <strong>Class I</strong> Normal, <strong>Class II</strong> Excessive, <strong>Class III</strong> Xerostomia. Consistency: <strong>Thin, serous</strong> vs <strong>Thick, ropy</strong>.</li>
+</ul>
+<p class="content-para"><em>(Note: Case sheet p104 also records Maxillary tuberosity as bulbous vs pendulous and unilateral vs bilateral, plus labial/buccal/lingual frenal attachments as normal vs high, and floor of mouth as normal vs raised.)</em></p>
+<h3 class="section-title">3. Applied Anatomy & Prosthodontic Significance (Feature-by-Feature)</h3>
+<h4 class="sub-heading">Extraoral Structures <em>(p78-81)</em></h4>
+<ul class="content-list">
+<li><strong>Head, Neck, Nodes & Facial Symmetry:</strong> Inspect for nodules, ulcerations, hair texture, eye clarity, neuromuscular symmetry; palpate face and neck for enlarged lymph nodes or masses.</li>
+<li><strong>Colour of Face, Hair & Eyes:</strong> Guides harmonious tooth shade selection (even without strict scientific correlation).</li>
+<li><strong>Lip Health:</strong> Fissures, cracking, or angular ulcers indicate <strong>vitamin B deficiency</strong>, <strong>candidiasis</strong>, <strong>loss of vertical dimension</strong>, or <strong>neoplasm</strong> — identify and resolve before impressions.</li>
+<li><strong>Lip Support & Thickness:</strong> Wrinkling from age/health cannot be eliminated by dentures, but proper <strong>upper anterior tooth positioning</strong> restores lip support and smooths wrinkles around the <strong>modiolus</strong>. <strong>Thin lips</strong> display slight labiolingual tooth changes immediately; <strong>thick lips</strong> mask small positional alterations.</li>
+<li><strong>Lip Length:</strong> <strong>Short upper lip</strong> exposes all anterior teeth and much of the labial flange (demanding careful tooth sizing and base characterization); <strong>long lip</strong> conceals teeth and flange.</li>
+<li><strong>Temporomandibular Joint (TMJ):</strong> Palpate and observe mandibular movement for pain/tenderness, range of opening, deviation, clicking, and crepitus; decide and explain whether denture therapy will improve symptoms.</li>
+</ul>
+<h4 class="sub-heading">Intraoral Landmarks & Conditions <em>(p81-96)</em></h4>
+<ul class="content-list">
+<li><strong>Teeth Present:</strong> Determine eligibility for <strong>immediate denture</strong>, <strong>overdenture</strong>, or <strong>single complete denture</strong>.</li>
+<li><strong>Mucosa Colour & Quality:</strong> Redness = inflammation from ill-fitting dentures, infection, smoking, or diabetes (eliminate cause before impressions). White patches or brown/blue pigmented spots of uncertain origin require <strong>biopsy</strong>. Mucoperiosteum thickness may vary regionally within the same arch (thin over old edentulous sites, redundant elsewhere), making uniform pressure equalization difficult.</li>
+<li><strong>Arch Size & Form Discrepancy:</strong> Larger arches provide greater contact, support, and retention. Arch-size mismatch (developmental, trauma, early single-arch loss, severe Class II/III) compromises stability on the smaller arch; mismatched arch forms complicate teeth setting.</li>
+<li><strong>Resorption Vectors:</strong> <strong>Maxilla resorbs upwards and inwards</strong>; <strong>Mandible resorbs downwards, forwards, and laterally</strong> (tending toward a pseudo-Class III relationship).</li>
+<li><strong>Interridge Space & Parallelism:</strong> <strong>Excessive interridge space</strong> causes poor stability and retention from long leverage arms; <strong>reduced space</strong> restricts artificial teeth placement. <strong>Non-parallel ridges</strong> shift denture bases under occlusal contact.</li>
+<li><strong>Flabby & Hyperplastic Tissue:</strong> Flabby mobile tissue shifts the denture base foundation (poor stability/support), requiring surgical excision or a window/mucostatic impression. <strong>Hyperplastic tissue</strong> (epulis fissuratum, papillary hyperplasia from ill-fitting dentures) is treated stepwise: <strong>tissue rest (leave old denture out) -> oral hygiene & tissue massage -> tissue conditioning -> surgical correction if needed</strong>.</li>
+<li><strong>Bony Undercuts:</strong> Do NOT aid complete denture retention; they destroy border seal. <strong>Maxilla:</strong> anterior ridge and lateral to tuberosities (relieve selectively; surgery only if severe and prior dentures failed). <strong>Mandible:</strong> prominent sharp <strong>mylohyoid ridge</strong> (surgical reduction and muscle reattachment may help).</li>
+<li><strong>Frenal Attachments & Floor of Mouth:</strong> Resorption brings attachments near the ridge crest, breaking border seal. Most often corrected surgically: <strong>maxillary labial frenum</strong> and <strong>mandibular lingual frenum</strong> (buccal frena rarely need surgery). A <strong>floor of mouth flush with the ridge crest at rest</strong> (sublingual gland/mylohyoid zones) gives poor lower denture retention/stability.</li>
+<li><strong>Gag Reflex (Palatal Sensitivity):</strong> Normal airway-protective reflex; exaggerated gagging arises from systemic, psychological, physiological, or iatrogenic causes and is managed via <strong>clinical, psychological, or pharmacological</strong> measures.</li>
+<li><strong>Tori (Palatal / Lingual):</strong> Covered by extremely thin mucosa prone to trauma and acts as a <strong>rocking fulcrum</strong> compromising stability. Provide adequate relief; <strong>remove surgically only if large</strong>.</li>
+<li><strong>Salivary Glands & Saliva:</strong> Verify major gland duct orifices are patent. <strong>Xerostomia</strong> reduces retention and lubrication (soreness); <strong>excessive saliva</strong> complicates impressions; <strong>thick ropy saliva</strong> breaks intimate denture-mucosa contact.</li>
+</ul>
+<h3 class="section-title">4. Errors, Findings & Clinical Interventions Table</h3>
+<div class="table-responsive"><table class="data-table"><thead><tr><th>Intraoral Finding</th><th>Prosthetic Problem</th><th>Clinical / Surgical Intervention</th></tr></thead><tbody><tr><td><strong>Inflamed red mucosa</strong></td><td>Distorted tissue contours; inaccurate master cast</td><td>Remove ill-fitting denture/cause; treat infection; allow mucosa to normalize before impressions.</td></tr><tr><td><strong>Epulis fissuratum / Papillary hyperplasia</strong></td><td>Unstable foundation and chronic irritation</td><td>Stepwise: (1) Tissue rest, (2) Hygiene & massage, (3) Tissue conditioner, (4) Surgery last.</td></tr><tr><td><strong>Sharp knife-edge ridge (Atwood IV)</strong></td><td>Painful mucosal pinching under vertical occlusal load</td><td>Provide selective relief over the sharp crest in final impression and denture base.</td></tr><tr><td><strong>High frenum at ridge crest</strong></td><td>Dislodgement and loss of peripheral seal during lip/tongue movement</td><td>Frenectomy/repositioning (commonly maxillary labial or mandibular lingual frenum).</td></tr><tr><td><strong>Large palatal or mandibular torus</strong></td><td>Midline/lingual fulcrum causing denture rocking and ulceration</td><td>Relieve small tori; surgically excise only if large or invading lingual seal space.</td></tr></tbody></table></div>
+<h3 class="section-title">5. Comparison Tables (Examiner Favourites)</h3>
+<h4 class="sub-heading">Hard Palate Shapes</h4>
+<div class="table-responsive"><table class="data-table"><thead><tr><th>Feature</th><th>U-Shaped Palate</th><th>V-Shaped Palate</th><th>Flat Palate</th></tr></thead><tbody><tr><td><strong>Retention & Stability</strong></td><td>Best retention and lateral stability</td><td>Least retention (poor vertical seal)</td><td>Poor retention and poor lateral stability</td></tr><tr><td><strong>Seal Adaptation</strong></td><td>Broad vertical and horizontal walls resist displacement</td><td>Steep vault traps air and shifts easily</td><td>Shallow vault lacks resistance to horizontal forces</td></tr></tbody></table></div>
+<h4 class="sub-heading">Soft Palate Classifications</h4>
+<div class="table-responsive"><table class="data-table"><thead><tr><th>Class</th><th>Flexure Angle</th><th>Seal Zone Width</th><th>Clinical Prognosis</th></tr></thead><tbody><tr><td><strong>Class I</strong></td><td>< 10° (nearly horizontal)</td><td>> 5 mm</td><td>Most favourable; widest posterior palatal seal</td></tr><tr><td><strong>Class II</strong></td><td>45°</td><td>3 to 5 mm</td><td>Moderately favourable</td></tr><tr><td><strong>Class III</strong></td><td>70° (steep drop)</td><td>< 3 mm</td><td>Least favourable; commonly paired with V-shaped hard palate</td></tr></tbody></table></div>
+<h4 class="sub-heading">Wright's Tongue Positions</h4>
+<div class="table-responsive"><table class="data-table"><thead><tr><th>Class</th><th>Anatomical Position</th><th>Floor of Mouth & Seal Effect</th><th>Prognosis</th></tr></thead><tbody><tr><td><strong>Class I</strong></td><td>On floor, tip forwards slightly below lower incisal edges</td><td>Floor stays high to seal lingual flange</td><td>Best prognosis</td></tr><tr><td><strong>Class II</strong></td><td>Flattened and broadened; tip in normal position</td><td>Floor drops; unstable border seal</td><td>Unfavourable</td></tr><tr><td><strong>Class III</strong></td><td>Retracted and depressed; tip curled up/down or assimilated</td><td>Floor drops severely; poor lingual flange seal</td><td>Unfavourable</td></tr></tbody></table></div>
+<h3 class="section-title">6. Viva Pearls & Rapid Review</h3>
+<ul class="content-list">
+<li><strong>Ideal ridge:</strong> High, flat crest, nearly parallel sides (p85).</li>
+<li><strong>Poorest ridge prognosis:</strong> Atwood Order IV <strong>knife-edge</strong> ridge (p85).</li>
+<li><strong>Resorption rule:</strong> Maxilla <strong>upwards & inwards</strong>; Mandible <strong>downwards, forwards & laterally</strong> (p87).</li>
+<li><strong>Frena surgically corrected most often:</strong> Maxillary labial & mandibular lingual (p88).</li>
+<li><strong>Neil's lateral throat form test:</strong> Finger in retromylohyoid space while tongue protrudes anteriorly; Class I deep exerts heavy pressure (p92).</li>
+<li><strong>Tori rule:</strong> Thin mucosa + fulcrum effect; excise only if large (p95-96).</li>
+</ul>
+<h3 class="section-title">7. Must-Draw Original Diagrams (Answer Booklet Guide)</h3>
+<p class="content-para">Draw neat, labelled line schematics for:</p>
+<ol class="content-list-ordered" start="1">
+<li value="1"><strong>Leon Williams Face Forms</strong> (Square, Square-Tapering, Tapering, Ovoid) with temporal, zygomatic, and gonial angle reference lines.</li>
+<li value="2"><strong>Facial Profiles</strong> (Straight Class I, Convex/Retrognathic Class II, Concave/Prognathic Class III) using forehead, subnasale, and chin points.</li>
+<li value="3"><strong>Arch Forms</strong> (Square, Tapering, Ovoid) and <strong>Atwood's Residual Ridge Orders I–VI</strong>.</li>
+<li value="4"><strong>Hard Palate Shapes</strong> (U, V, Flat) and <strong>Soft Palate Flexure Classes I (< 10°), II (45°), III (70°)</strong>.</li>
+<li value="5"><strong>Neil's Lateral Throat Form (Deep, Moderate, Shallow)</strong> and <strong>Wright's Tongue Positions (Classes I, II, III)</strong>.</li>
+</ol>
+<p class="content-para">All original labelled SVG panels for these seven diagrams are available interactively in the <strong>Diagrams & Spotters</strong> tab.</p>
+<h4 style="margin-top: 14px; font-weight: 700; color: #065f46;">Maxillary vs Mandibular Resorption & Anatomical Considerations</h4>
+<table><thead><tr>
+<th>Parameter</th>
+<th>Maxillary Arch</th>
+<th>Mandibular Arch</th>
+</tr></thead><tbody>
+<tr>
+<td>Direction of Resorption</td>
+<td>Upwards and inwards (centripetal)</td>
+<td>Downwards, forwards, and laterally (centrifugal)</td>
+</tr>
+<tr>
+<td>Common Bony Undercuts</td>
+<td>Anterior ridge & lateral to tuberosity</td>
+<td>Prominent sharp mylohyoid ridge</td>
+</tr>
+<tr>
+<td>Frenum Most Often Repositioned</td>
+<td>Maxillary labial frenum</td>
+<td>Mandibular lingual frenum</td>
+</tr>
+<tr>
+<td>Key Posterior Seal / Stability Guide</td>
+<td>Soft palate flexure (Class I-III) & hard palate shape (U/V/Flat)</td>
+<td>Neil's lateral throat form (Class I-III) & Wright's tongue position (Class I-III)</td>
+</tr>
+</tbody></table>
+<div style="background: #fafafa; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; margin-top: 16px;">
+                <h4 style="margin: 0 0 8px 0; color: #047857; font-size: 9.5pt; text-transform: uppercase;">High-Yield Clinical &amp; Viva Voce Pearls</h4>
+                <ul style="margin: 0; padding-left: 20px;">
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Who classified face forms and what are the four types? (Answer: Leon Williams classified face forms into square, tapering, square-tapering, and ovoid using temporal, zygomatic, and mandibular angle landmarks [p79].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Which anatomical points determine facial profile classification? (Answer: Forehead, base of the nose, and chin — classifying profiles into Class I straight, Class II retrognathic/convex, and Class III prognathic/concave [p79-80].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">What conditions are suggested by fissuring or cracking at the corners of the mouth? (Answer: Vitamin B deficiency, candidiasis, loss of vertical dimension, or neoplasm [p80].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">What is the significance of thin versus thick lips in complete denture teeth setting? (Answer: Thin lips reveal even minor labiolingual tooth position changes immediately, whereas thick lips tolerate greater alterations [p80].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Describe M.M. House's Class 1, 2, and 3 mucosal thickness. (Answer: Class 1 is uniform ~1 mm ideal cushion; Class 2 is thin/easily irritated or twice normal thickness; Class 3 is excessively thick with redundant tissue [p82-83].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Name Atwood's six orders of residual alveolar ridge contour. (Answer: Order I pre-extraction, Order II post-extraction, Order III high well rounded, Order IV knife-edge, Order V low well rounded, and Order VI depressed [p85].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Which ridge contour is ideal and which carries the poorest prognosis? (Answer: Ideal is a high ridge with a flat crest and nearly parallel sides; poorest prognosis is Atwood Order IV knife-edge ridge [p85].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">State the direction of residual ridge resorption in the maxilla and mandible. (Answer: Maxilla resorbs upwards and inwards; mandible resorbs downwards, forwards, and laterally [p87].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Do bony undercuts aid complete denture retention? (Answer: No; bony undercuts cause loss of border seal and retention [p88].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Which frenal attachments most commonly require surgical correction? (Answer: Maxillary labial frenum and mandibular lingual frenum; buccal frena rarely require surgical repositioning [p88].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Compare the three soft palate classes by angle and posterior palatal seal width. (Answer: Class I < 10 degrees with > 5 mm coverage (best); Class II 45 degrees with 3-5 mm coverage; Class III 70 degrees with < 3 mm coverage (worst) [p90-91].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">How is Neil's lateral throat form tested clinically? (Answer: By placing a finger in the retromylohyoid area while the patient protrudes the tongue anteriorly; Class I deep places heavy pressure on the finger [p92].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Which Wright tongue position gives the best mandibular denture prognosis and why? (Answer: Class I — tongue lies on the floor with tip slightly below lower incisors, keeping the floor high enough to seal the lingual flange [p94].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Why does thick, ropy saliva reduce denture retention? (Answer: It prevents intimate contact between the denture base and the supporting mucosa [p96].)</li>
+</ul></div>
+</div>
+<div class="chapter-container" id="cd_ch02_radiographic_treatment_planning_pdi">
+        <span class="chapter-badge">Complete Dentures: Diagnosis and Treatment Planning • 15-Mark Essay Model</span>
+        <h1 class="chapter-title">Radiographic Examination, Treatment Planning & Prosthodontic Diagnostic Index (PDI)</h1>
+        
+        <div class="pearl-box">
+            <strong>Clinical Pearl:</strong> Always measure mandibular bone height at the site of LEAST vertical height for the ACP Prosthodontic Diagnostic Index, and remember Wical and Swoope's 3x constant — because the mental foramen maintains a stable distance from the inferior mandibular border even as the crest resorbs downward.
+        </div>
+        
+<div class="layman-box">
+                <strong style="color: #0369a1;">Layman's Intuition — Measuring How Much Pier Remains Below the Waterline:</strong><br>
+                On a panoramic radiograph, the mental foramen acts like a fixed benchmark painted on a harbour wall. Even after decades of ridge resorption erase the upper crest, multiplying the distance from the mandible's lower edge to that benchmark by three (Wical and Swoope) tells you the original height of the wall — and the ACP PDI scores how much structural support remains.
+            </div>
+<h3 class="section-title">1. Likely Exam Questions, Definitions & Terminology</h3>
+<h4 class="sub-heading">Likely Questions (Predicted — No Past University Papers in Workspace)</h4>
+<ul class="content-list">
+<li><strong>Long Essay (15 Marks):</strong> Discuss radiographic evaluation of an edentulous patient (including Wical and Swoope's method), the sequence of treatment planning, and the American College of Prosthodontics Prosthodontic Diagnostic Index (PDI) for complete edentulism.</li>
+<li><strong>Short Notes (5 Marks each):</strong> (a) Wical and Swoope method of estimating mandibular ridge resorption; (b) Prosthodontic Diagnostic Index (PDI) Classes I to IV; (c) Mouth preparation phases and prosthodontic treatment options.</li>
+<li><strong>Brief Answers (2 Marks each):</strong> (1) Define treatment planning (Zarb and Bolender); (2) List the four criteria of the ACP PDI; (3) State the mandibular bone height cutoffs for PDI Classes I-IV; (4) List the five components of mouth preparation; (5) Name four radiographic findings screened on an edentulous OPG.</li>
+</ul>
+<h4 class="sub-heading">Formal Verbatim Definition</h4>
+<blockquote style="margin: 10px 0; padding: 10px 14px; background: #f0f9ff; border-left: 4px solid #0284c7; border-radius: 0 6px 6px 0; color: #082f49;"><strong>Treatment Planning:</strong> "Treatment planning is the process of matching possible treatment options with patient needs and systematically arranging the treatment in order of priority but in keeping with a logical or technically necessary sequence." <em>(Zarb and Bolender, Prosthodontic Treatment for Edentulous Patients, 12th edn; cited in TPR Reference, p99)</em></blockquote>
+<h3 class="section-title">2. Classifications: Wical & Swoope Resorption and ACP PDI (Classes I–IV)</h3>
+<h4 class="sub-heading">A. Classification of Mandibular Bone Resorption <em>(TPR Reference, p97)</em></h4>
+<p class="content-para">Based on the <strong>Wical and Swoope</strong> panoramic radiographic ratio:</p>
+<ul class="content-list">
+<li><strong>Class I (Mild Resorption):</strong> Loss of <strong>up to one-third (1/3)</strong> of original vertical ridge height.</li>
+<li><strong>Class II (Moderate Resorption):</strong> Loss of <strong>one-third to two-thirds (1/3 to 2/3)</strong> of original vertical height.</li>
+<li><strong>Class III (Severe Resorption):</strong> Loss of <strong>greater than two-thirds (> 2/3)</strong> of original vertical ridge height.</li>
+</ul>
+<h4 class="sub-heading">B. Prosthodontic Diagnostic Index (PDI) for Complete Edentulism <em>(TPR Reference, p100-102)</em></h4>
+<p class="content-para">Developed by the <strong>American College of Prosthodontics (ACP)</strong> using <strong>four diagnostic criteria</strong>:</p>
+<ol class="content-list-ordered" start="1">
+<li value="1"><strong>Mandibular bone height</strong> (measured at the area of <strong>least vertical bone height</strong>).</li>
+<li value="2"><strong>Maxillomandibular relationship</strong>.</li>
+<li value="3"><strong>Maxillary residual ridge morphology</strong>.</li>
+<li value="4"><strong>Muscle attachments</strong>.</li>
+</ol>
+<div class="table-responsive"><table class="data-table"><thead><tr><th>PDI Class</th><th>Compromise Level</th><th>Mandibular Bone Height</th><th>Maxillomandibular Relation</th><th>Maxillary Ridge Morphology</th><th>Muscle Attachments & Clinical Approach</th></tr></thead><tbody><tr><td><strong>Class I</strong></td><td><strong>Ideal or minimally compromised</strong></td><td><strong>>= 21 mm</strong></td><td>Ideal ridge relation permitting normal tooth articulation</td><td>Resists horizontal and vertical denture base movement</td><td>Attachments conducive to stability and retention; treatable by <strong>conventional complete dentures</strong>.</td></tr><tr><td><strong>Class II</strong></td><td><strong>Moderately compromised</strong></td><td><strong>16 to 20 mm</strong></td><td>Appropriate ridge relation permitting normal tooth articulation</td><td>Resists horizontal and vertical denture base movement</td><td>Attachments exert <strong>limited compromise</strong> on stability and retention; continued degradation of supporting anatomy.</td></tr><tr><td><strong>Class III</strong></td><td><strong>Substantially compromised</strong></td><td><strong>11 to 15 mm</strong></td><td>Angle <strong>Class I, II, or III</strong> relationship; <strong>limited interarch space</strong></td><td>Provides <strong>minimal resistance</strong> to movement of denture base</td><td>Attachments <strong>compromise</strong> denture base stability and retention.</td></tr><tr><td><strong>Class IV</strong></td><td><strong>Severely compromised</strong></td><td><strong><= 10 mm</strong></td><td>Angle <strong>Class I, II, or III</strong> relationship</td><td>Provides <strong>no resistance</strong> to movement of denture base</td><td>Attachments <strong>significantly compromise</strong> stability and retention; <strong>surgical reconstruction usually indicated</strong> and specialized prosthodontic techniques required.</td></tr></tbody></table></div>
+<h3 class="section-title">3. Governing Principles: Radiographic Screening & Wical-Swoope Formula</h3>
+<h4 class="sub-heading">Indications by Dentition Status <em>(TPR Reference, p96-97)</em></h4>
+<ul class="content-list">
+<li><strong>Partially dentate candidates</strong> (planned for immediate denture, single complete denture, or overdenture): <strong>Both periapical and panoramic radiographs</strong> are essential.</li>
+<li><strong>Completely edentulous patients:</strong> <strong>Panoramic radiograph (OPG)</strong> is mandatory to screen both jaws for hidden pathology and quantify ridge resorption.</li>
+</ul>
+<h4 class="sub-heading">Pathologies Screened on Edentulous Panoramic Radiographs <em>(p96-97)</em></h4>
+<ol class="content-list-ordered" start="1">
+<li value="1">Defects in jaw structure.</li>
+<li value="2">Retained root fragments.</li>
+<li value="3">Unerupted teeth or retained roots.</li>
+<li value="4">Foreign bodies.</li>
+<li value="5">Areas of bone sclerosis.</li>
+<li value="6">Tumours and cysts.</li>
+<li value="7">Temporomandibular joint (TMJ) disorders.</li>
+</ol>
+<h4 class="sub-heading">Wical and Swoope Bone Loss Formula <em>(p97)</em></h4>
+<ul class="content-list">
+<li>Principle: The inferior margin of the <strong>mental foramen</strong> maintains an approximately constant distance from the inferior border of the mandible throughout life.</li>
+<li><strong>Formula:</strong> <code>Original Alveolar Ridge Crest Height = 3 x Distance (Inferior border of mandible to inferior margin of mental foramen)</code>.</li>
+<li>Comparing current remaining mandibular height against <code>3 x D</code> yields the fraction lost (Mild <= 1/3, Moderate 1/3–2/3, Severe > 2/3).</li>
+</ul>
+<h3 class="section-title">4. Objectives & Step-by-Step Sequence of Treatment Planning</h3>
+<p class="content-para">Treatment planning integrates diagnostic findings with prognosis, patient health, mental attitude, and financial capability <em>(TPR Reference, p99-100)</em>. It proceeds through <strong>two sequential processes</strong>:</p>
+<h4 class="sub-heading">Process 1: Mouth Preparation (5 Ordered Steps) <em>(p99)</em></h4>
+<ol class="content-list-ordered" start="1">
+<li value="1"><strong>Elimination of infection</strong> (periodontal/periapical/mucosal sepsis).</li>
+<li value="2"><strong>Elimination of pathology</strong> (cysts, tumours, retained roots, hyperplastic lesions).</li>
+<li value="3"><strong>Conditioning of tissues</strong> (denture rest, hygiene, tissue conditioners).</li>
+<li value="4"><strong>Nutritional counselling</strong> (correcting deficits identified in 3–5 day diet log).</li>
+<li value="5"><strong>Preprosthetic surgery</strong> (frenectomy, tuberosity reduction, tori/undercut excision, alveoloplasty).</li>
+</ol>
+<h4 class="sub-heading">Process 2: Prosthodontic Treatment Options <em>(p99-100)</em></h4>
+<ul class="content-list">
+<li><strong>Patients with some remaining teeth:</strong></li>
+</ul>
+<ol class="content-list-ordered" start="1">
+<li value="1"><strong>Interim removable partial denture</strong> (RPD Section, Ch 30).</li>
+<li value="2"><strong>Immediate dentures</strong> (Ch 17).</li>
+<li value="3"><strong>Single complete denture</strong> (Ch 16).</li>
+<li value="4"><strong>Overdenture</strong> (Ch 48).</li>
+<ul class="content-list nested-list" style="margin-top: 4px; margin-bottom: 8px; padding-left: 20px;">
+<li><strong>Completely edentulous patients:</strong></li>
+</ul>
+<li value="1"><strong>Conventional complete denture</strong>.</li>
+<li value="2"><strong>Implant-supported complete denture</strong> — fixed or removable (Ch 49).</li>
+</ol>
+<h3 class="section-title">5. Errors, Pitfalls & Comparison of Treatment Pathways</h3>
+<h4 class="sub-heading">Common Planning Errors</h4>
+<div class="table-responsive"><table class="data-table"><thead><tr><th>Error</th><th>Consequence</th><th>Prevention</th></tr></thead><tbody><tr><td><strong>Skipping OPG in an edentulous patient</strong></td><td>Undetected retained root tips, cysts, or unerupted teeth erupt beneath denture causing pain/bone loss.</td><td>Mandatory panoramic radiograph before finalizing treatment plan.</td></tr><tr><td><strong>Measuring PDI height at the symphysis/tallest point</strong></td><td>Underestimates complexity (assigns Class I/II instead of III/IV).</td><td>Measure mandibular bone height strictly at the site of <strong>least vertical bone height</strong>.</td></tr><tr><td><strong>Proceeding straight to impressions without mouth preparation</strong></td><td>Inflamed, distorted tissues produce ill-fitting dentures and accelerated resorption.</td><td>Complete all 5 mouth preparation steps before final impressions.</td></tr></tbody></table></div>
+<h4 class="sub-heading">Comparison: Partially Dentate vs Completely Edentulous Treatment Planning</h4>
+<div class="table-responsive"><table class="data-table"><thead><tr><th>Parameter</th><th>Some Teeth Remaining</th><th>Completely Edentulous</th></tr></thead><tbody><tr><td><strong>Mandatory Imaging</strong></td><td>Periapical + Panoramic radiographs</td><td>Panoramic radiograph (OPG)</td></tr><tr><td><strong>Prosthetic Options</strong></td><td>Interim RPD, Immediate CD, Single CD, Overdenture</td><td>Conventional CD, Implant-supported CD (fixed or removable)</td></tr><tr><td><strong>Key Diagnostic Focus</strong></td><td>Abutment periodontal/endodontic prognosis, occlusal plane, opposing arch</td><td>ACP PDI Class (I-IV), Wical-Swoope resorption grade, ridge & mucosal quality</td></tr></tbody></table></div>
+<h3 class="section-title">6. Viva Pearls & Must-Draw Diagram (Wical and Swoope)</h3>
+<h4 class="sub-heading">Rapid Review Pearls</h4>
+<ul class="content-list">
+<li><strong>Zarb and Bolender</strong> authored the standard textbook definition of treatment planning (p99).</li>
+<li><strong>3x Rule (Wical and Swoope):</strong> Original crest height = 3 x (inferior border of mandible to inferior margin of mental foramen) (p97).</li>
+<li><strong>ACP PDI bone cutoffs:</strong> <strong>>= 21 mm</strong> (I), <strong>16–20 mm</strong> (II), <strong>11–15 mm</strong> (III), <strong><= 10 mm</strong> (IV) (p100-102).</li>
+<li><strong>Interarch space restriction</strong> first appears explicitly in <strong>PDI Class III</strong>; <strong>surgical reconstruction</strong> is indicated in <strong>PDI Class IV</strong> (p101-102).</li>
+</ul>
+<h4 class="sub-heading">Must-Draw Diagram</h4>
+<p class="content-para">Draw a schematic mandible in lateral/OPG view showing the <strong>inferior mandibular border</strong>, <strong>mental foramen (inferior margin)</strong>, distance <strong>D</strong> from border to foramen, total reconstructed original height <strong>3D</strong>, and the three resorption bands: <strong>Class I (<= 1/3 lost)</strong>, <strong>Class II (1/3 to 2/3 lost)</strong>, and <strong>Class III (> 2/3 lost)</strong>. View the interactive vector schematic in the <strong>Diagrams & Spotters</strong> tab.</p>
+<h4 style="margin-top: 14px; font-weight: 700; color: #065f46;">ACP Prosthodontic Diagnostic Index (PDI) vs Wical & Swoope Classification</h4>
+<table><thead><tr>
+<th>System</th>
+<th>Author / Body</th>
+<th>Basis of Classification</th>
+<th>Classes & Key Thresholds</th>
+</tr></thead><tbody>
+<tr>
+<td>Wical & Swoope Resorption</td>
+<td>Wical and Swoope</td>
+<td>Panoramic ratio from inferior mandibular border to mental foramen (Original = 3x)</td>
+<td>Class I: <= 1/3 loss; Class II: 1/3 to 2/3 loss; Class III: > 2/3 loss</td>
+</tr>
+<tr>
+<td>PDI for Complete Edentulism</td>
+<td>American College of Prosthodontics (ACP)</td>
+<td>Least mandibular height + MM relation + Maxillary ridge + Muscle attachments</td>
+<td>Class I (>=21 mm), Class II (16-20 mm), Class III (11-15 mm), Class IV (<=10 mm)</td>
+</tr>
+</tbody></table>
+<div style="background: #fafafa; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; margin-top: 16px;">
+                <h4 style="margin: 0 0 8px 0; color: #047857; font-size: 9.5pt; text-transform: uppercase;">High-Yield Clinical &amp; Viva Voce Pearls</h4>
+                <ul style="margin: 0; padding-left: 20px;">
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Quote the definition of treatment planning from Zarb and Bolender. (Answer: Treatment planning is the process of matching possible treatment options with patient needs and systematically arranging the treatment in order of priority but in keeping with a logical or technically necessary sequence [p99].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Which radiographs are required when some teeth remain versus when the patient is completely edentulous? (Answer: Periapical and panoramic radiographs when some teeth remain; a panoramic radiograph for every completely edentulous patient [p96].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Name six findings screened on an edentulous panoramic radiograph. (Answer: Jaw structural defects, root fragments, unerupted teeth/retained roots, foreign bodies, bone sclerosis, tumours/cysts, and TMJ disorders [p96-97].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">State the Wical and Swoope formula for original alveolar ridge height. (Answer: Original alveolar ridge crest height equals three times the distance from the inferior border of the mandible to the inferior margin of the mental foramen [p97].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Define Class I, Class II, and Class III bone resorption on a radiograph. (Answer: Class I mild = up to 1/3 vertical height loss; Class II moderate = 1/3 to 2/3 loss; Class III severe = greater than 2/3 loss [p97].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">What are the two main processes in prosthodontic treatment planning? (Answer: Mouth preparation and prosthodontic treatment [p99].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">List the five steps of mouth preparation in order. (Answer: 1. Elimination of infection, 2. Elimination of pathology, 3. Conditioning of tissues, 4. Nutritional counselling, 5. Preprosthetic surgery [p99].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">List the prosthodontic options for a patient with some remaining teeth versus a completely edentulous patient. (Answer: Some teeth remaining: interim RPD, immediate denture, single CD, overdenture. Completely edentulous: conventional CD, or fixed/removable implant-supported CD [p99-100].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Who developed the Prosthodontic Diagnostic Index (PDI) for complete edentulism? (Answer: The American College of Prosthodontics [p100].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Name the four diagnostic criteria of the ACP PDI. (Answer: Mandibular bone height, maxillomandibular relationship, maxillary residual ridge morphology, and muscle attachments [p100].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Where is mandibular bone height measured for the PDI, and what are the four class cutoffs? (Answer: Measured at the area of least vertical bone height: Class I >= 21 mm, Class II 16-20 mm, Class III 11-15 mm, Class IV <= 10 mm [p100-102].)</li>
+<li style="margin-bottom: 4px; font-size: 8.8pt;">Which PDI class usually indicates surgical reconstruction and specialized prosthodontic techniques? (Answer: Class IV severely compromised, with mandibular bone height <= 10 mm and no ridge resistance [p102].)</li>
+</ul></div>
+</div>
+<div class="chapter-container" id="chap_rapid_revision_cheat_sheet">
+        <span class="chapter-badge">Rapid Revision & Cheat Sheet • Rapid Revision Master Cheat Sheet</span>
+        <h1 class="chapter-title">Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers</h1>
+        
+        <div class="pearl-box">
+            <strong>Clinical Pearl:</strong> For rapid viva recall: keep the 4-3-6-3-3-4 numerical grid sharp — House Attitude (4), Soft Palate angles (< 10 / 45 / 70 deg), Atwood Orders (I-VI), Neil Throat Form (I-III), Wright Tongue (I-III), and ACP PDI (I-IV: >=21, 16-20, 11-15, <=10 mm).
+        </div>
+        
+<div class="layman-box">
+                <strong style="color: #0369a1;">Layman's Intuition — The Pre-Flight Checklist for Complete Dentures:</strong><br>
+                Before taking a single impression, every number and classification in Chapter 2 serves as a pre-flight safety check: mental attitude, systemic drugs, ridge order, soft palate angle, tongue posture, and remaining mandibular millimetres.
+            </div>
+<h3 class="section-title">1. Master Classification Matrix (Chapter 2)</h3>
+<div class="table-responsive"><table class="data-table"><thead><tr><th>Classification</th><th>Author / Body</th><th>Classes / Categories</th><th>Highest-Yield Clinical Note</th></tr></thead><tbody><tr><td><strong>Mental Attitude</strong></td><td>M.M. House (1950)</td><td>I Philosophical, II Exacting, III Indifferent, IV Hysterical</td><td>Class I best; Class IV needs psychiatric counselling</td></tr><tr><td><strong>Face Form</strong></td><td>Leon Williams</td><td>Square, Square-tapering, Tapering, Ovoid</td><td>Temporal, zygomatic & mandibular angle points guide tooth shape</td></tr><tr><td><strong>Facial Profile</strong></td><td>Standard</td><td>I Straight, II Retrognathic (convex), III Prognathic (concave)</td><td>Forehead, nose base & chin points guide tooth arrangement</td></tr><tr><td><strong>Muscle Tone</strong></td><td>M.M. House</td><td>Class 1 normal, Class 2 mildly reduced, Class 3 reduced</td><td>Class 3 shows drooping commissures & exaggerated nasolabial fold</td></tr><tr><td><strong>Mucosa Thickness</strong></td><td>M.M. House</td><td>Class 1 (~1 mm), Class 2 (thin or 2x thick), Class 3 (redundant)</td><td>Class 3 requires tissue conditioning / surgery</td></tr><tr><td><strong>Mucosa Condition</strong></td><td>M.M. House</td><td>Class I Healthy, Class II Irritated, Class III Pathological</td><td>Eliminate denture/systemic irritation before impressions</td></tr><tr><td><strong>Ridge Contour</strong></td><td>Atwood</td><td>I Pre-ext, II Post-ext, III High well rounded, IV Knife-edge, V Low well rounded, VI Depressed</td><td>Order IV knife-edge has poorest prognosis & needs relief</td></tr><tr><td><strong>Hard Palate</strong></td><td>Standard</td><td>U-shaped, V-shaped, Flat</td><td>U-shaped best; V-shaped least retention</td></tr><tr><td><strong>Soft Palate</strong></td><td>Standard</td><td>I (< 10°, > 5 mm), II (45°, 3-5 mm), III (70°, < 3 mm)</td><td>Class I widest posterior palatal seal; Class III paired with V-palate</td></tr><tr><td><strong>Palatal Sensitivity</strong></td><td>M.M. House</td><td>I Normal, II Hyposensitive, III Hypersensitive</td><td>Class III gag reflex needs clinical/psych/pharmacological control</td></tr><tr><td><strong>Lateral Throat Form</strong></td><td>Neil</td><td>I Deep, II Moderate, III Shallow</td><td>Palpate retromylohyoid region while tongue protrudes</td></tr><tr><td><strong>Tongue Position</strong></td><td>Wright</td><td>I Tip forward/high floor, II Flattened/broadened, III Retracted/depressed</td><td>Class I gives best lingual flange border seal</td></tr><tr><td><strong>Saliva Amount</strong></td><td>Standard</td><td>I Normal, II Excessive, III Xerostomia</td><td>Thin serous ideal; thick ropy breaks intimate contact</td></tr><tr><td><strong>Bone Resorption</strong></td><td>Wical & Swoope</td><td>I Mild (<=1/3), II Moderate (1/3-2/3), III Severe (> 2/3)</td><td>Original height = 3 x (inferior border to mental foramen)</td></tr><tr><td><strong>Complete Edentulism</strong></td><td>ACP (PDI)</td><td>I (>=21 mm), II (16-20 mm), III (11-15 mm), IV (<=10 mm)</td><td>Measured at least vertical mandibular bone height</td></tr></tbody></table></div>
+<h3 class="section-title">2. High-Yield Numbers, Named Signs & Chairside Cutoffs</h3>
+<ul class="content-list">
+<li><strong>Nutritional food log:</strong> <strong>3 to 5 days</strong> (p73).</li>
+<li><strong>House Class 1 mucosa thickness:</strong> <strong>~1 mm</strong> (p82).</li>
+<li><strong>Soft palate flexure angles & seal widths:</strong> Class I <strong>< 10° (> 5 mm)</strong>, Class II <strong>45° (3–5 mm)</strong>, Class III <strong>70° (< 3 mm)</strong> (p90-91).</li>
+<li><strong>Wical and Swoope constant:</strong> <strong>3x</strong> distance from inferior border of mandible to inferior margin of mental foramen (p97).</li>
+<li><strong>ACP PDI mandibular height:</strong> Class I <strong>>= 21 mm</strong>, Class II <strong>16–20 mm</strong>, Class III <strong>11–15 mm</strong>, Class IV <strong><= 10 mm</strong> (p100-102).</li>
+<li><strong>Complexion clues:</strong> Pale = anaemia; Ruddy = polycythaemia / alcoholism; Bronze = radiation / Addison disease; Bluish-purple = vitamin deficiency / cyanosis; Lemon-yellow = jaundice (p69).</li>
+<li><strong>Hyperplastic tissue 4-step sequence:</strong> Tissue rest -> Oral hygiene & massage -> Tissue conditioning -> Surgery last (p88).</li>
+</ul>
+</div>
+</body></html>
