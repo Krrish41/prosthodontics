@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1)
 """
 
 CHAPTERS = [
@@ -65,6 +65,23 @@ CHAPTERS = [
 * **ACP PDI mandibular height:** Class I **>= 21 mm**, Class II **16–20 mm**, Class III **11–15 mm**, Class IV **<= 10 mm** (p100-102).
 * **Complexion clues:** Pale = anaemia; Ruddy = polycythaemia / alcoholism; Bronze = radiation / Addison disease; Bluish-purple = vitamin deficiency / cyanosis; Lemon-yellow = jaundice (p69).
 * **Hyperplastic tissue 4-step sequence:** Tissue rest -> Oral hygiene & massage -> Tissue conditioning -> Surgery last (p88)."""
+            },
+            {
+                "title": "3. Impressions & Casts Part 1 (TPR Ch 4 p145-256 | TP2 Ch 5-6 p65-99)",
+                "content": """* **Denture-bearing areas:** Maxilla **24 cm2** vs Mandible **14 cm2** (TPR p152; TP2 p78, p80).
+* **Stephan's / Stefan's law:** **F = (4.7 k r^4 / h^3) x v** (TPR p157) = **((3/2 x 3.14 K r^4) / H^3) x v** (TP2 p82). Acts mainly in **maxilla** (liquid-air interface).
+* **Impression theories:** Mucostatic (**Richardson / Henry Page**), Mucocompressive (**Carole Jones**), Selective pressure (**Boucher**).
+* **De Van (1952):** Preserve what remains rather than meticulously replace what is lost (TP2 p85).
+* **PPS scraping depths:** **1-1.5 mm** deepest (1/3 ant. to PVL), **0.5-1 mm** midpalatine raphe; **pterygomaxillary seal 3-4 mm**; **fluid wax** FH 30 deg down x **4-6 min**; existing denture add **20 min at 30 psi** + soak **24-36 h**.
+* **Fovea palatinae & saliva:** Extend **1-2 mm beyond** fovea; **uncover** in thick ropy saliva (TP2 p72, p75).
+* **Torus palatinus:** **~20%** population (TPR p202).
+* **Keratinization recovery:** Denture rest **6-8 h/day** + toothbrush massage (TP2 p69).
+* **Retromolar pad coverage:** **1/2 to 2/3** (TP2 p77). **Flat-ridge middle lingual flange:** **4-5 mm** thick (TPR p213).
+* **Tray clearance:** **5 mm** general; **2-3 mm** alginate; **5-6 mm** compound.
+* **Compound softening / pouring:** **60 deg C / 140 deg F** (prelim) or **64-65 deg C** (materials); pour **30 min (TP2) / 1 h (TPR)**; retrieve **65 deg C slurry x 5 min**.
+* **Primary cast specs:** Base **10-15 mm**, width **5-6 mm** beyond impression, land **2-3 mm at 45 deg**, sulcus **2 mm** below land.
+* **Agar:** **46 deg C**, detail **25 microns**. **Addition silicone:** delay **up to 1 week**.
+* **Special tray (TP2 Ch 6):** Border **2-4 mm short**, spacer **2 mm**, **4 stoppers** (2x2 / 2x4 mm), Cold Mould Seal **2% Na-alginate**, Shellac (**90.9% resin, 4% wax, 2.8% glutin**), Acrylic **3:1 vol** (handle **3-4 x 8 x 8 mm**, Dresen 1 / Merkerly 3), store acrylic **in water**, shellac **dry**."""
             }
         ],
         "comparisons": [],

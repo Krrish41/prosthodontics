@@ -305,6 +305,323 @@ def generate_svg_schematic(ch_id, title):
             <text x="687" y="380" fill="#cbd5e1" font-size="10" text-anchor="middle">Severe / Needs Surgery</text>
         </svg>'''
 
+    elif "cd_ch04_principles_objectives_classifications" in ch_id:
+        return '''<svg viewBox="0 0 820 430" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="430" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="14.5" font-weight="700" text-anchor="middle">INTERFACIAL SURFACE TENSION (STEPHAN'S LAW) &amp; IMPRESSION THEORIES</text>
+
+            <!-- Top left: Maxillary meniscus -->
+            <g transform="translate(36, 52)">
+                <rect width="240" height="150" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="8"/>
+                <text x="120" y="22" fill="#7dd3fc" font-size="11" font-weight="700" text-anchor="middle">MAXILLARY (Air-Saliva Interface)</text>
+                <rect x="45" y="45" width="150" height="18" fill="#1e3a5f" stroke="#7dd3fc" stroke-width="1.5" rx="2"/>
+                <text x="120" y="58" fill="#f8fafc" font-size="9.5" text-anchor="middle">Denture Base</text>
+                <path d="M45 63 Q56 72 45 81 L195 81 Q184 72 195 63 Z" fill="#38bdf8" opacity="0.7"/>
+                <rect x="45" y="81" width="150" height="18" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.2" rx="2"/>
+                <text x="120" y="94" fill="#fee2e2" font-size="9.5" text-anchor="middle">Oral Mucosa</text>
+                <text x="120" y="120" fill="#34d399" font-size="10.5" font-weight="700" text-anchor="middle">Concave Meniscus = ACTIVE</text>
+                <text x="120" y="138" fill="#94a3b8" font-size="9.5" text-anchor="middle">Gravity opposes | Area ~24 cm2</text>
+            </g>
+
+            <!-- Top middle: Mandibular immersed -->
+            <g transform="translate(290, 52)">
+                <rect width="240" height="150" fill="#101a33" stroke="#f59e0b" stroke-width="1.5" rx="8"/>
+                <text x="120" y="22" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">MANDIBULAR (Immersed in Saliva)</text>
+                <rect x="28" y="36" width="184" height="72" fill="#0ea5e9" opacity="0.2" rx="6"/>
+                <rect x="48" y="47" width="144" height="18" fill="#1e3a5f" stroke="#7dd3fc" stroke-width="1.5" rx="2"/>
+                <text x="120" y="60" fill="#f8fafc" font-size="9.5" text-anchor="middle">Denture Base</text>
+                <rect x="48" y="65" width="144" height="14" fill="#38bdf8" opacity="0.5"/>
+                <rect x="48" y="79" width="144" height="18" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.2" rx="2"/>
+                <text x="120" y="92" fill="#fee2e2" font-size="9.5" text-anchor="middle">Oral Mucosa</text>
+                <text x="120" y="120" fill="#f87171" font-size="10.5" font-weight="700" text-anchor="middle">No Air Interface = LOST</text>
+                <text x="120" y="138" fill="#94a3b8" font-size="9.5" text-anchor="middle">Gravity helps | Area ~14 cm2</text>
+            </g>
+
+            <!-- Top right: Stephan's Law -->
+            <g transform="translate(544, 52)">
+                <rect width="240" height="150" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="8"/>
+                <text x="120" y="22" fill="#38bdf8" font-size="11" font-weight="700" text-anchor="middle">STEPHAN'S / STEFAN'S FORMULA</text>
+                <text x="120" y="60" fill="#f8fafc" font-size="16" font-weight="700" text-anchor="middle">F = (4.7 k r^4 / h^3) x v</text>
+                <text x="120" y="80" fill="#7dd3fc" font-size="9.5" text-anchor="middle">TP2: 3/2 x 3.14 = 4.71 (r = area)</text>
+                <text x="120" y="102" fill="#cbd5e1" font-size="9.5" text-anchor="middle">k = viscosity | v = pull velocity</text>
+                <text x="120" y="120" fill="#34d399" font-size="9.5" font-weight="700" text-anchor="middle">Smaller h^3 = MUCH stronger F</text>
+                <text x="120" y="138" fill="#34d399" font-size="9.5" font-weight="700" text-anchor="middle">Larger r^4 = MUCH stronger F</text>
+            </g>
+
+            <!-- Bottom row: 3 Impression Theories -->
+            <text x="410" y="232" fill="#38bdf8" font-size="12.5" font-weight="700" text-anchor="middle">THREE IMPRESSION THEORIES (CROSS-SECTION COMPARISON)</text>
+            <g transform="translate(36, 246)">
+                <rect width="236" height="158" fill="#101a33" stroke="#38bdf8" stroke-width="1.4" rx="8"/>
+                <text x="118" y="24" fill="#7dd3fc" font-size="11.5" font-weight="700" text-anchor="middle">MUCOSTATIC (Passive)</text>
+                <text x="118" y="40" fill="#94a3b8" font-size="9.5" text-anchor="middle">Richardson / Henry Page</text>
+                <path d="M35 92 Q118 52 201 92" fill="none" stroke="#fca5a5" stroke-width="3"/>
+                <path d="M25 84 Q118 38 211 84" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="5,3"/>
+                <text x="118" y="114" fill="#cbd5e1" font-size="9.8" text-anchor="middle">Oversized tray | No border mould</text>
+                <text x="118" y="130" fill="#cbd5e1" font-size="9.8" text-anchor="middle">Material: Impression Plaster</text>
+                <text x="118" y="146" fill="#fbbf24" font-size="9.8" font-weight="700" text-anchor="middle">Good stability | Poor retention</text>
+            </g>
+            <g transform="translate(292, 246)">
+                <rect width="236" height="158" fill="#101a33" stroke="#ef4444" stroke-width="1.4" rx="8"/>
+                <text x="118" y="24" fill="#f87171" font-size="11.5" font-weight="700" text-anchor="middle">MUCOCOMPRESSIVE</text>
+                <text x="118" y="40" fill="#94a3b8" font-size="9.5" text-anchor="middle">Carole Jones (TP2)</text>
+                <path d="M35 98 Q118 68 201 98" fill="none" stroke="#fca5a5" stroke-width="3"/>
+                <path d="M26 94 Q118 64 210 94" fill="none" stroke="#ef4444" stroke-width="2.5"/>
+                <line x1="118" y1="50" x2="118" y2="70" stroke="#ef4444" stroke-width="2"/>
+                <polygon points="113,68 123,68 118,76" fill="#ef4444"/>
+                <text x="118" y="114" fill="#cbd5e1" font-size="9.8" text-anchor="middle">Uniform pressure | Compound / Wax</text>
+                <text x="118" y="130" fill="#cbd5e1" font-size="9.8" text-anchor="middle">Closed-mouth functional option</text>
+                <text x="118" y="146" fill="#f87171" font-size="9.8" font-weight="700" text-anchor="middle">Rebound &amp; bone resorption</text>
+            </g>
+            <g transform="translate(548, 246)">
+                <rect width="236" height="158" fill="#101a33" stroke="#10b981" stroke-width="1.6" rx="8"/>
+                <text x="118" y="24" fill="#34d399" font-size="11.5" font-weight="700" text-anchor="middle">SELECTIVE PRESSURE</text>
+                <text x="118" y="40" fill="#94a3b8" font-size="9.5" text-anchor="middle">Boucher (TP2) — Preferred</text>
+                <path d="M35 92 Q118 52 201 92" fill="none" stroke="#fca5a5" stroke-width="3"/>
+                <path d="M25 89 L68 78 Q118 44 168 78 L211 89" fill="none" stroke="#10b981" stroke-width="2.5"/>
+                <text x="118" y="114" fill="#cbd5e1" font-size="9.8" text-anchor="middle">Load stress zones | Relieve weak</text>
+                <text x="118" y="130" fill="#cbd5e1" font-size="9.8" text-anchor="middle">Custom tray + ZOE / elastomer</text>
+                <text x="118" y="146" fill="#34d399" font-size="9.8" font-weight="700" text-anchor="middle">Optimal fit &amp; preservation</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch04_maxillary_landmarks_pps" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="14.5" font-weight="700" text-anchor="middle">MAXILLARY EDENTULOUS LANDMARKS &amp; POSTERIOR PALATAL SEAL (PPS)</text>
+
+            <!-- Left panel: Arch schematic -->
+            <g transform="translate(36, 52)">
+                <rect width="420" height="340" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="210" y="24" fill="#7dd3fc" font-size="11.5" font-weight="700" text-anchor="middle">OCCLUSAL VIEW (SUPPORT, RELIEF &amp; PPS)</text>
+                <!-- Arch outline -->
+                <path d="M90 278 C62 190 92 66 210 58 C328 66 358 190 330 278 Q210 296 90 278 Z" fill="#162544" stroke="#7dd3fc" stroke-width="2.5"/>
+                <!-- Primary stress slopes -->
+                <ellipse cx="152" cy="195" rx="34" ry="52" fill="#10b981" opacity="0.32" stroke="#34d399" stroke-width="1.4"/>
+                <ellipse cx="268" cy="195" rx="34" ry="52" fill="#10b981" opacity="0.32" stroke="#34d399" stroke-width="1.4"/>
+                <!-- Rugae -->
+                <path d="M168 118 Q190 112 204 122 M252 118 Q230 112 216 122 M162 134 Q188 128 204 136 M258 134 Q232 128 216 136" stroke="#fbbf24" stroke-width="2.2" fill="none"/>
+                <!-- Incisive papilla -->
+                <ellipse cx="210" cy="96" rx="10" ry="12" fill="#ef4444" opacity="0.8"/>
+                <!-- Midpalatine raphe -->
+                <line x1="210" y1="112" x2="210" y2="255" stroke="#ef4444" stroke-width="4" opacity="0.75"/>
+                <!-- Butterfly PPS zone (AVL Cupid's bow + PVL) -->
+                <path d="M108 262 Q158 232 210 258 Q262 232 312 262 L306 274 Q210 282 114 274 Z" fill="#38bdf8" opacity="0.48" stroke="#38bdf8" stroke-width="1.8"/>
+                <!-- Fovea palatinae -->
+                <circle cx="201" cy="264" r="3" fill="#f8fafc"/>
+                <circle cx="219" cy="264" r="3" fill="#f8fafc"/>
+                <!-- Hamular notches -->
+                <circle cx="104" cy="266" r="5" fill="#fbbf24"/>
+                <circle cx="316" cy="266" r="5" fill="#fbbf24"/>
+                <!-- Labels -->
+                <text x="210" y="50" fill="#cbd5e1" font-size="9.5" text-anchor="middle">Labial Frenum (passive, V-notch)</text>
+                <text x="210" y="80" fill="#fca5a5" font-size="9.2" font-weight="700" text-anchor="middle">Incisive Papilla (relief)</text>
+                <text x="346" y="130" fill="#fbbf24" font-size="9.2">Rugae (2nd)</text>
+                <text x="152" y="198" fill="#34d399" font-size="9" font-weight="700" text-anchor="middle">Primary</text>
+                <text x="268" y="198" fill="#34d399" font-size="9" font-weight="700" text-anchor="middle">Stress</text>
+                <text x="210" y="218" fill="#fca5a5" font-size="9" font-weight="700" text-anchor="middle">Raphe (relief)</text>
+                <text x="58" y="268" fill="#fbbf24" font-size="9" text-anchor="middle">Hamular</text>
+                <text x="58" y="280" fill="#fbbf24" font-size="9" text-anchor="middle">Notch</text>
+                <text x="364" y="268" fill="#fbbf24" font-size="9" text-anchor="middle">Hamular</text>
+                <text x="364" y="280" fill="#fbbf24" font-size="9" text-anchor="middle">Notch</text>
+                <text x="210" y="308" fill="#38bdf8" font-size="9.8" font-weight="700" text-anchor="middle">Blue Butterfly: PPS (AVL Cupid's bow to PVL)</text>
+                <text x="210" y="325" fill="#cbd5e1" font-size="9.2" text-anchor="middle">White dots = Fovea palatinae (extend 1-2 mm; uncover if thick ropy saliva)</text>
+            </g>
+
+            <!-- Right panel: Functional Scraping & Rules -->
+            <g transform="translate(478, 52)">
+                <rect width="306" height="340" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="153" y="24" fill="#38bdf8" font-size="11.5" font-weight="700" text-anchor="middle">CORONAL PPS SCRAPING PROFILE</text>
+                <!-- Profile line -->
+                <path d="M24 95 L72 95 Q110 138 153 114 Q196 138 234 95 L282 95" fill="none" stroke="#38bdf8" stroke-width="3"/>
+                <line x1="24" y1="95" x2="282" y2="95" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>
+                <text x="153" y="82" fill="#cbd5e1" font-size="9.5" text-anchor="middle">Unscraped cast reference</text>
+                <text x="108" y="152" fill="#34d399" font-size="10" font-weight="700" text-anchor="middle">1 - 1.5 mm</text>
+                <text x="198" y="152" fill="#34d399" font-size="10" font-weight="700" text-anchor="middle">1 - 1.5 mm</text>
+                <text x="153" y="132" fill="#fbbf24" font-size="9.5" font-weight="700" text-anchor="middle">0.5 - 1 mm</text>
+                <text x="153" y="166" fill="#94a3b8" font-size="9" text-anchor="middle">(1/3 anterior to PVL) | Midpalatine raphe shallow</text>
+
+                <!-- Key numbers box -->
+                <rect x="18" y="188" width="270" height="136" fill="#0b1329" stroke="#1e3a5f" rx="8"/>
+                <text x="153" y="210" fill="#7dd3fc" font-size="10.8" font-weight="700" text-anchor="middle">PPS RECORDING PARAMETERS</text>
+                <text x="30" y="232" fill="#cbd5e1" font-size="9.8">• Pterygomaxillary seal: 3-4 mm anterolateral</text>
+                <text x="30" y="252" fill="#cbd5e1" font-size="9.8">• AVL: Valsalva / vigorous "ah" (Cupid's bow)</text>
+                <text x="30" y="272" fill="#cbd5e1" font-size="9.8">• PVL: Normal "ah" (tensor veli palatini)</text>
+                <text x="30" y="292" fill="#cbd5e1" font-size="9.8">• Fluid wax: FH 30 deg down | 4-6 min</text>
+                <text x="30" y="312" fill="#cbd5e1" font-size="9.8">• Existing denture add: 20 min, 30 psi</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch04_mandibular_landmarks" in ch_id:
+        return '''<svg viewBox="0 0 820 400" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="400" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="14.5" font-weight="700" text-anchor="middle">MANDIBULAR LANDMARKS &amp; ALVEOLOLINGUAL SULCUS ('S'-SHAPED FLANGE)</text>
+
+            <!-- Left: Horseshoe Mandible -->
+            <g transform="translate(36, 52)">
+                <rect width="420" height="320" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="210" y="24" fill="#7dd3fc" font-size="11.5" font-weight="700" text-anchor="middle">MANDIBULAR ARCH (14 cm2)</text>
+                <!-- Outer horseshoe -->
+                <path d="M84 264 C60 175 100 68 210 64 C320 68 360 175 336 264 L290 264 C306 184 278 108 210 106 C142 108 114 184 130 264 Z" fill="#162544" stroke="#7dd3fc" stroke-width="2.2"/>
+                <!-- Buccal shelf zones (primary stress) -->
+                <ellipse cx="98" cy="196" rx="14" ry="42" transform="rotate(-12 98 196)" fill="#10b981" opacity="0.55" stroke="#34d399" stroke-width="1.5"/>
+                <ellipse cx="322" cy="196" rx="14" ry="42" transform="rotate(12 322 196)" fill="#10b981" opacity="0.55" stroke="#34d399" stroke-width="1.5"/>
+                <!-- Retromolar pads -->
+                <ellipse cx="107" cy="256" rx="18" ry="11" fill="#38bdf8" opacity="0.65"/>
+                <ellipse cx="313" cy="256" rx="18" ry="11" fill="#38bdf8" opacity="0.65"/>
+                <!-- Mental foramina -->
+                <circle cx="132" cy="128" r="5" fill="#ef4444"/>
+                <circle cx="288" cy="128" r="5" fill="#ef4444"/>
+                <!-- Genial tubercles -->
+                <circle cx="210" cy="112" r="5" fill="#fbbf24"/>
+                <!-- Labels -->
+                <text x="210" y="54" fill="#cbd5e1" font-size="9.2" text-anchor="middle">Active Labial Frenum</text>
+                <text x="210" y="132" fill="#fbbf24" font-size="9" font-weight="700" text-anchor="middle">Genial Tubercles</text>
+                <text x="210" y="144" fill="#94a3b8" font-size="8.4" text-anchor="middle">(sup: genioglossus, inf: geniohyoid)</text>
+                <text x="64" y="114" fill="#fca5a5" font-size="9" text-anchor="middle">Mental</text>
+                <text x="64" y="125" fill="#fca5a5" font-size="9" text-anchor="middle">Foramen</text>
+                <text x="356" y="114" fill="#fca5a5" font-size="9" text-anchor="middle">Mental</text>
+                <text x="356" y="125" fill="#fca5a5" font-size="9" text-anchor="middle">Foramen</text>
+                <text x="48" y="198" fill="#34d399" font-size="9" font-weight="700" text-anchor="middle">Buccal</text>
+                <text x="48" y="210" fill="#34d399" font-size="9" font-weight="700" text-anchor="middle">Shelf</text>
+                <text x="372" y="198" fill="#34d399" font-size="9" font-weight="700" text-anchor="middle">Buccal</text>
+                <text x="372" y="210" fill="#34d399" font-size="9" font-weight="700" text-anchor="middle">Shelf</text>
+                <text x="107" y="286" fill="#7dd3fc" font-size="9" font-weight="700" text-anchor="middle">Retromolar Pad</text>
+                <text x="313" y="286" fill="#7dd3fc" font-size="9" font-weight="700" text-anchor="middle">Cover 1/2 - 2/3</text>
+                <text x="210" y="308" fill="#94a3b8" font-size="9.2" text-anchor="middle">Distobuccal: Masseteric Notch | Relief: Crest, Mylohyoid, Torus Mandibularis</text>
+            </g>
+
+            <!-- Right: S-shaped lingual flange -->
+            <g transform="translate(478, 52)">
+                <rect width="306" height="320" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="153" y="24" fill="#38bdf8" font-size="11.5" font-weight="700" text-anchor="middle">ALVEOLOLINGUAL SULCUS ('S' CURVE)</text>
+                <!-- S curve path -->
+                <path d="M90 66 C130 66 130 130 175 162 C220 194 218 242 152 268" fill="none" stroke="#38bdf8" stroke-width="7" stroke-linecap="round"/>
+                <circle cx="96" cy="70" r="6" fill="#10b981"/>
+                <circle cx="168" cy="158" r="6" fill="#fbbf24"/>
+                <circle cx="158" cy="264" r="6" fill="#f87171"/>
+
+                <text x="155" y="68" fill="#34d399" font-size="10" font-weight="700">1. Anterior Region</text>
+                <text x="155" y="84" fill="#cbd5e1" font-size="9">Sublingual crescent / fold</text>
+                <text x="155" y="98" fill="#94a3b8" font-size="8.6">Tongue tip -&gt; upper incisors</text>
+
+                <text x="28" y="158" fill="#fbbf24" font-size="10" font-weight="700">2. Middle Region</text>
+                <text x="28" y="174" fill="#cbd5e1" font-size="9">Slopes medially</text>
+                <text x="28" y="188" fill="#94a3b8" font-size="8.6">Flat ridge: 4-5 mm thick</text>
+
+                <text x="28" y="256" fill="#f87171" font-size="10" font-weight="700">3. Distolingual Region</text>
+                <text x="28" y="272" fill="#cbd5e1" font-size="9">Turns laterally to ramus</text>
+                <text x="28" y="286" fill="#94a3b8" font-size="8.6">Retromylohyoid fossa</text>
+                <text x="153" y="308" fill="#7dd3fc" font-size="9.2" font-weight="700" text-anchor="middle">Lateral Throat Form completes 'S'</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch04_preliminary_impressions_primary_cast" in ch_id:
+        return '''<svg viewBox="0 0 820 380" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="380" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="14.5" font-weight="700" text-anchor="middle">TRIMMED PRIMARY CAST CROSS-SECTION &amp; CHAIRSIDE RULES</text>
+
+            <!-- Cross section cast -->
+            <g transform="translate(46, 58)">
+                <rect width="450" height="288" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="225" y="24" fill="#7dd3fc" font-size="11.5" font-weight="700" text-anchor="middle">STANDARD PRIMARY CAST DIMENSIONS (TPR FIG 4.23)</text>
+                <!-- Cast polygon -->
+                <path d="M55 235 L55 150 L92 128 L120 156 Q142 156 158 106 Q180 78 225 112 Q270 78 292 106 Q308 156 330 156 L358 128 L395 150 L395 235 Z" fill="#1e3a5f" stroke="#7dd3fc" stroke-width="2.5"/>
+                <!-- Base reference line -->
+                <line x1="35" y1="235" x2="415" y2="235" stroke="#38bdf8" stroke-width="2"/>
+                <!-- Crest parallel dashed -->
+                <line x1="150" y1="90" x2="300" y2="90" stroke="#34d399" stroke-width="1.6" stroke-dasharray="4,3"/>
+                <text x="225" y="80" fill="#34d399" font-size="9.5" font-weight="700" text-anchor="middle">Residual ridge crest PARALLEL to base</text>
+                <!-- Base height arrow -->
+                <line x1="418" y1="156" x2="418" y2="235" stroke="#fbbf24" stroke-width="2"/>
+                <text x="412" y="198" fill="#fbbf24" font-size="9.5" font-weight="700" text-anchor="end">Base: 10-15 mm</text>
+                <!-- Land area callout -->
+                <line x1="55" y1="120" x2="92" y2="120" stroke="#38bdf8" stroke-width="2"/>
+                <text x="74" y="112" fill="#38bdf8" font-size="9.2" font-weight="700" text-anchor="middle">Land: 2-3 mm</text>
+                <text x="64" y="140" fill="#94a3b8" font-size="8.6">45 deg</text>
+                <!-- Sulcus depth callout -->
+                <line x1="116" y1="128" x2="116" y2="156" stroke="#f87171" stroke-width="2"/>
+                <text x="112" y="176" fill="#f87171" font-size="9" font-weight="700" text-anchor="middle">Sulcus: 2 mm</text>
+                <text x="225" y="256" fill="#cbd5e1" font-size="9.8" font-weight="700" text-anchor="middle">Sides PERPENDICULAR to base | Width: 5-6 mm beyond impression</text>
+                <text x="225" y="274" fill="#94a3b8" font-size="9.2" text-anchor="middle">Compound separation: 65 deg C slurry water x 5 min (after 45 min TPR / 1 h TP2)</text>
+            </g>
+
+            <!-- Right panel: Positioning & Lamme -->
+            <g transform="translate(518, 58)">
+                <rect width="266" height="288" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="133" y="24" fill="#38bdf8" font-size="11.2" font-weight="700" text-anchor="middle">POSITIONING &amp; TRAY RULES</text>
+                <rect x="16" y="42" width="234" height="68" fill="#0b1329" stroke="#34d399" rx="6"/>
+                <text x="133" y="60" fill="#34d399" font-size="10.2" font-weight="700" text-anchor="middle">MAXILLARY IMPRESSION</text>
+                <text x="133" y="78" fill="#cbd5e1" font-size="9.5" text-anchor="middle">Operator: Right rear / rear</text>
+                <text x="133" y="96" fill="#cbd5e1" font-size="9.5" text-anchor="middle">Mouth at: ELBOW level</text>
+
+                <rect x="16" y="122" width="234" height="68" fill="#0b1329" stroke="#fbbf24" rx="6"/>
+                <text x="133" y="140" fill="#fbbf24" font-size="10.2" font-weight="700" text-anchor="middle">MANDIBULAR (MAKE FIRST!)</text>
+                <text x="133" y="158" fill="#cbd5e1" font-size="9.5" text-anchor="middle">Operator: Right front</text>
+                <text x="133" y="176" fill="#cbd5e1" font-size="9.5" text-anchor="middle">Mouth at: SHOULDER level</text>
+
+                <text x="133" y="212" fill="#7dd3fc" font-size="10" font-weight="700" text-anchor="middle">Lamme's 3 Mandibular-First Reasons</text>
+                <text x="24" y="232" fill="#cbd5e1" font-size="9.2">1. Less gagging anxiety before upper</text>
+                <text x="24" y="250" fill="#cbd5e1" font-size="9.2">2. Cumulative reflex saliva pools below</text>
+                <text x="24" y="268" fill="#cbd5e1" font-size="9.2">3. Upper fragments fall on lower ridge</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch04_special_tray_prep_tp2_ch06" in ch_id:
+        return '''<svg viewBox="0 0 820 380" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="380" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="14.5" font-weight="700" text-anchor="middle">SPECIAL TRAY SPACER, STOPPERS, 6 ACRYLIC STAGES &amp; HANDLE (TP2 CH 6)</text>
+
+            <!-- Left: Cast + Spacer + Stoppers -->
+            <g transform="translate(36, 54)">
+                <rect width="365" height="296" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="182" y="24" fill="#7dd3fc" font-size="11.2" font-weight="700" text-anchor="middle">SPACER (2 mm) &amp; 4 TISSUE STOPPERS</text>
+                <path d="M72 232 C56 155 88 64 182 58 C276 64 308 155 292 232 Q182 246 72 232 Z" fill="#1e3a5f" stroke="#7dd3fc" stroke-width="2"/>
+                <!-- Spacer overlay -->
+                <path d="M84 220 C70 156 96 76 182 70 C268 76 294 156 280 220 Q182 232 84 220 Z" fill="#f59e0b" opacity="0.28" stroke="#fbbf24" stroke-width="1.6" stroke-dasharray="4,3"/>
+                <!-- 4 stoppers -->
+                <rect x="118" y="102" width="18" height="14" fill="#10b981" stroke="#fff" stroke-width="1"/>
+                <rect x="228" y="102" width="18" height="14" fill="#10b981" stroke="#fff" stroke-width="1"/>
+                <rect x="92" y="182" width="18" height="16" fill="#10b981" stroke="#fff" stroke-width="1"/>
+                <rect x="254" y="182" width="18" height="16" fill="#10b981" stroke="#fff" stroke-width="1"/>
+                <text x="182" y="150" fill="#fbbf24" font-size="10" font-weight="700" text-anchor="middle">2 mm Wax / Liner Spacer</text>
+                <text x="182" y="168" fill="#cbd5e1" font-size="9" text-anchor="middle">(non-asbestos for shellac/vinyl)</text>
+                <text x="182" y="262" fill="#34d399" font-size="9.5" font-weight="700" text-anchor="middle">Green: 4 Stoppers (2x2 or 2x4 mm)</text>
+                <text x="182" y="280" fill="#94a3b8" font-size="9" text-anchor="middle">Border: 2-4 mm short of sulcus | Handle: 3-4 x 8 x 8 mm</text>
+            </g>
+
+            <!-- Right: 6 Polymerization Stages + Dresen vs Merkerly -->
+            <g transform="translate(422, 54)">
+                <rect width="362" height="296" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="181" y="24" fill="#38bdf8" font-size="11.2" font-weight="700" text-anchor="middle">COLD-CURE ACRYLIC 6 STAGES (P:L = 3:1 vol)</text>
+                <g transform="translate(18, 44)">
+                    <rect x="0" y="0" width="102" height="36" fill="#0b1329" stroke="#64748b" rx="5"/>
+                    <text x="51" y="22" fill="#cbd5e1" font-size="9.5" text-anchor="middle">1. Wet Sandy</text>
+                    <rect x="112" y="0" width="102" height="36" fill="#0b1329" stroke="#64748b" rx="5"/>
+                    <text x="163" y="22" fill="#cbd5e1" font-size="9.5" text-anchor="middle">2. Early Stringy</text>
+                    <rect x="224" y="0" width="102" height="36" fill="#064e3b" stroke="#10b981" stroke-width="1.6" rx="5"/>
+                    <text x="275" y="18" fill="#34d399" font-size="9.3" font-weight="700" text-anchor="middle">3. Late Stringy</text>
+                    <text x="275" y="30" fill="#a7f3d0" font-size="7.8" text-anchor="middle">(Start here)</text>
+
+                    <rect x="0" y="48" width="102" height="36" fill="#065f46" stroke="#34d399" stroke-width="1.8" rx="5"/>
+                    <text x="51" y="66" fill="#fff" font-size="9.5" font-weight="700" text-anchor="middle">4. Dough Stage</text>
+                    <text x="51" y="78" fill="#a7f3d0" font-size="7.8" text-anchor="middle">(Workable)</text>
+                    <rect x="112" y="48" width="102" height="36" fill="#7f1d1d" stroke="#ef4444" stroke-width="1.6" rx="5"/>
+                    <text x="163" y="66" fill="#fca5a5" font-size="9.5" font-weight="700" text-anchor="middle">5. Rubbery</text>
+                    <text x="163" y="78" fill="#fee2e2" font-size="7.8" text-anchor="middle">(Do NOT touch!)</text>
+                    <rect x="224" y="48" width="102" height="36" fill="#0b1329" stroke="#64748b" rx="5"/>
+                    <text x="275" y="70" fill="#cbd5e1" font-size="9.5" text-anchor="middle">6. Stiff (Set)</text>
+                </g>
+
+                <rect x="18" y="150" width="326" height="128" fill="#0b1329" stroke="#1e3a5f" rx="8"/>
+                <text x="181" y="172" fill="#7dd3fc" font-size="10.5" font-weight="700" text-anchor="middle">KEY COMPOSITION &amp; STORAGE RULES</text>
+                <text x="30" y="194" fill="#cbd5e1" font-size="9.4">• Cold Mould Seal: 2% Na-alginate -&gt; Ca-alginate</text>
+                <text x="30" y="213" fill="#cbd5e1" font-size="9.4">• Shellac: 90.9% resin | 4% wax | 2.8% glutin</text>
+                <text x="30" y="232" fill="#cbd5e1" font-size="9.4">• Handles: Dresen (1 ant.) | Merkerly (3 total)</text>
+                <text x="30" y="251" fill="#34d399" font-size="9.4" font-weight="700">• Storage: Acrylic IN WATER | Shellac DRY</text>
+                <text x="30" y="268" fill="#94a3b8" font-size="8.6">• TPR Ch 4 Custom Trays (p257-278) follows in B2</text>
+            </g>
+        </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -351,6 +668,26 @@ LAYMAN_ANALOGIES = {
     "chap_rapid_revision_cheat_sheet": {
         "title": "The Pre-Flight Checklist for Complete Dentures",
         "analogy": "Before taking a single impression, every number and classification in Chapter 2 serves as a pre-flight safety check: mental attitude, systemic drugs, ridge order, soft palate angle, tongue posture, and remaining mandibular millimetres."
+    },
+    "cd_ch04_principles_objectives_classifications": {
+        "title": "Two Wet Glass Slabs vs Submerged Glass Slabs",
+        "analogy": "Picture two glass panes sandwiching a thin film of water: they slide easily sideways yet resist being pulled straight apart -- that is interfacial surface tension (Stephan's law). Drop both panes into a bucket of water and they float apart instantly because the air-water edge vanished -- just like the mandibular denture sitting in a pool of saliva."
+    },
+    "cd_ch04_maxillary_landmarks_pps": {
+        "title": "The Suction Cup Gasket at the Back of the Palate",
+        "analogy": "The posterior palatal seal behaves like a contoured rubber weather-strip along a door frame. It hugs the compressible soft tissue between the anterior (Cupid's bow) and posterior vibrating lines, sealing out air and gag-triggering gaps without digging into the sharp bony hamulus."
+    },
+    "cd_ch04_mandibular_landmarks": {
+        "title": "The Bicycle Saddle & the S-Curved Harbour Wall",
+        "analogy": "In the lower jaw, the narrow ridge crest is too spongy to carry heavy weight, so the broad cortical buccal shelf carries the load like a sturdy saddle. On the inside, the lingual flange curves in an S-shape -- tucking beneath the mylohyoid shelf so the tongue holds it down instead of flicking it up."
+    },
+    "cd_ch04_preliminary_impressions_primary_cast": {
+        "title": "The Blueprint Cast Before the Custom Suit",
+        "analogy": "A preliminary impression with a stock tray is like taking quick rough measurements with an off-the-rack jacket so the tailor can cut your custom pattern (special tray). You always do the lower jaw first before saliva pools or gagging rattles the patient, and pour the plaster model to exact flat-base dimensions."
+    },
+    "cd_ch04_special_tray_prep_tp2_ch06": {
+        "title": "Four Stilts Holding a Uniform Paint Gap",
+        "analogy": "The 2 mm wax spacer reserves uniform room for elastic impression material like a gap gauge, while the four tissue stoppers act as tiny stilts resting directly on the cast so the tray seats at the exact same depth every time without squashing the ridge."
     }
 }
 
@@ -379,5 +716,40 @@ FLASHCARDS = {
         {"q": "What is the normal thickness of House Class 1 oral mucosa?", "a": "Approximately 1 mm (uniform density, firm, ideal cushion)."},
         {"q": "Which two frena most commonly require surgical repositioning?", "a": "Maxillary labial frenum and mandibular lingual frenum."},
         {"q": "What does rapid severe wear of artificial teeth on an existing denture indicate?", "a": "Bruxism."}
+    ],
+    "cd_ch04_principles_objectives_classifications": [
+        {"q": "State average maxillary vs mandibular denture-bearing areas.", "a": "Maxilla ~24 cm2; Mandible ~14 cm2."},
+        {"q": "Write Stephan's / Stefan's formula.", "a": "TPR: F = (4.7 k r^4 / h^3) x v (r = radius). TP2: F = ((3/2 x 3.14 K r^4) / H^3) x v (r = area)."},
+        {"q": "Why is interfacial surface tension mainly active in the maxillary denture?", "a": "Requires a liquid-air interface; mandibular denture borders stay immersed in saliva."},
+        {"q": "Name proponents of mucostatic, mucocompressive, and selective pressure theories.", "a": "Mucostatic: Richardson / Henry Page; Mucocompressive: Carole Jones (TP2); Selective pressure: Boucher (TP2)."},
+        {"q": "Quote Muller De Van's (1952) dictum.", "a": "The preservation of that which remains is of utmost importance and not the meticulous replacement of that which has been lost."}
+    ],
+    "cd_ch04_maxillary_landmarks_pps": [
+        {"q": "How are AVL and PVL located clinically?", "a": "AVL (Cupid's bow): Valsalva / vigorous short 'ah'. PVL (tensor veli palatini aponeurosis): normal unexaggerated 'ah'."},
+        {"q": "Give the functional cast scraping depths for PPS.", "a": "1-1.5 mm deepest (1/3 anterior to PVL each side); 0.5-1 mm midpalatine raphe; taper to hamular notch & AVL/PVL."},
+        {"q": "State the fovea palatinae rule for thick ropy saliva.", "a": "Leave fovea uncovered in thick ropy saliva so hydrostatic mucous pressure does not displace denture (TP2)."},
+        {"q": "What is the head angle and setting time for fluid wax PPS?", "a": "Frankfort horizontal 30 deg below horizontal; 4-6 min (glossy = contact, dull = void)."},
+        {"q": "What pressure/time are used to add PPS to an existing denture?", "a": "Pressure pot 20 min at 30 psi; soak in water 24-36 h to remove free monomer."}
+    ],
+    "cd_ch04_mandibular_landmarks": [
+        {"q": "List the four boundaries of the buccal shelf area.", "a": "Medial: crest of ridge; Lateral: external oblique ridge; Anterior: buccal frenum; Distal: retromolar pad."},
+        {"q": "How much of the retromolar pad should the denture cover?", "a": "One-half to two-thirds (TP2 p77)."},
+        {"q": "What creates the masseteric notch?", "a": "Contracting anterior masseter fibres pushing inward against buccinator."},
+        {"q": "What is the thickness of the middle lingual flange on a flat ridge?", "a": "4-5 mm (TPR p213)."},
+        {"q": "Which muscles attach to superior and inferior genial tubercles?", "a": "Superior: genioglossus; Inferior: geniohyoid (TP2 p79)."}
+    ],
+    "cd_ch04_preliminary_impressions_primary_cast": [
+        {"q": "Give Lamme's 3 reasons for making the mandibular impression first.", "a": "1. Less gagging anxiety; 2. Cumulative reflex salivation pools below; 3. Upper fragments fall onto lower ridge."},
+        {"q": "Give stock tray clearance for alginate vs impression compound.", "a": "Alginate: 2-3 mm; Compound: 5-6 mm (general tray 5 mm larger than ridge)."},
+        {"q": "State operator position & chair height for maxilla vs mandible.", "a": "Maxilla: right rear, mouth at elbow. Mandible: right front, mouth at shoulder."},
+        {"q": "Pouring window for alginate, compound, and addition silicone?", "a": "Alginate: immediately; Compound: 30 min (TP2) / 1 h (TPR); Addition silicone: up to 1 week."},
+        {"q": "Primary cast dimensions?", "a": "Base 10-15 mm; width 5-6 mm beyond impression; land area 2-3 mm at 45 deg; sulcus 2 mm below land."}
+    ],
+    "cd_ch04_special_tray_prep_tp2_ch06": [
+        {"q": "Composition and mechanism of Cold Mould Seal?", "a": "2% sodium alginate + glycerin + alcohol + Na-phosphate + preservatives; reacts with Ca2+ to form insoluble calcium alginate."},
+        {"q": "Shellac percentage composition?", "a": "90.9% resin, 4% wax, 2.8% glutin, 1.8% moisture, 0.5% colour."},
+        {"q": "Acrylic P:L ratio & 6 polymerization stages?", "a": "3:1 by vol. Wet sandy, early stringy, late stringy (start), dough (workable), rubbery (never touch), stiff."},
+        {"q": "Special tray handle dimensions & authors?", "a": "3-4 x 8 x 8 mm parallel to long axis of teeth. Dresen = 1 anterior; Merkerly = 3 (1 ant + 2 post)."},
+        {"q": "Storage for acrylic vs shellac special trays?", "a": "Acrylic: in water; Shellac: cool dry place."}
     ]
 }

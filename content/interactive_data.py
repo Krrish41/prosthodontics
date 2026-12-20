@@ -91,6 +91,87 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Most debilitated complete edentulism; surgical reconstruction usually indicated and specialized prosthodontic techniques required."
             }
         ]
+    },
+    "cd_ch04_principles_objectives_classifications": {
+        "title": "Complete Denture Impression Theories Explorer",
+        "types": [
+            {
+                "name": "Mucostatic (Passive)",
+                "badge": "Richardson / Page",
+                "hemodynamics": "Resting Mucosa | Plaster | No Border Mould",
+                "summary": "Oversized tray with spacer; short flanges; good stability but poor peripheral seal and retention."
+            },
+            {
+                "name": "Mucocompressive (Pressure)",
+                "badge": "Carole Jones",
+                "hemodynamics": "Compressed Tissue | Rebound Risk",
+                "summary": "Compound/wax/soft liners or closed mouth; good initial retention but tissue rebound dislodges at rest and accelerates resorption."
+            },
+            {
+                "name": "Selective Pressure",
+                "badge": "Boucher (Preferred)",
+                "hemodynamics": "Load Stress Zones | Relieve Weak Zones",
+                "summary": "Custom tray contacts primary stress-bearing zones and relieves non-stress areas; maximum physiologic coverage and preservation."
+            }
+        ]
+    },
+    "cd_ch04_maxillary_landmarks_pps": {
+        "title": "Maxillary PPS Recording Methods Explorer",
+        "types": [
+            {
+                "name": "Functional Cast Scraping",
+                "badge": "1-1.5 mm / 0.5-1 mm",
+                "hemodynamics": "Master Cast | T-Burnisher + Indelible Pencil",
+                "summary": "Deepest 1-1.5 mm at 1/3 anterior to PVL each side; 0.5-1 mm midpalatine raphe; verify with mouth mirror on 'ah'."
+            },
+            {
+                "name": "Fluid Wax Technique",
+                "badge": "Physiological",
+                "hemodynamics": "FH 30 deg Down | 4-6 min Intraoral",
+                "summary": "Painted on ZOE/plaster final impression before master cast pour; glossy = contact, dull = add wax."
+            },
+            {
+                "name": "Low-Fusing Compound",
+                "badge": "Greenstick",
+                "hemodynamics": "Physiological | Border-Seal Tracing",
+                "summary": "Follows same physiological head/tongue position principles as fluid wax."
+            },
+            {
+                "name": "Arbitrary Scraping",
+                "badge": "Discouraged",
+                "hemodynamics": "Lab Ledge Along Imaginary PVL",
+                "summary": "Technician-cut notch without clinical delineation; risks underextension or severe over-postdamming."
+            }
+        ]
+    },
+    "cd_ch04_special_tray_prep_tp2_ch06": {
+        "title": "Cold-Cure Acrylic Polymerization Stages",
+        "types": [
+            {
+                "name": "1. Wet Sandy & 2. Early Stringy",
+                "badge": "Too Wet",
+                "hemodynamics": "3:1 P:L by Volume | Fine Filaments",
+                "summary": "Initial monomer-polymer wetting; wait before shaping."
+            },
+            {
+                "name": "3. Late Stringy & 4. Dough Stage",
+                "badge": "Manipulate Here",
+                "hemodynamics": "Long Strings -> Workable 2 mm Sheet",
+                "summary": "Optimal window to roll 2 mm sheet and adapt centre-to-periphery over cast."
+            },
+            {
+                "name": "5. Rubbery Stage",
+                "badge": "DO NOT TOUCH",
+                "hemodynamics": "High Elastic Memory",
+                "summary": "Manipulation during rubbery stage causes severe permanent warpage."
+            },
+            {
+                "name": "6. Stiff Stage",
+                "badge": "Set Complete",
+                "hemodynamics": "Trim to Carved Cast Groove",
+                "summary": "Polymerization nearly complete; finish borders and store acrylic tray in water."
+            }
+        ]
     }
 }
 
@@ -122,6 +203,25 @@ COMPARISON_PAIRS = [
             ["Class II", "Flattened and broadened, tip in normal position", "Floor drops; unfavourable seal"],
             ["Class III", "Retracted and depressed, tip curled up/down or assimilated", "Floor drops; poor lingual seal (unfavourable)"]
         ]
+    },
+    {
+        "id": "comp_maxilla_vs_mandible_landmarks",
+        "title": "Maxillary vs Mandibular Denture Foundation",
+        "table": [
+            ["Denture-bearing area", "~24 cm2", "~14 cm2"],
+            ["Primary stress-bearing", "Horizontal hard palate slopes (+ posterolateral ridge, TP2)", "Buccal shelf area (cortical bone)"],
+            ["Labial frenum", "Passive (no muscle fibers)", "Active & sensitive (orbicularis oris)"],
+            ["Posterior border", "Hamular notches + AVL/PVL + fovea", "Retromolar pads (1/2 to 2/3 covered)"]
+        ]
+    },
+    {
+        "id": "comp_prelim_materials",
+        "title": "Preliminary Impression Materials: Compound vs Alginate vs Putty",
+        "table": [
+            ["Impression compound", "Nonperforated metal | 5-6 mm", "Easy to refine | Pour 30 min (TP2) / 1 h (TPR)"],
+            ["Alginate", "Perforated | 2-3 mm", "Remake if deficient | Snap removal | Pour immediately"],
+            ["Silicone putty", "Nonperforated + adhesive", "Hard to refine | Snap removal | Delayed pour OK"]
+        ]
     }
 ]
 
@@ -146,6 +246,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Measurement D taken from inferior border of mandible to inferior margin of mental foramen on an edentulous OPG.",
         "diagnosis": "Wical and Swoope Mandibular Resorption Assessment (Original height = 3 x D).",
         "viva_pearl": "Class I mild <= 1/3 lost; Class II moderate 1/3-2/3 lost; Class III severe > 2/3 lost."
+    },
+    {
+        "id": "spot_ch04_masseteric_notch",
+        "title": "Masseteric Notch on Mandibular Impression",
+        "clue": "Rapid inward convergence at the distobuccal border of a lower impression immediately anterior to the retromolar pad.",
+        "diagnosis": "Masseteric Notch (formed by anterior masseter fibres pushing buccinator medially).",
+        "viva_pearl": "Overextension here causes soreness and lifts the mandibular denture during clenching."
+    },
+    {
+        "id": "spot_ch04_cupids_bow_avl",
+        "title": "Cupid's Bow Anterior Vibrating Line",
+        "clue": "Double-curved line traced on the anterior soft palate during Valsalva manoeuvre, dipping forward medially at posterior nasal spine.",
+        "diagnosis": "Anterior Vibrating Line (AVL) defining anterior boundary of Posterior Palatal Seal.",
+        "viva_pearl": "Scraped functionally to 1-1.5 mm deepest at 1/3 anterior to PVL, and 0.5-1 mm across the midpalatine raphe."
     }
 ]
 
