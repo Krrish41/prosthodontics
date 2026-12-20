@@ -40,7 +40,7 @@
         :root {
             color-scheme: dark;
 
-            /* Per-portal Accent: Prosthodontics Precision Sky (#38bdf8) */
+            /* Per-portal Accent: loaded from shared portal-core/design-tokens.json */
             --accent-primary: #38bdf8;
             --accent-primary-dark: #0369a1;
             --accent-btn-bg: #0369a1;
@@ -2036,42 +2036,27 @@
             s = s.replace(/`([^`]+)`/g, '$1');
 
             const expansions = [
-                [/\bHBV\b/g, 'Hepatitis B Virus'],
-                [/\bHCV\b/g, 'Hepatitis C Virus'],
-                [/\bHAV\b/g, 'Hepatitis A Virus'],
-                [/\bHDV\b/g, 'Hepatitis D Virus'],
-                [/\bHEV\b/g, 'Hepatitis E Virus'],
-                [/\bHBsAg\b/g, 'Hepatitis B Surface Antigen'],
-                [/\bHBeAg\b/g, 'Hepatitis B E Antigen'],
-                [/\banti-HBs\b/g, 'Antibody to Hepatitis B Surface Antigen'],
-                [/\banti-HBc\b/g, 'Antibody to Hepatitis B Core Antigen'],
-                [/\bAML\b/g, 'Acute Myeloid Leukemia'],
-                [/\bALL\b/g, 'Acute Lymphoblastic Leukemia'],
-                [/\bCML\b/g, 'Chronic Myeloid Leukemia'],
-                [/\bCLL\b/g, 'Chronic Lymphocytic Leukemia'],
-                [/\bSTEMI\b/g, 'S T Elevation Myocardial Infarction'],
-                [/\bNSTEMI\b/g, 'Non S T Elevation Myocardial Infarction'],
-                [/\bDKA\b/g, 'Diabetic Ketoacidosis'],
-                [/\bCKD\b/g, 'Chronic Kidney Disease'],
-                [/\bESRD\b/g, 'End Stage Renal Disease'],
-                [/\bVSD\b/g, 'Ventricular Septal Defect'],
-                [/\bASD\b/g, 'Atrial Septal Defect'],
-                [/\bPDA\b/g, 'Patent Ductus Arteriosus'],
-                [/\bTOF\b/g, 'Tetralogy of Fallot'],
-                [/\bBP\b/g, 'Blood Pressure'],
-                [/\bHR\b/g, 'Heart Rate'],
-                [/\bCVP\b/g, 'Central Venous Pressure'],
-                [/\bSVR\b/g, 'Systemic Vascular Resistance'],
-                [/\bCO\b/g, 'Cardiac Output'],
-                [/\bIV\b/g, 'intravenous'],
-                [/\bIM\b/g, 'intramuscular'],
-                [/\bPO\b/g, 'orally'],
-                [/\bBD\b/g, 'twice daily'],
-                [/\bTDS\b/g, 'three times daily'],
-                [/\bOD\b/g, 'once daily'],
-                [/\bmg\/kg\b/g, 'milligrams per kilogram'],
-                [/\bmL\/kg\b/g, 'milliliters per kilogram'],
-                [/\bMSN\b/g, 'M S N']
+                [/\bGPT\b/g, 'Glossary of Prosthodontic Terms'],
+                [/\bPDI\b/g, 'Prosthodontic Diagnostic Index'],
+                [/\bACP\b/g, 'American College of Prosthodontics'],
+                [/\bTMJ\b/g, 'temporomandibular joint'],
+                [/\bCD\b/g, 'complete denture'],
+                [/\bRPD\b/g, 'removable partial denture'],
+                [/\bFPD\b/g, 'fixed partial denture'],
+                [/\bPPS\b/g, 'posterior palatal seal'],
+                [/\bZOE\b/g, 'zinc oxide eugenol'],
+                [/\bVDO\b/g, 'vertical dimension of occlusion'],
+                [/\bVDR\b/g, 'vertical dimension at rest'],
+                [/\bOPG\b/g, 'orthopantomogram'],
+                [/\bCR\b/g, 'centric relation'],
+                [/\bCO\b/g, 'centric occlusion'],
+                [/\bFWS\b/g, 'freeway space'],
+                [/\bIOD\b/g, 'implant overdenture'],
+                [/\bTPR\b/g, 'T P R'],
+                [/\bCVA\b/g, 'cerebrovascular accident'],
+                [/\bRA\b/g, 'rheumatoid arthritis'],
+                [/\bOA\b/g, 'osteoarthritis'],
+                [/\bTB\b/g, 'tuberculosis']
             ];
 
             expansions.forEach(([rx, replacement]) => {
@@ -2876,11 +2861,6 @@
                 .replace(/\\beta(?![a-zA-Z])/g, 'β')
                 .replace(/\\gamma(?![a-zA-Z])/g, 'γ')
                 .replace(/\\text\{([^\}]+)\}/g, ' $1')
-                .replace(/\bHbA1[cC]\b/g, 'HbA<sub>1c</sub>')
-                .replace(/\bFiO_?2\b/g, 'FiO<sub>2</sub>')
-                .replace(/\bPaO_?2\b/g, 'PaO<sub>2</sub>')
-                .replace(/\bPaCO_?2\b/g, 'PaCO<sub>2</sub>')
-                .replace(/\bSpO_?2\b/g, 'SpO<sub>2</sub>')
                 .replace(/\bCO_?2\b/g, 'CO<sub>2</sub>')
                 .replace(/\bO_?2\b/g, 'O<sub>2</sub>')
                 .replace(/\bH_?2O\b/g, 'H<sub>2</sub>O')

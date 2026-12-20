@@ -15,17 +15,25 @@ import json
 import subprocess
 import re
 
-# === PORTAL IDENTITY & ACCENT CONFIG (Step 3 will register in shared portal-core/design-tokens.json) ===
+# === PORTAL IDENTITY & ACCENT CONFIG (loaded from shared portal-core/design-tokens.json) ===
 PORTAL_KEY = 'prosthodontics'
-PORTAL_NAME = 'Prosthodontics Pro'
-PORTAL_SHORT_NAME = 'PROSTHODONTICS PRO'
-PAPER_LABEL = 'Year IV · Prosthodontics'
-LIVE_URL = 'https://krrish41.github.io/prosthodontics/'
-HUB_URL = 'https://krrish41.github.io/bds-vault/#prosthodontics'
-ACCENT_PRIMARY = '#38bdf8'       # Precision Sky
-ACCENT_DARK = '#0369a1'
-ACCENT_TEXT = '#7dd3fc'
-ACCENT_CONTRAST = '#082f49'
+_TOKENS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'portal-core', 'design-tokens.json')
+with open(_TOKENS_PATH, 'r', encoding='utf-8') as _tf:
+    _PORTAL_TOK = json.load(_tf)['portals'][PORTAL_KEY]
+PORTAL_NAME = _PORTAL_TOK['name']
+PORTAL_SHORT_NAME = PORTAL_NAME.upper()
+PAPER_LABEL = _PORTAL_TOK['paper']
+LIVE_URL = _PORTAL_TOK['liveUrl']
+HUB_URL = f'https://krrish41.github.io/bds-vault/#{PORTAL_KEY}'
+ACCENT_PRIMARY = _PORTAL_TOK['accentPrimary']
+ACCENT_DARK = _PORTAL_TOK['accentPrimaryDark']
+ACCENT_BTN_BG = _PORTAL_TOK['accentBtnBg']
+ACCENT_BTN_HOVER = _PORTAL_TOK['accentBtnHover']
+ACCENT_BTN_BORDER = _PORTAL_TOK['accentBtnBorder']
+ACCENT_LIGHT = _PORTAL_TOK['accentLight']
+ACCENT_GLOW = _PORTAL_TOK['accentGlow']
+ACCENT_TEXT = _PORTAL_TOK['accentText']
+ACCENT_CONTRAST = _PORTAL_TOK['accentContrast']
 
 from content.cd_diagnosis_treatment_planning import CHAPTERS as c1
 from content.cheat_sheet import CHAPTERS as c_cheat
@@ -453,19 +461,19 @@ def generate_interactive_dashboard(chapters):
         :root {{
             color-scheme: dark;
 
-            /* Per-portal Accent: Prosthodontics Precision Sky (#38bdf8) */
-            --accent-primary: #38bdf8;
-            --accent-primary-dark: #0369a1;
-            --accent-btn-bg: #0369a1;
-            --accent-btn-hover: #0284c7;
-            --accent-btn-border: rgba(56, 189, 248, 0.55);
-            --accent-light: rgba(56, 189, 248, 0.12);
-            --accent-glow: rgba(56, 189, 248, 0.18);
+            /* Per-portal Accent: loaded from shared portal-core/design-tokens.json */
+            --accent-primary: {ACCENT_PRIMARY};
+            --accent-primary-dark: {ACCENT_DARK};
+            --accent-btn-bg: {ACCENT_BTN_BG};
+            --accent-btn-hover: {ACCENT_BTN_HOVER};
+            --accent-btn-border: {ACCENT_BTN_BORDER};
+            --accent-light: {ACCENT_LIGHT};
+            --accent-glow: {ACCENT_GLOW};
             --border-accent: rgba(56, 189, 248, 0.28);
-            --accent-text: #7dd3fc;
-            --accent-contrast: #082f49;
-            --primary: #38bdf8;
-            --primary-dark: #0284c7;
+            --accent-text: {ACCENT_TEXT};
+            --accent-contrast: {ACCENT_CONTRAST};
+            --primary: {ACCENT_PRIMARY};
+            --primary-dark: {ACCENT_BTN_HOVER};
             --sidebar-w: 304px;
 
             /* Shared Neutral Tokens (Obsidian Dark Default) */
@@ -2449,42 +2457,27 @@ def generate_interactive_dashboard(chapters):
             s = s.replace(/`([^`]+)`/g, '$1');
 
             const expansions = [
-                [/\\bHBV\\b/g, 'Hepatitis B Virus'],
-                [/\\bHCV\\b/g, 'Hepatitis C Virus'],
-                [/\\bHAV\\b/g, 'Hepatitis A Virus'],
-                [/\\bHDV\\b/g, 'Hepatitis D Virus'],
-                [/\\bHEV\\b/g, 'Hepatitis E Virus'],
-                [/\\bHBsAg\\b/g, 'Hepatitis B Surface Antigen'],
-                [/\\bHBeAg\\b/g, 'Hepatitis B E Antigen'],
-                [/\\banti-HBs\\b/g, 'Antibody to Hepatitis B Surface Antigen'],
-                [/\\banti-HBc\\b/g, 'Antibody to Hepatitis B Core Antigen'],
-                [/\\bAML\\b/g, 'Acute Myeloid Leukemia'],
-                [/\\bALL\\b/g, 'Acute Lymphoblastic Leukemia'],
-                [/\\bCML\\b/g, 'Chronic Myeloid Leukemia'],
-                [/\\bCLL\\b/g, 'Chronic Lymphocytic Leukemia'],
-                [/\\bSTEMI\\b/g, 'S T Elevation Myocardial Infarction'],
-                [/\\bNSTEMI\\b/g, 'Non S T Elevation Myocardial Infarction'],
-                [/\\bDKA\\b/g, 'Diabetic Ketoacidosis'],
-                [/\\bCKD\\b/g, 'Chronic Kidney Disease'],
-                [/\\bESRD\\b/g, 'End Stage Renal Disease'],
-                [/\\bVSD\\b/g, 'Ventricular Septal Defect'],
-                [/\\bASD\\b/g, 'Atrial Septal Defect'],
-                [/\\bPDA\\b/g, 'Patent Ductus Arteriosus'],
-                [/\\bTOF\\b/g, 'Tetralogy of Fallot'],
-                [/\\bBP\\b/g, 'Blood Pressure'],
-                [/\\bHR\\b/g, 'Heart Rate'],
-                [/\\bCVP\\b/g, 'Central Venous Pressure'],
-                [/\\bSVR\\b/g, 'Systemic Vascular Resistance'],
-                [/\\bCO\\b/g, 'Cardiac Output'],
-                [/\\bIV\\b/g, 'intravenous'],
-                [/\\bIM\\b/g, 'intramuscular'],
-                [/\\bPO\\b/g, 'orally'],
-                [/\\bBD\\b/g, 'twice daily'],
-                [/\\bTDS\\b/g, 'three times daily'],
-                [/\\bOD\\b/g, 'once daily'],
-                [/\\bmg\\/kg\\b/g, 'milligrams per kilogram'],
-                [/\\bmL\\/kg\\b/g, 'milliliters per kilogram'],
-                [/\\bMSN\\b/g, 'M S N']
+                [/\\bGPT\\b/g, 'Glossary of Prosthodontic Terms'],
+                [/\\bPDI\\b/g, 'Prosthodontic Diagnostic Index'],
+                [/\\bACP\\b/g, 'American College of Prosthodontics'],
+                [/\\bTMJ\\b/g, 'temporomandibular joint'],
+                [/\\bCD\\b/g, 'complete denture'],
+                [/\\bRPD\\b/g, 'removable partial denture'],
+                [/\\bFPD\\b/g, 'fixed partial denture'],
+                [/\\bPPS\\b/g, 'posterior palatal seal'],
+                [/\\bZOE\\b/g, 'zinc oxide eugenol'],
+                [/\\bVDO\\b/g, 'vertical dimension of occlusion'],
+                [/\\bVDR\\b/g, 'vertical dimension at rest'],
+                [/\\bOPG\\b/g, 'orthopantomogram'],
+                [/\\bCR\\b/g, 'centric relation'],
+                [/\\bCO\\b/g, 'centric occlusion'],
+                [/\\bFWS\\b/g, 'freeway space'],
+                [/\\bIOD\\b/g, 'implant overdenture'],
+                [/\\bTPR\\b/g, 'T P R'],
+                [/\\bCVA\\b/g, 'cerebrovascular accident'],
+                [/\\bRA\\b/g, 'rheumatoid arthritis'],
+                [/\\bOA\\b/g, 'osteoarthritis'],
+                [/\\bTB\\b/g, 'tuberculosis']
             ];
 
             expansions.forEach(([rx, replacement]) => {{
@@ -3289,11 +3282,6 @@ def generate_interactive_dashboard(chapters):
                 .replace(/\\\\beta(?![a-zA-Z])/g, 'β')
                 .replace(/\\\\gamma(?![a-zA-Z])/g, 'γ')
                 .replace(/\\\\text\\{{([^\\}}]+)\\}}/g, ' $1')
-                .replace(/\\bHbA1[cC]\\b/g, 'HbA<sub>1c</sub>')
-                .replace(/\\bFiO_?2\\b/g, 'FiO<sub>2</sub>')
-                .replace(/\\bPaO_?2\\b/g, 'PaO<sub>2</sub>')
-                .replace(/\\bPaCO_?2\\b/g, 'PaCO<sub>2</sub>')
-                .replace(/\\bSpO_?2\\b/g, 'SpO<sub>2</sub>')
                 .replace(/\\bCO_?2\\b/g, 'CO<sub>2</sub>')
                 .replace(/\\bO_?2\\b/g, 'O<sub>2</sub>')
                 .replace(/\\bH_?2O\\b/g, 'H<sub>2</sub>O')
