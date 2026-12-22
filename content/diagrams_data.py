@@ -847,6 +847,116 @@ def generate_svg_schematic(ch_id, title):
             </g>
         </svg>'''
 
+    elif "cd_ch05_record_bases" in ch_id:
+        return '''<svg viewBox="0 0 820 440" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="440" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="14.5" font-weight="700" text-anchor="middle">RECORD BASE MATERIALS &amp; WAX-CONFINED BASE (TPR p341-346)</text>
+
+            <!-- Left: classification tree -->
+            <g transform="translate(24, 50)">
+                <rect width="420" height="366" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <rect x="150" y="14" width="120" height="30" fill="#0b1329" stroke="#38bdf8" rx="6"/>
+                <text x="210" y="34" fill="#38bdf8" font-size="12" font-weight="700" text-anchor="middle">RECORD BASE</text>
+                <line x1="210" y1="44" x2="210" y2="58" stroke="#7dd3fc" stroke-width="2"/>
+                <line x1="100" y1="58" x2="330" y2="58" stroke="#7dd3fc" stroke-width="2"/>
+                <line x1="100" y1="58" x2="100" y2="72" stroke="#7dd3fc" stroke-width="2"/>
+                <line x1="330" y1="58" x2="330" y2="72" stroke="#7dd3fc" stroke-width="2"/>
+                <rect x="20" y="72" width="160" height="28" fill="#0b1329" stroke="#fbbf24" rx="6"/>
+                <text x="100" y="91" fill="#fbbf24" font-size="11.5" font-weight="700" text-anchor="middle">TEMPORARY</text>
+                <rect x="250" y="72" width="160" height="28" fill="#0b1329" stroke="#34d399" rx="6"/>
+                <text x="330" y="91" fill="#34d399" font-size="11.5" font-weight="700" text-anchor="middle">PERMANENT</text>
+                <text x="20" y="124" fill="#f8fafc" font-size="10.6" font-weight="700">1. Autopolymerizing resin</text>
+                <text x="32" y="142" fill="#cbd5e1" font-size="10">- Sprinkle-on</text>
+                <text x="32" y="158" fill="#cbd5e1" font-size="10">- Dough: finger-adapted</text>
+                <text x="32" y="174" fill="#cbd5e1" font-size="10">- Confined: stone-mould (1975)</text>
+                <text x="32" y="190" fill="#cbd5e1" font-size="10">  wax-confined (1974), flask</text>
+                <text x="20" y="212" fill="#f8fafc" font-size="10.6">2. Light-curing resin</text>
+                <text x="20" y="232" fill="#f8fafc" font-size="10.6">3. Thermoplastic resin</text>
+                <text x="20" y="252" fill="#f8fafc" font-size="10.6">4. Shellac (reinforce)</text>
+                <text x="20" y="272" fill="#f8fafc" font-size="10.6">5. Baseplate wax (not advised)</text>
+                <text x="20" y="292" fill="#f8fafc" font-size="10.6">6. Stabilized bases:</text>
+                <text x="32" y="310" fill="#cbd5e1" font-size="10">ZOE | elastomer | resin</text>
+                <text x="250" y="124" fill="#f8fafc" font-size="10.6">1. Heat-cure acrylic</text>
+                <text x="262" y="142" fill="#cbd5e1" font-size="10">three-pour flasking</text>
+                <text x="250" y="168" fill="#f8fafc" font-size="10.6">2. Fluid resin</text>
+                <text x="262" y="186" fill="#cbd5e1" font-size="10">hydrocolloid mould</text>
+                <text x="250" y="212" fill="#f8fafc" font-size="10.6">3. Metal</text>
+                <text x="262" y="230" fill="#cbd5e1" font-size="10">Type IV gold, Co-Cr,</text>
+                <text x="262" y="246" fill="#cbd5e1" font-size="10">titanium (+Al, TP2)</text>
+                <text x="20" y="344" fill="#34d399" font-size="10.4" font-weight="700">Thickness max 2 mm | most used: autopolymerizing resin</text>
+            </g>
+
+            <!-- Right: wax-confined cross-section -->
+            <g transform="translate(460, 50)">
+                <rect width="336" height="366" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="168" y="24" fill="#7dd3fc" font-size="11.5" font-weight="700" text-anchor="middle">WAX-CONFINED BASE (SECTION)</text>
+                <path d="M30 250 L30 170 Q60 150 90 160 Q130 90 168 88 Q206 90 246 160 Q276 150 306 170 L306 250 Z" fill="#475569" stroke="#cbd5e1" stroke-width="1.5"/>
+                <path d="M54 164 Q70 150 90 156 Q130 82 168 80 Q206 82 246 156 Q266 150 282 164" fill="none" stroke="#38bdf8" stroke-width="7"/>
+                <path d="M62 152 Q76 140 92 146 Q130 70 168 68 Q206 70 244 146 Q260 140 274 152" fill="none" stroke="#f472b6" stroke-width="7"/>
+                <circle cx="52" cy="168" r="7" fill="#38bdf8"/>
+                <circle cx="284" cy="168" r="7" fill="#38bdf8"/>
+                <text x="168" y="276" fill="#cbd5e1" font-size="10.4" text-anchor="middle">Grey: definitive cast (3 coats separator, 10 min)</text>
+                <text x="168" y="296" fill="#38bdf8" font-size="10.4" text-anchor="middle">Blue: acrylic 2 mm on fitting surface</text>
+                <text x="168" y="314" fill="#38bdf8" font-size="10.4" text-anchor="middle">+ thick rounded border in sulcus</text>
+                <text x="168" y="334" fill="#f472b6" font-size="10.4" text-anchor="middle">Pink: baseplate wax outside (2 mm short)</text>
+                <text x="168" y="354" fill="#94a3b8" font-size="9.8" text-anchor="middle">Accuracy inside | rim bonds to wax outside</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch05_occlusal_rims" in ch_id:
+        return '''<svg viewBox="0 0 820 450" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="450" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="14.5" font-weight="700" text-anchor="middle">STANDARD OCCLUSAL RIM DIMENSIONS (TPR p360-363)</text>
+
+            <!-- Maxillary lateral -->
+            <g transform="translate(24, 50)">
+                <rect width="380" height="180" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="190" y="22" fill="#7dd3fc" font-size="11.5" font-weight="700" text-anchor="middle">MAXILLARY RIM (LATERAL)</text>
+                <path d="M40 40 L340 40 L340 70 Q300 64 260 74 Q190 60 120 70 Q70 60 40 50 Z" fill="#475569" stroke="#cbd5e1"/>
+                <path d="M46 56 L52 140 L310 132 L318 70 Q260 78 190 66 Q110 76 46 56 Z" fill="#f472b6" fill-opacity="0.55" stroke="#f9a8d4" stroke-width="1.5"/>
+                <line x1="30" y1="40" x2="30" y2="140" stroke="#38bdf8" stroke-width="2"/>
+                <text x="16" y="96" fill="#38bdf8" font-size="11" font-weight="700" transform="rotate(-90 16 96)" text-anchor="middle">22 mm</text>
+                <line x1="330" y1="44" x2="330" y2="132" stroke="#38bdf8" stroke-width="2"/>
+                <text x="352" y="92" fill="#38bdf8" font-size="11" font-weight="700" text-anchor="middle">18</text>
+                <text x="352" y="106" fill="#38bdf8" font-size="10" text-anchor="middle">mm</text>
+                <text x="190" y="160" fill="#cbd5e1" font-size="10.2" text-anchor="middle">Ant. 8 mm from incisive papilla (5 deg labial)</text>
+                <text x="190" y="174" fill="#cbd5e1" font-size="10.2" text-anchor="middle">Ends 1 cm anterior to hamular notch</text>
+            </g>
+
+            <!-- Mandibular lateral -->
+            <g transform="translate(24, 244)">
+                <rect width="380" height="180" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="190" y="22" fill="#7dd3fc" font-size="11.5" font-weight="700" text-anchor="middle">MANDIBULAR RIM (LATERAL)</text>
+                <path d="M40 140 L340 140 L340 106 Q310 96 290 110 Q190 120 120 110 Q70 118 40 126 Z" fill="#475569" stroke="#cbd5e1"/>
+                <path d="M46 122 L52 50 L286 58 Q300 70 304 104 Q190 118 120 108 Q70 116 46 122 Z" fill="#f472b6" fill-opacity="0.55" stroke="#f9a8d4" stroke-width="1.5"/>
+                <ellipse cx="316" cy="100" rx="18" ry="12" fill="#ef4444" fill-opacity="0.55" stroke="#fca5a5"/>
+                <line x1="30" y1="50" x2="30" y2="140" stroke="#38bdf8" stroke-width="2"/>
+                <text x="16" y="96" fill="#38bdf8" font-size="11" font-weight="700" transform="rotate(-90 16 96)" text-anchor="middle">18 mm</text>
+                <text x="316" y="80" fill="#fca5a5" font-size="9.8" text-anchor="middle">pad</text>
+                <text x="190" y="160" fill="#cbd5e1" font-size="10.2" text-anchor="middle">Posteriorly up to retromolar pad (TP2: 2/3 height)</text>
+                <text x="190" y="174" fill="#cbd5e1" font-size="10.2" text-anchor="middle">Posterior rim on ridge crest | overjet 2 mm</text>
+            </g>
+
+            <!-- Right: widths + profile -->
+            <g transform="translate(420, 50)">
+                <rect width="376" height="374" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="188" y="22" fill="#38bdf8" font-size="11.5" font-weight="700" text-anchor="middle">WIDTH &amp; CLINICAL GUIDES</text>
+                <path d="M60 150 C50 80 110 40 188 40 C266 40 326 80 316 150" fill="none" stroke="#f472b6" stroke-width="10" stroke-opacity="0.6"/>
+                <path d="M86 150 C80 96 120 70 188 66 C256 70 296 96 290 150" fill="none" stroke="#f472b6" stroke-width="18" stroke-opacity="0.6"/>
+                <text x="188" y="60" fill="#f8fafc" font-size="10.4" text-anchor="middle">Anterior 4-6 mm</text>
+                <text x="188" y="124" fill="#f8fafc" font-size="10.4" text-anchor="middle">Posterior 8-10 mm (TP2: 8-12)</text>
+                <line x1="40" y1="190" x2="336" y2="190" stroke="#1e3a5f"/>
+                <text x="20" y="214" fill="#7dd3fc" font-size="10.6" font-weight="700">Profile and plane</text>
+                <text x="20" y="234" fill="#cbd5e1" font-size="10.2">Nasolabial angle 90 deg</text>
+                <text x="20" y="252" fill="#cbd5e1" font-size="10.2">Under-extended: obtuse | over-extended: acute</text>
+                <text x="20" y="272" fill="#cbd5e1" font-size="10.2">Upper rim 2 mm below relaxed lip (TP2: 0-2)</text>
+                <text x="20" y="292" fill="#cbd5e1" font-size="10.2">Molar: 6 mm below Stensen's duct (TP2: 1/4 inch)</text>
+                <text x="20" y="312" fill="#fbbf24" font-size="10.2" font-weight="700">Plane // Camper's (ala-tragal) line</text>
+                <text x="20" y="330" fill="#fbbf24" font-size="10.2" font-weight="700">Plane // interpupillary line (Fox plane)</text>
+                <text x="20" y="352" fill="#34d399" font-size="10.2">Lines: midline, low and high lip lines, cuspid lines</text>
+            </g>
+        </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -929,6 +1039,14 @@ LAYMAN_ANALOGIES = {
     "cd_ch04_definitive_cast_indexing": {
         "title": "A Mould With a Rim and a Docking Key",
         "analogy": "Beading is the rim on a cake tin that keeps the edge of the cake full and rounded; boxing is the tin wall that gives the base its shape. Indexing is the docking key cut into the base, so the cast can leave the articulator for processing and click back into exactly the same place for remounting."
+    },
+    "cd_ch05_record_bases": {
+        "title": "The Scaffold Before the Building",
+        "analogy": "Builders put up a temporary scaffold to measure and mark the walls before the real structure goes up. The record base is that scaffold: it must stand firm without rocking, because every measurement taken from it (the bite, the height, the midline) is copied into the finished denture."
+    },
+    "cd_ch05_occlusal_rims": {
+        "title": "A Wax Mock-Up of the Smile",
+        "analogy": "An architect builds a foam model before cutting stone. The wax rim is the foam model of the teeth: it is shaped to hold the lips like the teeth will, trimmed to the line the lip rests at, levelled to the face, and marked with the midline and canine lines so the technician knows where each tooth goes."
     }
 }
 
@@ -1020,5 +1138,19 @@ FLASHCARDS = {
         {"q": "Purposes of indexing?", "a": "Verify jaw relations (split cast); check processing errors and refine occlusion (remounting)."},
         {"q": "Groove vs notch indexing?", "a": "Groove: 2 perpendicular V grooves 5 mm deep, survive trimming. Notch: 3 V/C corner notches, lost on trimming, useful for deep sulci."},
         {"q": "Split remounting plate advantages and disadvantages?", "a": "Precise fit, rapid remount; expensive and more time to attach."}
+    ],
+    "cd_ch05_record_bases": [
+        {"q": "Define record base (GPT8).", "a": "An interim denture base used to support the occlusal/record rim material for recording maxillomandibular records."},
+        {"q": "Temporary vs permanent record base materials?", "a": "Temporary: autopolymerizing, light-cure and thermoplastic resin, shellac, baseplate wax, stabilized bases. Permanent: heat-cure acrylic, fluid resin, metal."},
+        {"q": "Stone-mould method: who and key numbers?", "a": "Assadzadik and Yarmond (1975); box at least 15 mm; pressure pot 20 min at 20 psi."},
+        {"q": "Wax-confined method: who and advantages?", "a": "LaVere and Freda (1974); acrylic inside for accuracy and rigidity, wax outside for attachment of the wax rim."},
+        {"q": "Stabilizing materials and their drawbacks?", "a": "ZOE: thick, needs undercut blockout. Elastomer: expensive, thick. Autopolymerizing resin: warps the base."}
+    ],
+    "cd_ch05_occlusal_rims": [
+        {"q": "Maxillary rim heights?", "a": "22 mm anteriorly from the labial flange, 18 mm posteriorly from the buccal flange (TPR)."},
+        {"q": "Rim widths?", "a": "4-6 mm anterior, 8-10 mm posterior (TPR); TP2 8-12 mm posterior."},
+        {"q": "Mandibular rim height?", "a": "18 mm anteriorly from the deepest point of the labial flange; posteriorly up to the retromolar pad (TP2: two-thirds of its height)."},
+        {"q": "Effect of an under-extended maxillary rim?", "a": "Deep nasolabial sulcus, flat philtrum, obtuse nasolabial angle, drooping commissures."},
+        {"q": "How are the cuspid lines marked?", "a": "No. 7 wax spatula at the mouth corners (distal of canine); inner canthus through the ala (canine cusp tip)."}
     ]
 }

@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims)
 """
 
 CHAPTERS = [
@@ -99,6 +99,18 @@ CHAPTERS = [
 * **Disinfection:** iodophor / **2% glutaraldehyde 10 min**.
 * **Beading:** **4 mm** wide, **3-4 mm** below border; **boxing** **10-15 mm** (TPR) / **>= 13 mm** (TP2); plaster:pumice **1:1**; stone sets **45 min**.
 * **Indexing:** grooves **5 mm** deep (2 perpendicular); **3 notches**; split plates on **0.5 inch** plexiglass."""
+            },
+            {
+                "title": "5. Record Bases & Occlusal Rims (TPR Ch 5 p337-384 | TP2 Ch 8 p117-126)",
+                "content": """* **Record base (GPT8):** interim denture base supporting the record rim for maxillomandibular records; **max 2 mm** thick; synonyms baseplate, trial base, temporary base.
+* **Temporary:** autopolymerizing (most used), light-cure, thermoplastic, shellac, wax, stabilized. **Permanent:** heat-cure, fluid resin, metal.
+* **Stone-mould:** Assadzadik and Yarmond **1975**; box **15 mm**; pressure pot **20 min / 20 psi**. **Wax-confined:** LaVere and Freda **1974**; 3 coats separator **10 min**; resin **2 mm**; TP2 mix **2:1**.
+* **Shellac:** talc, centre to periphery, glossy = poor fit; wire posterior (max), lingual anterior crest (mand). **Stabilizers:** ZOE (no undercuts), elastomer (expensive), resin (warps); TP2 tin foil **0.001 inch**, ZOE **1 mm**.
+* **Requirements:** Elder **1955**, Tucker **1966** (TP2). **Metal:** Type IV gold, Co-Cr, Ti (+ Al, TP2).
+* **Max rim:** **22 / 18 mm** high; **4-6 / 8-10 mm** wide (TP2 posterior **8-12**); **8 mm** from papilla, **5 deg** labial; ends **1 cm** before hamular notch.
+* **Mand rim:** **18 mm** anterior; up to retromolar pad (TP2 **2/3**); on crest; overjet **2 mm**; level with mouth corner.
+* **Contour:** nasolabial angle **90 deg**; **2 mm** below relaxed lip (TP2 **0-2 mm**); **6 mm** below Stensen's duct (TP2 **1/4 inch**); plane // Camper's + interpupillary (**Fox plane**).
+* **Rolled wax:** **1 cm** roll (TPR); TP2 4 mm rolls, trapezoidal section. **Lines:** midline, low/high lip lines, cuspid lines (No. 7 spatula; inner canthus-ala)."""
             }
         ],
         "comparisons": [],

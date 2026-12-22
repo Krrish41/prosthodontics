@@ -228,18 +228,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
-    "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 7,
-    "readingTime": "7 min read",
+    "id": "record-bases-temporary-denture-bases-requirements-materials-fabrication-techniques-stabilization",
+    "title": "Record Bases (Temporary Denture Bases): Requirements, Materials, Fabrication Techniques & Stabilization",
+    "category": "Complete Dentures: Record Bases and Occlusal Rims",
+    "readMinutes": 18,
+    "readingTime": "18 min read",
     "portal": "prosthodontics",
     "portalName": "Prosthodontics Pro",
     "paper": "Year IV \u00b7 Prosthodontics",
     "chapter": 13,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/record-bases-temporary-denture-bases-requirements-materials-fabrication-techniques-stabilization",
+    "order": 13,
+    "tags": [
+      "Complete Dentures: Record Bases and Occlusal Rims",
+      "prosthodontics",
+      "record-bases-temporary-denture-bases-requirements-materials-fabrication-techniques-stabilization"
+    ]
+  },
+  {
+    "id": "occlusal-rims-purpose-standard-dimensions-fabrication-clinical-contouring-orientation-lines",
+    "title": "Occlusal Rims: Purpose, Standard Dimensions, Fabrication, Clinical Contouring & Orientation Lines",
+    "category": "Complete Dentures: Record Bases and Occlusal Rims",
+    "readMinutes": 15,
+    "readingTime": "15 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 14,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/occlusal-rims-purpose-standard-dimensions-fabrication-clinical-contouring-orientation-lines",
+    "order": 14,
+    "tags": [
+      "Complete Dentures: Record Bases and Occlusal Rims",
+      "prosthodontics",
+      "occlusal-rims-purpose-standard-dimensions-fabrication-clinical-contouring-orientation-lines"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
+    "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 15,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/prosthodontics/#/topic/rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
-    "order": 13,
+    "order": 15,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "prosthodontics",

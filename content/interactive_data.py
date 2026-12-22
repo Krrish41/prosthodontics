@@ -264,6 +264,52 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Compound beading 3-4 mm below flange contour; metal strip with rubber band; table tennis paddle stabilizes on vibrator."
             }
         ]
+    },
+    "cd_ch05_record_bases": {
+        "title": "Record Base Materials (TPR p341-359)",
+        "types": [
+            {
+                "name": "Autopolymerizing Resin",
+                "badge": "Temporary | Most Used",
+                "hemodynamics": "Sprinkle-on | Dough | Confined",
+                "summary": "Stone-mould (Assadzadik and Yarmond 1975, 20 psi 20 min), wax-confined (LaVere and Freda 1974), flask-confined; finger-adapted dough rebounds."
+            },
+            {
+                "name": "Shellac / Wax",
+                "badge": "Temporary | Weak",
+                "hemodynamics": "Reinforce + Stabilize",
+                "summary": "Quick but distort; wire posteriorly (maxilla) and lingual to anterior crest (mandible); stabilize with ZOE, elastomer or resin."
+            },
+            {
+                "name": "Permanent Bases",
+                "badge": "Becomes Denture Base",
+                "hemodynamics": "Heat-Cure | Fluid Resin | Metal",
+                "summary": "Strong and accurate; metal adds weight to mandibular dentures but is costly and hard to reline."
+            }
+        ]
+    },
+    "cd_ch05_occlusal_rims": {
+        "title": "Occlusal Rim Fabrication Methods (TPR p365-370)",
+        "types": [
+            {
+                "name": "Rolled Wax",
+                "badge": "Most Common",
+                "hemodynamics": "Roll 1 cm (TPR) | Hot Plate",
+                "summary": "Soften, roll without melting, adapt along arch, seal palatally, contour on hot plate, flame and wet-cotton polish."
+            },
+            {
+                "name": "Metal Rim Former / Preformed",
+                "badge": "Stock Shapes",
+                "hemodynamics": "Pre-shaped Wax",
+                "summary": "Wax cylinder compressed in a metal former, or commercial rims; adapted, sealed and shaped on the base."
+            },
+            {
+                "name": "Compound Rim",
+                "badge": "Rare",
+                "hemodynamics": "Functionally Generated Records",
+                "summary": "Impression compound rim made like the rolled wax technique."
+            }
+        ]
     }
 }
 
@@ -339,6 +385,22 @@ COMPARISON_PAIRS = [
             ["Notch", "3 V/C corner notches", "Lost if cast trimmed | Deep sulci"],
             ["Split plates", "Male + female + locking pin", "Precise, fast | Expensive, slower"]
         ]
+    },
+    {
+        "id": "comp_temporary_vs_permanent_base",
+        "title": "Temporary vs Permanent Record Base",
+        "table": [
+            ["Temporary", "Resin, shellac, wax, stabilized", "Discarded before processing | Quick, cheap"],
+            ["Permanent", "Heat-cure, fluid resin, metal", "Becomes denture base | Rigid, costly, slower"]
+        ]
+    },
+    {
+        "id": "comp_low_vs_high_lip_line",
+        "title": "Low Lip Line vs High Lip Line",
+        "table": [
+            ["Low lip line", "Upper lip at rest", "Vertical length of incisors"],
+            ["High lip line", "Upper lip raised (smile)", "Display of teeth and gums"]
+        ]
     }
 ]
 
@@ -391,6 +453,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Metal disc embedded in the base of a master cast, mating with a second plate held by a locking pin in the mounting plaster.",
         "diagnosis": "Split remounting plates (female in cast, male in mounting) for cast indexing.",
         "viva_pearl": "Precise, rapid remounting but expensive; TP2 calls it the most preferable indexing method."
+    },
+    {
+        "id": "spot_ch05_shellac_glossy",
+        "title": "Shiny Patches Inside a Brown Base Plate",
+        "clue": "Brown thermoplastic base plate whose tissue surface shows glossy areas after adaptation on the cast.",
+        "diagnosis": "Improperly adapted shellac record base.",
+        "viva_pearl": "Glossy tissue surface means poor adaptation: reheat locally and readapt; reinforce with wire and stabilize (TPR p351)."
+    },
+    {
+        "id": "spot_ch05_fox_plane",
+        "title": "Flat Plate Held on the Upper Rim",
+        "clue": "Metal plate with an extraoral arm resting on the maxillary wax rim, compared with a tongue blade along the ala-tragus line.",
+        "diagnosis": "Fox plane checking the occlusal plane.",
+        "viva_pearl": "Plane parallel to Camper's (ala-tragal) line in profile and to the interpupillary line from the front (TPR p375-377)."
     }
 ]
 
