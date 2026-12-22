@@ -3048,6 +3048,417 @@ def generate_svg_schematic(ch_id, title):
             </g>
             </svg>'''
 
+    elif "cd_ch15_tissue_conditioners" in ch_id:
+        return '''<svg viewBox="0 0 820 424" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="424" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">TISSUE CONDITIONERS (TPR p883-891; TP2 p244-246)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="236" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">SECTION THROUGH THE RIDGE</text>
+            <path d="M108.0 196.0 L111.1 186.3 L114.2 177.2 L117.3 168.9 L120.4 161.2 L123.5 154.1 L126.6 147.7 L129.7 141.9 L132.8 136.7 L135.9 132.0 L139.0 127.9 L142.1 124.4 L145.2 121.3 L148.3 118.8 L151.4 116.7 L154.5 115.0 L157.6 113.8 L160.7 112.9 L163.8 112.3 L166.9 112.1 L170.0 112.0 L173.1 112.1 L176.2 112.3 L179.3 112.9 L182.4 113.8 L185.5 115.0 L188.6 116.7 L191.7 118.8 L194.8 121.3 L197.9 124.4 L201.0 127.9 L204.1 132.0 L207.2 136.7 L210.3 141.9 L213.4 147.7 L216.5 154.1 L219.6 161.2 L222.7 168.9 L225.8 177.2 L228.9 186.3 L232.0 196.0 Z" fill="#fde68a" stroke="#fb7185" stroke-width="4"/>
+            <path d="M105.1 195.1 L109.9 180.3 L114.7 167.2 L119.6 155.5 L124.4 145.4 L129.3 136.6 L134.2 129.2 L139.2 123.1 L144.2 118.2 L149.3 114.4 L154.5 111.7 L159.8 110.0 L165.0 109.2 L170.0 109.0 L175.0 109.2 L180.2 110.0 L185.5 111.7 L190.7 114.4 L195.8 118.2 L200.8 123.1 L205.8 129.2 L210.7 136.6 L215.6 145.4 L220.4 155.5 L225.3 167.2 L230.1 180.3 L234.9 195.1 L246.3 191.6 L241.4 176.4 L236.4 162.8 L231.4 150.7 L226.3 139.9 L221.0 130.4 L215.5 122.2 L209.7 115.1 L203.6 109.1 L197.0 104.2 L190.1 100.6 L183.0 98.3 L176.1 97.2 L170.0 97.0 L163.9 97.2 L157.0 98.3 L149.9 100.6 L143.0 104.2 L136.4 109.1 L130.3 115.1 L124.5 122.2 L119.0 130.4 L113.7 139.9 L108.6 150.7 L103.6 162.8 L98.6 176.4 L93.7 191.6 Z" fill="#a7f3d0" fill-opacity="1" stroke="#10b981" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M92.4 195.8 L97.4 179.9 L102.5 165.7 L107.6 153.0 L112.8 141.7 L118.2 131.8 L123.7 123.2 L129.6 115.8 L135.8 109.6 L142.4 104.6 L149.5 100.8 L156.7 98.4 L163.8 97.3 L170.0 97.0 L176.2 97.3 L183.3 98.4 L190.5 100.8 L197.6 104.6 L204.2 109.6 L210.4 115.8 L216.3 123.2 L221.8 131.8 L227.2 141.7 L232.4 153.0 L237.5 165.7 L242.6 179.9 L247.6 195.8 L262.0 191.5 L256.8 175.2 L251.6 160.4 L246.2 147.0 L240.6 135.0 L234.8 124.2 L228.5 114.5 L221.7 105.9 L214.1 98.3 L205.7 92.0 L196.4 87.0 L186.8 83.8 L177.6 82.3 L170.0 82.0 L162.4 82.3 L153.2 83.8 L143.6 87.0 L134.3 92.0 L125.9 98.3 L118.3 105.9 L111.5 114.5 L105.2 124.2 L99.4 135.0 L93.8 147.0 L88.4 160.4 L83.2 175.2 L78.0 191.5 Z" fill="#db2777" fill-opacity="1" stroke="#f9a8d4" stroke-width="1.5" stroke-linejoin="round"/>
+            <rect x="156.0" y="54" width="28" height="28" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <path d="M110 59.0 L111.2 91.0 M115.2 82.9 L111.2 91.0 L106.6 83.3" fill="none" stroke="#fbbf24" stroke-width="2.5"/>
+            <path d="M230 59.0 L228.8 91.0 M233.4 83.3 L228.8 91.0 L224.8 82.9" fill="none" stroke="#fbbf24" stroke-width="2.5"/>
+            <text x="268" y="70" fill="#f9a8d4" font-size="12" text-anchor="start" font-weight="700">Denture base</text>
+            <text x="268" y="86" fill="#f8fafc" font-size="12" text-anchor="start">relieved 1 mm</text>
+            <text x="268" y="118" fill="#a7f3d0" font-size="12" text-anchor="start" font-weight="700">Conditioner</text>
+            <text x="268" y="134" fill="#f8fafc" font-size="12" text-anchor="start">spreads load</text>
+            <text x="268" y="166" fill="#fb7185" font-size="12" text-anchor="start" font-weight="700">Mucosa</text>
+            <text x="8" y="150" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Border kept</text>
+            <text x="8" y="166" fill="#f8fafc" font-size="12" text-anchor="start">vertical stop</text>
+            <text x="192" y="222" fill="#cbd5e1" font-size="12" text-anchor="middle">Flows under pressure: no isolated pressure spots</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="236" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MATERIAL AND LIMITS</text>
+            <text x="14" y="54" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Powder</text>
+            <text x="120" y="54" fill="#f8fafc" font-size="12" text-anchor="start">Poly(ethylmethacrylate)</text>
+            <text x="14" y="79" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Liquid</text>
+            <text x="120" y="79" fill="#f8fafc" font-size="12" text-anchor="start">Aromatic ester, ethyl alcohol</text>
+            <text x="14" y="104" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Setting</text>
+            <text x="120" y="104" fill="#f8fafc" font-size="12" text-anchor="start">Physical gel, no polymerization</text>
+            <text x="14" y="129" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Helps</text>
+            <text x="120" y="129" fill="#f8fafc" font-size="12" text-anchor="start">Abrasion, ulcer, swelling</text>
+            <text x="14" y="154" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Cannot help</text>
+            <text x="120" y="154" fill="#f8fafc" font-size="12" text-anchor="start">Hyperplasia, hypertrophy</text>
+            <text x="14" y="179" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Ratio (TP2)</text>
+            <text x="120" y="179" fill="#f8fafc" font-size="12" text-anchor="start">1.25 : 1 : 0.5 cc plasticizer</text>
+            <text x="14" y="204" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Life (TP2)</text>
+            <text x="120" y="204" fill="#f8fafc" font-size="12" text-anchor="start">Hard and rough in 4-8 weeks</text>
+            </g>
+            <g transform="translate(20, 294)">
+            <rect width="780" height="116" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">PROCEDURE</text>
+            <rect x="14" y="38" width="134" height="64" rx="9" fill="#0b1329" stroke="#38bdf8" stroke-width="2"/>
+            <text x="81.0" y="58" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Prepare</text>
+            <text x="81.0" y="76" fill="#f8fafc" font-size="12" text-anchor="middle">Correct bite, trim</text>
+            <text x="81.0" y="92" fill="#f8fafc" font-size="12" text-anchor="middle">undercuts, 1 mm</text>
+            <path d="M150 70.0 L166 70.0 M158.1 65.7 L166 70.0 L158.1 74.3" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+            <rect x="168" y="38" width="134" height="64" rx="9" fill="#0b1329" stroke="#38bdf8" stroke-width="2"/>
+            <text x="235.0" y="58" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Pour</text>
+            <text x="235.0" y="76" fill="#f8fafc" font-size="12" text-anchor="middle">Creamy mix over</text>
+            <text x="235.0" y="92" fill="#f8fafc" font-size="12" text-anchor="middle">the whole surface</text>
+            <path d="M304 70.0 L320 70.0 M312.1 65.7 L320 70.0 L312.1 74.3" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+            <rect x="322" y="38" width="134" height="64" rx="9" fill="#0b1329" stroke="#38bdf8" stroke-width="2"/>
+            <text x="389.0" y="58" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Seat</text>
+            <text x="389.0" y="76" fill="#f8fafc" font-size="12" text-anchor="middle">Dough stage, centric</text>
+            <text x="389.0" y="92" fill="#f8fafc" font-size="12" text-anchor="middle">5-7 min</text>
+            <path d="M458 70.0 L474 70.0 M466.1 65.7 L474 70.0 L466.1 74.3" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+            <rect x="476" y="38" width="134" height="64" rx="9" fill="#0b1329" stroke="#38bdf8" stroke-width="2"/>
+            <text x="543.0" y="58" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Day 1</text>
+            <text x="543.0" y="76" fill="#f8fafc" font-size="12" text-anchor="middle">No hard food for 8 h</text>
+            <text x="543.0" y="92" fill="#f8fafc" font-size="12" text-anchor="middle">Review next day</text>
+            <path d="M612 70.0 L628 70.0 M620.1 65.7 L628 70.0 L620.1 74.3" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+            <rect x="630" y="38" width="134" height="64" rx="9" fill="#0b1329" stroke="#38bdf8" stroke-width="2"/>
+            <text x="697.0" y="58" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Repeat</text>
+            <text x="697.0" y="76" fill="#f8fafc" font-size="12" text-anchor="middle">Every 3-4 days</text>
+            <text x="697.0" y="92" fill="#f8fafc" font-size="12" text-anchor="middle">until healed</text>
+            </g>
+            </svg>'''
+
+    elif "cd_ch15_resilient_liners" in ch_id:
+        return '''<svg viewBox="0 0 820 296" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="296" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">RESILIENT (PERMANENT SOFT) LINER (TPR p891-893)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="238" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">LOWER DENTURE IN SECTION</text>
+            <path d="M150.0 196.0 L151.5 185.3 L153.0 175.4 L154.5 166.3 L156.0 157.9 L157.5 150.1 L159.0 143.1 L160.5 136.7 L162.0 131.0 L163.5 125.9 L165.0 121.4 L166.5 117.5 L168.0 114.2 L169.5 111.4 L171.0 109.1 L172.5 107.3 L174.0 105.9 L175.5 105.0 L177.0 104.4 L178.5 104.1 L180.0 104.0 L181.5 104.1 L183.0 104.4 L184.5 105.0 L186.0 105.9 L187.5 107.3 L189.0 109.1 L190.5 111.4 L192.0 114.2 L193.5 117.5 L195.0 121.4 L196.5 125.9 L198.0 131.0 L199.5 136.7 L201.0 143.1 L202.5 150.1 L204.0 157.9 L205.5 166.3 L207.0 175.4 L208.5 185.3 L210.0 196.0 Z" fill="#fde68a" stroke="#fb7185" stroke-width="4"/>
+            <path d="M147.0 195.6 L149.3 179.5 L151.7 165.1 L154.0 152.4 L156.3 141.4 L158.6 131.9 L161.0 123.9 L163.4 117.3 L165.8 111.9 L168.3 107.7 L171.0 104.5 L174.0 102.4 L177.1 101.3 L180.0 101.0 L182.9 101.3 L186.0 102.4 L189.0 104.5 L191.7 107.7 L194.2 111.9 L196.6 117.3 L199.0 123.9 L201.4 131.9 L203.7 141.4 L206.0 152.4 L208.3 165.1 L210.7 179.5 L213.0 195.6 L228.8 193.4 L226.5 177.1 L224.1 162.4 L221.7 149.4 L219.3 137.9 L216.8 127.8 L214.2 119.0 L211.5 111.3 L208.4 104.6 L204.7 98.5 L200.0 92.9 L193.6 88.3 L186.1 85.6 L180.0 85.0 L173.9 85.6 L166.4 88.3 L160.0 92.9 L155.3 98.5 L151.6 104.6 L148.5 111.3 L145.8 119.0 L143.2 127.8 L140.7 137.9 L138.3 149.4 L135.9 162.4 L133.5 177.1 L131.2 193.4 Z" fill="#c4b5fd" fill-opacity="1" stroke="#8b5cf6" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M130.6 198.0 L133.0 180.8 L135.4 165.5 L137.8 151.8 L140.3 139.8 L142.8 129.3 L145.4 120.1 L148.2 112.2 L151.3 105.2 L154.9 98.9 L159.7 93.2 L166.1 88.4 L173.8 85.6 L180.0 85.0 L186.2 85.6 L193.9 88.4 L200.3 93.2 L205.1 98.9 L208.7 105.2 L211.8 112.2 L214.6 120.1 L217.2 129.3 L219.7 139.8 L222.2 151.8 L224.6 165.5 L227.0 180.8 L229.4 198.0 L248.3 195.5 L245.8 178.1 L243.4 162.4 L240.9 148.3 L238.3 135.7 L235.6 124.5 L232.7 114.4 L229.5 105.3 L225.7 96.6 L220.7 88.2 L213.5 79.6 L203.0 71.8 L190.1 67.0 L180.0 66.0 L169.9 67.0 L157.0 71.8 L146.5 79.6 L139.3 88.2 L134.3 96.6 L130.5 105.3 L127.3 114.4 L124.4 124.5 L121.7 135.7 L119.1 148.3 L116.6 162.4 L114.2 178.1 L111.7 195.5 Z" fill="#db2777" fill-opacity="1" stroke="#f9a8d4" stroke-width="1.5" stroke-linejoin="round"/>
+            <rect x="166.0" y="38" width="28" height="30" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <text x="270" y="70" fill="#f9a8d4" font-size="12.5" text-anchor="start" font-weight="700">Hard base</text>
+            <text x="270" y="110" fill="#c4b5fd" font-size="12.5" text-anchor="start" font-weight="700">Silicone liner</text>
+            <text x="270" y="127" fill="#f8fafc" font-size="12" text-anchor="start">1.5-2 mm</text>
+            <text x="270" y="160" fill="#f8fafc" font-size="12" text-anchor="start">Knife-edged</text>
+            <text x="270" y="176" fill="#f8fafc" font-size="12" text-anchor="start">lower ridge</text>
+            <text x="10" y="80" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Heat processed</text>
+            <text x="10" y="97" fill="#f8fafc" font-size="12" text-anchor="start">to the base</text>
+            <text x="10" y="150" fill="#f8fafc" font-size="12" text-anchor="start">Not in the</text>
+            <text x="10" y="167" fill="#f8fafc" font-size="12" text-anchor="start">upper denture</text>
+            <text x="192" y="224" fill="#a7f3d0" font-size="12.5" text-anchor="middle" font-weight="700">Prevents soreness; a conditioner treats it</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="238" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">KEY FACTS</text>
+            <text x="14" y="54" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Silicone</text>
+            <text x="108" y="54" fill="#f8fafc" font-size="12" text-anchor="start">Permanent; Molloplast B</text>
+            <text x="14" y="76" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Acrylic</text>
+            <text x="108" y="76" fill="#f8fafc" font-size="12" text-anchor="start">Temporary; tissue conditioner</text>
+            <text x="14" y="98" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Used for</text>
+            <text x="108" y="98" fill="#f8fafc" font-size="12" text-anchor="start">6 months to 5 years</text>
+            <text x="14" y="120" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Indications</text>
+            <text x="108" y="120" fill="#f8fafc" font-size="12" text-anchor="start">Atrophy, bruxism, undercuts,</text>
+            <text x="108" y="142" fill="#f8fafc" font-size="12" text-anchor="start">oral defects, dry mouth,</text>
+            <text x="108" y="164" fill="#f8fafc" font-size="12" text-anchor="start">natural teeth opposite</text>
+            <text x="14" y="186" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Limits</text>
+            <text x="108" y="186" fill="#f8fafc" font-size="12" text-anchor="start">Hard to clean, trim and bond</text>
+            <text x="14" y="208" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Never</text>
+            <text x="108" y="208" fill="#f8fafc" font-size="12" text-anchor="start">To cover a badly made denture</text>
+            </g>
+            </svg>'''
+
+    elif "cd_ch15_reline_rebase_principles" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">RELINE vs REBASE (TPR p893-895; TP2 p258-261, p268)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="212" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">RELINE: ADD A LAYER</text>
+            <path d="M138.0 190.0 L140.7 181.4 L143.4 173.5 L146.1 166.1 L148.8 159.3 L151.5 153.1 L154.2 147.4 L156.9 142.3 L159.6 137.7 L162.3 133.6 L165.0 130.0 L167.7 126.9 L170.4 124.2 L173.1 122.0 L175.8 120.1 L178.5 118.7 L181.2 117.6 L183.9 116.8 L186.6 116.3 L189.3 116.1 L192.0 116.0 L194.7 116.1 L197.4 116.3 L200.1 116.8 L202.8 117.6 L205.5 118.7 L208.2 120.1 L210.9 122.0 L213.6 124.2 L216.3 126.9 L219.0 130.0 L221.7 133.6 L224.4 137.7 L227.1 142.3 L229.8 147.4 L232.5 153.1 L235.2 159.3 L237.9 166.1 L240.6 173.5 L243.3 181.4 L246.0 190.0 Z" fill="#fde68a" stroke="#fb7185" stroke-width="4"/>
+            <path d="M135.1 189.1 L139.3 176.1 L143.5 164.5 L147.7 154.2 L151.9 145.3 L156.2 137.5 L160.5 131.0 L164.8 125.6 L169.3 121.2 L173.8 117.8 L178.4 115.4 L183.0 113.9 L187.6 113.2 L192.0 113.0 L196.4 113.2 L201.0 113.9 L205.6 115.4 L210.2 117.8 L214.7 121.2 L219.2 125.6 L223.5 131.0 L227.8 137.5 L232.1 145.3 L236.3 154.2 L240.5 164.5 L244.7 176.1 L248.9 189.1 L260.4 185.6 L256.0 172.2 L251.7 160.2 L247.3 149.4 L242.8 139.8 L238.1 131.4 L233.2 124.0 L228.1 117.6 L222.6 112.1 L216.6 107.7 L210.3 104.4 L203.8 102.2 L197.5 101.2 L192.0 101.0 L186.5 101.2 L180.2 102.2 L173.7 104.4 L167.4 107.7 L161.4 112.1 L155.9 117.6 L150.8 124.0 L145.9 131.4 L141.2 139.8 L136.7 149.4 L132.3 160.2 L128.0 172.2 L123.6 185.6 Z" fill="#38bdf8" fill-opacity="1" stroke="#bae6fd" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M122.5 189.3 L126.9 175.3 L131.3 162.7 L135.8 151.5 L140.4 141.5 L145.1 132.6 L150.1 124.9 L155.3 118.3 L160.9 112.6 L166.9 108.0 L173.3 104.5 L179.9 102.3 L186.4 101.2 L192.0 101.0 L197.6 101.2 L204.1 102.3 L210.7 104.5 L217.1 108.0 L223.1 112.6 L228.7 118.3 L233.9 124.9 L238.9 132.6 L243.6 141.5 L248.2 151.5 L252.7 162.7 L257.1 175.3 L261.5 189.3 L277.8 184.5 L273.2 170.0 L268.6 156.8 L263.8 144.8 L258.8 133.9 L253.5 124.1 L247.8 115.2 L241.5 107.1 L234.4 99.9 L226.4 93.7 L217.5 88.9 L208.1 85.8 L199.2 84.3 L192.0 84.0 L184.8 84.3 L175.9 85.8 L166.5 88.9 L157.6 93.7 L149.6 99.9 L142.5 107.1 L136.2 115.2 L130.5 124.1 L125.2 133.9 L120.2 144.8 L115.4 156.8 L110.8 170.0 L106.2 184.5 Z" fill="#db2777" fill-opacity="1" stroke="#f9a8d4" stroke-width="1.5" stroke-linejoin="round"/>
+            <rect x="178.0" y="58" width="28" height="30" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <text x="12" y="64" fill="#f9a8d4" font-size="12" text-anchor="start" font-weight="700">Old base stays</text>
+            <text x="288" y="96" fill="#38bdf8" font-size="12" text-anchor="start" font-weight="700">New layer</text>
+            <text x="288" y="113" fill="#f8fafc" font-size="12" text-anchor="start">fills the gap</text>
+            <text x="192" y="204" fill="#cbd5e1" font-size="12" text-anchor="middle">Minimal or moderate tissue change</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="212" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">REBASE: REPLACE THE BASE</text>
+            <path d="M138.0 190.0 L140.7 181.4 L143.4 173.5 L146.1 166.1 L148.8 159.3 L151.5 153.1 L154.2 147.4 L156.9 142.3 L159.6 137.7 L162.3 133.6 L165.0 130.0 L167.7 126.9 L170.4 124.2 L173.1 122.0 L175.8 120.1 L178.5 118.7 L181.2 117.6 L183.9 116.8 L186.6 116.3 L189.3 116.1 L192.0 116.0 L194.7 116.1 L197.4 116.3 L200.1 116.8 L202.8 117.6 L205.5 118.7 L208.2 120.1 L210.9 122.0 L213.6 124.2 L216.3 126.9 L219.0 130.0 L221.7 133.6 L224.4 137.7 L227.1 142.3 L229.8 147.4 L232.5 153.1 L235.2 159.3 L237.9 166.1 L240.6 173.5 L243.3 181.4 L246.0 190.0 Z" fill="#fde68a" stroke="#fb7185" stroke-width="4"/>
+            <path d="M134.0 192.8 L138.3 179.1 L142.6 166.9 L146.9 156.2 L151.2 146.8 L155.5 138.7 L159.9 131.8 L164.3 126.2 L168.8 121.6 L173.4 118.1 L178.1 115.5 L182.8 114.0 L187.5 113.2 L192.0 113.0 L196.5 113.2 L201.2 114.0 L205.9 115.5 L210.6 118.1 L215.2 121.6 L219.7 126.2 L224.1 131.8 L228.5 138.7 L232.8 146.8 L237.1 156.2 L241.4 166.9 L245.7 179.1 L250.0 192.8 L277.8 184.5 L273.2 170.0 L268.6 156.8 L263.8 144.8 L258.8 133.9 L253.5 124.1 L247.8 115.2 L241.5 107.1 L234.4 99.9 L226.4 93.7 L217.5 88.9 L208.1 85.8 L199.2 84.3 L192.0 84.0 L184.8 84.3 L175.9 85.8 L166.5 88.9 L157.6 93.7 L149.6 99.9 L142.5 107.1 L136.2 115.2 L130.5 124.1 L125.2 133.9 L120.2 144.8 L115.4 156.8 L110.8 170.0 L106.2 184.5 Z" fill="#38bdf8" fill-opacity="1" stroke="#bae6fd" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M150.5 105.9 L153.3 103.3 L156.3 100.8 L159.4 98.5 L162.7 96.5 L166.1 94.7 L169.5 93.1 L173.1 91.8 L176.6 90.8 L180.0 90.0 L183.4 89.5 L186.6 89.2 L189.5 89.0 L192.0 89.0 L194.5 89.0 L197.4 89.2 L200.6 89.5 L204.0 90.0 L207.4 90.8 L210.9 91.8 L214.5 93.1 L217.9 94.7 L221.3 96.5 L224.6 98.5 L227.7 100.8 L230.7 103.3 L233.5 105.9 L237.7 101.6 L234.6 98.8 L231.4 96.1 L227.9 93.6 L224.3 91.3 L220.6 89.3 L216.7 87.6 L212.8 86.1 L208.9 85.0 L205.1 84.1 L201.3 83.5 L197.8 83.2 L194.6 83.0 L192.0 83.0 L189.4 83.0 L186.2 83.2 L182.7 83.5 L178.9 84.1 L175.1 85.0 L171.2 86.1 L167.3 87.6 L163.4 89.3 L159.7 91.3 L156.1 93.6 L152.6 96.1 L149.4 98.8 L146.3 101.6 Z" fill="#db2777" fill-opacity="1" stroke="#f9a8d4" stroke-width="1.5" stroke-linejoin="round"/>
+            <rect x="178.0" y="57" width="28" height="30" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <text x="12" y="64" fill="#f9a8d4" font-size="12" text-anchor="start" font-weight="700">Old resin: 2 mm</text>
+            <text x="12" y="81" fill="#f8fafc" font-size="12" text-anchor="start">at the teeth</text>
+            <text x="288" y="96" fill="#38bdf8" font-size="12" text-anchor="start" font-weight="700">Entire base</text>
+            <text x="288" y="113" fill="#f8fafc" font-size="12" text-anchor="start">is new</text>
+            <text x="192" y="204" fill="#cbd5e1" font-size="12" text-anchor="middle">Extensive change; height changed (TP2)</text>
+            </g>
+            <g transform="translate(20, 268)">
+            <rect width="384" height="140" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">DO NOT RELINE IF</text>
+            <text x="14" y="50" fill="#f8fafc" font-size="12" text-anchor="start">Ridge excessively resorbed: new denture</text>
+            <text x="14" y="74" fill="#f8fafc" font-size="12" text-anchor="start">Tissue abused, or TMJ problem untreated</text>
+            <text x="14" y="98" fill="#f8fafc" font-size="12" text-anchor="start">Appearance, jaw relation or speech is poor</text>
+            <text x="14" y="122" fill="#f8fafc" font-size="12" text-anchor="start">Severe bony undercuts</text>
+            </g>
+            <g transform="translate(416, 268)">
+            <rect width="384" height="140" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MOVEMENT AFTER RESORPTION (TP2)</text>
+            <text x="14" y="50" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Upper denture</text>
+            <text x="130" y="50" fill="#f8fafc" font-size="12" text-anchor="start">Up and back</text>
+            <text x="14" y="74" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Lower denture</text>
+            <text x="130" y="74" fill="#f8fafc" font-size="12" text-anchor="start">Down and forward</text>
+            <text x="14" y="98" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Mandible</text>
+            <text x="130" y="98" fill="#f8fafc" font-size="12" text-anchor="start">Up and forward</text>
+            <text x="14" y="122" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Fastest</text>
+            <text x="130" y="122" fill="#f8fafc" font-size="12" text-anchor="start">First 6 months</text>
+            </g>
+            </svg>'''
+
+    elif "cd_ch15_reline_impression_techniques" in ch_id:
+        return '''<svg viewBox="0 0 820 424" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="424" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">RELINE IMPRESSION TECHNIQUES (TPR p896-903; TP2 p261-265)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="238" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">PALATAL WINDOW</text>
+            <path d="M104 206 Q86 110 126 74 Q192 28 258 74 Q298 110 280 206 Q192 190 104 206 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="2"/>
+            <ellipse cx="192" cy="136" rx="38" ry="46" fill="#9d174d"/>
+            <circle cx="230.0" cy="136.0" r="3.6" fill="#0b1329" stroke="#fbbf24" stroke-width="1.5"/>
+            <circle cx="227.1" cy="153.6" r="3.6" fill="#0b1329" stroke="#fbbf24" stroke-width="1.5"/>
+            <circle cx="218.9" cy="168.5" r="3.6" fill="#0b1329" stroke="#fbbf24" stroke-width="1.5"/>
+            <circle cx="206.5" cy="178.5" r="3.6" fill="#0b1329" stroke="#fbbf24" stroke-width="1.5"/>
+            <circle cx="192.0" cy="182.0" r="3.6" fill="#0b1329" stroke="#fbbf24" stroke-width="1.5"/>
+            <circle cx="177.5" cy="178.5" r="3.6" fill="#0b1329" stroke="#fbbf24" stroke-width="1.5"/>
+            <circle cx="165.1" cy="168.5" r="3.6" fill="#0b1329" stroke="#fbbf24" stroke-width="1.5"/>
+            <circle cx="156.9" cy="153.6" r="3.6" fill="#0b1329" stroke="#fbbf24" stroke-width="1.5"/>
+            <circle cx="154.0" cy="136.0" r="3.6" fill="#0b1329" stroke="#fbbf24" stroke-width="1.5"/>
+            <circle cx="156.9" cy="118.4" r="3.6" fill="#0b1329" stroke="#fbbf24" stroke-width="1.5"/>
+            <circle cx="165.1" cy="103.5" r="3.6" fill="#0b1329" stroke="#fbbf24" stroke-width="1.5"/>
+            <circle cx="177.5" cy="93.5" r="3.6" fill="#0b1329" stroke="#fbbf24" stroke-width="1.5"/>
+            <circle cx="192.0" cy="90.0" r="3.6" fill="#0b1329" stroke="#fbbf24" stroke-width="1.5"/>
+            <circle cx="206.5" cy="93.5" r="3.6" fill="#0b1329" stroke="#fbbf24" stroke-width="1.5"/>
+            <circle cx="218.9" cy="103.5" r="3.6" fill="#0b1329" stroke="#fbbf24" stroke-width="1.5"/>
+            <circle cx="227.1" cy="118.4" r="3.6" fill="#0b1329" stroke="#fbbf24" stroke-width="1.5"/>
+            <circle cx="116.0" cy="138.0" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="118.2" cy="120.8" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="124.7" cy="104.5" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="135.1" cy="90.3" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="148.8" cy="78.7" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="165.1" cy="70.7" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="182.8" cy="66.5" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="201.2" cy="66.5" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="218.9" cy="70.7" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="235.2" cy="78.7" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="248.9" cy="90.3" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="259.3" cy="104.5" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="265.8" cy="120.8" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="268.0" cy="138.0" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="115" cy="158" r="10" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="114" cy="178" r="10" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="269" cy="158" r="10" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="270" cy="178" r="10" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="99" cy="128" r="3.2" fill="#0b1329" stroke="#38bdf8" stroke-width="1.5"/>
+            <circle cx="285" cy="128" r="3.2" fill="#0b1329" stroke="#38bdf8" stroke-width="1.5"/>
+            <circle cx="101" cy="160" r="3.2" fill="#0b1329" stroke="#38bdf8" stroke-width="1.5"/>
+            <circle cx="283" cy="160" r="3.2" fill="#0b1329" stroke="#38bdf8" stroke-width="1.5"/>
+            <circle cx="122" cy="80" r="3.2" fill="#0b1329" stroke="#38bdf8" stroke-width="1.5"/>
+            <circle cx="262" cy="80" r="3.2" fill="#0b1329" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="8" y="56" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Holes 5-6 mm</text>
+            <text x="8" y="73" fill="#f8fafc" font-size="12" text-anchor="start">apart</text>
+            <text x="300" y="56" fill="#38bdf8" font-size="12" text-anchor="start" font-weight="700">Flange</text>
+            <text x="300" y="73" fill="#f8fafc" font-size="12" text-anchor="start">perforations</text>
+            <text x="192" y="140" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Window</text>
+            <text x="192" y="226" fill="#cbd5e1" font-size="12" text-anchor="middle">Relieves hydrostatic pressure (closed mouth)</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="238" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">STATIC METHODS</text>
+            <text x="14" y="54" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Open mouth</text>
+            <text x="112" y="54" fill="#f8fafc" font-size="12" text-anchor="start">Boucher 1973; tissue stops</text>
+            <text x="112" y="77" fill="#f8fafc" font-size="12" text-anchor="start">New CR record afterwards</text>
+            <text x="14" y="100" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Closed mouth</text>
+            <text x="112" y="100" fill="#f8fafc" font-size="12" text-anchor="start">Closes in centric throughout</text>
+            <text x="14" y="123" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">A (TP2)</text>
+            <text x="112" y="123" fill="#f8fafc" font-size="12" text-anchor="start">New record guides the denture</text>
+            <text x="14" y="146" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">B (TP2)</text>
+            <text x="112" y="146" fill="#f8fafc" font-size="12" text-anchor="start">Iowa wax, two stages</text>
+            <text x="14" y="169" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">C (TP2)</text>
+            <text x="112" y="169" fill="#f8fafc" font-size="12" text-anchor="start">Perforated flanges; A with B</text>
+            <text x="14" y="192" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">D (TP2)</text>
+            <text x="112" y="192" fill="#f8fafc" font-size="12" text-anchor="start">Adhesive tape, molten wax</text>
+            <text x="14" y="215" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Chairside</text>
+            <text x="112" y="215" fill="#f8fafc" font-size="12" text-anchor="start">Heat, monomer: small area only</text>
+            </g>
+            <g transform="translate(20, 296)">
+            <rect width="780" height="116" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">FUNCTIONAL METHOD (WINKLER)</text>
+            <rect x="14" y="38" width="134" height="64" rx="9" fill="#0b1329" stroke="#38bdf8" stroke-width="2"/>
+            <text x="81.0" y="58" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Conditioner</text>
+            <text x="81.0" y="76" fill="#f8fafc" font-size="12" text-anchor="middle">Centric, function</text>
+            <text x="81.0" y="92" fill="#f8fafc" font-size="12" text-anchor="middle">15 min or more</text>
+            <path d="M150 70.0 L166 70.0 M158.1 65.7 L166 70.0 L158.1 74.3" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+            <rect x="168" y="38" width="134" height="64" rx="9" fill="#0b1329" stroke="#38bdf8" stroke-width="2"/>
+            <text x="235.0" y="58" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Wear</text>
+            <text x="235.0" y="76" fill="#f8fafc" font-size="12" text-anchor="middle">Review at 3-5 days</text>
+            <text x="235.0" y="92" fill="#f8fafc" font-size="12" text-anchor="middle">Correct spots</text>
+            <path d="M304 70.0 L320 70.0 M312.1 65.7 L320 70.0 L312.1 74.3" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+            <rect x="322" y="38" width="134" height="64" rx="9" fill="#0b1329" stroke="#38bdf8" stroke-width="2"/>
+            <text x="389.0" y="58" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Renew</text>
+            <text x="389.0" y="76" fill="#f8fafc" font-size="12" text-anchor="middle">Until tissue is</text>
+            <text x="389.0" y="92" fill="#f8fafc" font-size="12" text-anchor="middle">healthy</text>
+            <path d="M458 70.0 L474 70.0 M466.1 65.7 L474 70.0 L466.1 74.3" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+            <rect x="476" y="38" width="134" height="64" rx="9" fill="#0b1329" stroke="#38bdf8" stroke-width="2"/>
+            <text x="543.0" y="58" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Firm</text>
+            <text x="543.0" y="76" fill="#f8fafc" font-size="12" text-anchor="middle">At 10-14 days</text>
+            <text x="543.0" y="92" fill="#f8fafc" font-size="12" text-anchor="middle">(TP2)</text>
+            <path d="M612 70.0 L628 70.0 M620.1 65.7 L628 70.0 L620.1 74.3" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+            <rect x="630" y="38" width="134" height="64" rx="9" fill="#0b1329" stroke="#38bdf8" stroke-width="2"/>
+            <text x="697.0" y="58" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Wash</text>
+            <text x="697.0" y="76" fill="#f8fafc" font-size="12" text-anchor="middle">ZOE or light body</text>
+            <text x="697.0" y="92" fill="#f8fafc" font-size="12" text-anchor="middle">Pour cast</text>
+            </g>
+            </svg>'''
+
+    elif "cd_ch15_reline_laboratory" in ch_id:
+        return '''<svg viewBox="0 0 820 394" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="394" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">LABORATORY METHODS FOR RELINING &amp; REBASING (TPR p903-916; TP2 p265-268)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="336" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">RELINE JIG</text>
+            <rect x="70" y="52" width="244" height="18" rx="5" fill="#475569" stroke="#cbd5e1" stroke-width="1.5"/>
+            <rect x="70" y="278" width="244" height="18" rx="5" fill="#475569" stroke="#cbd5e1" stroke-width="1.5"/>
+            <rect x="80" y="42" width="12" height="262" rx="5" fill="#cbd5e1"/>
+            <rect x="292" y="42" width="12" height="262" rx="5" fill="#cbd5e1"/>
+            <path d="M128 70 H256 V136 H128 Z" fill="#fde68a" stroke="#a16207" stroke-width="1.5"/>
+            <path d="M122 134 H262 V148 H122 Z" fill="#38bdf8" stroke="#bae6fd" stroke-width="1.2"/>
+            <path d="M118 148 H266 V182 H118 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="1.5"/>
+            <path d="M112 200 H272 V278 H112 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+            <rect x="122.0" y="182" width="16" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="139.7" y="182" width="16" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="157.4" y="182" width="16" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="175.1" y="182" width="16" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="192.8" y="182" width="16" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="210.5" y="182" width="16" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="228.2" y="182" width="16" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="245.9" y="182" width="16" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <path d="M112 209 H272" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="4 3"/>
+            <text x="192" y="108" fill="#0b1329" font-size="13" text-anchor="middle" font-weight="700">Cast</text>
+            <text x="192" y="170" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Denture</text>
+            <text x="192" y="240" fill="#0b1329" font-size="13" text-anchor="middle" font-weight="700">Plaster index</text>
+            <text x="192" y="258" fill="#0b1329" font-size="12" text-anchor="middle">teeth 2 mm deep</text>
+            <text x="318" y="66" fill="#f8fafc" font-size="12" text-anchor="start">Upper</text>
+            <text x="318" y="82" fill="#f8fafc" font-size="12" text-anchor="start">member</text>
+            <text x="318" y="292" fill="#f8fafc" font-size="12" text-anchor="start">Lower</text>
+            <text x="318" y="308" fill="#f8fafc" font-size="12" text-anchor="start">member</text>
+            <text x="8" y="146" fill="#38bdf8" font-size="12" text-anchor="start" font-weight="700">Impression</text>
+            <text x="12" y="180" fill="#f8fafc" font-size="12" text-anchor="start">Pillars</text>
+            <text x="192" y="326" fill="#cbd5e1" font-size="12" text-anchor="middle">The index keeps the teeth at a fixed distance from the cast</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="150" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">THREE METHODS</text>
+            <text x="14" y="52" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Flask</text>
+            <text x="104" y="52" fill="#f8fafc" font-size="12" text-anchor="start">Invest, warm, open, pack, clamp</text>
+            <text x="14" y="74" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Articulator</text>
+            <text x="104" y="74" fill="#f8fafc" font-size="12" text-anchor="start">Index on the lower member</text>
+            <text x="14" y="96" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Jig</text>
+            <text x="104" y="96" fill="#f8fafc" font-size="12" text-anchor="start">Same index between two plates</text>
+            <text x="14" y="118" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Hooper</text>
+            <text x="104" y="118" fill="#f8fafc" font-size="12" text-anchor="start">Three pillars (TP2)</text>
+            <text x="14" y="140" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Jectron</text>
+            <text x="104" y="140" fill="#f8fafc" font-size="12" text-anchor="start">Two pillars (TP2)</text>
+            </g>
+            <g transform="translate(416, 206)">
+            <rect width="384" height="176" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">REMEMBER</text>
+            <text x="14" y="52" fill="#f8fafc" font-size="12" text-anchor="start">Rebase: only the teeth and 2 mm of base stay</text>
+            <text x="14" y="74" fill="#f8fafc" font-size="12" text-anchor="start">Occlusal plane parallel to the floor</text>
+            <text x="14" y="96" fill="#f8fafc" font-size="12" text-anchor="start">Cooled wax chips limit shrinkage (TP2)</text>
+            <text x="14" y="118" fill="#f8fafc" font-size="12" text-anchor="start">Scrape the posterior seal in the cast (TP2)</text>
+            <text x="14" y="140" fill="#f8fafc" font-size="12" text-anchor="start">Cold cure in the jig: 15 psi, 30 min (TP2)</text>
+            <text x="14" y="162" fill="#f8fafc" font-size="12" text-anchor="start">Check the occlusion against the index</text>
+            </g>
+            </svg>'''
+
+    elif "cd_ch15_denture_repair" in ch_id:
+        return '''<svg viewBox="0 0 820 452" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="452" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">DENTURE FRACTURE &amp; REPAIR (TPR p918-934)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="242" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MIDLINE FRACTURE: REPAIR JOINT</text>
+            <path d="M104 212 Q86 112 126 76 Q192 30 258 76 Q298 112 280 212 Q192 194 104 212 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="2"/>
+            <circle cx="116.0" cy="138.0" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="118.2" cy="120.8" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="124.7" cy="104.5" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="135.1" cy="90.3" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="148.8" cy="78.7" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="165.1" cy="70.7" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="182.8" cy="66.5" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="201.2" cy="66.5" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="218.9" cy="70.7" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="235.2" cy="78.7" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="248.9" cy="90.3" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="259.3" cy="104.5" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="265.8" cy="120.8" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="268.0" cy="138.0" r="9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="115" cy="158" r="10" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="114" cy="178" r="10" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="269" cy="158" r="10" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <circle cx="270" cy="178" r="10" fill="#e2e8f0" stroke="#64748b" stroke-width="1.3"/>
+            <path d="M192 58 L188 84 L196 110 L189 140 L196 168 L191 198" fill="none" stroke="#0b1329" stroke-width="3.5"/>
+            <path d="M150 103 L166 108 H218 L234 103 V121 L218 116 H166 L150 121 Z" fill="#fde68a" stroke="#a16207" stroke-width="1.5"/><path d="M156 112 H228" stroke="#475569" stroke-width="2.5"/>
+            <path d="M150 141 L166 146 H218 L234 141 V159 L218 154 H166 L150 159 Z" fill="#fde68a" stroke="#a16207" stroke-width="1.5"/><path d="M156 150 H228" stroke="#475569" stroke-width="2.5"/>
+            <text x="8" y="56" fill="#fde68a" font-size="12" text-anchor="start" font-weight="700">Dovetails</text>
+            <text x="8" y="73" fill="#f8fafc" font-size="12" text-anchor="start">across the crack</text>
+            <text x="300" y="56" fill="#cbd5e1" font-size="12" text-anchor="start" font-weight="700">Wire</text>
+            <text x="300" y="73" fill="#f8fafc" font-size="12" text-anchor="start">in each</text>
+            <text x="192" y="230" fill="#cbd5e1" font-size="12" text-anchor="middle">Bevel outward; cold cure resin; 30 min under pressure</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="242" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">WHY IT BREAKS (CORONAL)</text>
+            <path d="M58 40 H326 V72 Q326 96 314 100 L234 100 Q192 72 150 100 L70 100 Q58 96 58 72 Z" fill="#fde68a" stroke="#fb7185" stroke-width="4"/>
+            <path d="M42 64 Q46 128 92 132 L128 128 Q156 104 192 98 Q228 104 256 128 L292 132 Q338 128 342 64 L330 64 Q330 108 304 110 L240 108 Q192 76 144 108 L80 110 Q54 108 54 64 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="1.5"/>
+            <rect x="50.0" y="124" width="24" height="30" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="310.0" y="124" width="24" height="30" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <path d="M62 196 L62 160 M57.7 167.9 L62 160 L66.3 167.9" fill="none" stroke="#fbbf24" stroke-width="2.5"/>
+            <path d="M322 196 L322 160 M317.7 167.9 L322 160 L326.3 167.9" fill="none" stroke="#fbbf24" stroke-width="2.5"/>
+            <path d="M192 78 L187 88 L197 94 L191 104" fill="none" stroke="#fef2f2" stroke-width="3.5"/>
+            <text x="192" y="128" fill="#fda4af" font-size="12.5" text-anchor="middle" font-weight="700">Crack</text>
+            <text x="192" y="62" fill="#0b1329" font-size="12.5" text-anchor="middle" font-weight="700">Ridge acts as a fulcrum</text>
+            <text x="192" y="170" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Teeth buccal to the ridge</text>
+            <text x="192" y="188" fill="#f8fafc" font-size="12" text-anchor="middle">Force passes to the midline</text>
+            <text x="192" y="226" fill="#a7f3d0" font-size="12.5" text-anchor="middle" font-weight="700">Prevent: wide base, balance, metal base</text>
+            </g>
+            <g transform="translate(20, 298)">
+            <rect width="384" height="142" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CAUSES</text>
+            <text x="14" y="50" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Most common</text>
+            <text x="112" y="50" fill="#f8fafc" font-size="12" text-anchor="start">Dropping the denture</text>
+            <text x="14" y="71" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Fit</text>
+            <text x="112" y="71" fill="#f8fafc" font-size="12" text-anchor="start">Resorption, warpage, relief</text>
+            <text x="14" y="92" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Inclusions</text>
+            <text x="112" y="92" fill="#f8fafc" font-size="12" text-anchor="start">Pores, dust, nylon, metal mesh</text>
+            <text x="14" y="113" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Frenum</text>
+            <text x="112" y="113" fill="#f8fafc" font-size="12" text-anchor="start">Deep labial notch</text>
+            <text x="14" y="134" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Load</text>
+            <text x="112" y="134" fill="#f8fafc" font-size="12" text-anchor="start">Bruxism, single denture</text>
+            </g>
+            <g transform="translate(416, 298)">
+            <rect width="384" height="142" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">BROKEN TOOTH</text>
+            <text x="14" y="50" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Clear</text>
+            <text x="92" y="50" fill="#f8fafc" font-size="12" text-anchor="start">Grind out the old remnant</text>
+            <text x="14" y="71" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Anterior</text>
+            <text x="92" y="71" fill="#f8fafc" font-size="12" text-anchor="start">Plaster index with neighbours</text>
+            <text x="14" y="92" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Posterior</text>
+            <text x="92" y="92" fill="#f8fafc" font-size="12" text-anchor="start">Articulate the denture</text>
+            <text x="14" y="113" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Resin</text>
+            <text x="92" y="113" fill="#f8fafc" font-size="12" text-anchor="start">From the palatal or lingual side</text>
+            <text x="14" y="134" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Cure</text>
+            <text x="92" y="134" fill="#f8fafc" font-size="12" text-anchor="start">Rubber band, 30 min, pressure</text>
+            </g>
+            </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -3270,6 +3681,30 @@ LAYMAN_ANALOGIES = {
     "cd_ch14_discomfort_other_complaints": {
         "title": "A Stone in the Shoe",
         "analogy": "Where the foot hurts tells you where the stone is. The position of a denture ulcer does the same: labial means the overjet, lingual means the bite is sliding, and the sulcus means the border is long."
+    },
+    "cd_ch15_tissue_conditioners": {
+        "title": "A Gel Insole for a Blister",
+        "analogy": "The best cure for a blister is to stop walking. If you must walk, a fresh gel insole spreads the load while the skin heals. An old insole that has gone hard makes a new blister."
+    },
+    "cd_ch15_resilient_liners": {
+        "title": "A Sprung Floor",
+        "analogy": "A sports hall has a sprung floor so that knees do not take each jump. It needs depth to work: a thin layer of rubber on concrete does almost nothing. A soft liner needs 1.5-2 mm for the same reason."
+    },
+    "cd_ch15_reline_rebase_principles": {
+        "title": "Loose Shoes: New Insole or New Upper?",
+        "analogy": "If the foot has become a little thinner, a new insole is enough: that is a reline. If the whole shoe has lost its shape, the cobbler keeps only the part you see and rebuilds the rest: that is a rebase."
+    },
+    "cd_ch15_reline_impression_techniques": {
+        "title": "Fitting a Lid on a Full Jar",
+        "analogy": "Press a lid straight on a jar full of honey and it sits too high, because the honey cannot escape. A few holes let it out and the lid seats. Reline material under a palate behaves in the same way."
+    },
+    "cd_ch15_reline_laboratory": {
+        "title": "A Key Cutting Machine",
+        "analogy": "The machine clamps the original and the blank at a fixed distance, so the copy matches. The reline jig does this for the teeth and the cast while the base between them is replaced."
+    },
+    "cd_ch15_denture_repair": {
+        "title": "Mending a Broken Plank",
+        "analogy": "Glue on a straight break fails at the first load. A carpenter cuts dovetails across the break, lays in a strip and then glues. If the plank snapped because it bridged a gap, the gap must be filled too."
     }
 }
 
@@ -3633,5 +4068,56 @@ FLASHCARDS = {
         {"q": "Limit of raised vertical dimension before a remake?", "a": "2 mm."},
         {"q": "Teeth touch on saying s?", "a": "Increased vertical dimension or excessive overbite."},
         {"q": "Drugs for gagging?", "a": "Atropine with a mild sedative during the initial period."}
+    ],
+    "cd_ch15_tissue_conditioners": [
+        {"q": "Powder and liquid of a tissue conditioner?", "a": "Poly(ethylmethacrylate); aromatic ester with ethyl alcohol."},
+        {"q": "How does it set?", "a": "Physical gelation without polymerization."},
+        {"q": "Relief of the tissue surface?", "a": "1 mm; borders are kept as vertical stops."},
+        {"q": "Time in centric?", "a": "5-7 minutes, then border moulding."},
+        {"q": "How often is it renewed?", "a": "Every 3-4 days until the tissues recover."},
+        {"q": "Changes it cannot treat?", "a": "Hyperplasia and hypertrophy."},
+        {"q": "When does it harden?", "a": "Within 4 to 8 weeks, from loss of plasticizer (TP2)."}
+    ],
+    "cd_ch15_resilient_liners": [
+        {"q": "Define resilient liners (Winkler).", "a": "They are elastomeric polymers used in the prevention of chronic soreness from dentures and preservation of supporting structures."},
+        {"q": "Minimum thickness?", "a": "1.5-2 mm."},
+        {"q": "Duration of use?", "a": "6 months to 5 years."},
+        {"q": "Permanent liner material and example?", "a": "Silicone; Molloplast B."},
+        {"q": "Average service of a denture?", "a": "7 years."}
+    ],
+    "cd_ch15_reline_rebase_principles": [
+        {"q": "Define reline (GPT8).", "a": "The procedures used to resurface the tissue side of a removable dental prosthesis with new base material, thus producing an accurate adaptation to the denture foundation area."},
+        {"q": "Define rebase (GPT8).", "a": "The laboratory process of replacing the entire denture base material on an existing prosthesis."},
+        {"q": "Immediate denture: when to reline?", "a": "3 to 6 months after construction."},
+        {"q": "Dentures out before the impression?", "a": "At least 2 or 3 days."},
+        {"q": "Vertical dimension has changed: reline or rebase?", "a": "Rebase (TP2)."},
+        {"q": "Usual movement of the upper denture after resorption?", "a": "Up and back (TP2)."},
+        {"q": "Three faults that relining cannot correct?", "a": "Aesthetics, jaw relation, occlusal arrangement (TP2)."}
+    ],
+    "cd_ch15_reline_impression_techniques": [
+        {"q": "Open-mouth technique: author?", "a": "Boucher, 1973."},
+        {"q": "Purpose of tissue stops?", "a": "Maintain vertical dimension, occlusal plane and anterior tooth position."},
+        {"q": "Closed-mouth: border not trimmed?", "a": "Posterior border of the maxillary denture."},
+        {"q": "Spacing of palatal relief holes?", "a": "5-6 mm."},
+        {"q": "Material of technique B?", "a": "Iowa wax, in two stages (TP2)."},
+        {"q": "Functional method: author and material?", "a": "Winkler (TP2); tissue conditioner."},
+        {"q": "When is the conditioner firm enough for the reline?", "a": "10-14 days (TP2)."}
+    ],
+    "cd_ch15_reline_laboratory": [
+        {"q": "Define jig (GPT8).", "a": "A device used to maintain mechanically the correct positional relationship between a piece of work and a tool or between components during assembly or alteration."},
+        {"q": "Three laboratory methods?", "a": "Flask, articulator, jig."},
+        {"q": "Depth of the tooth index?", "a": "2 mm."},
+        {"q": "Hooper's duplicator versus Jectron jig?", "a": "Three pillars versus two (TP2)."},
+        {"q": "Base left in rebasing?", "a": "Teeth and about 2 mm of adjoining base."},
+        {"q": "Cold cure reline in the jig?", "a": "Warm water, 15 psi, 30 minutes (TP2)."}
+    ],
+    "cd_ch15_denture_repair": [
+        {"q": "Most common cause of denture fracture?", "a": "Accidental dropping."},
+        {"q": "Tooth position that causes midline fracture?", "a": "Upper teeth set outside the ridge."},
+        {"q": "Direction of the repair grooves?", "a": "Perpendicular to the fracture line."},
+        {"q": "Why bevel outward?", "a": "To increase the bonding area."},
+        {"q": "Curing of the repair?", "a": "30 minutes in a pressure container."},
+        {"q": "Anterior versus posterior tooth replacement?", "a": "Plaster index versus articulated denture."},
+        {"q": "Inclusions that concentrate stress?", "a": "Porosity, plaster dust, nylon filaments, metal meshes."}
     ]
 }

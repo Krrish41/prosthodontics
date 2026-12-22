@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair)
 """
 
 CHAPTERS = [
@@ -225,6 +225,18 @@ CHAPTERS = [
 * **Raised height over 2 mm:** remake. **s with contact:** high vertical dimension or deep overbite.
 * **Gagging:** thick or long posterior end, low plane, psychogenic; **atropine with a mild sedative**.
 * **Adhesive (TP2):** **0.5-1.5 g**; swells **50-150%**; carbonyl groups give bioadhesion."""
+            },
+            {
+                "title": "15. Refitting & Repair (TPR Ch 15 p880-934 | TP2 Ch 14 p258-268)",
+                "content": """* **Conditioner:** PEMA with ester and alcohol; physical gel; **1 mm** relief; **5-7 min** in centric; repeat every **3-4 days**.
+* **Permanent liner:** silicone, **1.5-2 mm**, **6 months-5 years**, lower denture only; prevents soreness.
+* **Reline** = new layer. **Rebase** = new base (teeth and **2 mm** stay); rebase if the vertical dimension changed (TP2).
+* **Reline an immediate denture at 3-6 months.** Dentures out **2-3 days** before the impression.
+* **Not if:** excessive resorption, abused tissue, TMJ, poor aesthetics, jaw relation or speech, severe undercuts.
+* **Impressions:** open (Boucher 1973, stops); closed (centric; holes **5-6 mm** apart); functional (Winkler; **15 min**, **10-14 days**); chairside (avoid).
+* **Laboratory:** flask, articulator, jig. Index **2 mm** deep. **Hooper 3 pillars, Jectron 2** (TP2).
+* **Fracture:** dropping most common; midline = teeth outside the ridge or a high labial frenum.
+* **Repair:** sticky wax and sticks, cast, dovetails, outward bevel, wire, cold cure, **30 min** under pressure."""
             }
         ],
         "comparisons": [],

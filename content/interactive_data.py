@@ -1123,6 +1123,162 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Prematurity, CR to MIP slide, small overjet, raised height."
             }
         ]
+    },
+    "cd_ch15_tissue_conditioners": {
+        "title": "Uses of Tissue Conditioners (TPR p884-885)",
+        "types": [
+            {
+                "name": "Treat Sore Tissue",
+                "badge": "Main Use",
+                "hemodynamics": "Equal Pressure",
+                "summary": "Chronic soreness from dentures."
+            },
+            {
+                "name": "Temporary Obturator",
+                "badge": "Adjunct",
+                "hemodynamics": "7-10 Days",
+                "summary": "Protects the surgical area."
+            },
+            {
+                "name": "Splints and Record Bases",
+                "badge": "Adjunct",
+                "hemodynamics": "Stabilization",
+                "summary": "Fills undercuts and adapts closely."
+            },
+            {
+                "name": "Impression and Trial",
+                "badge": "Adjunct",
+                "hemodynamics": "Functional",
+                "summary": "Functional impressions; tests the need for a permanent liner."
+            }
+        ]
+    },
+    "cd_ch15_resilient_liners": {
+        "title": "Soft Liner Materials (TPR p892)",
+        "types": [
+            {
+                "name": "Plasticized Acrylic",
+                "badge": "Temporary",
+                "hemodynamics": "Tissue Conditioner",
+                "summary": "Short-term reline material."
+            },
+            {
+                "name": "Silicone",
+                "badge": "Permanent",
+                "hemodynamics": "Heat Processed",
+                "summary": "Durable; Molloplast B."
+            }
+        ]
+    },
+    "cd_ch15_reline_rebase_principles": {
+        "title": "What Does the Denture Need? (TPR p894; TP2 p260)",
+        "types": [
+            {
+                "name": "Occlusal Correction",
+                "badge": "Option 1",
+                "hemodynamics": "Occlusal Fault Only",
+                "summary": "No refitting needed."
+            },
+            {
+                "name": "Reline",
+                "badge": "Option 2",
+                "hemodynamics": "Minimal or Moderate Change",
+                "summary": "Thin new layer on the tissue surface."
+            },
+            {
+                "name": "Rebase",
+                "badge": "Option 3",
+                "hemodynamics": "Extensive Change",
+                "summary": "Entire base replaced; vertical dimension changed (TP2)."
+            },
+            {
+                "name": "New Denture",
+                "badge": "Option 4",
+                "hemodynamics": "Excessive Resorption",
+                "summary": "Also poor aesthetics, jaw relation or speech."
+            }
+        ]
+    },
+    "cd_ch15_reline_impression_techniques": {
+        "title": "Reline Impression Techniques (TPR p896)",
+        "types": [
+            {
+                "name": "Open-Mouth",
+                "badge": "Static",
+                "hemodynamics": "Boucher 1973",
+                "summary": "Tissue stops; new CR record."
+            },
+            {
+                "name": "Closed-Mouth",
+                "badge": "Static",
+                "hemodynamics": "Closes in Centric",
+                "summary": "Techniques A to D in TP2."
+            },
+            {
+                "name": "Functional",
+                "badge": "Dynamic",
+                "hemodynamics": "Tissue Conditioner",
+                "summary": "Moulded over days; heals tissue."
+            },
+            {
+                "name": "Chairside",
+                "badge": "Direct",
+                "hemodynamics": "Autopolymerizing Resin",
+                "summary": "Only for a very small area."
+            }
+        ]
+    },
+    "cd_ch15_reline_laboratory": {
+        "title": "Laboratory Methods (TPR p905)",
+        "types": [
+            {
+                "name": "Flask Method",
+                "badge": "Method 1",
+                "hemodynamics": "Mould Keeps the Teeth",
+                "summary": "Warm, open, pack and clamp."
+            },
+            {
+                "name": "Articulator Method",
+                "badge": "Method 2",
+                "hemodynamics": "Plaster Index",
+                "summary": "Teeth 2 mm deep in the platform."
+            },
+            {
+                "name": "Jig Method",
+                "badge": "Method 3",
+                "hemodynamics": "Hooper or Jectron",
+                "summary": "Fixed distance between teeth and cast."
+            }
+        ]
+    },
+    "cd_ch15_denture_repair": {
+        "title": "Causes of Denture Fracture (TPR p918-921)",
+        "types": [
+            {
+                "name": "Base Fracture",
+                "badge": "Denture Factor",
+                "hemodynamics": "Fit and Tooth Position",
+                "summary": "Resorption, warpage, relief, inclusions."
+            },
+            {
+                "name": "Tooth Fracture",
+                "badge": "Denture Factor",
+                "hemodynamics": "Interference, Overgrinding",
+                "summary": "Split, chipped or debonded tooth."
+            },
+            {
+                "name": "Accident",
+                "badge": "Patient Factor",
+                "hemodynamics": "Impact",
+                "summary": "The most common cause."
+            },
+            {
+                "name": "Anatomy and Load",
+                "badge": "Patient Factor",
+                "hemodynamics": "Frenum, Bruxism",
+                "summary": "Deep notch, strong muscles, single denture."
+            }
+        ]
     }
 }
 
@@ -1462,6 +1618,70 @@ COMPARISON_PAIRS = [
                 "Remove the lower lingual cusps | Or reset the teeth"
             ]
         ]
+    },
+    {
+        "id": "comp_reline_vs_rebase",
+        "title": "Relining vs Rebasing",
+        "table": [
+            [
+                "Relining",
+                "Minimal to moderate change",
+                "Thin layer added | Old base stays"
+            ],
+            [
+                "Rebasing",
+                "Extensive change",
+                "Entire base replaced | Teeth and 2 mm of resin stay"
+            ]
+        ]
+    },
+    {
+        "id": "comp_conditioner_vs_liner",
+        "title": "Tissue Conditioner vs Permanent Soft Liner",
+        "table": [
+            [
+                "Tissue conditioner",
+                "Plasticized acrylic, gels in the mouth",
+                "Treats soreness | Changed every 3-4 days"
+            ],
+            [
+                "Permanent soft liner",
+                "Silicone, heat processed",
+                "Prevents soreness | 6 months to 5 years"
+            ]
+        ]
+    },
+    {
+        "id": "comp_open_vs_closed_reline",
+        "title": "Open-Mouth vs Closed-Mouth Reline",
+        "table": [
+            [
+                "Open-mouth",
+                "Tissue stops, 1 mm trim, no closure",
+                "New CR record after | Height may rise, denture may move forward"
+            ],
+            [
+                "Closed-mouth",
+                "1-2 mm trim, closes in centric",
+                "Quicker | Centric errors give pressure points"
+            ]
+        ]
+    },
+    {
+        "id": "comp_hooper_vs_jectron",
+        "title": "Hooper's Duplicator vs Jectron Jig",
+        "table": [
+            [
+                "Hooper's duplicator",
+                "Two triangular parts",
+                "Three pillars | One at each corner"
+            ],
+            [
+                "Jectron jig",
+                "Same function",
+                "Two pillars | Keeps the occlusomucosal relation"
+            ]
+        ]
     }
 ]
 
@@ -1717,6 +1937,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "Lower denture coated with paste, with pink base showing along the border.",
         "diagnosis": "Overextended border shown by PIP.",
         "viva_pearl": "Trim the marked border; overextension displaces the denture (TPR p867-868)."
+    },
+    {
+        "id": "spot_ch15_conditioner",
+        "title": "Soft Lining Being Trimmed",
+        "clue": "Scissors cutting excess white, rubbery material at the border of an upper denture.",
+        "diagnosis": "Tissue conditioner on the impression surface.",
+        "viva_pearl": "Changed every 3-4 days until the tissues heal (TPR p890)."
+    },
+    {
+        "id": "spot_ch15_palatal_holes",
+        "title": "Bur Making Holes in the Palate",
+        "clue": "A bur drills a row of holes through the palatal part of a denture.",
+        "diagnosis": "Relief of hydrostatic pressure before a closed-mouth reline impression.",
+        "viva_pearl": "Holes are 5-6 mm apart on the grooved outline (TPR p900-901)."
+    },
+    {
+        "id": "spot_ch15_plaster_index",
+        "title": "Tooth Marks in Plaster",
+        "clue": "A plaster platform on the lower member of an articulator with shallow tooth indentations.",
+        "diagnosis": "Index or key of the denture teeth.",
+        "viva_pearl": "The teeth penetrate 2 mm; it holds their relation to the cast (TPR p909-911)."
+    },
+    {
+        "id": "spot_ch15_rebase_trim",
+        "title": "Row of Teeth Without a Base",
+        "clue": "Denture teeth joined by a narrow strip of pink resin.",
+        "diagnosis": "Denture trimmed for rebasing.",
+        "viva_pearl": "Only the teeth and about 2 mm of base remain (TPR p903-905)."
+    },
+    {
+        "id": "spot_ch15_fracture_sticks",
+        "title": "Sticks Across a Denture",
+        "clue": "Two wooden sticks waxed across the teeth of a lower denture.",
+        "diagnosis": "Fractured denture reassembled for repair.",
+        "viva_pearl": "Sticky wax with wooden sticks holds the pieces while the stone cast is poured (TPR p921-923)."
     }
 ]
 
