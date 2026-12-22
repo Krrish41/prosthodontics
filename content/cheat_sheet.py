@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae)
 """
 
 CHAPTERS = [
@@ -249,6 +249,19 @@ CHAPTERS = [
 * **Surfaces (Fish 1948):** impression = intaglio, occlusal, polished = cameo. **Parts:** base, flange, border, teeth.
 * **Teeth:** anatomic **33**, semi-anatomic about **20**, non-anatomic **0** degrees.
 * **Steps:** TPR **16**, TP2 **25**."""
+            },
+            {
+                "title": "17. Mouth Preparation & Sequelae (TPR Ch 3 p106-144 | TP2 Ch 4 p60-63, Ch 13 p249-257)",
+                "content": """* **Newton:** 1 pin-point (**trauma**), 2 diffuse, 3 granular (**plaque**). Candida: **more than 50 colonies**.
+* **Stomatitis:** no night wear, chlorhexidine **0.2-2%**, local antifungal **4 weeks**, cryosurgery for type 3. No hypochlorite on metal.
+* **Lozenges:** TPR dentures **out**, TP2 dentures **in**.
+* **Combination syndrome (Kelly 1972):** anterior maxillary loss, large tuberosities, papillary hyperplasia, extruded lower anteriors, posterior mandibular loss.
+* **Sore spot:** **1-2 days**; not healing after correction = exclude malignancy. Recall every **6 months**.
+* **BMS:** normal mucosa, **4-6 months**, menopause. **Chewing strokes:** seven times.
+* **Mouth preparation:** infection, pathology, conditioning (**48 h** rest), nutrition, surgery.
+* **Frenum:** labial and lingual; buccal rarely. Deep notch = lost seal, midline fracture.
+* **Tori:** peak by third decade; upper relieve, lower **remove all**. **Meyer:** saw-tooth, razor-like, spiny.
+* **Vestibuloplasty:** advancement; secondary epithelialization (**50% relapse**); graft (**best**)."""
             }
         ],
         "comparisons": [],

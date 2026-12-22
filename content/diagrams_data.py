@@ -611,6 +611,396 @@ def generate_svg_schematic(ch_id, title):
             <text x="687" y="380" fill="#cbd5e1" font-size="10" text-anchor="middle">Severe / Needs Surgery</text>
         </svg>'''
 
+    elif "cd_ch03_denture_stomatitis" in ch_id:
+        return '''<svg viewBox="0 0 820 584" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="584" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">DENTURE STOMATITIS &amp; ANGULAR CHEILITIS (TPR p109-114, p127-128; TP2 p249-251)</text>
+            <g transform="translate(20, 46)">
+            <rect width="780" height="248" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">NEWTON'S CLASSIFICATION</text>
+            <path d="M46 176 L46 118 Q50 46 130 44 Q210 46 214 118 L214 176 Z" fill="#fecdd3" stroke="#fb7185" stroke-width="2.5" />
+            <path d="M72 176 L72 122 Q76 74 130 72 Q184 74 188 122 L188 176" fill="none" stroke="#f9a8d4" stroke-width="2" />
+            <circle cx="100" cy="104" r="3.2" fill="#dc2626"/>
+            <circle cx="108" cy="112" r="3.2" fill="#dc2626"/>
+            <circle cx="96" cy="116" r="3.2" fill="#dc2626"/>
+            <circle cx="106" cy="98" r="3.2" fill="#dc2626"/>
+            <circle cx="114" cy="104" r="3.2" fill="#dc2626"/>
+            <circle cx="102" cy="124" r="3.2" fill="#dc2626"/>
+            <circle cx="116" cy="118" r="3.2" fill="#dc2626"/>
+            <text x="130" y="198" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Type 1</text>
+            <text x="130" y="216" fill="#f8fafc" font-size="12" text-anchor="middle">Pin-point hyperaemia</text>
+            <text x="130" y="234" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Trauma</text>
+            <path d="M306 176 L306 118 Q310 46 390 44 Q470 46 474 118 L474 176 Z" fill="#fecdd3" stroke="#fb7185" stroke-width="2.5" />
+            <path d="M332 176 L332 122 Q336 74 390 72 Q444 74 448 122 L448 176" fill="none" stroke="#f9a8d4" stroke-width="2" />
+            <path d="M314 170 L314 118 Q318 54 390 52 Q462 54 466 118 L466 170 Z" fill="#ef4444" stroke="none" stroke-width="0" fill-opacity="0.65"/>
+            <text x="390" y="198" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Type 2</text>
+            <text x="390" y="216" fill="#f8fafc" font-size="12" text-anchor="middle">Diffuse erythema</text>
+            <text x="390" y="234" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Denture plaque</text>
+            <path d="M566 176 L566 118 Q570 46 650 44 Q730 46 734 118 L734 176 Z" fill="#fecdd3" stroke="#fb7185" stroke-width="2.5" />
+            <path d="M592 176 L592 122 Q596 74 650 72 Q704 74 708 122 L708 176" fill="none" stroke="#f9a8d4" stroke-width="2" />
+            <ellipse cx="650" cy="126" rx="38" ry="40" fill="#ef4444" fill-opacity="0.45"/>
+            <circle cx="622" cy="96" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="636" cy="96" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="650" cy="96" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="664" cy="96" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="678" cy="96" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="629" cy="110" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="643" cy="110" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="657" cy="110" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="671" cy="110" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="622" cy="124" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="636" cy="124" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="650" cy="124" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="664" cy="124" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="678" cy="124" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="629" cy="138" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="643" cy="138" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="657" cy="138" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="671" cy="138" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="622" cy="152" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="636" cy="152" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="650" cy="152" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="664" cy="152" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <circle cx="678" cy="152" r="5.5" fill="#dc2626" stroke="#fecaca" stroke-width="1.2"/>
+            <text x="650" y="198" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Type 3</text>
+            <text x="650" y="216" fill="#f8fafc" font-size="12" text-anchor="middle">Granular, central palate</text>
+            <text x="650" y="234" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Denture plaque</text>
+            </g>
+            <g transform="translate(20, 304)">
+            <rect width="780" height="116" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MANAGEMENT LADDER</text>
+            <rect x="14" y="44" width="172" height="54" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="100.0" y="67.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">1. Hygiene, no night wear</text>
+            <text x="100.0" y="83.0" fill="#f8fafc" font-size="12" text-anchor="middle">Chlorhexidine 0.2-2%</text>
+            <path d="M188 71 L203 71 M195.3 75.6 L203 71 L195.3 66.4" fill="none" stroke="#7dd3fc" stroke-width="2" />
+            <rect x="206" y="44" width="172" height="54" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="292.0" y="67.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">2. Correct the denture</text>
+            <text x="292.0" y="83.0" fill="#f8fafc" font-size="12" text-anchor="middle">Trim, tissue conditioner</text>
+            <path d="M380 71 L395 71 M387.3 75.6 L395 71 L387.3 66.4" fill="none" stroke="#7dd3fc" stroke-width="2" />
+            <rect x="398" y="44" width="172" height="54" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="484.0" y="67.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">3. Local antifungal</text>
+            <text x="484.0" y="83.0" fill="#f8fafc" font-size="12" text-anchor="middle">4 weeks, if indicated</text>
+            <path d="M572 71 L587 71 M579.3 75.6 L587 71 L579.3 66.4" fill="none" stroke="#7dd3fc" stroke-width="2" />
+            <rect x="590" y="44" width="172" height="54" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="676.0" y="67.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">4. Cryosurgery</text>
+            <text x="676.0" y="83.0" fill="#f8fafc" font-size="12" text-anchor="middle">Type 3 crypts</text>
+            </g>
+            <g transform="translate(20, 430)">
+            <rect width="384" height="142" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CANDIDA</text>
+            <text x="14" y="52" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Confirm</text>
+            <text x="104" y="52" fill="#f8fafc" font-size="12" text-anchor="start">Mycelia or pseudohyphae in smear</text>
+            <text x="14" y="75" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Count</text>
+            <text x="104" y="75" fill="#f8fafc" font-size="12" text-anchor="start">More than 50 colonies</text>
+            <text x="14" y="98" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Lives on</text>
+            <text x="104" y="98" fill="#f8fafc" font-size="12" text-anchor="start">Fitting surface (TP2)</text>
+            <text x="14" y="121" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Local drugs</text>
+            <text x="104" y="121" fill="#f8fafc" font-size="12" text-anchor="start">Nystatin, amphotericin B, azoles</text>
+            </g>
+            <g transform="translate(416, 430)">
+            <rect width="384" height="142" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">ANGULAR CHEILITIS</text>
+            <text x="14" y="52" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Cause</text>
+            <text x="104" y="52" fill="#f8fafc" font-size="12" text-anchor="start">Lost height, deficiency, infection</text>
+            <text x="14" y="75" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Germs</text>
+            <text x="104" y="75" fill="#f8fafc" font-size="12" text-anchor="start">Candida, staphylococci</text>
+            <text x="14" y="98" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Stops at</text>
+            <text x="104" y="98" fill="#f8fafc" font-size="12" text-anchor="start">Mucocutaneous junction</text>
+            <text x="14" y="121" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Treat</text>
+            <text x="104" y="121" fill="#f8fafc" font-size="12" text-anchor="start">Cause, height, then infection</text>
+            </g>
+            </svg>'''
+
+    elif "cd_ch03_hyperplasia_flabby_ulcer_cancer" in ch_id:
+        return '''<svg viewBox="0 0 820 538" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="538" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">COMBINATION SYNDROME &amp; BORDER LESIONS (TPR p114-121; TP2 p251-252)</text>
+            <g transform="translate(20, 46)">
+            <rect width="780" height="250" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">COMBINATION SYNDROME (LATERAL VIEW)</text>
+            <path d="M60 44 L470 44 L470 92 Q468 142 438 146 Q404 146 392 112 Q300 92 180 96 Q120 98 96 104 Q66 98 60 74 Z" fill="#fde68a" stroke="#fb7185" stroke-width="4" />
+            <path d="M70 232 L70 196 Q84 184 122 184 L196 184 Q230 196 280 204 Q380 210 470 176 L470 232 Z" fill="#fde68a" stroke="#fb7185" stroke-width="4" />
+            <path d="M88 186 L90 142 Q100 126 110 142 L112 186 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" />
+            <path d="M116 186 L118 142 Q128 126 138 142 L140 186 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" />
+            <path d="M144 186 L146 142 Q156 126 166 142 L168 186 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" />
+            <circle cx="92" cy="74" r="11" fill="#0369a1" stroke="#7dd3fc" stroke-width="1.5"/>
+            <text x="92" y="78" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">1</text>
+            <circle cx="436" cy="110" r="11" fill="#0369a1" stroke="#7dd3fc" stroke-width="1.5"/>
+            <text x="436" y="114" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">2</text>
+            <circle cx="270" cy="72" r="11" fill="#0369a1" stroke="#7dd3fc" stroke-width="1.5"/>
+            <text x="270" y="76" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">3</text>
+            <circle cx="194" cy="156" r="11" fill="#0369a1" stroke="#7dd3fc" stroke-width="1.5"/>
+            <text x="194" y="160" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">4</text>
+            <circle cx="330" cy="188" r="11" fill="#0369a1" stroke="#7dd3fc" stroke-width="1.5"/>
+            <text x="330" y="192" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">5</text>
+            <circle cx="236" cy="99" r="4.5" fill="#dc2626"/>
+            <circle cx="249" cy="99" r="4.5" fill="#dc2626"/>
+            <circle cx="262" cy="99" r="4.5" fill="#dc2626"/>
+            <circle cx="275" cy="99" r="4.5" fill="#dc2626"/>
+            <circle cx="288" cy="99" r="4.5" fill="#dc2626"/>
+            <circle cx="301" cy="99" r="4.5" fill="#dc2626"/>
+            <text x="496" y="66" fill="#f8fafc" font-size="12.5" text-anchor="start" font-weight="700">1. Anterior maxillary bone loss</text>
+            <text x="496" y="91" fill="#f8fafc" font-size="12.5" text-anchor="start" font-weight="700">2. Overgrown tuberosity</text>
+            <text x="496" y="116" fill="#f8fafc" font-size="12.5" text-anchor="start" font-weight="700">3. Papillary hyperplasia</text>
+            <text x="496" y="141" fill="#f8fafc" font-size="12.5" text-anchor="start" font-weight="700">4. Extruded lower anteriors</text>
+            <text x="496" y="166" fill="#f8fafc" font-size="12.5" text-anchor="start" font-weight="700">5. Bone loss, lower denture base</text>
+            <text x="496" y="198" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Kelly, 1972</text>
+            <text x="496" y="217" fill="#cbd5e1" font-size="12.5" text-anchor="start">Cause: inadequate posterior occlusion</text>
+            </g>
+            <g transform="translate(20, 306)">
+            <rect width="384" height="220" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">EPULIS FISSURATUM IN THE SULCUS</text>
+            <path d="M150 48 L150 120 Q156 172 196 176 Q232 170 238 122 L246 48" fill="none" stroke="none" stroke-width="0" />
+            <path d="M20 60 L120 60 Q132 116 140 146 Q158 176 176 146 Q190 110 214 60 L364 60 L364 48 L20 48 Z" fill="#fecdd3" stroke="#fb7185" stroke-width="3" />
+            <path d="M146 62 L166 62 L164 126 Q158 136 152 126 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="1.5" />
+            <path d="M130 104 Q148 106 146 118 Q134 122 134 112 Z M134 124 Q152 126 150 138 Q140 142 136 132 Z" fill="#ef4444" stroke="#fecaca" stroke-width="1.5" />
+            <path d="M206 84 Q176 86 178 98 Q190 108 200 98 Z M198 106 Q170 108 172 120 Q184 130 192 118 Z" fill="#ef4444" stroke="#fecaca" stroke-width="1.5" />
+            <text x="230" y="84" fill="#fda4af" font-size="12.5" text-anchor="start" font-weight="700">Folds with fissures</text>
+            <path d="M226 88 L204 92 M210.8 86.1 L204 92 L212.4 95.2" fill="none" stroke="#fda4af" stroke-width="2" />
+            <text x="230" y="116" fill="#f9a8d4" font-size="12.5" text-anchor="start" font-weight="700">Thin, long flange</text>
+            <path d="M226 112 L168 104 M176.3 100.5 L168 104 L175.0 109.6" fill="none" stroke="#f9a8d4" stroke-width="2" />
+            <text x="14" y="184" fill="#a7f3d0" font-size="12.5" text-anchor="start" font-weight="700">Correct the border; excise what remains</text>
+            </g>
+            <g transform="translate(416, 306)">
+            <rect width="384" height="220" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">KNOW THE LESION</text>
+            <text x="14" y="54" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Polyp</text>
+            <text x="108" y="54" fill="#f8fafc" font-size="12" text-anchor="start">Leaf on the palate; lifts with a probe</text>
+            <text x="14" y="78" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Flabby ridge</text>
+            <text x="108" y="78" fill="#f8fafc" font-size="12" text-anchor="start">Bone replaced by fibrous tissue</text>
+            <text x="14" y="102" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700"></text>
+            <text x="108" y="102" fill="#f8fafc" font-size="12" text-anchor="start">Anterior maxilla; keep if atrophic</text>
+            <text x="14" y="126" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Sore spot</text>
+            <text x="108" y="126" fill="#f8fafc" font-size="12" text-anchor="start">1-2 days; grey membrane, red halo</text>
+            <text x="14" y="150" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Heals</text>
+            <text x="108" y="150" fill="#f8fafc" font-size="12" text-anchor="start">In a few days once corrected</text>
+            <text x="14" y="174" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Not healing</text>
+            <text x="108" y="174" fill="#f8fafc" font-size="12" text-anchor="start">Check for malignancy</text>
+            <text x="14" y="198" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Recall</text>
+            <text x="108" y="198" fill="#f8fafc" font-size="12" text-anchor="start">Every 6 months</text>
+            </g>
+            </svg>'''
+
+    elif "cd_ch03_burning_mouth_functional_indirect" in ch_id:
+        return '''<svg viewBox="0 0 820 474" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="474" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">BURNING MOUTH, GAGGING &amp; INDIRECT SEQUELAE (TPR p121-130; TP2 p252-257)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="220" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">BURNING MOUTH SYNDROME: PAIN IN A DAY</text>
+            <path d="M56 48 L56 166 L352 166" fill="none" stroke="#64748b" stroke-width="2" />
+            <path d="M60 160.0 L63 159.0 L66 158.0 L69 157.0 L72 156.0 L75 155.1 L78 154.1 L81 153.1 L84 152.1 L87 151.1 L90 150.1 L93 149.1 L96 148.1 L99 147.1 L102 146.1 L105 145.2 L108 144.2 L111 143.2 L114 142.2 L117 141.2 L120 140.2 L123 139.3 L126 138.6 L129 138.3 L132 138.6 L135 139.9 L138 142.4 L141 145.8 L144 149.4 L147 152.0 L150 152.3 L153 150.0 L156 145.5 L159 139.9 L162 134.4 L165 130.0 L168 126.7 L171 124.4 L174 122.8 L177 121.5 L180 120.4 L183 119.4 L186 118.4 L189 117.4 L192 116.4 L195 115.5 L198 114.5 L201 113.5 L204 112.5 L207 111.5 L210 110.5 L213 109.5 L216 108.5 L219 107.6 L222 106.6 L225 105.9 L228 105.4 L231 105.5 L234 106.6 L237 109.0 L240 112.6 L243 116.7 L246 120.1 L249 121.5 L252 120.0 L255 115.8 L258 110.0 L261 104.0 L264 98.8 L267 94.9 L270 92.2 L273 90.3 L276 88.9 L279 87.8 L282 86.8 L285 85.8 L288 84.8 L291 83.8 L294 82.8 L297 81.8 L300 80.8 L303 79.8 L306 78.8 L309 77.8 L312 76.8 L315 75.9 L318 74.9 L321 73.9 L324 72.9 L327 71.9 L330 70.9 L333 69.9 L336 68.9 L339 67.9 L342 66.9" fill="none" stroke="#fb7185" stroke-width="3.5" />
+            <text x="48" y="62" fill="#fbbf24" font-size="12" text-anchor="end" font-weight="700">Pain</text>
+            <text x="60" y="184" fill="#cbd5e1" font-size="12" text-anchor="start">Morning</text>
+            <text x="350" y="184" fill="#cbd5e1" font-size="12" text-anchor="end">Evening</text>
+            <text x="150" y="112" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Meal</text>
+            <text x="250" y="78" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Meal</text>
+            <text x="14" y="208" fill="#f8fafc" font-size="12.5" text-anchor="start" font-weight="700">Mucosa looks normal. Lasts at least 4-6 months</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="220" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">GAG TRIGGER AREAS (SAGITTAL)</text>
+            <path d="M40 74 Q60 52 140 52 Q220 52 252 84 Q276 112 268 158 L252 156 Q254 118 232 96 Q200 74 140 74 Q80 74 60 92 Z" fill="#fecdd3" stroke="#fb7185" stroke-width="2.5" />
+            <path d="M58 96 Q82 80 140 80 Q196 80 228 102 L240 124 L232 128 Q212 98 140 90 Q90 90 68 104 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="1.5" />
+            <path d="M62 104 L78 102 L74 128 L66 128 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" />
+            <path d="M84 172 Q92 122 150 122 Q214 122 226 172 Z" fill="#f87171" stroke="#7f1d1d" stroke-width="1.5" />
+            <circle cx="250" cy="106" r="7" fill="#fbbf24"/>
+            <circle cx="214" cy="148" r="7" fill="#fbbf24"/>
+            <circle cx="262" cy="148" r="7" fill="#fbbf24"/>
+            <text x="280" y="100" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Soft palate</text>
+            <text x="282" y="152" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Fauces</text>
+            <text x="152" y="152" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Tongue</text>
+            <path d="M286 178 L222 152 M230.9 150.6 L222 152 L227.4 159.2" fill="none" stroke="#fbbf24" stroke-width="2" />
+            <text x="290" y="182" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Posterior</text>
+            <text x="14" y="208" fill="#f8fafc" font-size="12.5" text-anchor="start" font-weight="700">Denture too long behind touches the trigger areas</text>
+            </g>
+            <g transform="translate(20, 276)">
+            <rect width="384" height="186" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">OTHER DIRECT SEQUELAE</text>
+            <text x="14" y="54" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">BMS worse</text>
+            <text x="108" y="54" fill="#f8fafc" font-size="12" text-anchor="start">Tension, fatigue, hot food</text>
+            <text x="14" y="79" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">BMS better</text>
+            <text x="108" y="79" fill="#f8fafc" font-size="12" text-anchor="start">Eating, sleep, distraction</text>
+            <text x="14" y="104" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Taste</text>
+            <text x="108" y="104" fill="#f8fafc" font-size="12" text-anchor="start">Palate covered; debris; less saliva</text>
+            <text x="14" y="129" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Speech</text>
+            <text x="108" y="129" fill="#f8fafc" font-size="12" text-anchor="start">Read aloud; if it persists, remake</text>
+            <text x="14" y="154" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Galvanism</text>
+            <text x="108" y="154" fill="#f8fafc" font-size="12" text-anchor="start">Mixed metals and plaque</text>
+            </g>
+            <g transform="translate(416, 276)">
+            <rect width="384" height="186" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">INDIRECT SEQUELAE</text>
+            <text x="14" y="54" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Chewing</text>
+            <text x="108" y="54" fill="#f8fafc" font-size="12" text-anchor="start">Seven times more strokes</text>
+            <text x="14" y="79" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Atrophy</text>
+            <text x="108" y="79" fill="#f8fafc" font-size="12" text-anchor="start">Masseter, medial pterygoid</text>
+            <text x="14" y="104" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Prevent</text>
+            <text x="108" y="104" fill="#f8fafc" font-size="12" text-anchor="start">Overdenture or implant</text>
+            <text x="14" y="129" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Nutrition</text>
+            <text x="108" y="129" fill="#f8fafc" font-size="12" text-anchor="start">Severe deficiency is rare</text>
+            <text x="14" y="154" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Abutments</text>
+            <text x="108" y="154" fill="#f8fafc" font-size="12" text-anchor="start">Gingivitis in 3 days (TP2)</text>
+            </g>
+            </svg>'''
+
+    elif "cd_ch03_mouth_preparation_soft_tissue" in ch_id:
+        return '''<svg viewBox="0 0 820 542" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="542" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">MOUTH PREPARATION: STEPS &amp; SOFT TISSUE SURGERY (TPR p131-135; TP2 p60-61)</text>
+            <g transform="translate(20, 46)">
+            <rect width="780" height="114" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">FIVE STEPS OF MOUTH PREPARATION</text>
+            <rect x="14" y="44" width="136" height="54" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="82.0" y="67.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">1. Infection</text>
+            <text x="82.0" y="83.0" fill="#f8fafc" font-size="12" text-anchor="middle">Teeth, Candida</text>
+            <path d="M151 71 L166 71 M158.3 75.6 L166 71 L158.3 66.4" fill="none" stroke="#7dd3fc" stroke-width="2" />
+            <rect x="168" y="44" width="136" height="54" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="236.0" y="67.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">2. Pathology</text>
+            <text x="236.0" y="83.0" fill="#f8fafc" font-size="12" text-anchor="middle">Cysts, tumours</text>
+            <path d="M305 71 L320 71 M312.3 75.6 L320 71 L312.3 66.4" fill="none" stroke="#7dd3fc" stroke-width="2" />
+            <rect x="322" y="44" width="136" height="54" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="390.0" y="67.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">3. Conditioning</text>
+            <text x="390.0" y="83.0" fill="#f8fafc" font-size="12" text-anchor="middle">48 hours of rest</text>
+            <path d="M459 71 L474 71 M466.3 75.6 L474 71 L466.3 66.4" fill="none" stroke="#7dd3fc" stroke-width="2" />
+            <rect x="476" y="44" width="136" height="54" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="544.0" y="67.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">4. Nutrition</text>
+            <text x="544.0" y="83.0" fill="#f8fafc" font-size="12" text-anchor="middle">Counselling</text>
+            <path d="M613 71 L628 71 M620.3 75.6 L628 71 L620.3 66.4" fill="none" stroke="#7dd3fc" stroke-width="2" />
+            <rect x="630" y="44" width="136" height="54" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="698.0" y="67.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">5. Surgery</text>
+            <text x="698.0" y="83.0" fill="#f8fafc" font-size="12" text-anchor="middle">Soft tissue, bone</text>
+            </g>
+            <g transform="translate(20, 170)">
+            <rect width="384" height="178" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MAXILLARY LABIAL FRENUM</text>
+            <path d="M8 48 L188 48 L188 112 Q98 128 8 112 Z" fill="#fecdd3" stroke="#fb7185" stroke-width="2.5" />
+            <path d="M76 48 Q94 62 98 78 Q102 62 120 48 Z" fill="#e11d48" stroke="#fecaca" stroke-width="1.5" />
+            <text x="98" y="146" fill="#a7f3d0" font-size="12.5" text-anchor="middle" font-weight="700">Normal</text>
+            <text x="98" y="163" fill="#f8fafc" font-size="12" text-anchor="middle">Clear of the crest</text>
+            <path d="M196 48 L376 48 L376 112 Q286 128 196 112 Z" fill="#fecdd3" stroke="#fb7185" stroke-width="2.5" />
+            <path d="M264 48 Q282 62 286 104 Q290 62 308 48 Z" fill="#e11d48" stroke="#fecaca" stroke-width="1.5" />
+            <text x="286" y="146" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Hypertrophic</text>
+            <text x="286" y="163" fill="#f8fafc" font-size="12" text-anchor="middle">Attached near the crest</text>
+            </g>
+            <g transform="translate(416, 170)">
+            <rect width="384" height="178" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">LINGUAL FRENUM (LINGUAL VIEW)</text>
+            <path d="M8 126 L8 82 Q98 60 188 82 L188 126 Z" fill="#fecdd3" stroke="#fb7185" stroke-width="2.5" />
+            <path d="M74 126 Q93 116 98 100 Q103 116 122 126 Z" fill="#e11d48" stroke="#fecaca" stroke-width="1.5" />
+            <text x="98" y="146" fill="#a7f3d0" font-size="12.5" text-anchor="middle" font-weight="700">Normal</text>
+            <text x="98" y="163" fill="#f8fafc" font-size="12" text-anchor="middle">Low attachment</text>
+            <path d="M196 126 L196 82 Q286 60 376 82 L376 126 Z" fill="#fecdd3" stroke="#fb7185" stroke-width="2.5" />
+            <path d="M262 126 Q281 116 286 74 Q291 116 310 126 Z" fill="#e11d48" stroke="#fecaca" stroke-width="1.5" />
+            <text x="286" y="146" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Hypertrophic</text>
+            <text x="286" y="163" fill="#f8fafc" font-size="12" text-anchor="middle">Fills the lingual sulcus</text>
+            </g>
+            <g transform="translate(20, 358)">
+            <rect width="384" height="172" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">FRENUM RULES</text>
+            <text x="14" y="54" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Labial</text>
+            <text x="108" y="54" fill="#f8fafc" font-size="12" text-anchor="start">Excise if close to the crest</text>
+            <text x="14" y="78" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Deep notch</text>
+            <text x="108" y="78" fill="#f8fafc" font-size="12" text-anchor="start">Lost seal, midline fracture</text>
+            <text x="14" y="102" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Lingual</text>
+            <text x="108" y="102" fill="#f8fafc" font-size="12" text-anchor="start">Tongue to upper lip test</text>
+            <text x="14" y="126" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Buccal</text>
+            <text x="108" y="126" fill="#f8fafc" font-size="12" text-anchor="start">Flaccid: usually no surgery</text>
+            <text x="14" y="150" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Timing</text>
+            <text x="108" y="150" fill="#f8fafc" font-size="12" text-anchor="start">Before treatment is preferred</text>
+            </g>
+            <g transform="translate(416, 358)">
+            <rect width="384" height="172" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">WHAT TO LEAVE, WHAT TO REMOVE</text>
+            <text x="14" y="54" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Roots</text>
+            <text x="112" y="54" fill="#f8fafc" font-size="12" text-anchor="start">Remove; keep if deep and silent</text>
+            <text x="14" y="78" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Mobile tissue</text>
+            <text x="112" y="78" fill="#f8fafc" font-size="12" text-anchor="start">Small: mucostatic. Large: remove</text>
+            <text x="14" y="102" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Papillary</text>
+            <text x="112" y="102" fill="#f8fafc" font-size="12" text-anchor="start">Small: curette. Large: excise</text>
+            <text x="14" y="126" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Epulis</text>
+            <text x="112" y="126" fill="#f8fafc" font-size="12" text-anchor="start">Shorten border; excise (TPR)</text>
+            <text x="14" y="150" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Tuberosity</text>
+            <text x="112" y="150" fill="#f8fafc" font-size="12" text-anchor="start">Judge on articulated casts</text>
+            </g>
+            </svg>'''
+
+    elif "cd_ch03_bony_surgery_ridge_enlargement" in ch_id:
+        return '''<svg viewBox="0 0 820 630" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="630" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">BONY SURGERY &amp; RIDGE ENLARGEMENT (TPR p135-144; TP2 p62-63)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="204" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">RIDGE UNDERCUTS (CORONAL)</text>
+            <path d="M58 150 L62 100 Q64 56 98 54 Q148 56 142 88 Q118 112 132 128 L132 150 Z" fill="#fde68a" stroke="#fb7185" stroke-width="4" />
+            <path d="M182 44 L154 70 M156.5 61.4 L154 70 L162.8 68.2" fill="none" stroke="#a7f3d0" stroke-width="2.5" />
+            <text x="98" y="172" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">One side</text>
+            <text x="98" y="189" fill="#f8fafc" font-size="12" text-anchor="middle">Change the path</text>
+            <path d="M252 150 L252 128 Q266 112 242 88 Q236 56 286 54 Q336 56 330 88 Q306 112 320 128 L320 150 Z" fill="#fde68a" stroke="#fb7185" stroke-width="4" />
+            <path d="M316 56 L316 116" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="5,4"/>
+            <text x="286" y="172" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Bilateral</text>
+            <text x="286" y="189" fill="#f8fafc" font-size="12" text-anchor="middle">Reduce one side</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="204" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MEYER'S SHARP RIDGES</text>
+            <path d="M20 146 L28 80 L40 104 L50 72 L62 102 L74 70 L84 100 L96 78 L106 146 Z" fill="#fde68a" stroke="#fb7185" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M146 146 Q182 128 189 74 Q192 64 195 74 Q202 128 238 146 Z" fill="#fde68a" stroke="#fb7185" stroke-width="3.5" />
+            <path d="M278 146 Q282 104 292 102 L302 102 L307 68 L313 102 L328 102 L333 72 L339 102 L352 102 Q362 106 366 146 Z" fill="#fde68a" stroke="#fb7185" stroke-width="3.5" stroke-linejoin="round"/>
+            <text x="63" y="172" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Saw-tooth</text>
+            <text x="192" y="172" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Razor-like</text>
+            <text x="322" y="172" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Spiny</text>
+            <text x="192" y="189" fill="#f8fafc" font-size="12" text-anchor="middle">Lower anterior ridge; liner if no surgery</text>
+            </g>
+            <g transform="translate(20, 260)">
+            <rect width="384" height="204" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">TORI (CORONAL)</text>
+            <path d="M20 146 L20 116 Q28 62 100 56 Q172 62 180 116 L180 146 L156 146 L154 118 Q146 86 124 84 Q100 104 76 84 Q54 86 46 118 L44 146 Z" fill="#fde68a" stroke="#fb7185" stroke-width="3.5" />
+            <path d="M212 146 L224 72 Q236 54 248 72 L252 92 Q276 98 254 116 L260 146 Z M364 146 L352 72 Q340 54 328 72 L324 92 Q300 98 322 116 L316 146 Z" fill="#fde68a" stroke="#fb7185" stroke-width="3.5" />
+            <text x="100" y="172" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Palatal</text>
+            <text x="100" y="189" fill="#f8fafc" font-size="12" text-anchor="middle">Relieve if small</text>
+            <text x="288" y="172" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Mandibular</text>
+            <text x="288" y="189" fill="#f8fafc" font-size="12" text-anchor="middle">Remove all</text>
+            </g>
+            <g transform="translate(416, 260)">
+            <rect width="384" height="204" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">VESTIBULOPLASTY</text>
+            <path d="M38 152 L38 76 Q48 56 76 58 Q98 60 102 74 Q112 94 124 74 L132 48 L164 48 L164 152 Z" fill="#fecdd3" stroke="#fb7185" stroke-width="3" />
+            <path d="M38 152 L44 84 Q54 68 72 70 Q88 74 90 152 Z" fill="#fde68a" stroke="#a16207" stroke-width="1.5" />
+            <text x="98" y="172" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Before</text>
+            <text x="98" y="189" fill="#f8fafc" font-size="12" text-anchor="middle">Shallow sulcus</text>
+            <path d="M226 152 L226 76 Q236 56 264 58 Q286 60 290 122 Q300 142 312 122 L320 48 L352 48 L352 152 Z" fill="#fecdd3" stroke="#fb7185" stroke-width="3" />
+            <path d="M226 152 L232 84 Q242 68 260 70 Q276 74 278 152 Z" fill="#fde68a" stroke="#a16207" stroke-width="1.5" />
+            <circle cx="300" cy="132" r="4.5" fill="#0369a1" stroke="#7dd3fc" stroke-width="1.5"/>
+            <text x="286" y="172" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">After</text>
+            <text x="286" y="189" fill="#f8fafc" font-size="12" text-anchor="middle">Flap sutured to periosteum</text>
+            </g>
+            <g transform="translate(20, 474)">
+            <rect width="384" height="144" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">OPERATE FOR</text>
+            <text x="14" y="52" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Upper torus</text>
+            <text x="108" y="52" fill="#f8fafc" font-size="12" text-anchor="start">Speech, seal, fulcrum, food trap</text>
+            <text x="14" y="75" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Mylohyoid</text>
+            <text x="108" y="75" fill="#f8fafc" font-size="12" text-anchor="start">Repeated ulcer, pain, lost seal</text>
+            <text x="14" y="98" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Tuberosity</text>
+            <text x="108" y="98" fill="#f8fafc" font-size="12" text-anchor="start">X-ray first: maxillary sinus</text>
+            <text x="14" y="121" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Knife edge</text>
+            <text x="108" y="121" fill="#f8fafc" font-size="12" text-anchor="start">If pain; else liner</text>
+            </g>
+            <g transform="translate(416, 474)">
+            <rect width="384" height="144" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">METHODS</text>
+            <text x="14" y="52" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Advancement</text>
+            <text x="116" y="52" fill="#f8fafc" font-size="12" text-anchor="start">Maxilla; may relapse</text>
+            <text x="14" y="75" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Secondary</text>
+            <text x="116" y="75" fill="#f8fafc" font-size="12" text-anchor="start">50% relapse; overcorrect</text>
+            <text x="14" y="98" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Graft</text>
+            <text x="116" y="98" fill="#f8fafc" font-size="12" text-anchor="start">Primary healing; most successful</text>
+            <text x="14" y="121" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Augment</text>
+            <text x="116" y="121" fill="#f8fafc" font-size="12" text-anchor="start">Iliac or rib; hydroxyapatite</text>
+            </g>
+            </svg>'''
+
     elif "cd_ch04_principles_objectives_classifications" in ch_id:
         return '''<svg viewBox="0 0 820 430" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="430" fill="#0b1329" rx="12"/>
@@ -3828,6 +4218,26 @@ LAYMAN_ANALOGIES = {
         "title": "The Pre-Flight Checklist for Complete Dentures",
         "analogy": "Before taking a single impression, every number and classification in Chapter 2 serves as a pre-flight safety check: mental attitude, systemic drugs, ridge order, soft palate angle, tongue posture, and remaining mandibular millimetres."
     },
+    "cd_ch03_denture_stomatitis": {
+        "title": "Damp Socks Worn Day and Night",
+        "analogy": "Feet stay healthy if the socks are washed and taken off at bedtime. Skin kept damp, rubbed and covered all day and night grows fungus. The palate under a denture is no different, and washing the foot without washing the sock will not cure it."
+    },
+    "cd_ch03_hyperplasia_flabby_ulcer_cancer": {
+        "title": "A Tight Shoe",
+        "analogy": "A new tight shoe gives a blister in a day or two. Keep wearing it and the skin thickens into a corn. A blister that never heals after the shoe is changed needs a doctor, not another shoe."
+    },
+    "cd_ch03_burning_mouth_functional_indirect": {
+        "title": "An Alarm Without a Fire",
+        "analogy": "In burning mouth syndrome the alarm rings although the house looks normal. First check for a real fire: friction, Candida or allergy. If none is found, reassure the owner and look at the wiring: hormones, vitamins, medicines and mood."
+    },
+    "cd_ch03_mouth_preparation_soft_tissue": {
+        "title": "Preparing a Wall Before Painting",
+        "analogy": "Damp, loose plaster and old nails are dealt with before the first coat. Infection, pathology, bruised tissue, poor diet and tight frena are the same. Paint over them and the finish fails."
+    },
+    "cd_ch03_bony_surgery_ridge_enlargement": {
+        "title": "Levelling the Site Before Building",
+        "analogy": "A builder smooths sharp rocks, removes a boulder that would rock the floor, and digs deeper where the foundation is shallow. Small stones can stay. Alveoloplasty, torus removal and vestibuloplasty follow the same sense."
+    },
     "cd_ch04_principles_objectives_classifications": {
         "title": "Two Wet Glass Slabs vs Submerged Glass Slabs",
         "analogy": "Picture two glass panes sandwiching a thin film of water: they slide easily sideways yet resist being pulled straight apart -- that is interfacial surface tension (Stephan's law). Drop both panes into a bucket of water and they float apart instantly because the air-water edge vanished -- just like the mandibular denture sitting in a pool of saliva."
@@ -4095,6 +4505,56 @@ FLASHCARDS = {
         {"q": "What is the normal thickness of House Class 1 oral mucosa?", "a": "Approximately 1 mm (uniform density, firm, ideal cushion)."},
         {"q": "Which two frena most commonly require surgical repositioning?", "a": "Maxillary labial frenum and mandibular lingual frenum."},
         {"q": "What does rapid severe wear of artificial teeth on an existing denture indicate?", "a": "Bruxism."}
+    ],
+    "cd_ch03_denture_stomatitis": [
+        {"q": "Newton's three types?", "a": "1 pin-point hyperaemia, 2 diffuse erythema, 3 granular."},
+        {"q": "Which type is due to trauma?", "a": "Type 1. Types 2 and 3: denture plaque."},
+        {"q": "How is Candida confirmed?", "a": "Mycelia or pseudohyphae in a smear, or more than 50 colonies."},
+        {"q": "Overnight soak?", "a": "0.2-2% chlorhexidine or dilute hypochlorite; no hypochlorite on metal."},
+        {"q": "Four local antifungals?", "a": "Nystatin, amphotericin B, miconazole, clotrimazole."},
+        {"q": "Duration of antifungal treatment?", "a": "4 weeks."},
+        {"q": "Dentures and lozenges?", "a": "TPR: remove them. TP2: retain them."},
+        {"q": "Where do angular cheilitis fissures stop?", "a": "At the mucocutaneous junction."}
+    ],
+    "cd_ch03_hyperplasia_flabby_ulcer_cancer": [
+        {"q": "Synonyms of epulis fissuratum?", "a": "Denture irritation hyperplasia, inflammatory fibrous hyperplasia, denture injury tumour, denture epulis."},
+        {"q": "Leaf-like denture fibroma?", "a": "Fibroepithelial polyp on the palate; lifts with a probe."},
+        {"q": "Usual site of a flabby ridge?", "a": "Anterior maxilla opposing natural lower anterior teeth."},
+        {"q": "When is a flabby ridge preserved?", "a": "Severe resorption: removal would eliminate the vestibule."},
+        {"q": "Who described combination syndrome?", "a": "Kelly, 1972."},
+        {"q": "Five features of combination syndrome?", "a": "Anterior maxillary bone loss, large tuberosities, palatal papillary hyperplasia, extruded lower anteriors, bone loss under the lower bases."},
+        {"q": "When do sore spots appear?", "a": "1-2 days after new dentures."},
+        {"q": "Ulcer not healing after correction?", "a": "Check for malignancy."}
+    ],
+    "cd_ch03_burning_mouth_functional_indirect": [
+        {"q": "Duration in the definition of BMS?", "a": "At least 4-6 months."},
+        {"q": "Mucosa in BMS?", "a": "Clinically healthy."},
+        {"q": "Most common systemic factor?", "a": "Menopause."},
+        {"q": "Daily pattern of the pain?", "a": "Begins in the morning and increases through the day."},
+        {"q": "Areas that trigger gagging?", "a": "Soft palate, posterior tongue, fauces."},
+        {"q": "Remedy for temporary speech change?", "a": "Reading aloud with the dentures."},
+        {"q": "Chewing strokes needed?", "a": "Seven times more than with natural teeth."},
+        {"q": "Muscles with disuse atrophy (TP2)?", "a": "Masseter and medial pterygoid."}
+    ],
+    "cd_ch03_mouth_preparation_soft_tissue": [
+        {"q": "Define preprosthetic surgery (GPT8).", "a": "Surgical procedures designed to facilitate the fabrication of a prosthesis or to improve the prognosis of prosthodontic care."},
+        {"q": "Five steps of mouth preparation?", "a": "Infection, pathology, conditioning, nutrition, preprosthetic surgery."},
+        {"q": "Rest from old dentures?", "a": "At least 48 hours."},
+        {"q": "Root that may stay?", "a": "Deep, asymptomatic, large defect if removed; review regularly."},
+        {"q": "Effect of a deep labial notch?", "a": "Loss of border seal and midline fracture."},
+        {"q": "Tongue-tie test?", "a": "Tongue to the upper lip; if the denture lifts, do a frenectomy."},
+        {"q": "Frenum that rarely needs surgery?", "a": "Buccal."},
+        {"q": "Large papillary hyperplasia (TP2)?", "a": "Split thickness supraperiosteal excision."}
+    ],
+    "cd_ch03_bony_surgery_ridge_enlargement": [
+        {"q": "Bilateral undercuts?", "a": "Correct at least one side."},
+        {"q": "Precaution before tuberosity reduction?", "a": "Radiograph: the maxillary sinus may extend into it."},
+        {"q": "Meyer's three ridges?", "a": "Saw-tooth, razor-like, discrete spiny projections."},
+        {"q": "Indications to remove a maxillary torus?", "a": "Speech, posterior palatal seal, fulcrum effect, food-trapping undercut."},
+        {"q": "Mandibular tori?", "a": "Remove all."},
+        {"q": "Three methods of vestibuloplasty?", "a": "Mucosal advancement, secondary epithelialization, epithelial graft."},
+        {"q": "Relapse in secondary epithelialization?", "a": "50%; overcorrect."},
+        {"q": "Most successful vestibuloplasty?", "a": "Epithelial graft."}
     ],
     "cd_ch04_principles_objectives_classifications": [
         {"q": "State average maxillary vs mandibular denture-bearing areas.", "a": "Maxilla ~24 cm2; Mandible ~14 cm2."},

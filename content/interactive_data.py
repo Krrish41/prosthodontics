@@ -232,6 +232,145 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "cd_ch03_denture_stomatitis": {
+        "title": "Newton's Classification of Denture Stomatitis (TPR p109)",
+        "types": [
+            {
+                "name": "Type 1",
+                "badge": "Localized Simple",
+                "hemodynamics": "Trauma",
+                "summary": "Pin-point hyperaemia."
+            },
+            {
+                "name": "Type 2",
+                "badge": "Erythematous",
+                "hemodynamics": "Denture Plaque",
+                "summary": "Diffuse erythema of part or all of the denture-covered mucosa."
+            },
+            {
+                "name": "Type 3",
+                "badge": "Granular",
+                "hemodynamics": "Denture Plaque",
+                "summary": "Central hard palate and ridges; cryosurgery for crypts."
+            }
+        ]
+    },
+    "cd_ch03_hyperplasia_flabby_ulcer_cancer": {
+        "title": "Soft Tissue Lesions of Denture Wearers (TPR p114-121)",
+        "types": [
+            {
+                "name": "Epulis Fissuratum",
+                "badge": "Hyperplasia",
+                "hemodynamics": "Unstable or Long Flange",
+                "summary": "Folds along the denture border."
+            },
+            {
+                "name": "Fibroepithelial Polyp",
+                "badge": "Hyperplasia",
+                "hemodynamics": "Maxillary Denture Trauma",
+                "summary": "Leaf-like, on the palate."
+            },
+            {
+                "name": "Flabby Ridge",
+                "badge": "Fibrous Replacement",
+                "hemodynamics": "Excess Anterior Load",
+                "summary": "Poor support; anterior maxilla."
+            },
+            {
+                "name": "Traumatic Ulcer",
+                "badge": "1-2 Days",
+                "hemodynamics": "Border or Occlusion",
+                "summary": "Heals in a few days after correction."
+            },
+            {
+                "name": "Oral Cancer",
+                "badge": "Non-healing",
+                "hemodynamics": "Alcohol, Tobacco",
+                "summary": "Recall every 6 months."
+            }
+        ]
+    },
+    "cd_ch03_burning_mouth_functional_indirect": {
+        "title": "Aetiology of Burning Mouth Syndrome (TPR p122-123)",
+        "types": [
+            {
+                "name": "Local",
+                "badge": "Group 1",
+                "hemodynamics": "Friction, Instability, Muscle",
+                "summary": "Also parafunctional tongue activity and myofascial pain."
+            },
+            {
+                "name": "Systemic",
+                "badge": "Group 2",
+                "hemodynamics": "Menopause Most Common",
+                "summary": "B12 and iron deficiency, xerostomia, diabetes, medication, Parkinson disease."
+            },
+            {
+                "name": "Psychogenic",
+                "badge": "Group 3",
+                "hemodynamics": "Depression, Anxiety",
+                "summary": "Counselling; psychiatrist if needed."
+            }
+        ]
+    },
+    "cd_ch03_mouth_preparation_soft_tissue": {
+        "title": "Procedures of Mouth Preparation (TPR p131)",
+        "types": [
+            {
+                "name": "Elimination of Infection",
+                "badge": "Step 1",
+                "hemodynamics": "Teeth, Candida, Ulcers",
+                "summary": "Treat before starting."
+            },
+            {
+                "name": "Elimination of Pathology",
+                "badge": "Step 2",
+                "hemodynamics": "Tumours, Cysts",
+                "summary": "Educate, then treat or excise."
+            },
+            {
+                "name": "Conditioning of Tissues",
+                "badge": "Step 3",
+                "hemodynamics": "Rest and Soft Liners",
+                "summary": "At least 48 hours without the old dentures."
+            },
+            {
+                "name": "Nutritional Counselling",
+                "badge": "Step 4",
+                "hemodynamics": "Prevent Deficiency",
+                "summary": "Important when metabolism is compromised."
+            },
+            {
+                "name": "Preprosthetic Surgery",
+                "badge": "Step 5",
+                "hemodynamics": "Teeth, Soft Tissue, Bone",
+                "summary": "Also enlargement of the denture-bearing area."
+            }
+        ]
+    },
+    "cd_ch03_bony_surgery_ridge_enlargement": {
+        "title": "Vestibuloplasty Methods (TPR p143)",
+        "types": [
+            {
+                "name": "Mucosal Advancement",
+                "badge": "Method 1",
+                "hemodynamics": "Surgical Stent",
+                "summary": "Mostly maxilla; may relapse."
+            },
+            {
+                "name": "Secondary Epithelialization",
+                "badge": "Method 2",
+                "hemodynamics": "Secondary Intention",
+                "summary": "50% relapse, so overcorrect."
+            },
+            {
+                "name": "Epithelial Graft",
+                "badge": "Method 3",
+                "hemodynamics": "Primary Intention",
+                "summary": "Most successful method."
+            }
+        ]
+    },
     "cd_ch04_principles_objectives_classifications": {
         "title": "Complete Denture Impression Theories Explorer",
         "types": [
@@ -1510,6 +1649,70 @@ COMPARISON_PAIRS = [
         ]
     },
     {
+        "id": "comp_bms_vs_sensation",
+        "title": "Burning Mouth Syndrome vs Burning Mouth Sensations",
+        "table": [
+            [
+                "Burning mouth syndrome",
+                "Healthy mucosa, normal findings",
+                "Lasts at least 4-6 months | Counselling"
+            ],
+            [
+                "Burning mouth sensations",
+                "Inflamed mucosa",
+                "Friction, infection, allergy | Remove the cause"
+            ]
+        ]
+    },
+    {
+        "id": "comp_epulis_vs_polyp",
+        "title": "Epulis Fissuratum vs Fibroepithelial Polyp",
+        "table": [
+            [
+                "Epulis fissuratum",
+                "Vestibule, along the border",
+                "Folds with fissures | Correct the border, excise"
+            ],
+            [
+                "Fibroepithelial polyp",
+                "Palate, on a peduncle",
+                "Lifts with a probe | Excise, reline or remake"
+            ]
+        ]
+    },
+    {
+        "id": "comp_torus_palatinus_vs_mandibularis",
+        "title": "Torus Palatinus vs Torus Mandibularis",
+        "table": [
+            [
+                "Torus palatinus",
+                "Midline of the palate",
+                "Relieve if small | Remove for speech, seal, fulcrum, food trap"
+            ],
+            [
+                "Torus mandibularis",
+                "Lingual, premolar area",
+                "Remove all | Sore spots, no border seal"
+            ]
+        ]
+    },
+    {
+        "id": "comp_secondary_vs_graft_vestibuloplasty",
+        "title": "Secondary Epithelialization vs Epithelial Graft",
+        "table": [
+            [
+                "Secondary epithelialization",
+                "Raw area left to heal",
+                "50% relapse | Overcorrect"
+            ],
+            [
+                "Epithelial graft",
+                "Skin or mucosal graft",
+                "Primary healing | Most successful"
+            ]
+        ]
+    },
+    {
         "id": "comp_prelim_materials",
         "title": "Preliminary Impression Materials: Compound vs Alginate vs Putty",
         "table": [
@@ -1915,6 +2118,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "Measurement D taken from inferior border of mandible to inferior margin of mental foramen on an edentulous OPG.",
         "diagnosis": "Wical and Swoope Mandibular Resorption Assessment (Original height = 3 x D).",
         "viva_pearl": "Class I mild <= 1/3 lost; Class II moderate 1/3-2/3 lost; Class III severe > 2/3 lost."
+    },
+    {
+        "id": "spot_ch03_type3_stomatitis",
+        "title": "Granular Red Palate",
+        "clue": "Denture removed; the centre of the hard palate is red with a granular surface.",
+        "diagnosis": "Newton type 3 denture stomatitis (inflammatory papillary hyperplasia).",
+        "viva_pearl": "Associated with denture plaque; cryosurgery to remove crypts (TPR p109-114)."
+    },
+    {
+        "id": "spot_ch03_epulis",
+        "title": "Folds in the Vestibule",
+        "clue": "Folds of tissue in the front vestibule with a groove where the denture border rests.",
+        "diagnosis": "Epulis fissuratum (denture irritation hyperplasia).",
+        "viva_pearl": "From an unstable denture or a thin overextended flange (TPR p114-116)."
+    },
+    {
+        "id": "spot_ch03_combination_opg",
+        "title": "OPG With Lower Front Teeth Only",
+        "clue": "Overhanging maxillary tuberosity, resorbed posterior mandible and extruded lower anterior teeth.",
+        "diagnosis": "Combination syndrome (Kelly, 1972).",
+        "viva_pearl": "Usual cause: inadequate posterior occlusion (TPR p117-119)."
+    },
+    {
+        "id": "spot_ch03_angular_cheilitis",
+        "title": "Cracks at the Corner of the Mouth",
+        "clue": "Crusted fissure at the commissure that does not extend on to the inner mucosa.",
+        "diagnosis": "Angular cheilitis.",
+        "viva_pearl": "Restore the vertical dimension and treat the infection (TPR p127-128)."
+    },
+    {
+        "id": "spot_ch03_mandibular_tori",
+        "title": "Lumps Inside the Lower Arch",
+        "clue": "Rounded bony swellings on the lingual side of the mandible in the premolar area.",
+        "diagnosis": "Torus mandibularis.",
+        "viva_pearl": "All mandibular tori are removed before a complete denture (TPR p141)."
     },
     {
         "id": "spot_ch04_masseteric_notch",
