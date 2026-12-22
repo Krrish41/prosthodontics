@@ -1657,6 +1657,86 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Under the distal extension prosthesis."
             }
         ]
+    },
+    "cd_ch17_immediate_principles": {
+        "title": "Types of Immediate Denture (TPR p965, p993)",
+        "types": [
+            {
+                "name": "Conventional",
+                "badge": "Type 1",
+                "hemodynamics": "Anterior Teeth Remain",
+                "summary": "Relined after healing; one denture."
+            },
+            {
+                "name": "Interim",
+                "badge": "Type 2",
+                "hemodynamics": "All Teeth Extracted Together",
+                "summary": "New dentures after healing; two dentures."
+            }
+        ]
+    },
+    "cd_ch17_conventional_immediate_records": {
+        "title": "Final Impression Techniques (TPR p968-973)",
+        "types": [
+            {
+                "name": "Single Impression",
+                "badge": "One Tray",
+                "hemodynamics": "Medium Body Elastomer",
+                "summary": "Tray covers the teeth and the ridges."
+            },
+            {
+                "name": "Dual Impression",
+                "badge": "Pick-up",
+                "hemodynamics": "ZOE, Then Alginate",
+                "summary": "Custom tray for the edentulous area, stock tray over it."
+            }
+        ]
+    },
+    "cd_ch17_immediate_insertion_care": {
+        "title": "Recall Schedule of an Immediate Denture (TPR p983-984)",
+        "types": [
+            {
+                "name": "24 Hours",
+                "badge": "Visit 1",
+                "hemodynamics": "First Removal",
+                "summary": "Pressure spots and gross occlusion."
+            },
+            {
+                "name": "1 Week",
+                "badge": "Visit 2",
+                "hemodynamics": "Definitive Occlusion",
+                "summary": "Tissue conditioner, changed weekly."
+            },
+            {
+                "name": "1 Month",
+                "badge": "Visit 3",
+                "hemodynamics": "Clinical Remount",
+                "summary": "Refine the occlusion."
+            },
+            {
+                "name": "6 Months",
+                "badge": "Reline",
+                "hemodynamics": "Functional Technique",
+                "summary": "Complete healing takes 8-12 months."
+            }
+        ]
+    },
+    "cd_ch17_interim_immediate_denture": {
+        "title": "The Two Casts of the Interim Method (TPR p985; TP2 p276)",
+        "types": [
+            {
+                "name": "Wax-tooth Cast",
+                "badge": "Processing",
+                "hemodynamics": "Duplicate Cast in TP2",
+                "summary": "Keeps the shape of the natural teeth."
+            },
+            {
+                "name": "Stone Cast",
+                "badge": "Records",
+                "hemodynamics": "Master Cast in TP2",
+                "summary": "Record base and reference for the new denture."
+            }
+        ]
     }
 }
 
@@ -2220,6 +2300,54 @@ COMPARISON_PAIRS = [
                 "Distal extension ridge resorbs | Same cycle follows"
             ]
         ]
+    },
+    {
+        "id": "comp_conventional_vs_interim_immediate",
+        "title": "Conventional vs Interim Immediate Denture",
+        "table": [
+            [
+                "Conventional",
+                "Anterior teeth remain",
+                "Relined | One denture, costs less"
+            ],
+            [
+                "Interim",
+                "All teeth extracted together",
+                "Replaced | Two dentures, costs more"
+            ]
+        ]
+    },
+    {
+        "id": "comp_single_vs_dual_impression",
+        "title": "Single vs Dual Impression for Immediate Dentures",
+        "table": [
+            [
+                "Single",
+                "Tray covers teeth and ridges",
+                "Medium body elastomer | Entire border moulded"
+            ],
+            [
+                "Dual",
+                "Tray covers the edentulous area",
+                "ZOE or elastomer, then alginate | Pick-up"
+            ]
+        ]
+    },
+    {
+        "id": "comp_same_vs_new_arrangement",
+        "title": "Copying vs Changing the Anterior Arrangement",
+        "table": [
+            [
+                "Copy",
+                "Alternate teeth cut",
+                "One at a time | Neighbours guide the position"
+            ],
+            [
+                "Change",
+                "Cast made edentulous",
+                "Teeth set freely | Natural position ignored"
+            ]
+        ]
     }
 ]
 
@@ -2594,6 +2722,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Occlusal plane is high in front and low behind; the anterior ridge is flabby and the tuberosities are large.",
         "diagnosis": "Combination syndrome.",
         "viva_pearl": "Kelly, 1972; fulcrum in the cuspid-bicuspid region (TPR p955-958)."
+    },
+    {
+        "id": "spot_ch17_wax_spacer_teeth",
+        "title": "Thick Wax Over Teeth",
+        "clue": "Partially edentulous cast with red wax over the ridges and front teeth, and three small windows cut in it.",
+        "diagnosis": "Spacer and stops for the single impression tray of an immediate denture.",
+        "viva_pearl": "2 mm over ridges, 4 mm over teeth; one anterior and two molar stops (TPR p969-971)."
+    },
+    {
+        "id": "spot_ch17_dual_impression",
+        "title": "Two Materials in One Impression",
+        "clue": "Purple impression of the edentulous areas sitting inside a yellow impression of the front teeth.",
+        "diagnosis": "Dual impression technique.",
+        "viva_pearl": "The handle is cut off and alginate in a stock tray picks up the first impression (TPR p973-976)."
+    },
+    {
+        "id": "spot_ch17_wax_teeth_cast",
+        "title": "Red Teeth on a Stone Cast",
+        "clue": "A stone cast in which the lower teeth are made of red wax.",
+        "diagnosis": "Processing cast for an interim immediate denture.",
+        "viva_pearl": "Wax is poured into the tooth impressions up to the gingival margin (TPR p985-987)."
+    },
+    {
+        "id": "spot_ch17_blanched_guide",
+        "title": "White Patch Under a Clear Plate",
+        "clue": "Clear acrylic plate over fresh sockets with a white area of mucosa beneath it.",
+        "diagnosis": "Surgical guide showing a pressure area.",
+        "viva_pearl": "Relieve the denture or modify the bone and soft tissue (TPR p982-983)."
     }
 ]
 

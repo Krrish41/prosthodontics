@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures)
 """
 
 CHAPTERS = [
@@ -275,6 +275,19 @@ CHAPTERS = [
 * **Combination syndrome:** Kelly **1972** (5 features), Saunders **1978** (6 more), Craddock sequence 2 (TP2). Fulcrum **cuspid-bicuspid**.
 * **Prevent:** base to the retromolar pad, minimum anterior contact, keep posterior teeth, implants, overdenture, relines.
 * **Fracture (TP2):** anterior load, deep notch, masseter; use a cast metal base."""
+            },
+            {
+                "title": "19. Immediate Dentures (TPR Ch 17 p961-993 | TP2 Ch 15 p275-278)",
+                "content": """* **Definition (GPT8):** for placement **immediately following** the removal of a natural tooth or teeth.
+* **Conventional:** anterior teeth remain, **relined**, one denture. **Interim:** all extracted together, **new dentures at 4-6 months**, two dentures.
+* **For:** no day without teeth, splint, height and muscle tone kept, less resorption. **Against:** no anterior try-in, cost, shrinkage.
+* **Avoid in:** cardiac disease, uncontrolled diabetes, blood dyscrasia, psychological disorder, no cooperation.
+* **Start after 6-8 weeks.** Spacer **2 mm** ridge, **4 mm** teeth; three stops; tray **2 mm** short.
+* **Dual impression:** ZOE or medium body, then alginate pick-up.
+* **Anteriors:** alternate teeth cut to copy; labial **1-2 mm**, lingual flush. **Jerbi 1966**, six steps.
+* **Insertion:** clear guide, blanching = pressure; keep in for **24 h**; gross occlusion only.
+* **Recall:** **24 h, 1 week, 1 month**; reline **6 months**; healing **8-12 months**.
+* **Interim casts:** wax teeth for processing, stone for records; one resin for one shade."""
             }
         ],
         "comparisons": [],

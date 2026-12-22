@@ -4364,6 +4364,243 @@ def generate_svg_schematic(ch_id, title):
             </g>
             </svg>'''
 
+    elif "cd_ch17_immediate_principles" in ch_id:
+        return '''<svg viewBox="0 0 820 534" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="534" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">IMMEDIATE DENTURES: TWO TYPES (TPR p964-967, p993; TP2 p275-278)</text>
+            <g transform="translate(20, 46)">
+            <rect width="780" height="158" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CONVENTIONAL IMMEDIATE DENTURE</text>
+            <rect x="14.0" y="58" width="139.2" height="58" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="83.6" y="84.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Extract</text><text x="83.6" y="100.0" fill="#f8fafc" font-size="12" text-anchor="middle">posterior teeth</text>
+            <path d="M154.2 87 L166.2 87 M159.2 83.2 L166.2 87 L159.2 90.8" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="167.2" y="58" width="139.2" height="58" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="236.79999999999998" y="84.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Heal</text><text x="236.79999999999998" y="100.0" fill="#f8fafc" font-size="12" text-anchor="middle">6-8 weeks</text>
+            <path d="M307.4 87 L319.4 87 M312.4 83.2 L319.4 87 L312.4 90.8" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="320.4" y="58" width="139.2" height="58" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="390.0" y="84.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Make denture</text><text x="390.0" y="100.0" fill="#f8fafc" font-size="12" text-anchor="middle">posterior try-in</text>
+            <path d="M460.6 87 L472.6 87 M465.6 83.2 L472.6 87 L465.6 90.8" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="473.6" y="58" width="139.2" height="58" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="543.2" y="84.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Extract anteriors</text><text x="543.2" y="100.0" fill="#f8fafc" font-size="12" text-anchor="middle">insert same day</text>
+            <path d="M613.8 87 L625.8 87 M618.8 83.2 L625.8 87 L618.8 90.8" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="626.8" y="58" width="139.2" height="58" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="696.4" y="84.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Reline</text><text x="696.4" y="100.0" fill="#f8fafc" font-size="12" text-anchor="middle">after healing</text>
+            <text x="390" y="142" fill="#a7f3d0" font-size="12.5" text-anchor="middle">Only the anterior teeth remain. One denture at the end. Costs less.</text>
+            </g>
+            <g transform="translate(20, 214)">
+            <rect width="780" height="158" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">INTERIM IMMEDIATE DENTURE</text>
+            <rect x="14.0" y="58" width="177.5" height="58" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="102.75" y="84.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Make denture</text><text x="102.75" y="100.0" fill="#f8fafc" font-size="12" text-anchor="middle">copy all teeth in resin</text>
+            <path d="M192.5 87 L204.5 87 M197.5 83.2 L204.5 87 L197.5 90.8" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="205.5" y="58" width="177.5" height="58" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="294.25" y="84.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Extract all teeth</text><text x="294.25" y="100.0" fill="#f8fafc" font-size="12" text-anchor="middle">insert same day</text>
+            <path d="M384.0 87 L396.0 87 M389.0 83.2 L396.0 87 L389.0 90.8" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="397.0" y="58" width="177.5" height="58" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="485.75" y="84.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Heal</text><text x="485.75" y="100.0" fill="#f8fafc" font-size="12" text-anchor="middle">conditioner if needed</text>
+            <path d="M575.5 87 L587.5 87 M580.5 83.2 L587.5 87 L580.5 90.8" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="588.5" y="58" width="177.5" height="58" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="677.25" y="84.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">New dentures</text><text x="677.25" y="100.0" fill="#f8fafc" font-size="12" text-anchor="middle">4-6 months</text>
+            <text x="390" y="142" fill="#a7f3d0" font-size="12.5" text-anchor="middle">Anterior and posterior teeth remain. Two dentures at the end. Costs more.</text>
+            </g>
+            <g transform="translate(20, 382)">
+            <rect width="384" height="140" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">ADVANTAGES</text>
+            <text x="14" y="50" fill="#f8fafc" font-size="12" text-anchor="start">No day without teeth</text>
+            <text x="14" y="70" fill="#f8fafc" font-size="12" text-anchor="start">Splint: less bleeding, less pain</text>
+            <text x="14" y="90" fill="#f8fafc" font-size="12" text-anchor="start">Height, muscle tone, tongue position kept</text>
+            <text x="14" y="110" fill="#f8fafc" font-size="12" text-anchor="start">Less ridge resorption</text>
+            <text x="14" y="130" fill="#f8fafc" font-size="12" text-anchor="start">Teeth in their natural position</text>
+            </g>
+            <g transform="translate(416, 382)">
+            <rect width="384" height="140" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">DISADVANTAGES</text>
+            <text x="14" y="50" fill="#f8fafc" font-size="12" text-anchor="start">No anterior try-in</text>
+            <text x="14" y="70" fill="#f8fafc" font-size="12" text-anchor="start">More visits, time and cost</text>
+            <text x="14" y="90" fill="#f8fafc" font-size="12" text-anchor="start">Fast shrinkage, frequent relines</text>
+            <text x="14" y="110" fill="#f8fafc" font-size="12" text-anchor="start">Records may be inaccurate</text>
+            <text x="14" y="130" fill="#f8fafc" font-size="12" text-anchor="start">Avoid: poor health or surgical risk</text>
+            </g>
+            </svg>'''
+
+    elif "cd_ch17_conventional_immediate_records" in ch_id:
+        return '''<svg viewBox="0 0 820 712" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="712" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">CONVENTIONAL IMMEDIATE DENTURE: CAST AND TRAY (TPR p968-981)</text>
+            <g transform="translate(20, 46)">
+            <rect width="780" height="250" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">TRIMMING THE CAST (JERBI, 1966): STEPS 1-3</text>
+            <g transform="translate(40, 40)"><path d="M10 160 L14 116 L20 84 L30 62 L84 46 Q110 74 136 100 L150 106 L150 160 Z" fill="#fde68a" stroke="#fb7185" stroke-width="2.5" /><path d="M38 78 L78 64 L112 144 Q104 152 96 146 Z" fill="#0b1329" stroke="#94a3b8" stroke-width="1.2" fill-opacity="0.55"/><path d="M30 62 L28 34 Q22 16 34 10 Q46 10 56 34 L84 46 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M22 65 L92 43" fill="none" stroke="#ef4444" stroke-width="2.5" /></g>
+            <text x="118" y="222" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">1 Cut tooth at</text>
+            <text x="118" y="239" fill="#f8fafc" font-size="12" text-anchor="middle">gingival level</text>
+            <g transform="translate(294, 40)"><path d="M10 160 L14 116 L20 84 L30 62 L33 72 L82 56 L84 46 Q110 74 136 100 L150 106 L150 160 Z" fill="#fde68a" stroke="#fb7185" stroke-width="2.5" /><path d="M38 78 L78 64 L112 144 Q104 152 96 146 Z" fill="#0b1329" stroke="#94a3b8" stroke-width="1.2" fill-opacity="0.55"/><path d="M33 72 L82 56" fill="none" stroke="#ef4444" stroke-width="3" /></g>
+            <text x="372" y="222" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">2 Recess the</text>
+            <text x="372" y="239" fill="#f8fafc" font-size="12" text-anchor="middle">socket 1 mm</text>
+            <g transform="translate(548, 40)"><path d="M10 160 L14 116 L16 96 L36 71 L82 56 L84 46 Q110 74 136 100 L150 106 L150 160 Z" fill="#fde68a" stroke="#fb7185" stroke-width="2.5" /><path d="M38 78 L78 64 L112 144 Q104 152 96 146 Z" fill="#0b1329" stroke="#94a3b8" stroke-width="1.2" fill-opacity="0.55"/><path d="M16 96 L36 71" fill="none" stroke="#22c55e" stroke-width="3.5" /></g>
+            <text x="626" y="222" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">3 Labial cut to</text>
+            <text x="626" y="239" fill="#f8fafc" font-size="12" text-anchor="middle">incisal third</text>
+            <text x="766" y="24" fill="#cbd5e1" font-size="12" text-anchor="end">Labial side is on the left</text>
+            </g>
+            <g transform="translate(20, 306)">
+            <rect width="780" height="208" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">STEPS 4-6</text>
+            <g transform="translate(40, -2)"><path d="M10 160 L14 116 L16 96 L25 84 L52 66 L82 56 L84 46 Q110 74 136 100 L150 106 L150 160 Z" fill="#fde68a" stroke="#fb7185" stroke-width="2.5" /><path d="M38 78 L78 64 L112 144 Q104 152 96 146 Z" fill="#0b1329" stroke="#94a3b8" stroke-width="1.2" fill-opacity="0.55"/><path d="M25 84 L52 66" fill="none" stroke="#38bdf8" stroke-width="3.5" /></g>
+            <text x="118" y="180" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">4 Mid-recess to</text>
+            <text x="118" y="197" fill="#f8fafc" font-size="12" text-anchor="middle">mid labial cut</text>
+            <g transform="translate(294, -2)"><path d="M10 160 L14 116 L16 96 L25 84 L52 66 L80 57 Q92 56 100 66 Q118 84 136 100 L150 106 L150 160 Z" fill="#fde68a" stroke="#fb7185" stroke-width="2.5" /><path d="M38 78 L78 64 L112 144 Q104 152 96 146 Z" fill="#0b1329" stroke="#94a3b8" stroke-width="1.2" fill-opacity="0.55"/><path d="M80 57 Q92 56 100 66" fill="none" stroke="#c084fc" stroke-width="3.5" /></g>
+            <text x="372" y="180" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">5 Round the</text>
+            <text x="372" y="197" fill="#f8fafc" font-size="12" text-anchor="middle">lingual side</text>
+            <g transform="translate(548, -2)"><path d="M10 160 L13 116 Q18 84 52 66 L80 57 Q92 56 100 66 Q118 84 136 100 L150 106 L150 160 Z" fill="#fde68a" stroke="#fb7185" stroke-width="2.5" /><path d="M38 78 L78 64 L112 144 Q104 152 96 146 Z" fill="#0b1329" stroke="#94a3b8" stroke-width="1.2" fill-opacity="0.55"/><path d="M13 116 Q18 84 52 66" fill="none" stroke="#c084fc" stroke-width="3.5" /></g>
+            <text x="626" y="180" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">6 Round labial to</text>
+            <text x="626" y="197" fill="#f8fafc" font-size="12" text-anchor="middle">middle third</text>
+            </g>
+            <g transform="translate(20, 524)">
+            <rect width="384" height="176" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">SINGLE IMPRESSION TRAY</text>
+            <path d="M20 130 V104 Q92 84 164 104 V130 Z" fill="#fde68a" stroke="#fb7185" stroke-width="2.5" />
+            <path d="M20 96 Q92 74 164 96 V104 Q92 84 20 104 Z" fill="#ef4444" stroke="#fecaca" stroke-width="1" />
+            <path d="M14 90 Q92 62 170 90 V100 H164 V96 Q92 74 20 96 V100 H14 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.2" />
+            <text x="92" y="150" fill="#fbbf24" font-size="12" text-anchor="middle" font-weight="700">Ridge: 2 mm wax</text>
+            <path d="M224 130 V112 H354 V130 Z" fill="#fde68a" stroke="#fb7185" stroke-width="2.5" />
+            <path d="M236 114 V72 Q289 44 342 72 V114 H326 V84 Q289 66 252 84 V114 Z" fill="#ef4444" stroke="#fecaca" stroke-width="1" />
+            <path d="M228 116 V66 Q289 34 350 66 V116 H342 V72 Q289 44 236 72 V116 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.2" />
+            <path d="M260 114 V94 Q289 72 318 94 V114 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" />
+            <text x="289" y="150" fill="#fbbf24" font-size="12" text-anchor="middle" font-weight="700">Teeth: 4 mm wax</text>
+            <text x="192" y="166" fill="#cbd5e1" font-size="12" text-anchor="middle">Three stops. Tray 2 mm short of the vestibule</text>
+            </g>
+            <g transform="translate(416, 524)">
+            <rect width="384" height="176" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">ANTERIOR TEETH</text>
+            <text x="14" y="54" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Same look</text>
+            <text x="96" y="54" fill="#f8fafc" font-size="12" text-anchor="start">Cut alternate teeth, one at a time</text>
+            <text x="14" y="79" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">New look</text>
+            <text x="96" y="79" fill="#f8fafc" font-size="12" text-anchor="start">Make the cast edentulous</text>
+            <text x="14" y="104" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Depth</text>
+            <text x="96" y="104" fill="#f8fafc" font-size="12" text-anchor="start">1-2 mm labial, flush lingual</text>
+            <text x="14" y="129" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Teeth</text>
+            <text x="96" y="129" fill="#f8fafc" font-size="12" text-anchor="start">Acrylic: easy to trim</text>
+            <text x="14" y="154" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Try-in</text>
+            <text x="96" y="154" fill="#f8fafc" font-size="12" text-anchor="start">Posterior teeth only</text>
+            </g>
+            </svg>'''
+
+    elif "cd_ch17_immediate_insertion_care" in ch_id:
+        return '''<svg viewBox="0 0 820 438" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="438" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">INSERTION AND POSTINSERTION CARE (TPR p982-984)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="232" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">SURGICAL GUIDE</text>
+            <path d="M60 214 V150 Q66 96 120 90 Q160 78 200 92 Q246 100 250 150 V214 Z" fill="#fb7185" stroke="#fecdd3" stroke-width="2" />
+            <path d="M84 214 V158 Q88 116 128 110 Q160 100 194 112 Q224 118 226 158 V214 Z" fill="#fde68a" stroke="#a16207" stroke-width="1.5" />
+            <ellipse cx="116" cy="99" rx="26" ry="8" fill="#fef2f2" stroke="#fbbf24" stroke-width="2" transform="rotate(-14 116 99)"/>
+            <path d="M44 176 V146 Q52 78 116 74 Q160 62 204 76 Q262 84 266 146 V176 H254 V150 Q250 96 202 88 Q160 74 118 86 Q62 94 56 150 V176 Z" fill="#38bdf8" stroke="#bae6fd" stroke-width="1.5" fill-opacity="0.55"/>
+            <path d="M116 48 L116 70 M119.8 63.0 L116 70 L112.2 63.0" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <text x="116" y="44" fill="#fbbf24" font-size="12" text-anchor="middle" font-weight="700">Blanched = pressure</text>
+            <text x="278" y="112" fill="#7dd3fc" font-size="12" text-anchor="start" font-weight="700">Clear acrylic</text>
+            <text x="278" y="129" fill="#7dd3fc" font-size="12" text-anchor="start" font-weight="700">surgical guide</text>
+            <text x="155" y="170" fill="#0b1329" font-size="12.5" text-anchor="middle" font-weight="700">Ridge</text>
+            <text x="278" y="172" fill="#f8fafc" font-size="12" text-anchor="start">Relieve denture</text>
+            <text x="278" y="189" fill="#f8fafc" font-size="12" text-anchor="start">or trim bone</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="232" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">FIRST DAY</text>
+            <text x="14" y="54" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Wear</text>
+            <text x="72" y="54" fill="#f8fafc" font-size="12" text-anchor="start">Do not remove for 24 hours</text>
+            <text x="14" y="79" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Why</text>
+            <text x="72" y="79" fill="#f8fafc" font-size="12" text-anchor="start">Oedema: cannot go back for days</text>
+            <text x="14" y="104" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Avoid</text>
+            <text x="72" y="104" fill="#f8fafc" font-size="12" text-anchor="start">Spitting, gargling, smoking</text>
+            <text x="14" y="129" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700"></text>
+            <text x="72" y="129" fill="#f8fafc" font-size="12" text-anchor="start">Hot liquids, alcohol</text>
+            <text x="14" y="154" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Use</text>
+            <text x="72" y="154" fill="#f8fafc" font-size="12" text-anchor="start">Cold packs, soft diet, cold drinks</text>
+            <text x="14" y="179" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Bite</text>
+            <text x="72" y="179" fill="#f8fafc" font-size="12" text-anchor="start">Gross correction only on day 1</text>
+            <text x="14" y="204" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Nights</text>
+            <text x="72" y="204" fill="#f8fafc" font-size="12" text-anchor="start">Wear for 1 week</text>
+            </g>
+            <g transform="translate(20, 290)">
+            <rect width="780" height="134" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">RECALL TIMELINE</text>
+            <path d="M40 66 H740" fill="none" stroke="#38bdf8" stroke-width="3" />
+            <circle cx="66" cy="66" r="8" fill="#fbbf24" stroke="#0b1329" stroke-width="1.3"/>
+            <text x="66" y="50" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Day 0</text>
+            <text x="66" y="96" fill="#f8fafc" font-size="12" text-anchor="middle">Extract</text>
+            <text x="66" y="113" fill="#f8fafc" font-size="12" text-anchor="middle">and insert</text>
+            <circle cx="196" cy="66" r="8" fill="#fbbf24" stroke="#0b1329" stroke-width="1.3"/>
+            <text x="196" y="50" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">24 hours</text>
+            <text x="196" y="96" fill="#f8fafc" font-size="12" text-anchor="middle">Remove, clean,</text>
+            <text x="196" y="113" fill="#f8fafc" font-size="12" text-anchor="middle">pressure spots</text>
+            <circle cx="326" cy="66" r="8" fill="#fbbf24" stroke="#0b1329" stroke-width="1.3"/>
+            <text x="326" y="50" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">1 week</text>
+            <text x="326" y="96" fill="#f8fafc" font-size="12" text-anchor="middle">Final occlusion,</text>
+            <text x="326" y="113" fill="#f8fafc" font-size="12" text-anchor="middle">weekly conditioner</text>
+            <circle cx="456" cy="66" r="8" fill="#fbbf24" stroke="#0b1329" stroke-width="1.3"/>
+            <text x="456" y="50" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">1 month</text>
+            <text x="456" y="96" fill="#f8fafc" font-size="12" text-anchor="middle">Clinical</text>
+            <text x="456" y="113" fill="#f8fafc" font-size="12" text-anchor="middle">remount</text>
+            <circle cx="586" cy="66" r="8" fill="#fbbf24" stroke="#0b1329" stroke-width="1.3"/>
+            <text x="586" y="50" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">6 months</text>
+            <text x="586" y="96" fill="#f8fafc" font-size="12" text-anchor="middle">Reline</text>
+            <text x="586" y="113" fill="#f8fafc" font-size="12" text-anchor="middle">(functional)</text>
+            <circle cx="716" cy="66" r="8" fill="#fbbf24" stroke="#0b1329" stroke-width="1.3"/>
+            <text x="716" y="50" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">8-12 months</text>
+            <text x="716" y="96" fill="#f8fafc" font-size="12" text-anchor="middle">Complete</text>
+            <text x="716" y="113" fill="#f8fafc" font-size="12" text-anchor="middle">healing</text>
+            </g>
+            </svg>'''
+
+    elif "cd_ch17_interim_immediate_denture" in ch_id:
+        return '''<svg viewBox="0 0 820 442" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="442" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">INTERIM IMMEDIATE DENTURE: TWO-CAST METHOD (TPR p985-992; TP2 p275-277)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="186" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">POURING THE FIRST CAST</text>
+            <path d="M24 60 H224 V170 H24 Z" fill="#0e7490" stroke="#67e8f9" stroke-width="2" />
+            <path d="M44 60 H204 V112 H44 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5" />
+            <rect x="54" y="108" width="26" height="34" rx="7" fill="#ef4444" stroke="#64748b" stroke-width="1.5"/><rect x="82" y="108" width="26" height="34" rx="7" fill="#ef4444" stroke="#64748b" stroke-width="1.5"/><rect x="110" y="108" width="26" height="34" rx="7" fill="#ef4444" stroke="#64748b" stroke-width="1.5"/><rect x="138" y="108" width="26" height="34" rx="7" fill="#ef4444" stroke="#64748b" stroke-width="1.5"/><rect x="166" y="108" width="26" height="34" rx="7" fill="#ef4444" stroke="#64748b" stroke-width="1.5"/>
+            <text x="124" y="90" fill="#0b1329" font-size="12.5" text-anchor="middle" font-weight="700">Stone</text>
+            <text x="124" y="162" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Alginate impression</text>
+            <text x="236" y="88" fill="#f8fafc" font-size="12" text-anchor="start">2 Stone fills</text>
+            <text x="236" y="105" fill="#f8fafc" font-size="12" text-anchor="start">the rest</text>
+            <text x="236" y="130" fill="#fda4af" font-size="12" text-anchor="start" font-weight="700">1 Wax in teeth,</text>
+            <text x="236" y="147" fill="#fda4af" font-size="12" text-anchor="start" font-weight="700">to the gum line</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="186" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">THE TWO CASTS</text>
+            <rect x="30" y="62" width="24" height="34" rx="7" fill="#ef4444" stroke="#64748b" stroke-width="1.5"/><rect x="56" y="62" width="24" height="34" rx="7" fill="#ef4444" stroke="#64748b" stroke-width="1.5"/><rect x="82" y="62" width="24" height="34" rx="7" fill="#ef4444" stroke="#64748b" stroke-width="1.5"/><rect x="108" y="62" width="24" height="34" rx="7" fill="#ef4444" stroke="#64748b" stroke-width="1.5"/><rect x="134" y="62" width="24" height="34" rx="7" fill="#ef4444" stroke="#64748b" stroke-width="1.5"/>
+            <path d="M20 94 H168 V146 H20 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5" />
+            <rect x="216" y="62" width="24" height="34" rx="7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><rect x="242" y="62" width="24" height="34" rx="7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><rect x="268" y="62" width="24" height="34" rx="7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><rect x="294" y="62" width="24" height="34" rx="7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><rect x="320" y="62" width="24" height="34" rx="7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+            <path d="M206 94 H354 V146 H206 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5" />
+            <text x="94" y="124" fill="#0b1329" font-size="12.5" text-anchor="middle" font-weight="700">Wax teeth</text>
+            <text x="280" y="124" fill="#0b1329" font-size="12.5" text-anchor="middle" font-weight="700">All stone</text>
+            <text x="94" y="166" fill="#fbbf24" font-size="12" text-anchor="middle" font-weight="700">For processing</text>
+            <text x="280" y="166" fill="#fbbf24" font-size="12" text-anchor="middle" font-weight="700">For jaw records</text>
+            </g>
+            <g transform="translate(20, 244)">
+            <rect width="384" height="186" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">PACKING</text>
+            <path d="M24 50 H224 V176 H24 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="2" />
+            <path d="M44 66 H204 Q210 112 200 118 H48 Q38 112 44 66 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="1.5" />
+            <rect x="54" y="114" width="26" height="34" rx="7" fill="#fef3c7" stroke="#64748b" stroke-width="1.5"/><rect x="82" y="114" width="26" height="34" rx="7" fill="#fef3c7" stroke="#64748b" stroke-width="1.5"/><rect x="110" y="114" width="26" height="34" rx="7" fill="#fef3c7" stroke="#64748b" stroke-width="1.5"/><rect x="138" y="114" width="26" height="34" rx="7" fill="#fef3c7" stroke="#64748b" stroke-width="1.5"/><rect x="166" y="114" width="26" height="34" rx="7" fill="#fef3c7" stroke="#64748b" stroke-width="1.5"/>
+            <text x="124" y="96" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Pink resin</text>
+            <text x="124" y="168" fill="#0b1329" font-size="12.5" text-anchor="middle" font-weight="700">Flask</text>
+            <text x="236" y="90" fill="#f9a8d4" font-size="12" text-anchor="start" font-weight="700">Base: heat-cure</text>
+            <text x="236" y="122" fill="#fef3c7" font-size="12" text-anchor="start" font-weight="700">Teeth: one shade</text>
+            <text x="236" y="139" fill="#f8fafc" font-size="12" text-anchor="start">TPR heat-cure</text>
+            <text x="236" y="156" fill="#f8fafc" font-size="12" text-anchor="start">TP2 self-cure</text>
+            </g>
+            <g transform="translate(416, 244)">
+            <rect width="384" height="186" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">REMEMBER</text>
+            <text x="14" y="56" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">For</text>
+            <text x="76" y="56" fill="#f8fafc" font-size="12" text-anchor="start">Loose periodontal teeth</text>
+            <text x="14" y="82" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Carve</text>
+            <text x="76" y="82" fill="#f8fafc" font-size="12" text-anchor="start">Sharp gingival margins in wax</text>
+            <text x="14" y="108" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Remove</text>
+            <text x="76" y="108" fill="#f8fafc" font-size="12" text-anchor="start">Factory teeth from the mould</text>
+            <text x="14" y="134" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Extract</text>
+            <text x="76" y="134" fill="#f8fafc" font-size="12" text-anchor="start">No flap, no alveoloplasty (TP2)</text>
+            <text x="14" y="160" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Later</text>
+            <text x="76" y="160" fill="#f8fafc" font-size="12" text-anchor="start">New dentures at 4-6 months</text>
+            </g>
+            </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -4658,6 +4895,22 @@ LAYMAN_ANALOGIES = {
     "cd_ch16_combination_syndrome": {
         "title": "A Table With One Leg Sinking",
         "analogy": "When the back legs of a table sink into soft ground, everything slides and presses on the front. The front then wears away, the table tips more, and the back sinks again. Support the back legs and the cycle stops."
+    },
+    "cd_ch17_immediate_principles": {
+        "title": "A Shop That Never Closes",
+        "analogy": "An owner can shut the shop for two months to rebuild it, or build the new front behind the old one and swap them overnight. The customers never see a gap, but nobody can preview the new front, and it will need adjusting as the building settles."
+    },
+    "cd_ch17_conventional_immediate_records": {
+        "title": "Replacing Fence Posts One by One",
+        "analogy": "To keep a fence in line, pull out every second post and set the new ones against their neighbours. Pull them all at once and you must guess the line. Alternate teeth are cut from the cast for the same reason."
+    },
+    "cd_ch17_immediate_insertion_care": {
+        "title": "A Boot on a Sprained Ankle",
+        "analogy": "Take the boot off an ankle that has just been sprained and it will not go back on, because the foot swells. The denture holds the tissue in the same way for the first 24 hours."
+    },
+    "cd_ch17_interim_immediate_denture": {
+        "title": "A Photocopy You Can Wear",
+        "analogy": "The impression copies the old teeth, wax holds their shape, and resin takes the place of the wax. The patient wears a copy of their own teeth while the real design is prepared."
     }
 }
 
@@ -5194,5 +5447,44 @@ FLASHCARDS = {
         {"q": "Sequence 2 is named after?", "a": "Craddock (TP2)."},
         {"q": "Extension of the lower base?", "a": "Up to the retromolar pad."},
         {"q": "Use of the anterior teeth?", "a": "Phonetics and aesthetics only."}
+    ],
+    "cd_ch17_immediate_principles": [
+        {"q": "Define immediate denture (GPT8).", "a": "Any removable dental prosthesis fabricated for placement immediately following the removal of a natural tooth/teeth."},
+        {"q": "Two types?", "a": "Conventional immediate and interim immediate."},
+        {"q": "Which type is relined and which is replaced?", "a": "Conventional is relined; interim is replaced by a new denture."},
+        {"q": "Wait after extraction without an immediate denture?", "a": "At least 6-8 weeks."},
+        {"q": "Biggest disadvantage?", "a": "No anterior try-in."},
+        {"q": "Why less pain and bleeding?", "a": "The denture acts as a splint or bandage."},
+        {"q": "Four contraindications?", "a": "Poor general health, poor surgical risk, emotional disturbance, uncooperative patient."},
+        {"q": "Which type costs more?", "a": "Interim: two dentures."}
+    ],
+    "cd_ch17_conventional_immediate_records": [
+        {"q": "Healing before the impressions?", "a": "6-8 weeks after posterior extractions."},
+        {"q": "Spacer in the single impression tray?", "a": "2 mm over the ridges, 4 mm over the teeth."},
+        {"q": "Position of the stops?", "a": "One anterior, two posterior in the first molar area."},
+        {"q": "Dual impression: materials?", "a": "ZOE or medium body elastomer, then irreversible hydrocolloid in a stock tray."},
+        {"q": "What can be tried in?", "a": "Posterior teeth only."},
+        {"q": "How is the original arrangement kept?", "a": "Alternate teeth are cut from the cast."},
+        {"q": "Labial excavation?", "a": "1-2 mm; flush with the gingival margin lingually."},
+        {"q": "Six steps of cast trimming by?", "a": "Jerbi, 1966."}
+    ],
+    "cd_ch17_immediate_insertion_care": [
+        {"q": "How long is the denture kept in at first?", "a": "24 hours."},
+        {"q": "Why?", "a": "Oedema prevents reinsertion for several days."},
+        {"q": "Surgical guide: material?", "a": "Clear acrylic."},
+        {"q": "Blanching under the guide means?", "a": "Pressure."},
+        {"q": "Recall visits?", "a": "24 hours, 1 week, 1 month."},
+        {"q": "Night wear?", "a": "For 1 week."},
+        {"q": "Conditioner replaced?", "a": "Every week."},
+        {"q": "Reline and complete healing?", "a": "6 months; 8-12 months."}
+    ],
+    "cd_ch17_interim_immediate_denture": [
+        {"q": "Indication?", "a": "Periodontally involved teeth removable without surgical trauma."},
+        {"q": "Two casts?", "a": "One with wax teeth for processing, one in stone for records."},
+        {"q": "Wax is poured up to?", "a": "The gingival margin."},
+        {"q": "Why remove the denture teeth from the mould?", "a": "So that all teeth have the same shade."},
+        {"q": "Tooth resin?", "a": "Heat-cure in TPR; self-cure sprinkle-on in TP2."},
+        {"q": "New dentures after?", "a": "4-6 months."},
+        {"q": "Avoid at extraction (TP2)?", "a": "Open methods, suturing, alveoloplasty."}
     ]
 }
