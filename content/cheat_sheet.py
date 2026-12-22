@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2)
 """
 
 CHAPTERS = [
@@ -82,6 +82,23 @@ CHAPTERS = [
 * **Primary cast specs:** Base **10-15 mm**, width **5-6 mm** beyond impression, land **2-3 mm at 45 deg**, sulcus **2 mm** below land.
 * **Agar:** **46 deg C**, detail **25 microns**. **Addition silicone:** delay **up to 1 week**.
 * **Special tray (TP2 Ch 6):** Border **2-4 mm short**, spacer **2 mm**, **4 stoppers** (2x2 / 2x4 mm), Cold Mould Seal **2% Na-alginate**, Shellac (**90.9% resin, 4% wax, 2.8% glutin**), Acrylic **3:1 vol** (handle **3-4 x 8 x 8 mm**, Dresen 1 / Merkerly 3), store acrylic **in water**, shellac **dry**."""
+            },
+            {
+                "title": "4. Impressions & Casts Part 2 (TPR Ch 4 p257-336 | TP2 Ch 7-8 p100-117)",
+                "content": """* **Custom tray types (TPR p258-263):** **Spacer** (ideal ridge), **Relief / close fitting** (papilla on crest, tender suture, sharp crest), **Window** (flabby ridge).
+* **Spacer:** **2 mm**, **2 mm short of tray**, stops at **AVL**, off **retromolar pad**; **4 stops 2 mm square** (2 canine, 2 molar).
+* **Tray outline:** **2 mm short** of reflection at rest; maxilla on hamular-notch line **2 mm behind fovea**; mandible just beyond retromolar pad; frena notched **1 mm**.
+* **Self-cure tray:** DMPT activates benzoyl peroxide; wait **24 h**; sprinkle-on **2.5 mm**, dough sheet **2 mm**; handle **8 x 8 x 4 mm** (max 1, mand 3).
+* **Light-cure UDMA:** **2 min + 6 min** inverted. **Thermoplastic:** **77 deg C** water bath / vacuum former. **Shellac:** not recommended.
+* **Border moulding:** purpose **peripheral seal**; greenstick tempered **~50 deg C**; single-step = putty / heavy body (TPR), **polyether** (TP2); requisite setting **3-5 min**.
+* **Retromylohyoid curtain:** superior constrictor + medial pterygoid (TP2). **Mandibular technique:** Fournet and Tuller (TP2).
+* **Tray prep:** cut back **0.5-1 mm**, keep PPS material, flange **2.5-3 mm** (TP2), lower holes **10 mm apart** (TP2).
+* **Final material:** relief tray **ZOE**; spacer tray **medium / monophase elastomer**; window **plaster + ZOE**; undercuts **elastomer**.
+* **Denture rest before final impression:** **24 h**. **Tissue conditioner:** **>= 10 min** per application. **Stock tray wash:** borders cut **0.5 mm**.
+* **Fluid waxes:** Iowa (Smith), Korecta no. 4 (Applegate), Adaptol (Kaye), H-L paste (Harkins); **3-5 min gentle + 2-3 min firm**. **Silverman:** +**8 mm**, not accepted now.
+* **Disinfection:** iodophor / **2% glutaraldehyde 10 min**.
+* **Beading:** **4 mm** wide, **3-4 mm** below border; **boxing** **10-15 mm** (TPR) / **>= 13 mm** (TP2); plaster:pumice **1:1**; stone sets **45 min**.
+* **Indexing:** grooves **5 mm** deep (2 perpendicular); **3 notches**; split plates on **0.5 inch** plexiglass."""
             }
         ],
         "comparisons": [],

@@ -172,6 +172,98 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Polymerization nearly complete; finish borders and store acrylic tray in water."
             }
         ]
+    },
+    "cd_ch04_custom_trays": {
+        "title": "Custom Tray Types by Ridge Condition (TPR p258-263)",
+        "types": [
+            {
+                "name": "Custom Tray with Spacer",
+                "badge": "Ideal Ridge",
+                "hemodynamics": "2 mm Spacer | 4 Stops 2 mm",
+                "summary": "Uniform pressure; spacer stops at AVL (maxilla) and off the retromolar pad (mandible); medium body or monophase elastomer wash."
+            },
+            {
+                "name": "Custom Tray with Relief (Close Fitting)",
+                "badge": "Selective Pressure",
+                "hemodynamics": "One Wax Layer on Relief Areas",
+                "summary": "Papilla on crest, tender midpalatine suture, sharp mandibular crest; no spacer; ZOE paste wash."
+            },
+            {
+                "name": "Custom Tray with Window",
+                "badge": "Flabby Ridge",
+                "hemodynamics": "Flabby Area Blocked Out",
+                "summary": "Window over displaceable anterior tissue; ZOE under tray, impression plaster injected through window (or light + medium body)."
+            }
+        ]
+    },
+    "cd_ch04_border_moulding": {
+        "title": "Border Moulding Techniques",
+        "types": [
+            {
+                "name": "Sectional (Incremental)",
+                "badge": "Greenstick Compound",
+                "hemodynamics": "Section by Section | Temper ~50 deg C",
+                "summary": "Each section moulded, chilled and trimmed in turn; best for beginners; soften-place-temper-form-insert-mould-remove-chill-trim."
+            },
+            {
+                "name": "Single-Step (Simultaneous)",
+                "badge": "Putty / Heavy Body / Polyether",
+                "hemodynamics": "Whole Border at Once | Tray Adhesive",
+                "summary": "One insertion; errors do not propagate; needs good tray support; greenstick not usable."
+            },
+            {
+                "name": "Active vs Passive",
+                "badge": "Patient vs Dentist",
+                "hemodynamics": "Function vs Manual Manipulation",
+                "summary": "Active: pucker, smile, tongue movements, open wide. Passive: dentist lifts and pulls lips and cheeks; usually combined."
+            }
+        ]
+    },
+    "cd_ch04_final_impressions": {
+        "title": "Final Impression Methods (TPR p279-318)",
+        "types": [
+            {
+                "name": "Custom Tray",
+                "badge": "Routine",
+                "hemodynamics": "Spacer / Relief / Window",
+                "summary": "Border mould, cut back 0.5-1 mm, keep PPS material, drill escape holes, wash with ZOE or elastomer."
+            },
+            {
+                "name": "Stock Tray",
+                "badge": "Ideal Ridge, Short Time",
+                "hemodynamics": "Putty or Compound + Wash",
+                "summary": "More for maxilla; borders reduced 0.5 mm; light body after putty, ZOE after compound."
+            },
+            {
+                "name": "Record Base with Occlusal Rims",
+                "badge": "Atrophic Ridge",
+                "hemodynamics": "Closed-Mouth Conditioner, Open-Mouth Wash",
+                "summary": "Mostly mandible; tissue conditioner at least 10 min per application while talking, swallowing, smiling; pour immediately."
+            }
+        ]
+    },
+    "cd_ch04_definitive_cast_indexing": {
+        "title": "Beading and Boxing Methods",
+        "types": [
+            {
+                "name": "Wax Beading and Boxing",
+                "badge": "ZOE (TPR)",
+                "hemodynamics": "4 mm Bead | 10-15 mm Wall",
+                "summary": "Bead 3-4 mm below border; boxing 10-15 mm (TPR) / at least 13 mm (TP2) above highest point; check leaks with water."
+            },
+            {
+                "name": "Plaster-Pumice Boxing",
+                "badge": "All Materials / Rubber Base",
+                "hemodynamics": "1:1 Plaster:Pumice",
+                "summary": "Investment acts as beading; pumice weakens plaster for easy separation; modelling clay 2-3 mm short of border."
+            },
+            {
+                "name": "Caulking Compound + Paddle",
+                "badge": "ZOE (TP2)",
+                "hemodynamics": "Metal Strip | Scrap-Wax Paddle",
+                "summary": "Compound beading 3-4 mm below flange contour; metal strip with rubber band; table tennis paddle stabilizes on vibrator."
+            }
+        ]
     }
 }
 
@@ -222,6 +314,31 @@ COMPARISON_PAIRS = [
             ["Alginate", "Perforated | 2-3 mm", "Remake if deficient | Snap removal | Pour immediately"],
             ["Silicone putty", "Nonperforated + adhesive", "Hard to refine | Snap removal | Delayed pour OK"]
         ]
+    },
+    {
+        "id": "comp_sectional_vs_single_step_bm",
+        "title": "Sectional vs Single-Step Border Moulding",
+        "table": [
+            ["Sectional", "Greenstick compound", "Many insertions | Best for beginners"],
+            ["Single-step", "Putty / heavy body (TPR); polyether (TP2)", "One insertion | Errors do not propagate | Needs adhesive"]
+        ]
+    },
+    {
+        "id": "comp_conventional_vs_fluid_wax_pps",
+        "title": "Conventional (Cast Scraping) vs Fluid Wax PPS (TP2)",
+        "table": [
+            ["Conventional", "After master cast poured", "Not physiological | Risk of overcompression"],
+            ["Fluid wax", "After wash, before pouring", "Physiological | Difficult handling, more chair time"]
+        ]
+    },
+    {
+        "id": "comp_cast_indexing",
+        "title": "Groove vs Notch vs Split Remounting Plate Indexing",
+        "table": [
+            ["Groove", "2 perpendicular V grooves 5 mm deep", "Works after trimming"],
+            ["Notch", "3 V/C corner notches", "Lost if cast trimmed | Deep sulci"],
+            ["Split plates", "Male + female + locking pin", "Precise, fast | Expensive, slower"]
+        ]
     }
 ]
 
@@ -260,6 +377,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Double-curved line traced on the anterior soft palate during Valsalva manoeuvre, dipping forward medially at posterior nasal spine.",
         "diagnosis": "Anterior Vibrating Line (AVL) defining anterior boundary of Posterior Palatal Seal.",
         "viva_pearl": "Scraped functionally to 1-1.5 mm deepest at 1/3 anterior to PVL, and 0.5-1 mm across the midpalatine raphe."
+    },
+    {
+        "id": "spot_ch04_window_tray",
+        "title": "Custom Tray with an Anterior Opening",
+        "clue": "Acrylic custom tray with its labial anterior segment cut away over a soft, mobile anterior ridge.",
+        "diagnosis": "Custom tray with window for a flabby, displaceable anterior ridge.",
+        "viva_pearl": "ZOE under the tray, then impression plaster injected through the window: minimal pressure on the flabby tissue (TPR p309)."
+    },
+    {
+        "id": "spot_ch04_split_remount_plate",
+        "title": "Paired Plates on a Cast Base",
+        "clue": "Metal disc embedded in the base of a master cast, mating with a second plate held by a locking pin in the mounting plaster.",
+        "diagnosis": "Split remounting plates (female in cast, male in mounting) for cast indexing.",
+        "viva_pearl": "Precise, rapid remounting but expensive; TP2 calls it the most preferable indexing method."
     }
 ]
 

@@ -618,7 +618,232 @@ def generate_svg_schematic(ch_id, title):
                 <text x="30" y="213" fill="#cbd5e1" font-size="9.4">• Shellac: 90.9% resin | 4% wax | 2.8% glutin</text>
                 <text x="30" y="232" fill="#cbd5e1" font-size="9.4">• Handles: Dresen (1 ant.) | Merkerly (3 total)</text>
                 <text x="30" y="251" fill="#34d399" font-size="9.4" font-weight="700">• Storage: Acrylic IN WATER | Shellac DRY</text>
-                <text x="30" y="268" fill="#94a3b8" font-size="8.6">• TPR Ch 4 Custom Trays (p257-278) follows in B2</text>
+                <text x="30" y="268" fill="#94a3b8" font-size="8.6">• TPR Custom Trays (p257-278): see Part 2 topic</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch04_custom_trays" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="14.5" font-weight="700" text-anchor="middle">CUSTOM TRAY OUTLINE, SPACER &amp; TISSUE STOPS (TPR p258-265)</text>
+
+            <!-- Left: Maxillary cast occlusal view -->
+            <g transform="translate(30, 50)">
+                <rect width="370" height="340" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="185" y="24" fill="#7dd3fc" font-size="11.5" font-weight="700" text-anchor="middle">MAXILLARY CAST (OCCLUSAL VIEW)</text>
+                <!-- vestibular reflection -->
+                <path d="M70 250 C52 160 90 60 185 52 C280 60 318 160 300 250" fill="none" stroke="#f8fafc" stroke-width="2.4"/>
+                <!-- tray outline 2 mm short -->
+                <path d="M82 250 C66 164 100 74 185 66 C270 74 304 164 288 250 L82 250" fill="#38bdf8" fill-opacity="0.10" stroke="#38bdf8" stroke-width="2.4"/>
+                <!-- spacer outline -->
+                <path d="M96 222 C84 162 112 88 185 82 C258 88 286 162 274 222 Z" fill="#f59e0b" fill-opacity="0.22" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5,3"/>
+                <!-- frenum notch -->
+                <path d="M178 66 L185 76 L192 66" fill="none" stroke="#38bdf8" stroke-width="2.4"/>
+                <!-- stops -->
+                <rect x="112" y="118" width="14" height="14" fill="#10b981" stroke="#fff"/>
+                <rect x="244" y="118" width="14" height="14" fill="#10b981" stroke="#fff"/>
+                <rect x="100" y="186" width="14" height="14" fill="#10b981" stroke="#fff"/>
+                <rect x="256" y="186" width="14" height="14" fill="#10b981" stroke="#fff"/>
+                <!-- fovea + hamular line -->
+                <circle cx="178" cy="240" r="3" fill="#f8fafc"/>
+                <circle cx="192" cy="240" r="3" fill="#f8fafc"/>
+                <circle cx="80" cy="250" r="5" fill="#fbbf24"/>
+                <circle cx="290" cy="250" r="5" fill="#fbbf24"/>
+                <text x="185" y="160" fill="#fbbf24" font-size="10.5" font-weight="700" text-anchor="middle">Spacer 2 mm thick</text>
+                <text x="185" y="176" fill="#fbbf24" font-size="10" text-anchor="middle">ends 2 mm short of tray, at AVL</text>
+                <text x="185" y="270" fill="#38bdf8" font-size="10.2" font-weight="700" text-anchor="middle">Tray ends on hamular-notch line</text>
+                <text x="185" y="286" fill="#38bdf8" font-size="10.2" text-anchor="middle">2 mm posterior to fovea palatine</text>
+                <text x="16" y="312" fill="#f8fafc" font-size="10">White: vestibular reflection</text>
+                <text x="16" y="328" fill="#38bdf8" font-size="10">Blue: tray, 2 mm short; frenum notch 1 mm</text>
+                <text x="250" y="312" fill="#34d399" font-size="10">Green: 4 stops</text>
+                <text x="250" y="328" fill="#34d399" font-size="10">2 mm square</text>
+            </g>
+
+            <!-- Right top: mandibular outline -->
+            <g transform="translate(420, 50)">
+                <rect width="370" height="170" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="185" y="22" fill="#7dd3fc" font-size="11.5" font-weight="700" text-anchor="middle">MANDIBULAR CAST</text>
+                <path d="M60 140 C60 60 120 40 185 40 C250 40 310 60 310 140" fill="none" stroke="#38bdf8" stroke-width="16" stroke-opacity="0.25"/>
+                <path d="M60 140 C60 60 120 40 185 40 C250 40 310 60 310 140" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5,3"/>
+                <ellipse cx="60" cy="146" rx="14" ry="10" fill="#ef4444" fill-opacity="0.6" stroke="#fca5a5"/>
+                <ellipse cx="310" cy="146" rx="14" ry="10" fill="#ef4444" fill-opacity="0.6" stroke="#fca5a5"/>
+                <text x="185" y="96" fill="#cbd5e1" font-size="10.2" text-anchor="middle">Tray: just beyond retromolar pad</text>
+                <text x="185" y="112" fill="#fca5a5" font-size="10.2" text-anchor="middle">Spacer: does NOT cover the pad (red)</text>
+                <text x="185" y="128" fill="#cbd5e1" font-size="10.2" text-anchor="middle">Handles: 1 anterior + 2 auxiliary molar</text>
+            </g>
+
+            <!-- Right bottom: three tray types -->
+            <g transform="translate(420, 232)">
+                <rect width="370" height="158" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="185" y="22" fill="#38bdf8" font-size="11.5" font-weight="700" text-anchor="middle">THREE TYPES (BY RIDGE)</text>
+                <rect x="14" y="36" width="108" height="108" fill="#0b1329" stroke="#38bdf8" rx="6"/>
+                <text x="68" y="58" fill="#7dd3fc" font-size="10.5" font-weight="700" text-anchor="middle">SPACER</text>
+                <text x="68" y="80" fill="#cbd5e1" font-size="9.6" text-anchor="middle">Ideal ridge</text>
+                <text x="68" y="98" fill="#cbd5e1" font-size="9.6" text-anchor="middle">2 mm wax + stops</text>
+                <text x="68" y="116" fill="#cbd5e1" font-size="9.6" text-anchor="middle">Uniform pressure</text>
+                <rect x="131" y="36" width="108" height="108" fill="#0b1329" stroke="#34d399" rx="6"/>
+                <text x="185" y="58" fill="#34d399" font-size="10.5" font-weight="700" text-anchor="middle">RELIEF</text>
+                <text x="185" y="80" fill="#cbd5e1" font-size="9.6" text-anchor="middle">Close fitting</text>
+                <text x="185" y="98" fill="#cbd5e1" font-size="9.6" text-anchor="middle">1 wax layer on</text>
+                <text x="185" y="116" fill="#cbd5e1" font-size="9.6" text-anchor="middle">papilla / raphe</text>
+                <text x="185" y="132" fill="#cbd5e1" font-size="9.6" text-anchor="middle">Selective</text>
+                <rect x="248" y="36" width="108" height="108" fill="#0b1329" stroke="#fbbf24" rx="6"/>
+                <text x="302" y="58" fill="#fbbf24" font-size="10.5" font-weight="700" text-anchor="middle">WINDOW</text>
+                <text x="302" y="80" fill="#cbd5e1" font-size="9.6" text-anchor="middle">Flabby anterior</text>
+                <text x="302" y="98" fill="#cbd5e1" font-size="9.6" text-anchor="middle">area left open</text>
+                <text x="302" y="116" fill="#cbd5e1" font-size="9.6" text-anchor="middle">Minimal pressure</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch04_border_moulding" in ch_id:
+        return '''<svg viewBox="0 0 820 430" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="430" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="14.5" font-weight="700" text-anchor="middle">BORDER MOULDING SEQUENCE (TPR p282-290; TP2 p101-109)</text>
+
+            <!-- Maxilla -->
+            <g transform="translate(30, 50)">
+                <rect width="370" height="356" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="185" y="24" fill="#7dd3fc" font-size="11.5" font-weight="700" text-anchor="middle">MAXILLARY TRAY: 4 SECTIONS</text>
+                <path d="M80 200 C64 130 100 54 185 48 C270 54 306 130 290 200" fill="none" stroke="#334155" stroke-width="14"/>
+                <path d="M150 52 Q185 44 220 52" fill="none" stroke="#38bdf8" stroke-width="8"/>
+                <path d="M96 100 Q110 70 150 54 M220 54 Q260 70 274 100" fill="none" stroke="#34d399" stroke-width="8"/>
+                <path d="M82 190 Q80 140 96 104 M274 104 Q290 140 288 190" fill="none" stroke="#fbbf24" stroke-width="8"/>
+                <path d="M84 204 Q185 222 286 204" fill="none" stroke="#f472b6" stroke-width="8"/>
+                <text x="185" y="74" fill="#38bdf8" font-size="12" font-weight="700" text-anchor="middle">a</text>
+                <text x="122" y="94" fill="#34d399" font-size="12" font-weight="700">b</text>
+                <text x="104" y="160" fill="#fbbf24" font-size="12" font-weight="700">c</text>
+                <text x="185" y="200" fill="#f472b6" font-size="12" font-weight="700" text-anchor="middle">d</text>
+                <text x="16" y="246" fill="#38bdf8" font-size="10.2">a Labial: lip up, out-down-in; pucker, suck finger</text>
+                <text x="16" y="266" fill="#34d399" font-size="10.2">b Buccal frenum: cheek back-forward; pucker, smile</text>
+                <text x="16" y="286" fill="#fbbf24" font-size="10.2">c Distobuccal: open wide, close, side to side</text>
+                <text x="30" y="302" fill="#fbbf24" font-size="9.6">(width + depth; coronoid process)</text>
+                <text x="16" y="322" fill="#f472b6" font-size="10.2">d PPS: say 'ah' in short bursts</text>
+                <text x="16" y="342" fill="#94a3b8" font-size="9.6">Passive lip/cheek pull: outwards, DOWNWARDS, inwards</text>
+            </g>
+
+            <!-- Mandible -->
+            <g transform="translate(420, 50)">
+                <rect width="370" height="356" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="185" y="24" fill="#7dd3fc" font-size="11.5" font-weight="700" text-anchor="middle">MANDIBULAR TRAY: 6 SECTIONS</text>
+                <path d="M70 190 C70 100 120 56 185 56 C250 56 300 100 300 190" fill="none" stroke="#38bdf8" stroke-width="6" stroke-opacity="0.35"/>
+                <path d="M160 52 Q185 46 210 52" fill="none" stroke="#38bdf8" stroke-width="8"/>
+                <path d="M92 100 Q120 62 160 52 M210 52 Q250 62 278 100" fill="none" stroke="#34d399" stroke-width="8"/>
+                <path d="M66 190 Q64 140 90 104 M280 104 Q306 140 304 190" fill="none" stroke="#fbbf24" stroke-width="8"/>
+                <path d="M150 88 Q185 78 220 88" fill="none" stroke="#a78bfa" stroke-width="7"/>
+                <path d="M112 150 Q122 112 148 92 M222 92 Q248 112 258 150" fill="none" stroke="#f472b6" stroke-width="7"/>
+                <path d="M106 188 L112 154 M264 188 L258 154" fill="none" stroke="#fb923c" stroke-width="7"/>
+                <text x="185" y="44" fill="#38bdf8" font-size="12" font-weight="700" text-anchor="middle">a</text>
+                <text x="100" y="74" fill="#34d399" font-size="12" font-weight="700">b</text>
+                <text x="44" y="150" fill="#fbbf24" font-size="12" font-weight="700">c</text>
+                <text x="185" y="104" fill="#a78bfa" font-size="12" font-weight="700" text-anchor="middle">d</text>
+                <text x="132" y="140" fill="#f472b6" font-size="12" font-weight="700">e</text>
+                <text x="120" y="184" fill="#fb923c" font-size="12" font-weight="700">f</text>
+                <text x="16" y="224" fill="#38bdf8" font-size="10">a Labial: lip out-UP-in</text>
+                <text x="16" y="242" fill="#34d399" font-size="10">b Buccal frenum: cheek out-up-in, back-forward; pucker, smile</text>
+                <text x="16" y="260" fill="#fbbf24" font-size="10">c Distobuccal + masseteric notch: close against pressure</text>
+                <text x="16" y="278" fill="#a78bfa" font-size="10">d Anterior lingual: tongue out (length), on palate (width)</text>
+                <text x="16" y="296" fill="#f472b6" font-size="10">e Middle lingual: tongue out, lick upper lip side to side</text>
+                <text x="16" y="314" fill="#fb923c" font-size="10">f Distolingual: retromylohyoid curtain</text>
+                <text x="30" y="330" fill="#fb923c" font-size="9.6">(superior constrictor + medial pterygoid, TP2)</text>
+                <text x="16" y="348" fill="#94a3b8" font-size="9.6">Check: open wide (no notch); tongue over upper lip</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch04_final_impressions" in ch_id:
+        return '''<svg viewBox="0 0 820 400" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="400" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="14.5" font-weight="700" text-anchor="middle">TRAY PREPARATION &amp; WINDOW TRAY IMPRESSION (TPR p300-309)</text>
+
+            <!-- Left: tray border cross-section -->
+            <g transform="translate(30, 50)">
+                <rect width="370" height="326" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="185" y="24" fill="#7dd3fc" font-size="11.5" font-weight="700" text-anchor="middle">BORDER AFTER MOULDING (SECTION)</text>
+                <path d="M60 230 L60 90 Q60 60 100 60 L300 60" fill="none" stroke="#38bdf8" stroke-width="10"/>
+                <path d="M48 250 Q40 240 44 220 L50 210 Q60 205 72 210 L76 230 Q76 252 60 256 Z" fill="#16a34a" fill-opacity="0.85" stroke="#34d399"/>
+                <path d="M44 220 Q40 236 48 250" fill="none" stroke="#f87171" stroke-width="2.4" stroke-dasharray="4,2"/>
+                <path d="M76 230 Q76 252 60 256" fill="none" stroke="#f87171" stroke-width="2.4" stroke-dasharray="4,2"/>
+                <text x="96" y="236" fill="#34d399" font-size="10.5" font-weight="700">Greenstick border</text>
+                <text x="96" y="254" fill="#f87171" font-size="10.2">Cut back 0.5-1 mm: inner,</text>
+                <text x="96" y="270" fill="#f87171" font-size="10.2">outer and top surfaces</text>
+                <circle cx="160" cy="60" r="5" fill="#0b1329" stroke="#fbbf24" stroke-width="2"/>
+                <circle cx="220" cy="60" r="5" fill="#0b1329" stroke="#fbbf24" stroke-width="2"/>
+                <text x="190" y="90" fill="#fbbf24" font-size="10.2" text-anchor="middle">Escape holes (relief areas)</text>
+                <rect x="280" y="66" width="40" height="14" fill="#f472b6" fill-opacity="0.8"/>
+                <text x="300" y="104" fill="#f472b6" font-size="10.2" font-weight="700" text-anchor="middle">PPS material</text>
+                <text x="300" y="120" fill="#f472b6" font-size="10.2" text-anchor="middle">NOT removed</text>
+                <text x="16" y="296" fill="#cbd5e1" font-size="10">PPS kept: seals, guides seating, stops throat flow</text>
+                <text x="16" y="314" fill="#94a3b8" font-size="9.6">TP2: flange 2.5-3 mm; lower holes 10 mm apart</text>
+            </g>
+
+            <!-- Right: window tray -->
+            <g transform="translate(420, 50)">
+                <rect width="370" height="326" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="185" y="24" fill="#38bdf8" font-size="11.5" font-weight="700" text-anchor="middle">WINDOW TRAY: FLABBY ANTERIOR RIDGE</text>
+                <path d="M40 220 Q40 120 120 100 Q185 86 250 100 Q330 120 330 220 Z" fill="#7f1d1d" fill-opacity="0.55" stroke="#fca5a5"/>
+                <path d="M150 96 Q185 70 220 96 Q205 112 185 114 Q165 112 150 96 Z" fill="#fca5a5" fill-opacity="0.8"/>
+                <path d="M40 200 Q40 112 120 90 L150 86 M220 86 L250 90 Q330 112 330 200" fill="none" stroke="#38bdf8" stroke-width="7"/>
+                <path d="M46 206 Q46 120 122 98 M248 98 Q324 120 324 206" fill="none" stroke="#fbbf24" stroke-width="4"/>
+                <path d="M150 84 Q185 62 220 84" fill="none" stroke="#f8fafc" stroke-width="5" stroke-dasharray="3,3"/>
+                <text x="185" y="56" fill="#f8fafc" font-size="10.5" font-weight="700" text-anchor="middle">Impression plaster in window</text>
+                <text x="185" y="140" fill="#fee2e2" font-size="10.2" text-anchor="middle">Flabby tissue: minimal pressure</text>
+                <text x="185" y="190" fill="#fbbf24" font-size="10.2" text-anchor="middle">ZOE under close-fitting tray</text>
+                <text x="185" y="206" fill="#fbbf24" font-size="10.2" text-anchor="middle">= controlled pressure elsewhere</text>
+                <text x="16" y="250" fill="#cbd5e1" font-size="10">1. Greenstick border moulding</text>
+                <text x="16" y="268" fill="#cbd5e1" font-size="10">2. ZOE wash impression</text>
+                <text x="16" y="286" fill="#cbd5e1" font-size="10">3. Reinsert, inject plaster into window</text>
+                <text x="16" y="304" fill="#cbd5e1" font-size="10">4. Separating medium on plaster, pour cast</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch04_definitive_cast_indexing" in ch_id:
+        return '''<svg viewBox="0 0 820 410" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="410" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="14.5" font-weight="700" text-anchor="middle">BEADING, BOXING &amp; INDEXING THE MASTER CAST (TPR p321-335)</text>
+
+            <!-- Left: beaded and boxed section -->
+            <g transform="translate(30, 50)">
+                <rect width="370" height="336" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="185" y="24" fill="#7dd3fc" font-size="11.5" font-weight="700" text-anchor="middle">BEADED + BOXED IMPRESSION (SECTION)</text>
+                <rect x="60" y="60" width="16" height="200" fill="#e2e8f0" fill-opacity="0.85"/>
+                <rect x="294" y="60" width="16" height="200" fill="#e2e8f0" fill-opacity="0.85"/>
+                <path d="M100 250 Q110 180 140 172 Q185 162 230 172 Q260 180 270 250 Z" fill="#334155" stroke="#94a3b8"/>
+                <path d="M104 246 Q114 186 142 178 Q185 168 228 178 Q256 186 266 246" fill="none" stroke="#fbbf24" stroke-width="5"/>
+                <rect x="76" y="226" width="26" height="10" fill="#3b82f6"/>
+                <rect x="268" y="226" width="26" height="10" fill="#3b82f6"/>
+                <line x1="40" y1="60" x2="40" y2="170" stroke="#34d399" stroke-width="1.5"/>
+                <text x="36" y="120" fill="#34d399" font-size="10" text-anchor="end" transform="rotate(-90 36 120)">10-15 mm</text>
+                <line x1="20" y1="270" x2="350" y2="270" stroke="#64748b" stroke-width="1.5"/>
+                <text x="68" y="54" fill="#e2e8f0" font-size="10.2" font-weight="700">Boxing wax (white)</text>
+                <text x="185" y="206" fill="#fbbf24" font-size="10.2" text-anchor="middle">Impression (ZOE)</text>
+                <text x="185" y="240" fill="#cbd5e1" font-size="10" text-anchor="middle">Tray</text>
+                <text x="16" y="292" fill="#3b82f6" font-size="10.2" font-weight="700">Beading (blue): 4 mm wide, 3-4 mm below border</text>
+                <text x="16" y="310" fill="#34d399" font-size="10.2">Boxing: 10-15 mm (TPR) / at least 13 mm (TP2)</text>
+                <text x="16" y="328" fill="#94a3b8" font-size="9.8">Ridges parallel to floor; plaster-pumice 1:1 alternative</text>
+            </g>
+
+            <!-- Right: indexing -->
+            <g transform="translate(420, 50)">
+                <rect width="370" height="336" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="185" y="24" fill="#38bdf8" font-size="11.5" font-weight="700" text-anchor="middle">CAST BASE INDEXING</text>
+                <path d="M30 170 C26 100 60 50 100 46 C140 50 174 100 170 170 Z" fill="#1e3a5f" stroke="#7dd3fc"/>
+                <line x1="100" y1="56" x2="100" y2="164" stroke="#fbbf24" stroke-width="5"/>
+                <line x1="38" y1="114" x2="162" y2="114" stroke="#fbbf24" stroke-width="5"/>
+                <text x="100" y="192" fill="#fbbf24" font-size="10.5" font-weight="700" text-anchor="middle">GROOVES</text>
+                <text x="100" y="208" fill="#cbd5e1" font-size="9.8" text-anchor="middle">2 perpendicular V,</text>
+                <text x="100" y="222" fill="#cbd5e1" font-size="9.8" text-anchor="middle">5 mm deep</text>
+                <path d="M200 170 C196 100 230 50 270 46 C310 50 344 100 340 170 Z" fill="#1e3a5f" stroke="#7dd3fc"/>
+                <path d="M262 46 L270 60 L278 47" fill="#0b1329" stroke="#f472b6" stroke-width="2"/>
+                <path d="M200 156 L214 164 L201 170" fill="#0b1329" stroke="#f472b6" stroke-width="2"/>
+                <path d="M340 156 L326 164 L339 170" fill="#0b1329" stroke="#f472b6" stroke-width="2"/>
+                <text x="270" y="192" fill="#f472b6" font-size="10.5" font-weight="700" text-anchor="middle">NOTCHES</text>
+                <text x="270" y="208" fill="#cbd5e1" font-size="9.8" text-anchor="middle">3: 1 anterior,</text>
+                <text x="270" y="222" fill="#cbd5e1" font-size="9.8" text-anchor="middle">2 posterior; lost on trim</text>
+                <rect x="40" y="246" width="290" height="20" fill="#475569" stroke="#cbd5e1"/>
+                <rect x="40" y="266" width="290" height="16" fill="#38bdf8" fill-opacity="0.6" stroke="#7dd3fc"/>
+                <text x="185" y="260" fill="#f8fafc" font-size="9.8" text-anchor="middle">Female plate (in cast)</text>
+                <text x="185" y="278" fill="#0b1329" font-size="9.8" font-weight="700" text-anchor="middle">Male plate (in mounting)</text>
+                <text x="185" y="304" fill="#34d399" font-size="10.2" font-weight="700" text-anchor="middle">SPLIT REMOUNTING PLATES + locking pin</text>
+                <text x="185" y="322" fill="#cbd5e1" font-size="9.8" text-anchor="middle">Precise, fast remount | expensive, slower</text>
             </g>
         </svg>'''
 
@@ -688,6 +913,22 @@ LAYMAN_ANALOGIES = {
     "cd_ch04_special_tray_prep_tp2_ch06": {
         "title": "Four Stilts Holding a Uniform Paint Gap",
         "analogy": "The 2 mm wax spacer reserves uniform room for elastic impression material like a gap gauge, while the four tissue stoppers act as tiny stilts resting directly on the cast so the tray seats at the exact same depth every time without squashing the ridge."
+    },
+    "cd_ch04_custom_trays": {
+        "title": "Three Moulds for Three Kinds of Ground",
+        "analogy": "A builder pours concrete differently on firm rock, on rock with a soft spot, and on marsh. The spaced tray is the even formwork for firm rock; the relieved close-fitting tray leaves a pad over the soft spot; the window tray simply leaves the marshy patch open so it can be filled gently without being squashed."
+    },
+    "cd_ch04_border_moulding": {
+        "title": "Tailoring the Hem While the Wearer Moves",
+        "analogy": "A tailor pins a trouser hem while the customer walks, sits and climbs a step, so the hem is long enough to look right but never catches. Border moulding pins the denture's hem: the lips, cheeks and tongue move through their normal actions so the flange fills the sulcus without being kicked loose."
+    },
+    "cd_ch04_final_impressions": {
+        "title": "The Final Fingerprint After the Rough Sketch",
+        "analogy": "The preliminary impression is a rough sketch; the final impression is the signed fingerprint. The tray is trimmed back so a thin wash can flow, holes let the excess escape instead of pushing tissue, and the seal material at the back is left in place like a gasket so the fingerprint is taken with the door already closed."
+    },
+    "cd_ch04_definitive_cast_indexing": {
+        "title": "A Mould With a Rim and a Docking Key",
+        "analogy": "Beading is the rim on a cake tin that keeps the edge of the cake full and rounded; boxing is the tin wall that gives the base its shape. Indexing is the docking key cut into the base, so the cast can leave the articulator for processing and click back into exactly the same place for remounting."
     }
 }
 
@@ -751,5 +992,33 @@ FLASHCARDS = {
         {"q": "Acrylic P:L ratio & 6 polymerization stages?", "a": "3:1 by vol. Wet sandy, early stringy, late stringy (start), dough (workable), rubbery (never touch), stiff."},
         {"q": "Special tray handle dimensions & authors?", "a": "3-4 x 8 x 8 mm parallel to long axis of teeth. Dresen = 1 anterior; Merkerly = 3 (1 ant + 2 post)."},
         {"q": "Storage for acrylic vs shellac special trays?", "a": "Acrylic: in water; Shellac: cool dry place."}
+    ],
+    "cd_ch04_custom_trays": [
+        {"q": "Name the three types of custom tray and their indications.", "a": "With spacer: ideal ridge. With relief (close fitting): papilla on crest, tender midpalatine suture, sharp mandibular crest. With window: flabby displaceable tissue."},
+        {"q": "Spacer and stop dimensions?", "a": "Spacer 2 mm thick, 2 mm short of the tray, stops at AVL (maxilla), off the retromolar pad (mandible); four 2 mm square stops, 2 canine + 2 molar on the crest."},
+        {"q": "Maxillary custom tray distal outline?", "a": "Line joining the hamular notches, 2 mm posterior to the fovea palatine; frena notched 1 mm."},
+        {"q": "Why wait 24 h before using a self-cure tray?", "a": "Autopolymerizing resin changes dimension for 24 h after fabrication."},
+        {"q": "Tray handle dimensions and number?", "a": "8 mm high, 8 mm wide, 4 mm thick; maxilla 1 midline handle, mandible 3 (1 anterior + 2 auxiliary molar)."}
+    ],
+    "cd_ch04_border_moulding": [
+        {"q": "Main purpose of border moulding?", "a": "To create a peripheral seal (synonym: peripheral tracing)."},
+        {"q": "Greenstick sectional sequence?", "a": "Soften - place - temper (about 50 deg C) - form - insert - mould - remove - chill - trim."},
+        {"q": "Material of choice for single-step border moulding?", "a": "Putty or heavy body elastomers (TPR); polyether (TP2). Greenstick cannot be used."},
+        {"q": "How is the masseteric notch recorded?", "a": "Patient closes against resistance / while the dentist presses the tray down; masseter acts on buccinator."},
+        {"q": "Muscles of the retromylohyoid curtain?", "a": "Superior constrictor (protrude tongue) and medial pterygoid (close forcefully against resistance)."}
+    ],
+    "cd_ch04_final_impressions": [
+        {"q": "Three methods of final impression?", "a": "Custom trays, stock trays, record bases with occlusal rims."},
+        {"q": "Tray preparation after border moulding?", "a": "Remove spacer; cut back 0.5-1 mm inner, outer, top; keep PPS material; drill escape holes."},
+        {"q": "Final material for relief, spacer and window trays?", "a": "Relief: ZOE. Spacer: medium/regular or monophase elastomer. Window: impression plaster + ZOE, or light + medium body."},
+        {"q": "Name four fluid waxes and proponents.", "a": "Iowa (Smith), Korecta no. 4 (Applegate), Adaptol (Kaye), H-L physiologic paste (Harkins)."},
+        {"q": "How is a final impression disinfected?", "a": "Iodophor or 2% glutaraldehyde for 10 min."}
+    ],
+    "cd_ch04_definitive_cast_indexing": [
+        {"q": "Beading and boxing dimensions?", "a": "Beading 4 mm wide, 3-4 mm below border; boxing 10-15 mm (TPR) / at least 13 mm (TP2) above highest point."},
+        {"q": "Why pumice in plaster boxing?", "a": "1:1 plaster:pumice; pumice weakens the set plaster so the cast separates easily."},
+        {"q": "Purposes of indexing?", "a": "Verify jaw relations (split cast); check processing errors and refine occlusion (remounting)."},
+        {"q": "Groove vs notch indexing?", "a": "Groove: 2 perpendicular V grooves 5 mm deep, survive trimming. Notch: 3 V/C corner notches, lost on trimming, useful for deep sulci."},
+        {"q": "Split remounting plate advantages and disadvantages?", "a": "Precise fit, rapid remount; expensive and more time to attach."}
     ]
 }
