@@ -1558,6 +1558,105 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Deep notch, strong muscles, single denture."
             }
         ]
+    },
+    "cd_ch16_single_denture_occlusal_plane": {
+        "title": "Methods of Occlusal Plane Correction (TPR p942-947)",
+        "types": [
+            {
+                "name": "Swenson",
+                "badge": "Method 1",
+                "hemodynamics": "Trial Arrangement",
+                "summary": "Pencil marks on the mounted cast guide the grinding."
+            },
+            {
+                "name": "Yurkstas",
+                "badge": "Method 2",
+                "hemodynamics": "U-shaped Metal Template",
+                "summary": "Slightly convex on the lower surface."
+            },
+            {
+                "name": "Bruce",
+                "badge": "Method 3",
+                "hemodynamics": "Acrylic Template",
+                "summary": "Natural teeth reduced until it seats."
+            },
+            {
+                "name": "Boucher",
+                "badge": "Method 4",
+                "hemodynamics": "Porcelain Teeth",
+                "summary": "Porcelain grinds the stone teeth."
+            }
+        ]
+    },
+    "cd_ch16_single_denture_teeth_balance": {
+        "title": "Methods of Balanced Setting (TPR p950-952)",
+        "types": [
+            {
+                "name": "Stansbury",
+                "badge": "1928",
+                "hemodynamics": "Compound and Carding Wax",
+                "summary": "First functional chew-in technique."
+            },
+            {
+                "name": "Vig",
+                "badge": "1964",
+                "hemodynamics": "Acrylic Fin",
+                "summary": "The fin maintains the vertical dimension."
+            },
+            {
+                "name": "Sharry",
+                "badge": "Chew-in",
+                "hemodynamics": "Soft Wax Rim",
+                "summary": "Starts at an increased vertical dimension."
+            },
+            {
+                "name": "Rudd",
+                "badge": "Chew-in",
+                "hemodynamics": "Two Maxillary Bases",
+                "summary": "Baseplate wax with red counter wax."
+            },
+            {
+                "name": "Articulator Equilibration",
+                "badge": "Most Used",
+                "hemodynamics": "Eccentric Records",
+                "summary": "For unstable bases and poor neuromuscular control."
+            }
+        ]
+    },
+    "cd_ch16_combination_syndrome": {
+        "title": "Kelly's Features of Combination Syndrome (TPR p955-956)",
+        "types": [
+            {
+                "name": "Anterior Maxilla",
+                "badge": "Feature 1",
+                "hemodynamics": "Bone Loss",
+                "summary": "Replaced by flabby fibrous tissue."
+            },
+            {
+                "name": "Hard Palate",
+                "badge": "Feature 2",
+                "hemodynamics": "Papillary Hyperplasia",
+                "summary": "Negative pressure under the denture."
+            },
+            {
+                "name": "Tuberosity",
+                "badge": "Feature 3",
+                "hemodynamics": "Down Growth",
+                "summary": "Fibrous enlargement."
+            },
+            {
+                "name": "Lower Anteriors",
+                "badge": "Feature 4",
+                "hemodynamics": "Supraeruption",
+                "summary": "Periodontal support falls."
+            },
+            {
+                "name": "Posterior Mandible",
+                "badge": "Feature 5",
+                "hemodynamics": "Bone Loss",
+                "summary": "Under the distal extension prosthesis."
+            }
+        ]
     }
 }
 
@@ -2073,6 +2172,54 @@ COMPARISON_PAIRS = [
                 "Two pillars | Keeps the occlusomucosal relation"
             ]
         ]
+    },
+    {
+        "id": "comp_chewin_vs_articulator",
+        "title": "Functional Chew-in vs Articulator Equilibration",
+        "table": [
+            [
+                "Functional chew-in",
+                "Most accurate",
+                "Stable base and good control | Stansbury, Vig, Sharry, Rudd"
+            ],
+            [
+                "Articulator equilibration",
+                "Most commonly used",
+                "Unstable base, poor control | Eccentric records"
+            ]
+        ]
+    },
+    {
+        "id": "comp_yurkstas_vs_bruce",
+        "title": "Yurkstas vs Bruce Template",
+        "table": [
+            [
+                "Yurkstas",
+                "U-shaped metal, ready made shape",
+                "Finds the high cusps | Cast then marked"
+            ],
+            [
+                "Bruce",
+                "Acrylic, made on the altered cast",
+                "Checks the reduction | Grind until it seats"
+            ]
+        ]
+    },
+    {
+        "id": "comp_combination_seq1_vs_seq2",
+        "title": "Combination Syndrome: Sequence 1 vs Sequence 2",
+        "table": [
+            [
+                "Sequence 1",
+                "Starts in the anterior maxilla",
+                "Load on the lower anteriors | Proprioception"
+            ],
+            [
+                "Sequence 2 (Craddock)",
+                "Starts in the posterior mandible",
+                "Distal extension ridge resorbs | Same cycle follows"
+            ]
+        ]
     }
 ]
 
@@ -2419,6 +2566,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Two wooden sticks waxed across the teeth of a lower denture.",
         "diagnosis": "Fractured denture reassembled for repair.",
         "viva_pearl": "Sticky wax with wooden sticks holds the pieces while the stone cast is poured (TPR p921-923)."
+    },
+    {
+        "id": "spot_ch16_u_template",
+        "title": "U-shaped Metal Plate",
+        "clue": "A thin U-shaped metal plate, slightly convex below, lies on the lower natural teeth.",
+        "diagnosis": "Yurkstas occlusal template.",
+        "viva_pearl": "It identifies the cusps to be adjusted before a single complete denture (TPR p942)."
+    },
+    {
+        "id": "spot_ch16_supraerupted_premolar",
+        "title": "A Premolar Above the Line",
+        "clue": "Lower cast with one premolar standing above the occlusal plane, opposing an edentulous maxilla.",
+        "diagnosis": "Supraerupted tooth deranging the occlusal plane.",
+        "viva_pearl": "Correct by selective grinding before the final impression (TPR p941-947)."
+    },
+    {
+        "id": "spot_ch16_amalgam_stops",
+        "title": "Silver Areas in Acrylic Teeth",
+        "clue": "Acrylic denture teeth with metallic restorations following the articulating paper marks.",
+        "diagnosis": "Acrylic resin teeth with amalgam stops.",
+        "viva_pearl": "Recommended by Winkler; wears better than acrylic alone (TPR p949)."
+    },
+    {
+        "id": "spot_ch16_combination",
+        "title": "Upper Denture, Lower Incisors Only",
+        "clue": "Occlusal plane is high in front and low behind; the anterior ridge is flabby and the tuberosities are large.",
+        "diagnosis": "Combination syndrome.",
+        "viva_pearl": "Kelly, 1972; fulcrum in the cuspid-bicuspid region (TPR p955-958)."
     }
 ]
 

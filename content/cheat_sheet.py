@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture)
 """
 
 CHAPTERS = [
@@ -262,6 +262,19 @@ CHAPTERS = [
 * **Frenum:** labial and lingual; buccal rarely. Deep notch = lost seal, midline fracture.
 * **Tori:** peak by third decade; upper relieve, lower **remove all**. **Meyer:** saw-tooth, razor-like, spiny.
 * **Vestibuloplasty:** advancement; secondary epithelialization (**50% relapse**); graft (**best**)."""
+            },
+            {
+                "title": "18. Single Complete Denture (TPR Ch 16 p935-960 | TP2 Ch 15 p270-275)",
+                "content": """* **Primary consideration:** preservation. **Retained longest:** mandibular canines, then incisors.
+* **Plane correction:** Swenson (trial arrangement), Yurkstas (**U-shaped metal**), Bruce (**acrylic template**), Boucher (**porcelain teeth**).
+* **Records:** alginate for the dentulous arch, Niswonger for height, static centric.
+* **Teeth:** gold best; porcelain wears natural teeth; acrylic loses height; amalgam stops (Winkler); IPN resin.
+* **Attrited** teeth: cuspless. **Unattrited:** anatomic. **Gold crowns:** acrylic (TP2).
+* **Chew-in:** Stansbury **1928**, Vig **1964** (acrylic fin), Sharry (raised height), Rudd (two bases). Most accurate. **Articulator equilibration** most used.
+* **Mandibular:** irradiation or trauma; implants best.
+* **Combination syndrome:** Kelly **1972** (5 features), Saunders **1978** (6 more), Craddock sequence 2 (TP2). Fulcrum **cuspid-bicuspid**.
+* **Prevent:** base to the retromolar pad, minimum anterior contact, keep posterior teeth, implants, overdenture, relines.
+* **Fracture (TP2):** anterior load, deep notch, masseter; use a cast metal base."""
             }
         ],
         "comparisons": [],

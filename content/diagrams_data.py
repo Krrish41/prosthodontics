@@ -4155,6 +4155,215 @@ def generate_svg_schematic(ch_id, title):
             </g>
             </svg>'''
 
+    elif "cd_ch16_single_denture_occlusal_plane" in ch_id:
+        return '''<svg viewBox="0 0 820 490" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="490" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">OCCLUSAL PLANE CORRECTION (TPR p941-947; TP2 p271-272)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="236" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">THE PROBLEM</text>
+            <path d="M30 150 H354 V186 Q192 200 30 186 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="1.5" />
+            <rect x="44" y="106" width="28" height="48" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="77" y="106" width="28" height="48" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="110" y="106" width="28" height="48" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="143" y="106" width="28" height="48" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="176" y="106" width="28" height="48" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="209" y="84" width="28" height="70" rx="7" fill="#fca5a5" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="242" y="106" width="28" height="48" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="275" y="106" width="28" height="48" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="308" y="106" width="28" height="48" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <path d="M36 104 H348" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 4"/>
+            <text x="223" y="60" fill="#fda4af" font-size="12.5" text-anchor="middle" font-weight="700">Supraerupted premolar</text>
+            <path d="M223 65 L223 80 M226.8 73.0 L223 80 L219.2 73.0" fill="none" stroke="#fda4af" stroke-width="2.2" />
+            <text x="40" y="96" fill="#38bdf8" font-size="12" text-anchor="start" font-weight="700">Occlusal plane</text>
+            <text x="192" y="220" fill="#cbd5e1" font-size="12" text-anchor="middle">Also: malposed, tipped, irregular plane, less space</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="236" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">YURKSTAS TEMPLATE</text>
+            <path d="M100 196 V130 Q100 52 192 52 Q284 52 284 130 V196 H254 V132 Q254 84 192 84 Q130 84 130 132 V196 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="2" />
+            <text x="192" y="130" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">U-shaped</text>
+            <text x="192" y="147" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">metal plate</text>
+            <text x="192" y="220" fill="#cbd5e1" font-size="12" text-anchor="middle">Slightly convex lower surface finds the high cusps</text>
+            </g>
+            <g transform="translate(20, 294)">
+            <rect width="384" height="184" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">BRUCE TEMPLATE</text>
+            <path d="M20 122 H170 V146 H20 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="1.5" />
+            <rect x="28" y="88" width="29" height="38" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="63" y="88" width="29" height="38" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="98" y="72" width="29" height="54" rx="7" fill="#fca5a5" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="133" y="88" width="29" height="38" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="22" y="58" width="146" height="12" rx="4" fill="#38bdf8" stroke="#bae6fd" stroke-width="1.2"/>
+            <path d="M214 122 H364 V146 H214 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="1.5" />
+            <rect x="222" y="88" width="29" height="38" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="257" y="88" width="29" height="38" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="292" y="88" width="29" height="38" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="327" y="88" width="29" height="38" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="216" y="74" width="146" height="12" rx="4" fill="#38bdf8" stroke="#bae6fd" stroke-width="1.2"/>
+            <path d="M178 108 L206 108 M199.0 104.2 L206 108 L199.0 111.8" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <text x="95" y="46" fill="#fda4af" font-size="12.5" text-anchor="middle" font-weight="700">Template rocks</text>
+            <text x="289" y="46" fill="#a7f3d0" font-size="12.5" text-anchor="middle" font-weight="700">Template seats</text>
+            <text x="192" y="172" fill="#cbd5e1" font-size="12" text-anchor="middle">Grind the natural tooth until it seats</text>
+            </g>
+            <g transform="translate(416, 294)">
+            <rect width="384" height="184" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">FOUR METHODS</text>
+            <text x="14" y="54" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Swenson</text>
+            <text x="96" y="54" fill="#f8fafc" font-size="12" text-anchor="start">Trial arrangement, pencil marks</text>
+            <text x="14" y="81" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Yurkstas</text>
+            <text x="96" y="81" fill="#f8fafc" font-size="12" text-anchor="start">U-shaped metal template</text>
+            <text x="14" y="108" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Bruce</text>
+            <text x="96" y="108" fill="#f8fafc" font-size="12" text-anchor="start">Acrylic template, altered cast</text>
+            <text x="14" y="135" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Boucher</text>
+            <text x="96" y="135" fill="#f8fafc" font-size="12" text-anchor="start">Porcelain teeth grind the stone</text>
+            <text x="14" y="162" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">All</text>
+            <text x="96" y="162" fill="#f8fafc" font-size="12" text-anchor="start">The cast guides the natural teeth</text>
+            </g>
+            </svg>'''
+
+    elif "cd_ch16_single_denture_teeth_balance" in ch_id:
+        return '''<svg viewBox="0 0 820 502" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="502" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">BALANCING A SINGLE COMPLETE DENTURE (TPR p948-952)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="276" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">STANSBURY CHEW-IN (CORONAL)</text>
+            <path d="M30 62 Q110 34 190 62 L182 92 Q110 74 38 92 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="2" />
+            <path d="M44 90 L98 82 V160 Q84 146 74 142 Q56 146 50 166 Z" fill="#fda4af" stroke="#fb7185" stroke-width="1.5" /><path d="M176 90 L122 82 V160 Q136 146 146 142 Q164 146 170 166 Z" fill="#fda4af" stroke="#fb7185" stroke-width="1.5" />
+            <path d="M98 80 H122 V160 L110 174 L98 160 Z" fill="#92400e" stroke="#fbbf24" stroke-width="1.5" />
+            <path d="M58 236 V188 Q58 158 76 152 Q94 156 110 176 Q126 156 144 152 Q162 158 162 188 V236 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="2" />
+            <text x="110" y="216" fill="#0b1329" font-size="12" text-anchor="middle" font-weight="700">Lower molar</text>
+            <text x="208" y="70" fill="#f9a8d4" font-size="12" text-anchor="start" font-weight="700">Record base</text>
+            <text x="208" y="108" fill="#fda4af" font-size="12" text-anchor="start" font-weight="700">Carding wax</text>
+            <text x="208" y="125" fill="#f8fafc" font-size="12" text-anchor="start">moulded by chewing</text>
+            <text x="208" y="156" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Compound rim</text>
+            <text x="208" y="173" fill="#f8fafc" font-size="12" text-anchor="start">in the central fossa</text>
+            <text x="208" y="190" fill="#f8fafc" font-size="12" text-anchor="start">keeps the height</text>
+            <path d="M74 256 L24 256 M31.0 259.8 L24 256 L31.0 252.2" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <path d="M146 256 L196 256 M189.0 252.2 L196 256 L189.0 259.8" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <text x="110" y="260" fill="#fbbf24" font-size="12" text-anchor="middle" font-weight="700">Lateral</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="276" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">VIG'S MODIFICATION</text>
+            <path d="M30 62 Q110 34 190 62 L182 92 Q110 74 38 92 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="2" />
+            <path d="M44 90 L98 82 V160 Q84 146 74 142 Q56 146 50 166 Z" fill="#fda4af" stroke="#fb7185" stroke-width="1.5" /><path d="M176 90 L122 82 V160 Q136 146 146 142 Q164 146 170 166 Z" fill="#fda4af" stroke="#fb7185" stroke-width="1.5" />
+            <path d="M106 80 H114 V170 L110 176 L106 170 Z" fill="#38bdf8" stroke="#bae6fd" stroke-width="1.2" />
+            <path d="M58 236 V188 Q58 158 76 152 Q94 156 110 176 Q126 156 144 152 Q162 158 162 188 V236 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="2" />
+            <text x="110" y="216" fill="#0b1329" font-size="12" text-anchor="middle" font-weight="700">Lower molar</text>
+            <text x="208" y="100" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Vig, 1964</text>
+            <text x="208" y="120" fill="#f8fafc" font-size="12" text-anchor="start">Fin of acrylic resin</text>
+            <text x="208" y="137" fill="#f8fafc" font-size="12" text-anchor="start">replaces the</text>
+            <text x="208" y="154" fill="#f8fafc" font-size="12" text-anchor="start">compound rim</text>
+            <text x="192" y="260" fill="#cbd5e1" font-size="12" text-anchor="middle">Needs a stable base and good muscle control</text>
+            </g>
+            <g transform="translate(20, 334)">
+            <rect width="384" height="156" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">METHODS</text>
+            <text x="14" y="52" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Stansbury</text>
+            <text x="96" y="52" fill="#f8fafc" font-size="12" text-anchor="start">1928: first; compound and carding wax</text>
+            <text x="14" y="74" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Vig</text>
+            <text x="96" y="74" fill="#f8fafc" font-size="12" text-anchor="start">1964: acrylic fin</text>
+            <text x="14" y="96" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Sharry</text>
+            <text x="96" y="96" fill="#f8fafc" font-size="12" text-anchor="start">Soft wax rim at raised height</text>
+            <text x="14" y="118" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Rudd</text>
+            <text x="96" y="118" fill="#f8fafc" font-size="12" text-anchor="start">Two bases; baseplate and counter wax</text>
+            <text x="14" y="140" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Articulator</text>
+            <text x="96" y="140" fill="#f8fafc" font-size="12" text-anchor="start">Most used; base unstable</text>
+            </g>
+            <g transform="translate(416, 334)">
+            <rect width="384" height="156" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">TOOTH MATERIALS</text>
+            <text x="14" y="52" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Porcelain</text>
+            <text x="96" y="52" fill="#f8fafc" font-size="12" text-anchor="start">Keeps height, wears natural teeth</text>
+            <text x="14" y="74" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Acrylic</text>
+            <text x="96" y="74" fill="#f8fafc" font-size="12" text-anchor="start">Spares teeth, loses height</text>
+            <text x="14" y="96" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Gold</text>
+            <text x="96" y="96" fill="#f8fafc" font-size="12" text-anchor="start">Best to oppose natural teeth</text>
+            <text x="14" y="118" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Amalgam</text>
+            <text x="96" y="118" fill="#f8fafc" font-size="12" text-anchor="start">Stops in acrylic (Winkler)</text>
+            <text x="14" y="140" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">IPN resin</text>
+            <text x="96" y="140" fill="#f8fafc" font-size="12" text-anchor="start">Good wear resistance</text>
+            </g>
+            </svg>'''
+
+    elif "cd_ch16_combination_syndrome" in ch_id:
+        return '''<svg viewBox="0 0 820 568" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="568" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">COMBINATION SYNDROME: KELLY, 1972 (TPR p955-960; TP2 p272-275)</text>
+            <g transform="translate(20, 46)">
+            <rect width="464" height="316" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="232.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">FIVE FEATURES (LATERAL VIEW)</text>
+            <path d="M60 86 Q80 66 130 62 Q260 52 380 62 Q430 66 440 100 Q442 136 420 140 Q396 140 386 116 Q280 96 130 104 Q92 108 76 124 Q58 112 60 86 Z" fill="#fde68a" stroke="#fb7185" stroke-width="3" />
+            <path d="M50 94 Q48 134 74 140 Q100 118 140 116 Q280 108 384 130 Q396 158 424 156 L424 168 L120 146 L56 128 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="1.5" />
+            <g transform="rotate(6 100 146)"><rect x="88" y="140.0" width="30" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/></g>
+            <g transform="rotate(6 142 151)"><rect x="130" y="144.5" width="30" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/></g>
+            <g transform="rotate(6 184 156)"><rect x="172" y="149.0" width="30" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/></g>
+            <g transform="rotate(6 226 161)"><rect x="214" y="153.5" width="30" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/></g>
+            <g transform="rotate(6 268 166)"><rect x="256" y="158.0" width="30" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/></g>
+            <g transform="rotate(6 310 171)"><rect x="298" y="162.5" width="30" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/></g>
+            <g transform="rotate(6 352 176)"><rect x="340" y="167.0" width="30" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/></g>
+            <path d="M66 256 Q64 236 84 234 L170 236 Q190 252 240 256 Q340 262 440 240 V296 Q250 312 80 296 Q66 280 66 256 Z" fill="#fde68a" stroke="#fb7185" stroke-width="3" />
+            <path d="M180 234 Q300 246 436 226 V242 Q320 260 240 256 Q196 250 180 246 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="1.5" />
+            <path d="M82 238 L80 186 Q92 172 104 186 L102 238 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" />
+            <path d="M110 238 L108 186 Q120 172 132 186 L130 238 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" />
+            <path d="M138 238 L136 186 Q148 172 160 186 L158 238 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" />
+            <rect x="200" y="212.0" width="34" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="244" y="210.5" width="34" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="288" y="209.0" width="34" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="332" y="207.5" width="34" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="376" y="206.0" width="34" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <circle cx="250" cy="100" r="4" fill="#dc2626" stroke="none" stroke-width="1.3"/>
+            <circle cx="264" cy="105" r="4" fill="#dc2626" stroke="none" stroke-width="1.3"/>
+            <circle cx="278" cy="100" r="4" fill="#dc2626" stroke="none" stroke-width="1.3"/>
+            <circle cx="292" cy="105" r="4" fill="#dc2626" stroke="none" stroke-width="1.3"/>
+            <circle cx="306" cy="100" r="4" fill="#dc2626" stroke="none" stroke-width="1.3"/>
+            <circle cx="52" cy="74" r="10" fill="#fbbf24" stroke="#0b1329" stroke-width="1.3"/><text x="52" y="78.5" fill="#0b1329" font-size="12" text-anchor="middle" font-weight="700">1</text>
+            <circle cx="278" cy="78" r="10" fill="#fbbf24" stroke="#0b1329" stroke-width="1.3"/><text x="278" y="82.5" fill="#0b1329" font-size="12" text-anchor="middle" font-weight="700">2</text>
+            <circle cx="446" cy="126" r="10" fill="#fbbf24" stroke="#0b1329" stroke-width="1.3"/><text x="446" y="130.5" fill="#0b1329" font-size="12" text-anchor="middle" font-weight="700">3</text>
+            <circle cx="66" cy="212" r="10" fill="#fbbf24" stroke="#0b1329" stroke-width="1.3"/><text x="66" y="216.5" fill="#0b1329" font-size="12" text-anchor="middle" font-weight="700">4</text>
+            <circle cx="330" cy="278" r="10" fill="#fbbf24" stroke="#0b1329" stroke-width="1.3"/><text x="330" y="282.5" fill="#0b1329" font-size="12" text-anchor="middle" font-weight="700">5</text>
+            <path d="M184 170 L172 192 H196 Z" fill="#38bdf8" stroke="#bae6fd" stroke-width="1.2" />
+            <text x="18" y="52" fill="#cbd5e1" font-size="12" text-anchor="start">Anterior</text>
+            <text x="446" y="52" fill="#cbd5e1" font-size="12" text-anchor="end">Posterior</text>
+            </g>
+            <g transform="translate(496, 46)">
+            <rect width="304" height="316" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="152.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">KEY</text>
+            <text x="14" y="54" fill="#f8fafc" font-size="12" text-anchor="start">1  Anterior maxillary bone loss</text>
+            <text x="14" y="80" fill="#f8fafc" font-size="12" text-anchor="start">2  Papillary hyperplasia of the palate</text>
+            <text x="14" y="106" fill="#f8fafc" font-size="12" text-anchor="start">3  Enlarged tuberosity</text>
+            <text x="14" y="132" fill="#f8fafc" font-size="12" text-anchor="start">4  Supraerupted lower anteriors</text>
+            <text x="14" y="158" fill="#f8fafc" font-size="12" text-anchor="start">5  Bone loss under the lower base</text>
+            <text x="14" y="196" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Saunders et al., 1978, added:</text>
+            <text x="14" y="218" fill="#f8fafc" font-size="12" text-anchor="start">Lost height, plane discrepancy, forward</text>
+            <text x="14" y="236" fill="#f8fafc" font-size="12" text-anchor="start">mandible, lost stability, epulis</text>
+            <text x="14" y="254" fill="#f8fafc" font-size="12" text-anchor="start">fissuratum, periodontal problems</text>
+            <text x="14" y="280" fill="#38bdf8" font-size="12" text-anchor="start" font-weight="700">Blue triangle: fulcrum, canine-premolar</text>
+            <text x="14" y="301" fill="#a7f3d0" font-size="12" text-anchor="start" font-weight="700">Plane: up in front, down behind</text>
+            </g>
+            <g transform="translate(20, 374)">
+            <rect width="780" height="182" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">VICIOUS CYCLE</text>
+            <rect x="14" y="42" width="172" height="50" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="100.0" y="64.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Lower posterior</text><text x="100.0" y="80.0" fill="#f8fafc" font-size="12" text-anchor="middle">bone loss</text>
+            <rect x="206" y="42" width="172" height="50" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="292.0" y="64.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Anterior load rises,</text><text x="292.0" y="80.0" fill="#f8fafc" font-size="12" text-anchor="middle">anterior maxilla resorbs</text>
+            <rect x="398" y="42" width="172" height="50" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="484.0" y="64.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Plane tilts,</text><text x="484.0" y="80.0" fill="#f8fafc" font-size="12" text-anchor="middle">tuberosity grows</text>
+            <rect x="590" y="42" width="176" height="50" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="678.0" y="64.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Stability lost,</text><text x="678.0" y="80.0" fill="#f8fafc" font-size="12" text-anchor="middle">epulis fissuratum</text>
+            <rect x="590" y="122" width="176" height="50" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="678.0" y="144.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Lower anteriors</text><text x="678.0" y="160.0" fill="#f8fafc" font-size="12" text-anchor="middle">supraerupt</text>
+            <rect x="206" y="122" width="364" height="50" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="388.0" y="144.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Still more load on the anterior maxilla:</text><text x="388.0" y="160.0" fill="#f8fafc" font-size="12" text-anchor="middle">the cycle repeats</text>
+            <path d="M187 67 L204 67 M197.0 63.2 L204 67 L197.0 70.8" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <path d="M379 67 L396 67 M389.0 63.2 L396 67 L389.0 70.8" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <path d="M571 67 L588 67 M581.0 63.2 L588 67 L581.0 70.8" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <path d="M678 93 L678 119 M681.8 112.0 L678 119 L674.2 112.0" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <path d="M588 147 L573 147 M580.0 150.8 L573 147 L580.0 143.2" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <path d="M292 120 L292 95 M288.2 102.0 L292 95 L295.8 102.0" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <text x="100" y="144" fill="#cbd5e1" font-size="12" text-anchor="middle">TPR and TP2 sequence 2</text>
+            <text x="100" y="161" fill="#cbd5e1" font-size="12" text-anchor="middle">start here</text>
+            <path d="M100 128 L100 96 M96.2 103.0 L100 96 L103.8 103.0" fill="none" stroke="#cbd5e1" stroke-width="2.2" />
+            </g>
+            </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -4437,6 +4646,18 @@ LAYMAN_ANALOGIES = {
     "cd_ch15_denture_repair": {
         "title": "Mending a Broken Plank",
         "analogy": "Glue on a straight break fails at the first load. A carpenter cuts dovetails across the break, lays in a strip and then glues. If the plank snapped because it bridged a gap, the gap must be filled too."
+    },
+    "cd_ch16_single_denture_occlusal_plane": {
+        "title": "Levelling the Floor Before the Cupboard",
+        "analogy": "A new cupboard rocks if one floor tile stands proud. You do not cut the cupboard to fit the bad tile. You lay a straight edge across, mark the high tile and grind it down. The lower natural teeth are the floor."
+    },
+    "cd_ch16_single_denture_teeth_balance": {
+        "title": "Wax That Remembers the Dance",
+        "analogy": "Walk in fresh snow and your path stays there. In a chew-in, the lower teeth walk through soft wax and leave their exact path. The new teeth are then set to that path. If the ground slides under you, the path is useless."
+    },
+    "cd_ch16_combination_syndrome": {
+        "title": "A Table With One Leg Sinking",
+        "analogy": "When the back legs of a table sink into soft ground, everything slides and presses on the front. The front then wears away, the table tips more, and the back sinks again. Support the back legs and the cycle stops."
     }
 }
 
@@ -4941,5 +5162,37 @@ FLASHCARDS = {
         {"q": "Curing of the repair?", "a": "30 minutes in a pressure container."},
         {"q": "Anterior versus posterior tooth replacement?", "a": "Plaster index versus articulated denture."},
         {"q": "Inclusions that concentrate stress?", "a": "Porosity, plaster dust, nylon filaments, metal meshes."}
+    ],
+    "cd_ch16_single_denture_occlusal_plane": [
+        {"q": "Define a single complete denture.", "a": "A complete denture that occludes against some or all of the natural teeth, a fixed restoration, or a previously constructed removable partial denture or a complete denture."},
+        {"q": "Primary consideration?", "a": "Preservation."},
+        {"q": "Teeth retained the longest?", "a": "Mandibular canines, then mandibular incisors."},
+        {"q": "Four methods of occlusal plane correction?", "a": "Swenson, Yurkstas, Bruce, Boucher."},
+        {"q": "Yurkstas template?", "a": "U-shaped metal plate, slightly convex on the lower surface."},
+        {"q": "Bruce technique in one line?", "a": "Acrylic template on the altered cast; grind the teeth until it seats."},
+        {"q": "Why porcelain teeth in Boucher's technique?", "a": "They are hard and abrade the stone teeth."},
+        {"q": "Inoperable cleft palate: which teeth are kept?", "a": "Maxillary teeth, as there is no peripheral seal (TP2)."}
+    ],
+    "cd_ch16_single_denture_teeth_balance": [
+        {"q": "Best material to oppose natural teeth?", "a": "Gold occlusals."},
+        {"q": "Amalgam stops: recommended by?", "a": "Winkler."},
+        {"q": "IPN resin?", "a": "Unfilled, highly cross-linked, interpenetrating polymer network."},
+        {"q": "First functional chew-in technique?", "a": "Stansbury, 1928."},
+        {"q": "Vig's modification?", "a": "Acrylic resin fin instead of the compound rim (1964)."},
+        {"q": "Two conditions for a chew-in?", "a": "Stable record bases and good neuromuscular control."},
+        {"q": "Most commonly used balancing method?", "a": "Articulator equilibration."},
+        {"q": "Teeth to oppose attrited natural teeth?", "a": "0 degree or cuspless (TP2)."},
+        {"q": "Best treatment of a single edentulous mandible?", "a": "Osseointegrated implant-supported prosthesis."}
+    ],
+    "cd_ch16_combination_syndrome": [
+        {"q": "Who described combination syndrome?", "a": "Kelly, 1972."},
+        {"q": "Synonym?", "a": "Anterior hyperfunction syndrome."},
+        {"q": "Five features?", "a": "Anterior maxillary bone loss, enlarged tuberosities, papillary hyperplasia, supraerupted lower anteriors, bone loss under the lower base."},
+        {"q": "Who added six more?", "a": "Saunders et al., 1978."},
+        {"q": "Fulcrum of rotation?", "a": "Cuspid-bicuspid region."},
+        {"q": "Tilt of the occlusal plane?", "a": "Up anteriorly, down posteriorly."},
+        {"q": "Sequence 2 is named after?", "a": "Craddock (TP2)."},
+        {"q": "Extension of the lower base?", "a": "Up to the retromolar pad."},
+        {"q": "Use of the anterior teeth?", "a": "Phonetics and aesthetics only."}
     ]
 }
