@@ -494,18 +494,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
-    "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 11,
-    "readingTime": "11 min read",
+    "id": "selection-of-anterior-teeth-i-objectives-principles-size",
+    "title": "Selection of Anterior Teeth I: Objectives, Principles & Size",
+    "category": "Complete Dentures: Selection of Artificial Teeth",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
     "portal": "prosthodontics",
     "portalName": "Prosthodontics Pro",
     "paper": "Year IV \u00b7 Prosthodontics",
     "chapter": 27,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/selection-of-anterior-teeth-i-objectives-principles-size",
+    "order": 27,
+    "tags": [
+      "Complete Dentures: Selection of Artificial Teeth",
+      "prosthodontics",
+      "selection-of-anterior-teeth-i-objectives-principles-size"
+    ]
+  },
+  {
+    "id": "selection-of-anterior-teeth-ii-form-dentogenic-concept-colour",
+    "title": "Selection of Anterior Teeth II: Form, Dentogenic Concept & Colour",
+    "category": "Complete Dentures: Selection of Artificial Teeth",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 28,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/selection-of-anterior-teeth-ii-form-dentogenic-concept-colour",
+    "order": 28,
+    "tags": [
+      "Complete Dentures: Selection of Artificial Teeth",
+      "prosthodontics",
+      "selection-of-anterior-teeth-ii-form-dentogenic-concept-colour"
+    ]
+  },
+  {
+    "id": "selection-of-posterior-teeth-size-form-anatomic-semi-anatomic-nonanatomic",
+    "title": "Selection of Posterior Teeth: Size & Form (Anatomic, Semi-anatomic & Nonanatomic)",
+    "category": "Complete Dentures: Selection of Artificial Teeth",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 29,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/selection-of-posterior-teeth-size-form-anatomic-semi-anatomic-nonanatomic",
+    "order": 29,
+    "tags": [
+      "Complete Dentures: Selection of Artificial Teeth",
+      "prosthodontics",
+      "selection-of-posterior-teeth-size-form-anatomic-semi-anatomic-nonanatomic"
+    ]
+  },
+  {
+    "id": "denture-tooth-materials-resin-vs-porcelain-historical-posterior-tooth-forms",
+    "title": "Denture Tooth Materials (Resin vs Porcelain) & Historical Posterior Tooth Forms",
+    "category": "Complete Dentures: Selection of Artificial Teeth",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 30,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/denture-tooth-materials-resin-vs-porcelain-historical-posterior-tooth-forms",
+    "order": 30,
+    "tags": [
+      "Complete Dentures: Selection of Artificial Teeth",
+      "prosthodontics",
+      "denture-tooth-materials-resin-vs-porcelain-historical-posterior-tooth-forms"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
+    "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 12,
+    "readingTime": "12 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 31,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/prosthodontics/#/topic/rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
-    "order": 27,
+    "order": 31,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "prosthodontics",

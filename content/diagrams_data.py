@@ -1487,6 +1487,193 @@ def generate_svg_schematic(ch_id, title):
             </g>
         </svg>'''
 
+    elif "cd_ch09_anterior_teeth_size" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">SIZE OF ANTERIOR TEETH: FACE AND CAST GUIDES (TPR p597-607)</text>
+            <g transform="translate(20, 50)">
+                <rect width="384" height="350" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="192.0" y="26" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">FACIAL MEASUREMENTS</text>
+                <path d="M130 56 C35.5 56 42.5 246 130 246 C217.5 246 224.5 56 130 56 Z" fill="#1e293b" stroke="#cbd5e1" stroke-width="2"/>
+                <ellipse cx="104" cy="126" rx="9" ry="5" fill="#cbd5e1"/><ellipse cx="156" cy="126" rx="9" ry="5" fill="#cbd5e1"/>
+                <path d="M128 134 L119 170 Q130 178 141 170" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+                <path d="M106 204 Q130 214 154 204" fill="none" stroke="#f472b6" stroke-width="3"/>
+                <line x1="62" y1="146" x2="198" y2="146" stroke="#fbbf24" stroke-width="2.5"/>
+                <line x1="62" y1="138" x2="62" y2="154" stroke="#fbbf24" stroke-width="2.5"/>
+                <line x1="198" y1="138" x2="198" y2="154" stroke="#fbbf24" stroke-width="2.5"/>
+                <line x1="224" y1="56" x2="224" y2="246" stroke="#38bdf8" stroke-width="2.5"/>
+                <line x1="216" y1="56" x2="232" y2="56" stroke="#38bdf8" stroke-width="2.5"/>
+                <line x1="216" y1="246" x2="232" y2="246" stroke="#38bdf8" stroke-width="2.5"/>
+                <text x="240" y="72" fill="#cbd5e1" font-size="12" text-anchor="start">Hairline</text>
+                <text x="240" y="246" fill="#cbd5e1" font-size="12" text-anchor="start">Chin</text>
+                <text x="240" y="112" fill="#38bdf8" font-size="12.5" text-anchor="start" font-weight="700">Face length / 16</text>
+                <text x="240" y="130" fill="#38bdf8" font-size="12" text-anchor="start">= incisor length</text>
+                <text x="240" y="172" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Bizygomatic width</text>
+                <text x="240" y="190" fill="#fbbf24" font-size="12" text-anchor="start">/ 16 = one incisor</text>
+                <text x="240" y="208" fill="#fbbf24" font-size="12" text-anchor="start">/ 3.3 = six (TPR)</text>
+                <text x="16" y="278" fill="#f8fafc" font-size="12" text-anchor="start">TP2: / 3.36 = six; lower six = 4/5 of upper six</text>
+                <text x="16" y="300" fill="#f8fafc" font-size="12" text-anchor="start">Exposure at rest: young F 3 mm, young M 2 mm,</text>
+                <text x="16" y="318" fill="#f8fafc" font-size="12" text-anchor="start">middle aged 1-1.5 mm, elderly 0-2 mm above lip</text>
+            </g>
+            <g transform="translate(416, 50)">
+                <rect width="384" height="350" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="192.0" y="26" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MAXILLARY CAST (FROM BELOW)</text>
+                <path d="M90 262 Q70 60 192 60 Q314 60 294 262 Z" fill="#1e293b" stroke="#cbd5e1" stroke-width="2"/>
+                <path d="M118 262 Q104 98 192 96 Q280 98 266 262" fill="none" stroke="#475569" stroke-width="2"/>
+                <line x1="192" y1="60" x2="192" y2="262" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4"/>
+                <ellipse cx="192" cy="90" rx="8" ry="13" fill="#f472b6"/>
+                <line x1="92" y1="104" x2="292" y2="104" stroke="#fbbf24" stroke-width="2.5"/>
+                <circle cx="104" cy="104" r="8" fill="#38bdf8"/><circle cx="280" cy="104" r="8" fill="#38bdf8"/>
+                <text x="204" y="86" fill="#f472b6" font-size="12" text-anchor="start">Papilla</text>
+                <text x="22" y="92" fill="#38bdf8" font-size="12" text-anchor="start">Canine tip</text>
+                <text x="364" y="92" fill="#38bdf8" font-size="12" text-anchor="end">Canine tip</text>
+                <text x="192" y="126" fill="#fbbf24" font-size="12" text-anchor="middle">through distal border</text>
+                <text x="200" y="180" fill="#cbd5e1" font-size="12" text-anchor="start">Midline</text>
+                <text x="16" y="292" fill="#f8fafc" font-size="12" text-anchor="start">Also: corners of the mouth, ala of the nose,</text>
+                <text x="16" y="310" fill="#f8fafc" font-size="12" text-anchor="start">canine eminence, buccal frenum</text>
+                <text x="16" y="332" fill="#cbd5e1" font-size="12" text-anchor="start">Lower anteriors: smaller in Class II, larger in III</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch09_anterior_teeth_form_colour" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">FACIAL FORM, SPA FACTORS &amp; SHADE POSITIONS (TPR p608-614)</text>
+            <g transform="translate(20, 50)">
+                <rect width="420" height="350" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="210.0" y="26" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">TOOTH FORM FOLLOWS FACE FORM</text>
+                <path d="M55.0 48 Q34.0 48 34.0 77.4 V130.6 Q34.0 160 57.099999999999994 160 H94.9 Q118.0 160 118.0 130.6 V77.4 Q118.0 48 97.0 48 Z" fill="#1e293b" stroke="#cbd5e1" stroke-width="2"/>
+                <ellipse cx="59" cy="92" rx="9" ry="5" fill="#cbd5e1"/><ellipse cx="93" cy="92" rx="9" ry="5" fill="#cbd5e1"/>
+                <path d="M63 182 Q76 172 89 182 L91 218 H61 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <text x="76" y="242" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Square</text>
+                <path d="M189.0 48 Q168.0 48 168.0 81.6 L195.3 154 Q210 164 224.7 154 L252.0 81.6 Q252.0 48 231.0 48 Z" fill="#1e293b" stroke="#cbd5e1" stroke-width="2"/>
+                <ellipse cx="193" cy="92" rx="9" ry="5" fill="#cbd5e1"/><ellipse cx="227" cy="92" rx="9" ry="5" fill="#cbd5e1"/>
+                <path d="M203 182 Q210 172 217 182 L226 218 H194 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <text x="210" y="242" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Tapering</text>
+                <path d="M344 48 C287.3 48 291.5 160 344 160 C396.5 160 400.7 48 344 48 Z" fill="#1e293b" stroke="#cbd5e1" stroke-width="2"/>
+                <ellipse cx="327" cy="92" rx="9" ry="5" fill="#cbd5e1"/><ellipse cx="361" cy="92" rx="9" ry="5" fill="#cbd5e1"/>
+                <path d="M336 182 Q344 172 352 182 Q362 202 354 216 Q344 221 334 216 Q326 202 336 182 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <text x="344" y="242" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Ovoid</text>
+                <text x="16" y="272" fill="#f8fafc" font-size="12" text-anchor="start">Sex: rounded, ovoid (F); angular, square (M)</text>
+                <text x="16" y="292" fill="#f8fafc" font-size="12" text-anchor="start">Personality: vigorous square; delicate ovoid</text>
+                <text x="16" y="312" fill="#f8fafc" font-size="12" text-anchor="start">Age: worn edges, flat labial surface, darker</text>
+                <text x="16" y="334" fill="#fbbf24" font-size="12" text-anchor="start">SPA: Frush and Fisher, 1957</text>
+            </g>
+            <g transform="translate(452, 50)">
+                <rect width="348" height="350" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="174.0" y="26" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">WHERE TO HOLD THE SHADE TAB</text>
+                <path d="M100 52 C-1.25 52 6.25 262 100 262 C193.75 262 201.25 52 100 52 Z" fill="#1e293b" stroke="#cbd5e1" stroke-width="2"/>
+                <ellipse cx="74" cy="128" rx="9" ry="5" fill="#cbd5e1"/><ellipse cx="126" cy="128" rx="9" ry="5" fill="#cbd5e1"/>
+                <path d="M98 140 L89 176 Q100 184 111 176" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+                <path d="M68 218 Q100 204 132 218 Q100 240 68 218 Z" fill="#7f1d1d" stroke="#f472b6" stroke-width="2.5"/>
+                <rect x="122" y="152" width="14" height="28" rx="3" fill="#fde68a" stroke="#fbbf24"/>
+                <line x1="138" y1="166" x2="190" y2="96" stroke="#fbbf24" stroke-width="1.5"/>
+                <rect x="93" y="214" width="14" height="10" rx="2" fill="#fde68a" stroke="#fbbf24"/>
+                <line x1="112" y1="218" x2="190" y2="170" stroke="#fbbf24" stroke-width="1.5"/>
+                <text x="194" y="84" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">1 Side of the nose:</text>
+                <text x="194" y="102" fill="#f8fafc" font-size="12" text-anchor="start">hue, chroma, value</text>
+                <text x="194" y="156" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">2 Incisal edge only:</text>
+                <text x="194" y="174" fill="#f8fafc" font-size="12" text-anchor="start">mouth at rest</text>
+                <text x="194" y="222" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">3 Only neck covered,</text>
+                <text x="194" y="240" fill="#f8fafc" font-size="12" text-anchor="start">mouth open: smile</text>
+                <text x="16" y="292" fill="#f8fafc" font-size="12" text-anchor="start">Munsell: hue, value, chroma</text>
+                <text x="16" y="310" fill="#f8fafc" font-size="12" text-anchor="start">Fourth dimension: translucency</text>
+                <text x="16" y="332" fill="#38bdf8" font-size="12" text-anchor="start">Squint test: first to fade is right</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch09_posterior_teeth" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">POSTERIOR TEETH: SPACE &amp; CUSP FORM (TPR p615-624)</text>
+            <g transform="translate(20, 50)">
+                <rect width="420" height="350" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="210.0" y="26" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">USABLE MESIODISTAL LENGTH (LOWER RIDGE)</text>
+                <path d="M20 250 V190 Q60 178 100 180 H270 Q316 176 344 130 L366 60 H404 V250 Z" fill="#4c1d2a" stroke="#fda4af" stroke-width="2"/>
+                <ellipse cx="318" cy="158" rx="22" ry="13" fill="#ef4444" fill-opacity="0.45" stroke="#ef4444" stroke-width="2" transform="rotate(-42 318 158)"/>
+                <path d="M58 178 L64 138 L80 128 L92 140 L94 178 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <rect x="100" y="142" width="30" height="36" rx="6" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <rect x="134" y="142" width="30" height="36" rx="6" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <rect x="168" y="142" width="44" height="36" rx="6" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <rect x="216" y="142" width="44" height="36" rx="6" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <line x1="97" y1="118" x2="268" y2="118" stroke="#fbbf24" stroke-width="2.5"/>
+                <line x1="97" y1="110" x2="97" y2="126" stroke="#fbbf24" stroke-width="2.5"/>
+                <line x1="268" y1="110" x2="268" y2="126" stroke="#fbbf24" stroke-width="2.5"/>
+                <text x="182" y="106" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Usable length</text>
+                <text x="76" y="204" fill="#f8fafc" font-size="12" text-anchor="middle">Canine</text>
+                <text x="346" y="66" fill="#ef4444" font-size="12" text-anchor="end" font-weight="700">Slope and pad:</text>
+                <text x="346" y="84" fill="#ef4444" font-size="12" text-anchor="end">no teeth here</text>
+                <path d="M250 226 H170 M182 216 L170 226 L182 236" fill="none" stroke="#38bdf8" stroke-width="3"/>
+                <text x="162" y="230" fill="#38bdf8" font-size="12" text-anchor="end">Slides forward</text>
+                <text x="16" y="280" fill="#f8fafc" font-size="12" text-anchor="start">Tooth on the slope: lower denture slides forward</text>
+                <text x="16" y="300" fill="#f8fafc" font-size="12" text-anchor="start">Tooth on the soft pad: denture tips</text>
+                <text x="16" y="324" fill="#cbd5e1" font-size="12" text-anchor="start">Length too short: omit a premolar (TP2)</text>
+            </g>
+            <g transform="translate(452, 50)">
+                <rect width="348" height="350" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="174.0" y="26" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CUSP ANGLE</text>
+                <path d="M24 84 L38 60 L56 84 L74 60 L88 84 V116 Q56 126 24 116 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <path d="M142 82 L156 72 L174 82 L192 72 L206 82 V128 Q174 138 142 128 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <path d="M260 80 L274 80 L292 80 L310 80 L324 80 V136 Q292 146 260 136 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <text x="56" y="164" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Anatomic</text>
+                <text x="174" y="164" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Semi-anatomic</text>
+                <text x="292" y="164" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Flat</text>
+                <text x="56" y="184" fill="#fbbf24" font-size="13" text-anchor="middle">33 deg</text>
+                <text x="174" y="184" fill="#fbbf24" font-size="13" text-anchor="middle">20 or 10 deg</text>
+                <text x="292" y="184" fill="#fbbf24" font-size="13" text-anchor="middle">0 deg</text>
+                <text x="16" y="220" fill="#f8fafc" font-size="12" text-anchor="start">Pilkington-Turner: 30 deg</text>
+                <text x="16" y="240" fill="#f8fafc" font-size="12" text-anchor="start">10 deg: functional or anatoline teeth</text>
+                <text x="16" y="268" fill="#38bdf8" font-size="12" text-anchor="start">Steep condyle: high cusps</text>
+                <text x="16" y="288" fill="#38bdf8" font-size="12" text-anchor="start">Flat ridge, old age: shallow cusps</text>
+                <text x="16" y="308" fill="#38bdf8" font-size="12" text-anchor="start">Cross bite, severe Class II: 0 deg</text>
+                <text x="16" y="332" fill="#cbd5e1" font-size="12" text-anchor="start">Buccolingual: narrower than natural teeth</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch09_tooth_materials_forms" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">TOOTH RETENTION &amp; CLASSIC TOOTH FORMS (TPR p625-638)</text>
+            <g transform="translate(20, 50)">
+                <rect width="420" height="350" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="210.0" y="26" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">HOW THE TOOTH HOLDS TO THE BASE</text>
+                <rect x="16" y="120" width="388" height="70" rx="8" fill="#9d174d" fill-opacity="0.55" stroke="#f472b6"/>
+                <path d="M36 150 V84 Q36 62 70 62 Q104 62 104 84 V150 Q70 162 36 150 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+                <path d="M36 150 Q70 162 104 150" fill="none" stroke="#fbbf24" stroke-width="4"/>
+                <path d="M176 146 V80 Q178 58 210 58 Q242 58 244 80 V146 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+                <path d="M196 146 V170 M190 170 H202 M224 146 V170 M218 170 H230" fill="none" stroke="#fbbf24" stroke-width="4"/>
+                <path d="M316 146 V84 Q316 62 350 62 Q384 62 384 84 V146 H362 V104 H338 V146 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+                <rect x="339" y="105" width="22" height="44" fill="#9d174d" stroke="#f472b6"/>
+                <text x="70" y="216" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Resin</text>
+                <text x="70" y="234" fill="#fbbf24" font-size="12" text-anchor="middle">chemical bond</text>
+                <text x="210" y="216" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Porcelain, anterior</text>
+                <text x="210" y="234" fill="#fbbf24" font-size="12" text-anchor="middle">pins</text>
+                <text x="346" y="216" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Porcelain, posterior</text>
+                <text x="346" y="234" fill="#fbbf24" font-size="12" text-anchor="middle">diatoric channel</text>
+                <text x="16" y="272" fill="#f8fafc" font-size="12" text-anchor="start">Resin: wears, stains, quiet, safe on natural teeth</text>
+                <text x="16" y="292" fill="#f8fafc" font-size="12" text-anchor="start">Porcelain: abrades, clicks, chips; easy to rebase</text>
+                <text x="16" y="316" fill="#cbd5e1" font-size="12" text-anchor="start">Resin materials: monolithic, cross-linked, IPN</text>
+                <text x="16" y="334" fill="#cbd5e1" font-size="12" text-anchor="start">acrylic; composite</text>
+            </g>
+            <g transform="translate(452, 50)">
+                <rect width="348" height="350" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="174.0" y="26" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">SEARS CHANNEL TOOTH, 1927</text>
+                <path d="M54 56 H134 V100 Q134 108 124 108 H112 L104 84 H84 L76 108 H64 Q54 108 54 100 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <path d="M74 176 V136 Q84 130 87 120 L90 92 H98 L101 120 Q104 130 114 136 V176 Z" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
+                <text x="146" y="78" fill="#f8fafc" font-size="12" text-anchor="start">Upper: deep mesiodistal</text>
+                <text x="146" y="96" fill="#f8fafc" font-size="12" text-anchor="start">channel</text>
+                <text x="146" y="142" fill="#f8fafc" font-size="12" text-anchor="start">Lower: single ridge,</text>
+                <text x="146" y="160" fill="#f8fafc" font-size="12" text-anchor="start">half the normal width</text>
+                <text x="16" y="206" fill="#fbbf24" font-size="12" text-anchor="start">Trubyte 33 deg: Gysi 1914</text>
+                <text x="16" y="226" fill="#f8fafc" font-size="12" text-anchor="start">Inverted cusp: Hall 1929</text>
+                <text x="16" y="246" fill="#f8fafc" font-size="12" text-anchor="start">Pilkington-Turner 30 deg: 1932</text>
+                <text x="16" y="266" fill="#f8fafc" font-size="12" text-anchor="start">Modified posteriors: French 1935</text>
+                <text x="16" y="286" fill="#f8fafc" font-size="12" text-anchor="start">Vitallium Occlusal: Hardy 1946</text>
+                <text x="16" y="306" fill="#f8fafc" font-size="12" text-anchor="start">Shear-cusp, cross-linked: 1951</text>
+                <text x="16" y="326" fill="#f8fafc" font-size="12" text-anchor="start">Crossblades: Sosin 1961</text>
+            </g>
+        </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -1625,6 +1812,22 @@ LAYMAN_ANALOGIES = {
     "cd_ch08_monoplane_lingualized": {
         "title": "Table Top and Pestle",
         "analogy": "Monoplane teeth are two table tops sliding over each other: nothing catches, but they do not cut well. Lingualized occlusion is a pestle in a wide bowl: one upper cusp works in a broad lower fossa, so it grinds well and still has room to move."
+    },
+    "cd_ch09_anterior_teeth_size": {
+        "title": "Choosing a Picture Frame",
+        "analogy": "A frame is chosen to fit both the picture and the wall. The face is the wall: its width and length give the size of the frame. The mouth corners, nose and papilla are pencil marks on the wall that show where the frame should begin and end."
+    },
+    "cd_ch09_anterior_teeth_form_colour": {
+        "title": "Tailoring a Suit",
+        "analogy": "Form is the cut of the suit, chosen for the person's build, age and personality. Colour is the cloth, held up against the skin in different positions. If your eye goes to the cloth first, it is wrong; the best cloth is the one you stop noticing."
+    },
+    "cd_ch09_posterior_teeth": {
+        "title": "Tyres for the Road",
+        "analogy": "Cusped teeth are deep-tread tyres: excellent grip, but on a weak road they tear up the surface. Flat teeth are smooth tyres: gentle on a poor road but with less grip. You choose the tread for the road, which is the ridge."
+    },
+    "cd_ch09_tooth_materials_forms": {
+        "title": "Rubber Soles Versus Steel Heels",
+        "analogy": "Resin teeth are rubber soles: quiet, kind to the floor and easy to trim, but they wear down. Porcelain teeth are steel heels: they last and stay clean, but they click, chip and scratch any floor softer than themselves."
     }
 }
 
@@ -1816,5 +2019,35 @@ FLASHCARDS = {
         {"q": "Teeth in lingualized occlusion?", "a": "Upper anatomic, lower nonanatomic; only the upper palatal cusps contact."},
         {"q": "MC versus CC mould?", "a": "MC for accurate centric position, taller cusps; CC for variable centric position."},
         {"q": "Upper second molar in the Jones scheme?", "a": "2 mm above the occlusal plane, out of occlusion."}
+    ],
+    "cd_ch09_anterior_teeth_size": [
+        {"q": "Width and length of the maxillary central incisor?", "a": "Width = bizygomatic width / 16. Length = face length / 16."},
+        {"q": "Combined width of the upper anterior teeth?", "a": "Bizygomatic width / 3.3 (TPR) or / 3.36 (TP2)."},
+        {"q": "Lip exposure at rest?", "a": "Young female 3 mm; young male 2 mm; middle aged 1-1.5 mm; elderly 0-2 mm above the lip line."},
+        {"q": "Lower anterior teeth in Class II and III?", "a": "Smaller in Class II; larger in Class III."},
+        {"q": "Best pre-extraction record for size?", "a": "Preserved extracted teeth (TP2)."},
+        {"q": "Neutral zone?", "a": "Zone of balance between the buccal and lingual musculature."}
+    ],
+    "cd_ch09_anterior_teeth_form_colour": [
+        {"q": "SPA?", "a": "Sex, personality, age: dentogenic concept of Frush and Fisher, 1957."},
+        {"q": "Leon Williams' facial forms?", "a": "Square, square tapering, tapering, ovoid."},
+        {"q": "Dimensions of colour?", "a": "Hue, value, chroma (Munsell); translucency is the fourth."},
+        {"q": "Three positions of the shade tab?", "a": "Side of the nose; under the lip with the incisal edge exposed; under the lip with only the cervical end covered, mouth open."},
+        {"q": "Squint test?", "a": "Eyes half closed; the shade that fades first is in harmony with the face."}
+    ],
+    "cd_ch09_posterior_teeth": [
+        {"q": "Mesiodistal space for posterior teeth?", "a": "Distal of the mandibular canine to the beginning of the ascending area."},
+        {"q": "Why not on the slope or pad?", "a": "Slope: lower denture slides forward. Retromolar pad: denture tips."},
+        {"q": "Cusp angles?", "a": "Anatomic 33 deg; Pilkington-Turner 30; semi-anatomic 20 or 10; nonanatomic 0."},
+        {"q": "Indications for nonanatomic teeth?", "a": "Bruxism, poor ridges, Class II or III jaws, uncoordinated neuromuscular control."},
+        {"q": "Factors controlling form (TP2)?", "a": "Condylar inclination, ridge height, age, ridge relationship, Hanau's quint."}
+    ],
+    "cd_ch09_tooth_materials_forms": [
+        {"q": "Define diatoric.", "a": "A channel placed in denture teeth to serve as a mechanical means of retaining the teeth in a chemically dissimilar denture base material (GPT8)."},
+        {"q": "Bond of resin and porcelain teeth?", "a": "Resin: chemical. Porcelain: pins (anterior) and diatorics (posterior)."},
+        {"q": "First 33 deg anatomic teeth?", "a": "Trubyte, Gysi, 1914."},
+        {"q": "Channel tooth?", "a": "Sears, 1927: upper mesiodistal channel, lower single ridge of half width."},
+        {"q": "VO teeth?", "a": "Vitallium Occlusal, Hardy, 1946: zigzag vitallium ribbon on the occlusal surface."},
+        {"q": "Shear-cusp teeth?", "a": "Myerson, 1951: first cross-linked acrylic nonanatomic teeth, 30% more wear resistant."}
     ]
 }

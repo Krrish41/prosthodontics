@@ -610,6 +610,104 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Anatomic maxillary against nonanatomic mandibular teeth; Myerson MC and CC moulds."
             }
         ]
+    },
+    "cd_ch09_anterior_teeth_size": {
+        "title": "Methods of Selecting Anterior Tooth Size (TP2 p189-193)",
+        "types": [
+            {
+                "name": "Pre-extraction Records",
+                "badge": "Most Direct",
+                "hemodynamics": "Casts | Photos | Teeth",
+                "summary": "Preserved extracted teeth are best for size (TP2); never used for colour."
+            },
+            {
+                "name": "Anthropological",
+                "badge": "Formulae",
+                "hemodynamics": "Bizygomatic / 16 | / 3.3",
+                "summary": "Berry, Pound and the cephalic index; face length / 16 gives incisor length."
+            },
+            {
+                "name": "Anatomical Landmarks",
+                "badge": "Rim and Cast",
+                "hemodynamics": "Papilla | Ala | Mouth Corners",
+                "summary": "Corners of the mouth, ala of the nose, incisive papilla, canine eminence, buccal frenum."
+            },
+            {
+                "name": "Theoretical Concepts",
+                "badge": "Winkler | Williams",
+                "hemodynamics": "Typal Form 1917",
+                "summary": "Winkler's three views, typal form, temperamental theory, White's concept of harmony."
+            }
+        ]
+    },
+    "cd_ch09_anterior_teeth_form_colour": {
+        "title": "Dentogenic Concept: SPA Factors (Frush and Fisher, 1957)",
+        "types": [
+            {
+                "name": "Sex",
+                "badge": "S",
+                "hemodynamics": "Ovoid F | Square M",
+                "summary": "Rounded, curved incisal line in women; angular teeth with prominent canines in men."
+            },
+            {
+                "name": "Personality",
+                "badge": "P",
+                "hemodynamics": "Vigorous | Delicate",
+                "summary": "Square teeth with flat edges for vigorous; ovoid for delicate; small and symmetrical for executives (TP2)."
+            },
+            {
+                "name": "Age",
+                "badge": "A",
+                "hemodynamics": "Worn | Darker | Squarer",
+                "summary": "Incisal and interproximal wear, flatter labial surface, darker shade, gingival recession."
+            }
+        ]
+    },
+    "cd_ch09_posterior_teeth": {
+        "title": "Posterior Teeth by Cusp Form (TPR p621-624; TP2 p199-201)",
+        "types": [
+            {
+                "name": "Anatomic",
+                "badge": "Cusp Teeth",
+                "hemodynamics": "33 deg | 30 deg",
+                "summary": "Best aesthetics and efficiency, can be balanced; more horizontal force, balance lost on settling."
+            },
+            {
+                "name": "Semi-anatomic",
+                "badge": "Low Cusp",
+                "hemodynamics": "20 deg | 10 deg",
+                "summary": "10 deg = functional or anatoline teeth; for mild jaw discrepancies; less lateral stress."
+            },
+            {
+                "name": "Nonanatomic",
+                "badge": "Zero Degree",
+                "hemodynamics": "0 deg",
+                "summary": "For bruxism, poor ridges, malrelated jaws and poor neuromuscular control; poor aesthetics."
+            }
+        ]
+    },
+    "cd_ch09_tooth_materials_forms": {
+        "title": "Denture Tooth Materials (TPR p625-627)",
+        "types": [
+            {
+                "name": "Acrylic Resin",
+                "badge": "Most Used",
+                "hemodynamics": "Chemical Bond",
+                "summary": "Monolithic, cross-linked or IPN; easy to grind, kind to opposing teeth; wears and stains."
+            },
+            {
+                "name": "Composite Resin",
+                "badge": "Uncommon",
+                "hemodynamics": "Greater Wear",
+                "summary": "Not commonly used because it wears more than the newer acrylics."
+            },
+            {
+                "name": "Porcelain",
+                "badge": "Rare",
+                "hemodynamics": "Pins | Diatorics",
+                "summary": "When aesthetics are paramount and space is adequate; abrades opposing teeth, clicks and chips."
+            }
+        ]
     }
 }
 
@@ -789,6 +887,30 @@ COMPARISON_PAIRS = [
             ["Wilson", "Convex downwards", "Used to arrange molars"],
             ["Reverse, anti-Monson", "Convex upwards", "Used to arrange first premolars"]
         ]
+    },
+    {
+        "id": "comp_resin_vs_porcelain",
+        "title": "Resin vs Porcelain Teeth",
+        "table": [
+            ["Resin", "Chemical bond, easy to grind, wears and stains", "Safe against natural teeth | Difficult to rebase"],
+            ["Porcelain", "Mechanical retention, wear and stain resistant", "Abrades opposing teeth | Easy to rebase"]
+        ]
+    },
+    {
+        "id": "comp_anatomic_vs_nonanatomic",
+        "title": "Anatomic vs Nonanatomic Teeth",
+        "table": [
+            ["Anatomic", "33 deg cusps, aesthetic, efficient", "More horizontal force | Balance lost on settling"],
+            ["Nonanatomic", "0 deg, less horizontal force", "Poor looks | For poor ridges and malrelated jaws"]
+        ]
+    },
+    {
+        "id": "comp_female_vs_male_teeth",
+        "title": "Female vs Male Anterior Teeth",
+        "table": [
+            ["Female", "Ovoid, rounded, follows the lower lip", "Laterals rotated forward | Mesial third of canine shows"],
+            ["Male", "Square, angular, laterals above the plane", "Laterals tucked behind centrals | Canine prominent"]
+        ]
     }
 ]
 
@@ -904,6 +1026,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Lower denture with nonanatomic teeth and a raised acrylic slope behind the last molar that touches the upper denture in protrusion.",
         "diagnosis": "Balancing ramp used with monoplane teeth.",
         "viva_pearl": "Gives posterior contact in protrusion for nonanatomic teeth (Sears; TP2 p207; TPR p588)."
+    },
+    {
+        "id": "spot_ch09_papilla_line",
+        "title": "Line Across a Maxillary Cast",
+        "clue": "Maxillary cast with a line through the distal border of the incisive papilla, at right angles to the midline, carried to the edge of the cast.",
+        "diagnosis": "Locating the canine tips to find the width of the anterior teeth.",
+        "viva_pearl": "Canine tips lie near where the line meets the labial surface of the occlusal rim (TPR p599)."
+    },
+    {
+        "id": "spot_ch09_shade_nose",
+        "title": "Shade Tab Beside the Nose",
+        "clue": "Operator holds a shade tab along the side of the patient's nose, eyes half closed.",
+        "diagnosis": "Shade selection for an edentulous patient with the squint test.",
+        "viva_pearl": "Side of the nose gives hue, chroma and value; the tab that fades first is the right one (TPR p613-614)."
+    },
+    {
+        "id": "spot_ch09_diatoric",
+        "title": "Holes in the Base of a Tooth",
+        "clue": "Porcelain posterior tooth seen from below with a channel opening on its undersurface; the matching anterior tooth has metal pins.",
+        "diagnosis": "Diatoric (and pin) retention of porcelain denture teeth.",
+        "viva_pearl": "Porcelain does not bond chemically to the base; resin teeth do (TPR p627)."
     }
 ]
 

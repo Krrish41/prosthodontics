@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth)
 """
 
 CHAPTERS = [
@@ -149,6 +149,20 @@ CHAPTERS = [
 * **Monoplane:** overjet **2 mm**, overbite 0; poor records, malrelated jaws, resorbed ridges.
 * **Lingualized:** Payne **1941**, Pound (TPR); Gysi **1927** (TP2); Clough **67%**; MLI moulds MC and CC.
 * **Jones:** upper second molar **2 mm** out of occlusion; plane at the upper/middle third junction of the retromolar pad."""
+            },
+            {
+                "title": "9. Selection of Artificial Teeth (TPR Ch 9 p593-642 | TP2 Ch 10 p189-201)",
+                "content": """* **Incisor:** width = bizygomatic / **16**; length = face / **16**. **Six anteriors:** bizygomatic / **3.3** (TPR), **3.36** (TP2). Lower = **4/5** of upper (TP2).
+* **Head circumference:** **10:1** to upper anterior width (TPR); / **13** for central incisor as printed (TP2).
+* **Landmarks:** mouth corners, ala, papilla line (canine tips), canine eminence, buccal frenum.
+* **Lip exposure:** **3** young F, **2** young M, **1-1.5** middle aged, elderly **0-2 mm above** lip.
+* **Class III** larger, **Class II** smaller lower anterior teeth.
+* **Form:** Leon Williams (typal form **1917**); **SPA** Frush and Fisher **1957**.
+* **Colour:** hue, value, chroma + translucency; nose, rest, smile; squint test. Extracted teeth: size yes, colour no.
+* **Posterior:** narrower than natural; distal of canine to ascending slope; not on pad; omit a premolar if short.
+* **Cusps:** **33** anatomic, **30** Pilkington-Turner, **20/10** semi-anatomic (10 anatoline), **0** nonanatomic.
+* **Resin:** chemical bond, wears, kind to opposing teeth. **Porcelain:** pins and diatorics, abrades, clicks, easy rebase.
+* **Forms:** Gysi Trubyte **1914**; Sears channel **1927**; Hall inverted cusp **1929**; French **1935**; Hardy VO **1946**; shear-cusp **1951** (30% more wear resistant); Sosin crossblades **1961**."""
             }
         ],
         "comparisons": [],
