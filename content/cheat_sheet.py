@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in)
 """
 
 CHAPTERS = [
@@ -175,6 +175,19 @@ CHAPTERS = [
 * **Balance:** alter compensating curve and cusp angle; protrusive: upper mesial down, lower distal up.
 * **Neutral zone:** equal tongue and cheek forces; low-fusing compound, **10 min** of function, index.
 * **Wax-up:** carver **60** anterior, **45** posterior; palate **2-2.5 mm**; festooning, stippling."""
+            },
+            {
+                "title": "11. Try-in (TPR Ch 11 p713-740 | TP2 Ch 11 p226-228)",
+                "content": """* **Order:** articulator, mandibular alone, maxillary alone, both together.
+* **Border tests:** lower cheek up and in; upper cheek down and in; open wide for the distobuccal flange; tongue to lips (pouch), tongue to palate (frenum).
+* **Tongue:** lifts at once = no tongue space; lifts later = long lingual flange.
+* **Retention:** pull at incisors; push anterior teeth outward (posterior seal); up and out at canine (opposite tuberosity).
+* **Upper plane (TP2):** **1/4 inch** below parotid papilla, **2 mm** below lip line, parallel to interpupillary and Camper's lines.
+* **Centric error:** space, slide, midline shift. **Vertical:** occlusion **2-4 mm** less than rest.
+* **Even contact:** Mylar strip; wax knife. Add softened wax to the deficient side.
+* **Sounds:** s teeth just apart; f, v on the lower lip; p, b lips touch, teeth apart.
+* **Lip line:** incisal third at rest, middle third also on smiling (TP2).
+* **Patient approval** is mandatory."""
             }
         ],
         "comparisons": [],

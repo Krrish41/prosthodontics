@@ -665,18 +665,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
-    "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 13,
-    "readingTime": "13 min read",
+    "id": "try-in-i-definitions-articulator-check-evaluation-of-each-trial-denture",
+    "title": "Try-in I: Definitions, Articulator Check & Evaluation of Each Trial Denture",
+    "category": "Complete Dentures: Try-in",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
     "portal": "prosthodontics",
     "portalName": "Prosthodontics Pro",
     "paper": "Year IV \u00b7 Prosthodontics",
     "chapter": 36,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/try-in-i-definitions-articulator-check-evaluation-of-each-trial-denture",
+    "order": 36,
+    "tags": [
+      "Complete Dentures: Try-in",
+      "prosthodontics",
+      "try-in-i-definitions-articulator-check-evaluation-of-each-trial-denture"
+    ]
+  },
+  {
+    "id": "try-in-ii-jaw-relation-occlusion-aesthetics-phonetics-patient-approval",
+    "title": "Try-in II: Jaw Relation, Occlusion, Aesthetics, Phonetics & Patient Approval",
+    "category": "Complete Dentures: Try-in",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 37,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/try-in-ii-jaw-relation-occlusion-aesthetics-phonetics-patient-approval",
+    "order": 37,
+    "tags": [
+      "Complete Dentures: Try-in",
+      "prosthodontics",
+      "try-in-ii-jaw-relation-occlusion-aesthetics-phonetics-patient-approval"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
+    "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 14,
+    "readingTime": "14 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 38,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/prosthodontics/#/topic/rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
-    "order": 36,
+    "order": 38,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "prosthodontics",

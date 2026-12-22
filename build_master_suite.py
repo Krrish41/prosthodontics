@@ -44,12 +44,13 @@ from content.cd_articulation import CHAPTERS as c6
 from content.cd_occlusion import CHAPTERS as c7
 from content.cd_selection_of_teeth import CHAPTERS as c8
 from content.cd_teeth_arrangement import CHAPTERS as c9
+from content.cd_try_in import CHAPTERS as c10
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c2 + c3 + c4 + c5 + c6 + c7 + c8 + c9 + c_cheat
+ALL_CHAPTERS = c1 + c2 + c3 + c4 + c5 + c6 + c7 + c8 + c9 + c10 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

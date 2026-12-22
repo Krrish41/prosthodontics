@@ -1968,6 +1968,126 @@ def generate_svg_schematic(ch_id, title):
             </g>
         </svg>'''
 
+    elif "cd_ch11_tryin_individual" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">TRY-IN: RETENTION TESTS &amp; TONGUE SPACE (TPR p719-726)</text>
+            <g transform="translate(20, 50)">
+                <rect width="384" height="350" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MAXILLARY TRIAL DENTURE</text>
+                <path d="M54 132 Q60 66 190 60 Q300 58 330 122 L318 132 Q290 84 190 84 Q92 86 78 134 Z" fill="#db2777" fill-opacity="0.7" stroke="#f9a8d4" stroke-width="2"/>
+                <rect x="56" y="130" width="22" height="34" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <rect x="80" y="122" width="22" height="34" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <rect x="104" y="114" width="26" height="34" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <rect x="132" y="108" width="26" height="34" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <rect x="160" y="104" width="30" height="34" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <rect x="192" y="102" width="38" height="34" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <rect x="232" y="104" width="38" height="34" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M66 168 V204 M58 194 L66 205 L74 194" fill="none" stroke="#fbbf24" stroke-width="4"/>
+                <path d="M50 146 H18 M28 137 L17 146 L28 155" fill="none" stroke="#38bdf8" stroke-width="4"/>
+                <path d="M118 150 L92 192 M118 150 L104 158 M118 150 L118 166" fill="none" stroke="#a7f3d0" stroke-width="4"/>
+                <circle cx="324" cy="124" r="9" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+                <text x="336" y="106" fill="#38bdf8" font-size="12" text-anchor="start">Seal</text>
+                <text x="66" y="222" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">1</text>
+                <text x="18" y="128" fill="#38bdf8" font-size="14" text-anchor="middle" font-weight="700">2</text>
+                <text x="92" y="210" fill="#a7f3d0" font-size="14" text-anchor="middle" font-weight="700">3</text>
+                <text x="16" y="250" fill="#fbbf24" font-size="12" text-anchor="start">1 Pull down at the incisors: overall retention</text>
+                <text x="16" y="272" fill="#38bdf8" font-size="12" text-anchor="start">2 Push anterior teeth outward: posterior seal</text>
+                <text x="16" y="294" fill="#a7f3d0" font-size="12" text-anchor="start">3 Up and out at the canine: tuberosity and</text>
+                <text x="28" y="310" fill="#a7f3d0" font-size="12" text-anchor="start">notch of the opposite side</text>
+                <text x="16" y="334" fill="#cbd5e1" font-size="12" text-anchor="start">Open wide: distobuccal flange overextension</text>
+            </g>
+            <g transform="translate(416, 50)">
+                <rect width="384" height="350" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MANDIBULAR DENTURE (CORONAL)</text>
+                <path d="M12 60 Q52 54 58 110 Q58 170 34 206 L12 214 Z" fill="#9f1239" fill-opacity="0.75" stroke="#fda4af" stroke-width="2"/>
+                <path d="M204 60 Q252 54 260 110 Q260 156 240 206 L204 214 Z" fill="#9f1239" fill-opacity="0.75" stroke="#fda4af" stroke-width="2"/>
+                <path d="M72 268 Q78 214 118 210 Q158 214 164 268 Z" fill="#fde68a" fill-opacity="0.8" stroke="#a16207" stroke-width="2"/>
+                <path d="M66 262 Q74 196 100 180 H136 Q162 196 170 262 L162 264 Q156 212 118 208 Q80 212 74 264 Z" fill="#db2777" fill-opacity="0.7" stroke="#f9a8d4" stroke-width="2"/>
+                <path d="M102 182 V142 L110 132 L118 140 L126 132 L134 142 V182 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="2" transform="rotate(0 118 182)"/>
+                <text x="122" y="290" fill="#a7f3d0" font-size="12.5" text-anchor="middle" font-weight="700">Tongue space</text>
+                <path d="M266 268 Q272 214 312 210 Q352 214 358 268 Z" fill="#fde68a" fill-opacity="0.8" stroke="#a16207" stroke-width="2"/>
+                <path d="M260 262 Q268 196 280 180 H316 Q356 196 364 262 L356 264 Q350 212 312 208 Q274 212 268 264 Z" fill="#db2777" fill-opacity="0.7" stroke="#f9a8d4" stroke-width="2"/>
+                <path d="M282 182 V142 L290 132 L298 140 L306 132 L314 142 V182 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="2" transform="rotate(-20 298 182)"/>
+                <text x="316" y="290" fill="#fda4af" font-size="12.5" text-anchor="middle" font-weight="700">Crowded tongue</text>
+                <text x="34" y="120" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="700">T</text>
+                <text x="228" y="120" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="700">T</text>
+                <text x="16" y="314" fill="#fbbf24" font-size="12" text-anchor="start">Lifts at once on raising the tongue: no space</text>
+                <text x="16" y="334" fill="#cbd5e1" font-size="12" text-anchor="start">Lifts after some distance: flange too long</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch11_tryin_both_dentures" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">TRY-IN: PHONETICS &amp; CHECKS WITH BOTH DENTURES (TPR p727-740)</text>
+            <g transform="translate(20, 50)">
+                <rect width="252" height="186" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">SIBILANT s</text>
+                <path d="M62 40 Q36 58 38 78 Q38 92 56 92 Q66 88 68 72 L74 40 Z" fill="#9d4257" stroke="#fda4af" stroke-width="2"/>
+                <path d="M62 172 Q38 160 40 130 Q42 116 58 116 Q70 120 72 134 L84 172 Z" fill="#9d4257" stroke="#fda4af" stroke-width="2"/>
+                <path d="M104 44 Q86 66 76 98 L82 100 Q104 86 122 50 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+                <path d="M94 106 L100 106 Q114 128 114 170 H98 Q90 130 94 106 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+                <text x="142" y="72" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Teeth just apart</text>
+                <text x="142" y="92" fill="#f8fafc" font-size="12" text-anchor="start">Anterior teeth</text>
+                <text x="142" y="110" fill="#f8fafc" font-size="12" text-anchor="start">just out of</text>
+                <text x="142" y="128" fill="#cbd5e1" font-size="12" text-anchor="start">contact</text>
+            </g>
+            <g transform="translate(284, 50)">
+                <rect width="252" height="186" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">LABIODENTAL f, v</text>
+                <path d="M62 40 Q36 58 38 74 Q38 88 56 88 Q66 84 68 68 L74 40 Z" fill="#9d4257" stroke="#fda4af" stroke-width="2"/>
+                <path d="M62 172 Q58 160 60 124 Q62 110 78 110 Q90 114 92 128 L84 172 Z" fill="#9d4257" stroke="#fda4af" stroke-width="2"/>
+                <path d="M104 44 Q86 66 76 106 L82 108 Q104 86 122 50 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+                <path d="M94 136 L100 136 Q114 158 114 170 H98 Q90 160 94 136 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+                <circle cx="77" cy="109" r="5" fill="#fbbf24"/>
+                <text x="142" y="72" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Edge on lower lip</text>
+                <text x="142" y="92" fill="#f8fafc" font-size="12" text-anchor="start">At moist and</text>
+                <text x="142" y="110" fill="#f8fafc" font-size="12" text-anchor="start">dry junction;</text>
+                <text x="142" y="128" fill="#cbd5e1" font-size="12" text-anchor="start">molars apart</text>
+            </g>
+            <g transform="translate(548, 50)">
+                <rect width="252" height="186" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">BILABIAL p, b</text>
+                <path d="M62 40 Q36 58 38 90 Q38 104 56 104 Q66 100 68 84 L74 40 Z" fill="#9d4257" stroke="#fda4af" stroke-width="2"/>
+                <path d="M62 172 Q38 160 40 119 Q42 105 58 105 Q70 109 72 123 L84 172 Z" fill="#9d4257" stroke="#fda4af" stroke-width="2"/>
+                <path d="M104 44 Q86 66 76 92 L82 94 Q104 86 122 50 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+                <path d="M94 116 L100 116 Q114 138 114 170 H98 Q90 140 94 116 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+                <circle cx="54" cy="105" r="5" fill="#fbbf24"/>
+                <text x="142" y="72" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Lips touch</text>
+                <text x="142" y="92" fill="#f8fafc" font-size="12" text-anchor="start">Space between</text>
+                <text x="142" y="110" fill="#f8fafc" font-size="12" text-anchor="start">the upper and</text>
+                <text x="142" y="128" fill="#cbd5e1" font-size="12" text-anchor="start">lower teeth</text>
+            </g>
+            <g transform="translate(20, 248)">
+                <rect width="252" height="158" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CENTRIC ERROR</text>
+                <text x="16" y="54" fill="#fbbf24" font-size="12" text-anchor="start">1 Space between posterior</text>
+                <text x="28" y="70" fill="#fbbf24" font-size="12" text-anchor="start">teeth at first contact</text>
+                <text x="16" y="94" fill="#fbbf24" font-size="12" text-anchor="start">2 Lower teeth slide</text>
+                <text x="16" y="118" fill="#fbbf24" font-size="12" text-anchor="start">3 Lower midline shifts</text>
+                <text x="16" y="144" fill="#cbd5e1" font-size="12" text-anchor="start">Remedy: new centric record</text>
+            </g>
+            <g transform="translate(284, 248)">
+                <rect width="252" height="158" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">EVEN CONTACT</text>
+                <text x="16" y="54" fill="#f8fafc" font-size="12" text-anchor="start">Mylar strip: equal pull on both</text>
+                <text x="16" y="70" fill="#f8fafc" font-size="12" text-anchor="start">sides, molar then premolar</text>
+                <text x="16" y="94" fill="#f8fafc" font-size="12" text-anchor="start">Wax knife between incisors:</text>
+                <text x="16" y="110" fill="#f8fafc" font-size="12" text-anchor="start">movement = heavy molars</text>
+                <text x="16" y="140" fill="#cbd5e1" font-size="12" text-anchor="start">Remedy: soft wax, deficient side</text>
+            </g>
+            <g transform="translate(548, 248)">
+                <rect width="252" height="158" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">LIP AND VERTICAL</text>
+                <text x="16" y="54" fill="#f8fafc" font-size="12" text-anchor="start">Distended lip: remove wax or</text>
+                <text x="16" y="70" fill="#f8fafc" font-size="12" text-anchor="start">set the teeth in</text>
+                <text x="16" y="94" fill="#f8fafc" font-size="12" text-anchor="start">Sunken lip: set teeth forward</text>
+                <text x="16" y="118" fill="#fbbf24" font-size="12" text-anchor="start">Occlusal height: rest height</text>
+                <text x="16" y="134" fill="#fbbf24" font-size="12" text-anchor="start">minus 2-4 mm (TP2)</text>
+            </g>
+        </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -2142,6 +2262,14 @@ LAYMAN_ANALOGIES = {
     "cd_ch10_waxup_characterization": {
         "title": "Dressing a Mannequin",
         "analogy": "Teeth on plain wax look like a bare mannequin. The wax-up is the clothing: folds, hollows and texture in the right places. Characterization is the small crease that makes you think a real person is wearing it."
+    },
+    "cd_ch11_tryin_individual": {
+        "title": "Trying On a Tacked Suit",
+        "analogy": "A tailor tacks the suit with loose thread and asks you to lift your arms before the final stitching. The wax denture is the tacked suit. Moving the cheek, lips and tongue is lifting your arms, and it is far easier to move a tack than to unpick a finished seam."
+    },
+    "cd_ch11_tryin_both_dentures": {
+        "title": "Dress Rehearsal Before Opening Night",
+        "analogy": "Both actors are on stage for the first time. You check that they meet at the right mark (centric), stand at the right height (vertical), speak clearly (phonetics) and look right to the audience (aesthetics). The patient is the director who must sign off before opening night."
     }
 }
 
@@ -2402,5 +2530,21 @@ FLASHCARDS = {
         {"q": "Festooning?", "a": "Interdental depressions in the wax."},
         {"q": "Stippling tool?", "a": "Toothbrush."},
         {"q": "Palatal thickness?", "a": "2-2.5 mm."}
+    ],
+    "cd_ch11_tryin_individual": [
+        {"q": "Define try-in (GPT8).", "a": "The process of placing a trial denture in the patient's mouth for evaluation."},
+        {"q": "Define trial denture (GPT8).", "a": "A preliminary arrangement of denture teeth that has been prepared for placement into the patient's mouth to evaluate aesthetics and maxillomandibular relationships."},
+        {"q": "Lifts at once when the tongue is raised?", "a": "Lack of tongue space. If it lifts later: lingual overextension."},
+        {"q": "Stability test?", "a": "Press on one side in the premolar and molar region; a rise on the other side shows instability."},
+        {"q": "Test for the posterior palatal seal?", "a": "Outward force on the palatal surface of the upper anterior teeth."},
+        {"q": "Maxillary plane and parotid papilla?", "a": "1/4 inch below the papilla (TP2)."}
+    ],
+    "cd_ch11_tryin_both_dentures": [
+        {"q": "Three signs of centric relation error?", "a": "Posterior space at first contact, sliding, shift of the lower midline."},
+        {"q": "Vertical dimension wrong: what next?", "a": "Remove the posterior teeth, replace with wax rims, new record."},
+        {"q": "Occlusal height compared with rest?", "a": "2-4 mm less (TP2)."},
+        {"q": "Mylar strip and wax knife?", "a": "Strip compares the two sides; knife between the incisors reveals heavy molar contact."},
+        {"q": "Teeth in f and v?", "a": "Upper incisal edges on the lower lip at the moist-dry junction, no posterior contact."},
+        {"q": "Final mandatory step?", "a": "Patient's approval or consent to the appearance."}
     ]
 }

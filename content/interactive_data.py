@@ -829,6 +829,52 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Interdental surface marks made before polishing."
             }
         ]
+    },
+    "cd_ch11_tryin_individual": {
+        "title": "Three Approaches to Try-in (TPR p715)",
+        "types": [
+            {
+                "name": "Complete Set-up",
+                "badge": "Method 1",
+                "hemodynamics": "Balanced Occlusion First",
+                "summary": "All teeth are arranged in balanced occlusion and then evaluated."
+            },
+            {
+                "name": "Aesthetic Trial First",
+                "badge": "Method 2",
+                "hemodynamics": "Anterior, Then Posterior",
+                "summary": "Anterior teeth are tried for looks; posterior teeth and a complete try-in follow."
+            },
+            {
+                "name": "Centric First",
+                "badge": "Method 3",
+                "hemodynamics": "Eccentric Records at Try-in",
+                "summary": "Teeth tried in centric occlusion; eccentric records made; balance verified later."
+            }
+        ]
+    },
+    "cd_ch11_tryin_both_dentures": {
+        "title": "Speech Sounds Used at Try-in (TPR p737-740)",
+        "types": [
+            {
+                "name": "Sibilant",
+                "badge": "s",
+                "hemodynamics": "Teeth Just Apart",
+                "summary": "Upper and lower anterior teeth just out of contact."
+            },
+            {
+                "name": "Labiodental",
+                "badge": "f, v",
+                "hemodynamics": "Upper Edge on Lower Lip",
+                "summary": "Contact at the moist-dry junction of the vermilion border, posterior teeth apart."
+            },
+            {
+                "name": "Bilabial",
+                "badge": "p, b",
+                "hemodynamics": "Lips Touch",
+                "summary": "Space remains between the teeth."
+            }
+        ]
     }
 }
 
@@ -1056,6 +1102,22 @@ COMPARISON_PAIRS = [
             ["Occlusal groove", "Central grooves in line with the canine", "Straight to the midpoint of the rim | TP2"],
             ["Buccal ridge", "Buccal ridges in line, grooves lingual to the canine", "Slight medial curve at first molar | TP2"]
         ]
+    },
+    {
+        "id": "comp_tongue_space_vs_lingual_overextension",
+        "title": "Lack of Tongue Space vs Lingual Overextension",
+        "table": [
+            ["Lack of tongue space", "Denture moves at once when the tongue rises", "Teeth lingual, broad or tilted | Reset teeth"],
+            ["Lingual overextension", "Denture moves after the tongue rises some distance", "Flange too long | Trim the border"]
+        ]
+    },
+    {
+        "id": "comp_mylar_vs_wax_knife",
+        "title": "Mylar Strip vs Wax Knife Test",
+        "table": [
+            ["Mylar strip", "Molar then premolar region, both sides", "Compares contact pressure | Similar force is normal"],
+            ["Wax knife", "Wedged between the incisors", "Movement means heavy molar contact | Correct the contact"]
+        ]
     }
 ]
 
@@ -1213,6 +1275,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Lower acrylic base with two vertical resin pillars in the premolar region and compound moulded around them.",
         "diagnosis": "Neutral zone record.",
         "viva_pearl": "The pillars hold the vertical dimension and support the low-fusing compound (TPR p711)."
+    },
+    {
+        "id": "spot_ch11_mylar",
+        "title": "Strip Between the Posterior Teeth",
+        "clue": "Thin transparent strip held between the trial dentures in the molar region while the patient bites.",
+        "diagnosis": "Mylar strip test for evenness of occlusal contact.",
+        "viva_pearl": "The force to remove it should be similar on both sides (TPR p728)."
+    },
+    {
+        "id": "spot_ch11_mirror_ah",
+        "title": "Mouth Mirror Behind the Upper Denture",
+        "clue": "Mirror held at the distal end of the maxillary trial denture while the patient says ah.",
+        "diagnosis": "Checking the posterior palatal seal.",
+        "viva_pearl": "There should be no gap between the tissue and the denture (TP2 p228)."
+    },
+    {
+        "id": "spot_ch11_midline_shift",
+        "title": "Midlines That Do Not Match",
+        "clue": "Trial dentures in occlusion with the lower midline to one side of the upper midline.",
+        "diagnosis": "Error in the centric relation record.",
+        "viva_pearl": "The mandible shifted laterally while centric was recorded (TPR p727)."
     }
 ]
 
