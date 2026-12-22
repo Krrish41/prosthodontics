@@ -2332,6 +2332,570 @@ def generate_svg_schematic(ch_id, title):
             <text x="410" y="372" fill="#fbbf24" font-size="12.5" text-anchor="middle">Hold against the light: opaque areas are too thick. Keep 2-2.5 mm; never thin the tissue surface (TP2 p237).</text>
         </svg>'''
 
+    elif "cd_ch13_insertion_fit_function" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">DENTURE INSERTION: FIT, FRENAL RELIEF &amp; SPEECH (TPR p816-819; TP2 p239-241)</text>
+            <g transform="translate(20, 50)">
+                <rect width="384" height="180" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">PRESSURE INDICATING PASTE</text>
+                <rect x="12" y="38" width="112" height="72" rx="8" fill="#db2777" stroke="#f9a8d4" stroke-width="2"/>
+                <path d="M16 60 V42 H52 Q30 46 26 64 Z M120 88 V106 H82 Q108 102 110 84 Z" fill="#f1f5f9"/>
+                <text x="68" y="130" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Paste gone</text>
+                <text x="68" y="148" fill="#f8fafc" font-size="12" text-anchor="middle">Pressure spot</text>
+                <text x="68" y="165" fill="#cbd5e1" font-size="12" text-anchor="middle">Trim</text>
+                <rect x="136" y="38" width="112" height="72" rx="8" fill="#f1f5f9" stroke="#f9a8d4" stroke-width="2"/>
+                <path d="M146 48 Q192 42 238 48" fill="none" stroke="#db2777" stroke-width="2.5"/>
+                <path d="M146 58 Q192 52 238 58" fill="none" stroke="#db2777" stroke-width="2.5"/>
+                <path d="M146 68 Q192 62 238 68" fill="none" stroke="#db2777" stroke-width="2.5"/>
+                <path d="M146 78 Q192 72 238 78" fill="none" stroke="#db2777" stroke-width="2.5"/>
+                <path d="M146 88 Q192 82 238 88" fill="none" stroke="#db2777" stroke-width="2.5"/>
+                <path d="M146 98 Q192 92 238 98" fill="none" stroke="#db2777" stroke-width="2.5"/>
+                <text x="192" y="130" fill="#fda4af" font-size="12.5" text-anchor="middle" font-weight="700">Brush streaks</text>
+                <text x="192" y="148" fill="#f8fafc" font-size="12" text-anchor="middle">No contact</text>
+                <text x="192" y="165" fill="#cbd5e1" font-size="12" text-anchor="middle">Look elsewhere</text>
+                <rect x="260" y="38" width="112" height="72" rx="8" fill="#f1f5f9" stroke="#f9a8d4" stroke-width="2"/>
+                <text x="316" y="130" fill="#a7f3d0" font-size="12.5" text-anchor="middle" font-weight="700">No streaks</text>
+                <text x="316" y="148" fill="#f8fafc" font-size="12" text-anchor="middle">Proper contact</text>
+                <text x="316" y="165" fill="#cbd5e1" font-size="12" text-anchor="middle">Leave</text>
+            </g>
+            <g transform="translate(416, 50)">
+                <rect width="384" height="180" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">FRENAL RELIEF</text>
+                <path d="M14 118 V74 Q14 46 44 44 Q70 44 82 58 Q92 66 104 54 Q120 44 160 44 H180 L190 92 L200 44 H220 Q260 44 276 54 Q288 66 298 58 Q310 44 336 44 Q366 46 366 74 V118 Z" fill="#db2777" fill-opacity="0.75" stroke="#f9a8d4" stroke-width="2"/>
+                <rect x="18.0" y="106" width="32" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <rect x="52.6" y="106" width="32" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <rect x="87.2" y="106" width="32" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <rect x="121.8" y="106" width="32" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <rect x="156.4" y="106" width="32" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <rect x="191.0" y="106" width="32" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <rect x="225.6" y="106" width="32" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <rect x="260.2" y="106" width="32" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <rect x="294.8" y="106" width="32" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <rect x="329.4" y="106" width="32" height="26" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <text x="190" y="152" fill="#fbbf24" font-size="12" text-anchor="middle">Deep notch: labial frenum (thin)</text>
+                <text x="190" y="169" fill="#38bdf8" font-size="12" text-anchor="middle">Shallow notches: buccal frena</text>
+            </g>
+            <g transform="translate(20, 242)">
+                <rect width="524" height="160" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="262.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">SPEECH SOUNDS</text>
+                <text x="16" y="50" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">b p m</text>
+                <text x="100" y="50" fill="#7dd3fc" font-size="12.5" text-anchor="start" font-weight="700">Bilabial</text>
+                <text x="230" y="50" fill="#f8fafc" font-size="12" text-anchor="start">Lip support, vertical height</text>
+                <text x="16" y="73" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">f v</text>
+                <text x="100" y="73" fill="#7dd3fc" font-size="12.5" text-anchor="start" font-weight="700">Labiodental</text>
+                <text x="230" y="73" fill="#f8fafc" font-size="12" text-anchor="start">Edges to lower lip; too high: f like v</text>
+                <text x="16" y="96" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">th</text>
+                <text x="100" y="96" fill="#7dd3fc" font-size="12.5" text-anchor="start" font-weight="700">Linguodental</text>
+                <text x="230" y="96" fill="#f8fafc" font-size="12" text-anchor="start">Tongue 3 mm out; 6 mm: teeth lingual</text>
+                <text x="16" y="119" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">t d s z l</text>
+                <text x="100" y="119" fill="#7dd3fc" font-size="12.5" text-anchor="start" font-weight="700">Linguoalveolar</text>
+                <text x="230" y="119" fill="#f8fafc" font-size="12" text-anchor="start">Thick base blunts them: most important</text>
+                <text x="16" y="142" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">k g</text>
+                <text x="100" y="142" fill="#7dd3fc" font-size="12.5" text-anchor="start" font-weight="700">Velar</text>
+                <text x="230" y="142" fill="#f8fafc" font-size="12" text-anchor="start">Not affected by the denture</text>
+            </g>
+            <g transform="translate(556, 242)">
+                <rect width="244" height="160" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="122.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">SEAL TESTS</text>
+                <text x="16" y="50" fill="#f8fafc" font-size="12" text-anchor="start">Posterior seal first: press</text>
+                <text x="16" y="68" fill="#f8fafc" font-size="12" text-anchor="start">on the anterior teeth</text>
+                <text x="16" y="94" fill="#38bdf8" font-size="12" text-anchor="start">Anterior seal: pull against</text>
+                <text x="16" y="112" fill="#38bdf8" font-size="12" text-anchor="start">the path of insertion</text>
+                <text x="16" y="140" fill="#cbd5e1" font-size="12" text-anchor="start">Lower denture holds less</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch13_occlusal_correction_clinical_remount" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">CLINICAL REMOUNTING (TPR p819-828)</text>
+            <g transform="translate(20, 50)">
+                <rect width="424" height="356" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="212.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">DENTURES ON THE ARTICULATOR</text>
+                <path d="M40 66 H330 V84 H40 Z" fill="#475569" stroke="#cbd5e1" stroke-width="1.5"/>
+                <path d="M40 302 H330 V320 H40 Z" fill="#475569" stroke="#cbd5e1" stroke-width="1.5"/>
+                <path d="M296 84 V302" stroke="#cbd5e1" stroke-width="14"/>
+                <circle cx="296" cy="118" r="13" fill="#0b1329" stroke="#fbbf24" stroke-width="4"/>
+                <path d="M58 60 V300" stroke="#fbbf24" stroke-width="5"/>
+                <path d="M96 86 H252 V136 H96 Z" fill="#fde68a" stroke="#a16207" stroke-width="1.5"/>
+                <path d="M96 250 H252 V300 H96 Z" fill="#fde68a" stroke="#a16207" stroke-width="1.5"/>
+                <path d="M92 132 H256 V160 H92 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="1.5"/>
+                <path d="M92 224 H256 V254 H92 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="1.5"/>
+                <rect x="96" y="160" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="113" y="160" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="130" y="160" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="147" y="160" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="164" y="160" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="181" y="160" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="198" y="160" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="215" y="160" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="232" y="160" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="96" y="208" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="113" y="208" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="130" y="208" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="147" y="208" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="164" y="208" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="181" y="208" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="198" y="208" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="215" y="208" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="232" y="208" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="90" y="178" width="168" height="28" rx="5" fill="#fb923c" fill-opacity="0.8"/>
+                <text x="174" y="197" fill="#0b1329" font-size="12.5" text-anchor="middle" font-weight="700">Check record</text>
+                <text x="174" y="116" fill="#0b1329" font-size="12.5" text-anchor="middle" font-weight="700">Upper cast</text>
+                <text x="174" y="282" fill="#0b1329" font-size="12.5" text-anchor="middle" font-weight="700">Lower cast</text>
+                <text x="212" y="56" fill="#fbbf24" font-size="12" text-anchor="middle">Upper: facebow transfer or jig</text>
+                <text x="212" y="340" fill="#fdba74" font-size="12" text-anchor="middle">Lower: interocclusal check record</text>
+            </g>
+            <g transform="translate(456, 50)">
+                <rect width="344" height="174" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="172.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">REMOUNT CAST</text>
+                <path d="M46 60 H190 V104 H46 Z" fill="#fde68a" stroke="#a16207" stroke-width="1.5"/>
+                <path d="M36 146 V104 Q36 92 48 92 L60 92 Q68 108 118 108 Q168 108 176 92 L188 92 Q200 92 200 104 V146 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="1.5"/>
+                <ellipse cx="66" cy="102" rx="13" ry="6" fill="#38bdf8" transform="rotate(35 66 102)"/>
+                <rect x="42" y="146" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="59" y="146" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="76" y="146" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="93" y="146" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="110" y="146" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="127" y="146" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="144" y="146" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="161" y="146" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <rect x="178" y="146" width="15" height="16" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+                <text x="212" y="74" fill="#fbbf24" font-size="12" text-anchor="start">Plaster to the</text>
+                <text x="212" y="90" fill="#fbbf24" font-size="12" text-anchor="start">peripheral roll</text>
+                <text x="212" y="106" fill="#fbbf24" font-size="12" text-anchor="start">only</text>
+                <text x="212" y="132" fill="#38bdf8" font-size="12" text-anchor="start">Blue: undercut</text>
+                <text x="212" y="148" fill="#38bdf8" font-size="12" text-anchor="start">blocked out</text>
+            </g>
+            <g transform="translate(456, 236)">
+                <rect width="344" height="170" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="172.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">INTRAORAL CORRECTION: LIMITS</text>
+                <text x="16" y="50" fill="#38bdf8" font-size="12.5" text-anchor="start" font-weight="700">Why not in the mouth?</text>
+                <text x="16" y="70" fill="#f8fafc" font-size="12" text-anchor="start">Resilient tissue hides contacts; bases shift;</text>
+                <text x="16" y="86" fill="#f8fafc" font-size="12" text-anchor="start">limited view; painful contacts are avoided</text>
+                <text x="16" y="112" fill="#38bdf8" font-size="12.5" text-anchor="start" font-weight="700">If checked in the mouth</text>
+                <text x="16" y="132" fill="#fbbf24" font-size="12" text-anchor="start">Paper on both sides; occlusal wax is better</text>
+                <text x="16" y="154" fill="#f8fafc" font-size="12" text-anchor="start">Goal: even contact of all posterior teeth</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch13_instructions_recall" in ch_id:
+        return '''<svg viewBox="0 0 820 470" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="470" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">DENTURE CARE &amp; RECALL (TPR p834-840; TP2 p242-243)</text>
+            <g transform="translate(20, 46)">
+                <rect width="780" height="152" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">DAILY CARE</text>
+                <rect x="14" y="38" width="170" height="80" rx="10" fill="#0b1329" stroke="#38bdf8" stroke-width="2"/>
+                <text x="99" y="62" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">After meals</text>
+                <text x="99" y="84" fill="#f8fafc" font-size="12.5" text-anchor="middle">Rinse mouth</text>
+                <text x="99" y="102" fill="#f8fafc" font-size="12.5" text-anchor="middle">and dentures</text>
+                <path d="M187 78 H203 M198 73 L204 78 L198 83" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+                <rect x="208" y="38" width="170" height="80" rx="10" fill="#0b1329" stroke="#38bdf8" stroke-width="2"/>
+                <text x="293" y="62" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">Night</text>
+                <text x="293" y="84" fill="#f8fafc" font-size="12.5" text-anchor="middle">Soft brush over</text>
+                <text x="293" y="102" fill="#f8fafc" font-size="12.5" text-anchor="middle">a bowl of water</text>
+                <path d="M381 78 H397 M392 73 L398 78 L392 83" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+                <rect x="402" y="38" width="170" height="80" rx="10" fill="#0b1329" stroke="#38bdf8" stroke-width="2"/>
+                <text x="487" y="62" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">Overnight</text>
+                <text x="487" y="84" fill="#f8fafc" font-size="12.5" text-anchor="middle">Out of the mouth,</text>
+                <text x="487" y="102" fill="#f8fafc" font-size="12.5" text-anchor="middle">soak in cleanser</text>
+                <path d="M575 78 H591 M586 73 L592 78 L586 83" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+                <rect x="596" y="38" width="170" height="80" rx="10" fill="#0b1329" stroke="#38bdf8" stroke-width="2"/>
+                <text x="681" y="62" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">Morning</text>
+                <text x="681" y="84" fill="#f8fafc" font-size="12.5" text-anchor="middle">Brush again,</text>
+                <text x="681" y="102" fill="#f8fafc" font-size="12.5" text-anchor="middle">massage ridges</text>
+                <text x="390" y="140" fill="#fda4af" font-size="12.5" text-anchor="middle">Never hot water. White vinegar for calculus. No mineral acids (TP2).</text>
+            </g>
+            <g transform="translate(20, 208)">
+                <rect width="780" height="136" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">RECALL (TPR: EACH COUNTED FROM THE LAST VISIT)</text>
+                <path d="M60 76 H720" stroke="#38bdf8" stroke-width="4"/>
+                <circle cx="90" cy="76" r="9" fill="#fbbf24"/>
+                <text x="90" y="58" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">1-3 days</text>
+                <text x="90" y="104" fill="#f8fafc" font-size="12.5" text-anchor="middle">First recall</text>
+                <text x="90" y="122" fill="#cbd5e1" font-size="12" text-anchor="middle">TP2: 24 hours</text>
+                <circle cx="290" cy="76" r="9" fill="#fbbf24"/>
+                <text x="290" y="58" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">1 week</text>
+                <text x="290" y="104" fill="#f8fafc" font-size="12.5" text-anchor="middle">Second recall</text>
+                <text x="290" y="122" fill="#cbd5e1" font-size="12" text-anchor="middle">TP2: 1 week</text>
+                <circle cx="490" cy="76" r="9" fill="#fbbf24"/>
+                <text x="490" y="58" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">3-4 months</text>
+                <text x="490" y="104" fill="#f8fafc" font-size="12.5" text-anchor="middle">Third recall</text>
+                <text x="490" y="122" fill="#cbd5e1" font-size="12" text-anchor="middle">TP2: every 3-6 months</text>
+                <circle cx="690" cy="76" r="9" fill="#fbbf24"/>
+                <text x="690" y="58" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">1 year</text>
+                <text x="690" y="104" fill="#f8fafc" font-size="12.5" text-anchor="middle">Maintenance</text>
+                <text x="690" y="122" fill="#cbd5e1" font-size="12" text-anchor="middle">TP2: yearly, reline check</text>
+            </g>
+            <g transform="translate(20, 354)">
+                <rect width="384" height="102" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">USE</text>
+                <text x="16" y="48" fill="#fbbf24" font-size="12" text-anchor="start">In: upper first. Out: lower first.</text>
+                <text x="16" y="68" fill="#f8fafc" font-size="12" text-anchor="start">Tongue forward on the lower front teeth</text>
+                <text x="16" y="88" fill="#f8fafc" font-size="12" text-anchor="start">Chewing well takes 6-8 weeks</text>
+            </g>
+            <g transform="translate(416, 354)">
+                <rect width="384" height="102" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">HOME-MADE CLEANSER</text>
+                <text x="16" y="48" fill="#f8fafc" font-size="12" text-anchor="start">Sodium hypochlorite 15 cc: bleach, germicide</text>
+                <text x="16" y="68" fill="#f8fafc" font-size="12" text-anchor="start">Calgon 4 cc: loosens deposits</text>
+                <text x="16" y="88" fill="#f8fafc" font-size="12" text-anchor="start">Water 115 cc</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch13_denture_adhesives" in ch_id:
+        return '''<svg viewBox="0 0 820 430" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="430" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">DENTURE ADHESIVES: METHOD OF USE (TPR p844)</text>
+            <g transform="translate(20, 46)">
+                <rect width="384" height="346" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CREAM</text>
+                <path d="M102 236 Q84 130 126 76 Q182 26 238 76 Q280 130 262 236 Q182 218 102 236 Z" fill="#db2777" fill-opacity="0.75" stroke="#f9a8d4" stroke-width="2.5"/><path d="M140 224 Q128 140 156 104 Q182 84 208 104 Q236 140 224 224 Q182 212 140 224 Z" fill="#9d174d" fill-opacity="0.6"/>
+                <rect x="143" y="64" width="30" height="12" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" transform="rotate(-12 158 70)"/>
+                <rect x="191" y="64" width="30" height="12" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" transform="rotate(12 206 70)"/>
+                <rect x="101" y="190" width="30" height="12" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" transform="rotate(80 116 196)"/>
+                <rect x="233" y="190" width="30" height="12" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" transform="rotate(-80 248 196)"/>
+                <rect x="167" y="134" width="30" height="12" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" transform="rotate(90 182 140)"/>
+                <rect x="167" y="180" width="30" height="12" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" transform="rotate(90 182 186)"/>
+                <text x="192" y="268" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">Surface: DRY</text>
+                <text x="192" y="290" fill="#f8fafc" font-size="12.5" text-anchor="middle">1 cm beads: incisor, molar, midpalatal</text>
+                <text x="192" y="310" fill="#f8fafc" font-size="12.5" text-anchor="middle">or small spots 5 mm apart</text>
+                <text x="192" y="334" fill="#cbd5e1" font-size="12" text-anchor="middle">Stronger and longer lasting; messier</text>
+            </g>
+            <g transform="translate(416, 46)">
+                <rect width="384" height="346" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">POWDER</text>
+                <path d="M102 236 Q84 130 126 76 Q182 26 238 76 Q280 130 262 236 Q182 218 102 236 Z" fill="#db2777" fill-opacity="0.75" stroke="#f9a8d4" stroke-width="2.5"/><path d="M140 224 Q128 140 156 104 Q182 84 208 104 Q236 140 224 224 Q182 212 140 224 Z" fill="#9d174d" fill-opacity="0.6"/>
+                <circle cx="138" cy="79" r="1.6" fill="#fef3c7"/>
+                <circle cx="165" cy="87" r="1.6" fill="#fef3c7"/>
+                <circle cx="109" cy="126" r="1.6" fill="#fef3c7"/>
+                <circle cx="252" cy="190" r="1.6" fill="#fef3c7"/>
+                <circle cx="227" cy="98" r="1.6" fill="#fef3c7"/>
+                <circle cx="188" cy="106" r="1.6" fill="#fef3c7"/>
+                <circle cx="134" cy="210" r="1.6" fill="#fef3c7"/>
+                <circle cx="237" cy="191" r="1.6" fill="#fef3c7"/>
+                <circle cx="232" cy="93" r="1.6" fill="#fef3c7"/>
+                <circle cx="150" cy="162" r="1.6" fill="#fef3c7"/>
+                <circle cx="221" cy="199" r="1.6" fill="#fef3c7"/>
+                <circle cx="200" cy="169" r="1.6" fill="#fef3c7"/>
+                <circle cx="183" cy="90" r="1.6" fill="#fef3c7"/>
+                <circle cx="178" cy="76" r="1.6" fill="#fef3c7"/>
+                <circle cx="255" cy="200" r="1.6" fill="#fef3c7"/>
+                <circle cx="190" cy="110" r="1.6" fill="#fef3c7"/>
+                <circle cx="251" cy="154" r="1.6" fill="#fef3c7"/>
+                <circle cx="246" cy="198" r="1.6" fill="#fef3c7"/>
+                <circle cx="183" cy="128" r="1.6" fill="#fef3c7"/>
+                <circle cx="199" cy="131" r="1.6" fill="#fef3c7"/>
+                <circle cx="125" cy="111" r="1.6" fill="#fef3c7"/>
+                <circle cx="106" cy="162" r="1.6" fill="#fef3c7"/>
+                <circle cx="145" cy="148" r="1.6" fill="#fef3c7"/>
+                <circle cx="177" cy="117" r="1.6" fill="#fef3c7"/>
+                <circle cx="167" cy="94" r="1.6" fill="#fef3c7"/>
+                <circle cx="204" cy="106" r="1.6" fill="#fef3c7"/>
+                <circle cx="158" cy="182" r="1.6" fill="#fef3c7"/>
+                <circle cx="152" cy="151" r="1.6" fill="#fef3c7"/>
+                <circle cx="227" cy="160" r="1.6" fill="#fef3c7"/>
+                <circle cx="138" cy="115" r="1.6" fill="#fef3c7"/>
+                <circle cx="128" cy="135" r="1.6" fill="#fef3c7"/>
+                <circle cx="105" cy="174" r="1.6" fill="#fef3c7"/>
+                <circle cx="249" cy="215" r="1.6" fill="#fef3c7"/>
+                <circle cx="221" cy="216" r="1.6" fill="#fef3c7"/>
+                <circle cx="260" cy="186" r="1.6" fill="#fef3c7"/>
+                <circle cx="167" cy="213" r="1.6" fill="#fef3c7"/>
+                <circle cx="202" cy="193" r="1.6" fill="#fef3c7"/>
+                <circle cx="147" cy="93" r="1.6" fill="#fef3c7"/>
+                <circle cx="173" cy="84" r="1.6" fill="#fef3c7"/>
+                <circle cx="162" cy="216" r="1.6" fill="#fef3c7"/>
+                <circle cx="154" cy="64" r="1.6" fill="#fef3c7"/>
+                <circle cx="230" cy="120" r="1.6" fill="#fef3c7"/>
+                <circle cx="147" cy="78" r="1.6" fill="#fef3c7"/>
+                <circle cx="212" cy="86" r="1.6" fill="#fef3c7"/>
+                <circle cx="105" cy="141" r="1.6" fill="#fef3c7"/>
+                <circle cx="140" cy="222" r="1.6" fill="#fef3c7"/>
+                <circle cx="119" cy="147" r="1.6" fill="#fef3c7"/>
+                <circle cx="228" cy="127" r="1.6" fill="#fef3c7"/>
+                <circle cx="139" cy="128" r="1.6" fill="#fef3c7"/>
+                <circle cx="104" cy="129" r="1.6" fill="#fef3c7"/>
+                <circle cx="140" cy="204" r="1.6" fill="#fef3c7"/>
+                <circle cx="238" cy="142" r="1.6" fill="#fef3c7"/>
+                <circle cx="139" cy="95" r="1.6" fill="#fef3c7"/>
+                <circle cx="137" cy="201" r="1.6" fill="#fef3c7"/>
+                <circle cx="254" cy="152" r="1.6" fill="#fef3c7"/>
+                <circle cx="249" cy="167" r="1.6" fill="#fef3c7"/>
+                <circle cx="231" cy="181" r="1.6" fill="#fef3c7"/>
+                <circle cx="181" cy="77" r="1.6" fill="#fef3c7"/>
+                <circle cx="133" cy="202" r="1.6" fill="#fef3c7"/>
+                <circle cx="249" cy="210" r="1.6" fill="#fef3c7"/>
+                <circle cx="155" cy="167" r="1.6" fill="#fef3c7"/>
+                <circle cx="232" cy="165" r="1.6" fill="#fef3c7"/>
+                <circle cx="235" cy="146" r="1.6" fill="#fef3c7"/>
+                <circle cx="208" cy="172" r="1.6" fill="#fef3c7"/>
+                <circle cx="143" cy="210" r="1.6" fill="#fef3c7"/>
+                <circle cx="261" cy="216" r="1.6" fill="#fef3c7"/>
+                <circle cx="210" cy="69" r="1.6" fill="#fef3c7"/>
+                <circle cx="261" cy="169" r="1.6" fill="#fef3c7"/>
+                <circle cx="205" cy="153" r="1.6" fill="#fef3c7"/>
+                <circle cx="223" cy="210" r="1.6" fill="#fef3c7"/>
+                <circle cx="234" cy="187" r="1.6" fill="#fef3c7"/>
+                <circle cx="245" cy="150" r="1.6" fill="#fef3c7"/>
+                <circle cx="211" cy="115" r="1.6" fill="#fef3c7"/>
+                <circle cx="248" cy="186" r="1.6" fill="#fef3c7"/>
+                <circle cx="177" cy="146" r="1.6" fill="#fef3c7"/>
+                <circle cx="198" cy="140" r="1.6" fill="#fef3c7"/>
+                <circle cx="243" cy="159" r="1.6" fill="#fef3c7"/>
+                <circle cx="121" cy="120" r="1.6" fill="#fef3c7"/>
+                <circle cx="227" cy="146" r="1.6" fill="#fef3c7"/>
+                <circle cx="189" cy="123" r="1.6" fill="#fef3c7"/>
+                <circle cx="230" cy="112" r="1.6" fill="#fef3c7"/>
+                <circle cx="137" cy="140" r="1.6" fill="#fef3c7"/>
+                <circle cx="117" cy="161" r="1.6" fill="#fef3c7"/>
+                <circle cx="247" cy="144" r="1.6" fill="#fef3c7"/>
+                <circle cx="171" cy="199" r="1.6" fill="#fef3c7"/>
+                <circle cx="149" cy="196" r="1.6" fill="#fef3c7"/>
+                <circle cx="169" cy="190" r="1.6" fill="#fef3c7"/>
+                <circle cx="126" cy="202" r="1.6" fill="#fef3c7"/>
+                <circle cx="128" cy="86" r="1.6" fill="#fef3c7"/>
+                <circle cx="181" cy="116" r="1.6" fill="#fef3c7"/>
+                <circle cx="189" cy="207" r="1.6" fill="#fef3c7"/>
+                <circle cx="150" cy="149" r="1.6" fill="#fef3c7"/>
+                <circle cx="180" cy="176" r="1.6" fill="#fef3c7"/>
+                <circle cx="179" cy="74" r="1.6" fill="#fef3c7"/>
+                <circle cx="139" cy="198" r="1.6" fill="#fef3c7"/>
+                <circle cx="158" cy="185" r="1.6" fill="#fef3c7"/>
+                <circle cx="212" cy="160" r="1.6" fill="#fef3c7"/>
+                <circle cx="151" cy="208" r="1.6" fill="#fef3c7"/>
+                <circle cx="176" cy="208" r="1.6" fill="#fef3c7"/>
+                <circle cx="149" cy="201" r="1.6" fill="#fef3c7"/>
+                <circle cx="230" cy="160" r="1.6" fill="#fef3c7"/>
+                <circle cx="172" cy="85" r="1.6" fill="#fef3c7"/>
+                <circle cx="228" cy="120" r="1.6" fill="#fef3c7"/>
+                <circle cx="209" cy="83" r="1.6" fill="#fef3c7"/>
+                <circle cx="234" cy="90" r="1.6" fill="#fef3c7"/>
+                <circle cx="250" cy="122" r="1.6" fill="#fef3c7"/>
+                <circle cx="195" cy="118" r="1.6" fill="#fef3c7"/>
+                <circle cx="202" cy="77" r="1.6" fill="#fef3c7"/>
+                <circle cx="166" cy="212" r="1.6" fill="#fef3c7"/>
+                <circle cx="128" cy="167" r="1.6" fill="#fef3c7"/>
+                <circle cx="153" cy="110" r="1.6" fill="#fef3c7"/>
+                <circle cx="257" cy="195" r="1.6" fill="#fef3c7"/>
+                <circle cx="233" cy="191" r="1.6" fill="#fef3c7"/>
+                <circle cx="196" cy="141" r="1.6" fill="#fef3c7"/>
+                <circle cx="194" cy="212" r="1.6" fill="#fef3c7"/>
+                <circle cx="226" cy="217" r="1.6" fill="#fef3c7"/>
+                <circle cx="118" cy="166" r="1.6" fill="#fef3c7"/>
+                <circle cx="211" cy="181" r="1.6" fill="#fef3c7"/>
+                <circle cx="202" cy="195" r="1.6" fill="#fef3c7"/>
+                <circle cx="149" cy="210" r="1.6" fill="#fef3c7"/>
+                <circle cx="166" cy="158" r="1.6" fill="#fef3c7"/>
+                <circle cx="249" cy="175" r="1.6" fill="#fef3c7"/>
+                <circle cx="150" cy="99" r="1.6" fill="#fef3c7"/>
+                <circle cx="153" cy="162" r="1.6" fill="#fef3c7"/>
+                <circle cx="165" cy="126" r="1.6" fill="#fef3c7"/>
+                <circle cx="235" cy="107" r="1.6" fill="#fef3c7"/>
+                <circle cx="167" cy="64" r="1.6" fill="#fef3c7"/>
+                <circle cx="129" cy="148" r="1.6" fill="#fef3c7"/>
+                <circle cx="214" cy="160" r="1.6" fill="#fef3c7"/>
+                <circle cx="159" cy="214" r="1.6" fill="#fef3c7"/>
+                <circle cx="203" cy="87" r="1.6" fill="#fef3c7"/>
+                <circle cx="109" cy="218" r="1.6" fill="#fef3c7"/>
+                <circle cx="199" cy="112" r="1.6" fill="#fef3c7"/>
+                <circle cx="135" cy="211" r="1.6" fill="#fef3c7"/>
+                <circle cx="248" cy="186" r="1.6" fill="#fef3c7"/>
+                <circle cx="123" cy="100" r="1.6" fill="#fef3c7"/>
+                <circle cx="148" cy="214" r="1.6" fill="#fef3c7"/>
+                <circle cx="125" cy="188" r="1.6" fill="#fef3c7"/>
+                <circle cx="212" cy="150" r="1.6" fill="#fef3c7"/>
+                <circle cx="186" cy="87" r="1.6" fill="#fef3c7"/>
+                <circle cx="151" cy="81" r="1.6" fill="#fef3c7"/>
+                <circle cx="108" cy="221" r="1.6" fill="#fef3c7"/>
+                <circle cx="147" cy="204" r="1.6" fill="#fef3c7"/>
+                <circle cx="216" cy="179" r="1.6" fill="#fef3c7"/>
+                <circle cx="208" cy="214" r="1.6" fill="#fef3c7"/>
+                <circle cx="246" cy="177" r="1.6" fill="#fef3c7"/>
+                <circle cx="192" cy="173" r="1.6" fill="#fef3c7"/>
+                <circle cx="220" cy="150" r="1.6" fill="#fef3c7"/>
+                <circle cx="182" cy="87" r="1.6" fill="#fef3c7"/>
+                <circle cx="240" cy="139" r="1.6" fill="#fef3c7"/>
+                <circle cx="164" cy="171" r="1.6" fill="#fef3c7"/>
+                <circle cx="163" cy="130" r="1.6" fill="#fef3c7"/>
+                <circle cx="103" cy="202" r="1.6" fill="#fef3c7"/>
+                <circle cx="124" cy="87" r="1.6" fill="#fef3c7"/>
+                <circle cx="241" cy="194" r="1.6" fill="#fef3c7"/>
+                <circle cx="137" cy="151" r="1.6" fill="#fef3c7"/>
+                <circle cx="178" cy="177" r="1.6" fill="#fef3c7"/>
+                <circle cx="129" cy="194" r="1.6" fill="#fef3c7"/>
+                <circle cx="253" cy="212" r="1.6" fill="#fef3c7"/>
+                <circle cx="162" cy="198" r="1.6" fill="#fef3c7"/>
+                <circle cx="238" cy="156" r="1.6" fill="#fef3c7"/>
+                <circle cx="116" cy="161" r="1.6" fill="#fef3c7"/>
+                <circle cx="207" cy="206" r="1.6" fill="#fef3c7"/>
+                <circle cx="199" cy="68" r="1.6" fill="#fef3c7"/>
+                <circle cx="204" cy="103" r="1.6" fill="#fef3c7"/>
+                <circle cx="242" cy="168" r="1.6" fill="#fef3c7"/>
+                <circle cx="150" cy="205" r="1.6" fill="#fef3c7"/>
+                <circle cx="203" cy="116" r="1.6" fill="#fef3c7"/>
+                <circle cx="238" cy="205" r="1.6" fill="#fef3c7"/>
+                <circle cx="248" cy="203" r="1.6" fill="#fef3c7"/>
+                <circle cx="209" cy="174" r="1.6" fill="#fef3c7"/>
+                <circle cx="200" cy="146" r="1.6" fill="#fef3c7"/>
+                <circle cx="112" cy="176" r="1.6" fill="#fef3c7"/>
+                <circle cx="182" cy="149" r="1.6" fill="#fef3c7"/>
+                <circle cx="198" cy="102" r="1.6" fill="#fef3c7"/>
+                <circle cx="229" cy="207" r="1.6" fill="#fef3c7"/>
+                <circle cx="215" cy="81" r="1.6" fill="#fef3c7"/>
+                <circle cx="184" cy="62" r="1.6" fill="#fef3c7"/>
+                <circle cx="240" cy="162" r="1.6" fill="#fef3c7"/>
+                <circle cx="203" cy="65" r="1.6" fill="#fef3c7"/>
+                <circle cx="221" cy="67" r="1.6" fill="#fef3c7"/>
+                <circle cx="178" cy="85" r="1.6" fill="#fef3c7"/>
+                <circle cx="158" cy="204" r="1.6" fill="#fef3c7"/>
+                <circle cx="224" cy="193" r="1.6" fill="#fef3c7"/>
+                <circle cx="148" cy="124" r="1.6" fill="#fef3c7"/>
+                <circle cx="200" cy="67" r="1.6" fill="#fef3c7"/>
+                <circle cx="167" cy="218" r="1.6" fill="#fef3c7"/>
+                <circle cx="225" cy="200" r="1.6" fill="#fef3c7"/>
+                <circle cx="148" cy="173" r="1.6" fill="#fef3c7"/>
+                <circle cx="231" cy="175" r="1.6" fill="#fef3c7"/>
+                <circle cx="171" cy="90" r="1.6" fill="#fef3c7"/>
+                <circle cx="225" cy="127" r="1.6" fill="#fef3c7"/>
+                <circle cx="203" cy="197" r="1.6" fill="#fef3c7"/>
+                <circle cx="152" cy="161" r="1.6" fill="#fef3c7"/>
+                <circle cx="141" cy="144" r="1.6" fill="#fef3c7"/>
+                <circle cx="146" cy="208" r="1.6" fill="#fef3c7"/>
+                <circle cx="120" cy="183" r="1.6" fill="#fef3c7"/>
+                <circle cx="113" cy="220" r="1.6" fill="#fef3c7"/>
+                <circle cx="134" cy="211" r="1.6" fill="#fef3c7"/>
+                <circle cx="210" cy="204" r="1.6" fill="#fef3c7"/>
+                <circle cx="182" cy="80" r="1.6" fill="#fef3c7"/>
+                <circle cx="155" cy="135" r="1.6" fill="#fef3c7"/>
+                <circle cx="139" cy="197" r="1.6" fill="#fef3c7"/>
+                <circle cx="117" cy="217" r="1.6" fill="#fef3c7"/>
+                <circle cx="148" cy="153" r="1.6" fill="#fef3c7"/>
+                <circle cx="209" cy="207" r="1.6" fill="#fef3c7"/>
+                <circle cx="111" cy="197" r="1.6" fill="#fef3c7"/>
+                <circle cx="128" cy="177" r="1.6" fill="#fef3c7"/>
+                <circle cx="103" cy="185" r="1.6" fill="#fef3c7"/>
+                <circle cx="128" cy="95" r="1.6" fill="#fef3c7"/>
+                <circle cx="153" cy="219" r="1.6" fill="#fef3c7"/>
+                <circle cx="200" cy="120" r="1.6" fill="#fef3c7"/>
+                <circle cx="134" cy="215" r="1.6" fill="#fef3c7"/>
+                <circle cx="258" cy="171" r="1.6" fill="#fef3c7"/>
+                <circle cx="250" cy="175" r="1.6" fill="#fef3c7"/>
+                <circle cx="210" cy="197" r="1.6" fill="#fef3c7"/>
+                <circle cx="121" cy="139" r="1.6" fill="#fef3c7"/>
+                <circle cx="190" cy="148" r="1.6" fill="#fef3c7"/>
+                <circle cx="159" cy="181" r="1.6" fill="#fef3c7"/>
+                <circle cx="239" cy="183" r="1.6" fill="#fef3c7"/>
+                <circle cx="135" cy="100" r="1.6" fill="#fef3c7"/>
+                <circle cx="194" cy="93" r="1.6" fill="#fef3c7"/>
+                <circle cx="203" cy="117" r="1.6" fill="#fef3c7"/>
+                <circle cx="159" cy="175" r="1.6" fill="#fef3c7"/>
+                <circle cx="157" cy="219" r="1.6" fill="#fef3c7"/>
+                <circle cx="130" cy="194" r="1.6" fill="#fef3c7"/>
+                <circle cx="221" cy="212" r="1.6" fill="#fef3c7"/>
+                <circle cx="182" cy="69" r="1.6" fill="#fef3c7"/>
+                <circle cx="149" cy="177" r="1.6" fill="#fef3c7"/>
+                <circle cx="164" cy="84" r="1.6" fill="#fef3c7"/>
+                <circle cx="161" cy="136" r="1.6" fill="#fef3c7"/>
+                <circle cx="158" cy="133" r="1.6" fill="#fef3c7"/>
+                <circle cx="230" cy="179" r="1.6" fill="#fef3c7"/>
+                <circle cx="168" cy="80" r="1.6" fill="#fef3c7"/>
+                <circle cx="148" cy="151" r="1.6" fill="#fef3c7"/>
+                <circle cx="248" cy="139" r="1.6" fill="#fef3c7"/>
+                <circle cx="262" cy="146" r="1.6" fill="#fef3c7"/>
+                <circle cx="128" cy="160" r="1.6" fill="#fef3c7"/>
+                <circle cx="199" cy="158" r="1.6" fill="#fef3c7"/>
+                <circle cx="220" cy="66" r="1.6" fill="#fef3c7"/>
+                <circle cx="171" cy="190" r="1.6" fill="#fef3c7"/>
+                <circle cx="129" cy="108" r="1.6" fill="#fef3c7"/>
+                <circle cx="171" cy="112" r="1.6" fill="#fef3c7"/>
+                <circle cx="205" cy="89" r="1.6" fill="#fef3c7"/>
+                <circle cx="156" cy="170" r="1.6" fill="#fef3c7"/>
+                <circle cx="189" cy="215" r="1.6" fill="#fef3c7"/>
+                <circle cx="154" cy="148" r="1.6" fill="#fef3c7"/>
+                <circle cx="189" cy="121" r="1.6" fill="#fef3c7"/>
+                <circle cx="177" cy="81" r="1.6" fill="#fef3c7"/>
+                <circle cx="246" cy="157" r="1.6" fill="#fef3c7"/>
+                <circle cx="217" cy="158" r="1.6" fill="#fef3c7"/>
+                <circle cx="107" cy="193" r="1.6" fill="#fef3c7"/>
+                <circle cx="256" cy="188" r="1.6" fill="#fef3c7"/>
+                <circle cx="200" cy="149" r="1.6" fill="#fef3c7"/>
+                <circle cx="142" cy="71" r="1.6" fill="#fef3c7"/>
+                <circle cx="178" cy="201" r="1.6" fill="#fef3c7"/>
+                <circle cx="133" cy="138" r="1.6" fill="#fef3c7"/>
+                <circle cx="145" cy="173" r="1.6" fill="#fef3c7"/>
+                <circle cx="259" cy="204" r="1.6" fill="#fef3c7"/>
+                <circle cx="146" cy="129" r="1.6" fill="#fef3c7"/>
+                <circle cx="241" cy="197" r="1.6" fill="#fef3c7"/>
+                <circle cx="110" cy="131" r="1.6" fill="#fef3c7"/>
+                <circle cx="111" cy="130" r="1.6" fill="#fef3c7"/>
+                <circle cx="240" cy="215" r="1.6" fill="#fef3c7"/>
+                <circle cx="235" cy="94" r="1.6" fill="#fef3c7"/>
+                <circle cx="252" cy="210" r="1.6" fill="#fef3c7"/>
+                <circle cx="185" cy="130" r="1.6" fill="#fef3c7"/>
+                <circle cx="114" cy="164" r="1.6" fill="#fef3c7"/>
+                <circle cx="210" cy="163" r="1.6" fill="#fef3c7"/>
+                <circle cx="184" cy="150" r="1.6" fill="#fef3c7"/>
+                <circle cx="214" cy="72" r="1.6" fill="#fef3c7"/>
+                <circle cx="171" cy="84" r="1.6" fill="#fef3c7"/>
+                <circle cx="115" cy="184" r="1.6" fill="#fef3c7"/>
+                <circle cx="152" cy="116" r="1.6" fill="#fef3c7"/>
+                <circle cx="145" cy="156" r="1.6" fill="#fef3c7"/>
+                <circle cx="118" cy="165" r="1.6" fill="#fef3c7"/>
+                <circle cx="110" cy="215" r="1.6" fill="#fef3c7"/>
+                <circle cx="124" cy="185" r="1.6" fill="#fef3c7"/>
+                <circle cx="190" cy="130" r="1.6" fill="#fef3c7"/>
+                <circle cx="149" cy="119" r="1.6" fill="#fef3c7"/>
+                <circle cx="225" cy="146" r="1.6" fill="#fef3c7"/>
+                <circle cx="188" cy="102" r="1.6" fill="#fef3c7"/>
+                <circle cx="203" cy="89" r="1.6" fill="#fef3c7"/>
+                <circle cx="179" cy="166" r="1.6" fill="#fef3c7"/>
+                <circle cx="189" cy="155" r="1.6" fill="#fef3c7"/>
+                <circle cx="194" cy="93" r="1.6" fill="#fef3c7"/>
+                <circle cx="259" cy="171" r="1.6" fill="#fef3c7"/>
+                <circle cx="220" cy="215" r="1.6" fill="#fef3c7"/>
+                <circle cx="174" cy="115" r="1.6" fill="#fef3c7"/>
+                <circle cx="149" cy="113" r="1.6" fill="#fef3c7"/>
+                <circle cx="148" cy="113" r="1.6" fill="#fef3c7"/>
+                <circle cx="133" cy="139" r="1.6" fill="#fef3c7"/>
+                <circle cx="147" cy="121" r="1.6" fill="#fef3c7"/>
+                <circle cx="209" cy="112" r="1.6" fill="#fef3c7"/>
+                <circle cx="243" cy="190" r="1.6" fill="#fef3c7"/>
+                <circle cx="153" cy="196" r="1.6" fill="#fef3c7"/>
+                <circle cx="191" cy="98" r="1.6" fill="#fef3c7"/>
+                <circle cx="139" cy="217" r="1.6" fill="#fef3c7"/>
+                <circle cx="164" cy="101" r="1.6" fill="#fef3c7"/>
+                <circle cx="172" cy="179" r="1.6" fill="#fef3c7"/>
+                <circle cx="147" cy="76" r="1.6" fill="#fef3c7"/>
+                <circle cx="222" cy="151" r="1.6" fill="#fef3c7"/>
+                <circle cx="157" cy="171" r="1.6" fill="#fef3c7"/>
+                <circle cx="226" cy="154" r="1.6" fill="#fef3c7"/>
+                <circle cx="180" cy="212" r="1.6" fill="#fef3c7"/>
+                <circle cx="171" cy="179" r="1.6" fill="#fef3c7"/>
+                <circle cx="164" cy="76" r="1.6" fill="#fef3c7"/>
+                <circle cx="163" cy="96" r="1.6" fill="#fef3c7"/>
+                <circle cx="119" cy="135" r="1.6" fill="#fef3c7"/>
+                <circle cx="222" cy="183" r="1.6" fill="#fef3c7"/>
+                <circle cx="210" cy="204" r="1.6" fill="#fef3c7"/>
+                <circle cx="165" cy="208" r="1.6" fill="#fef3c7"/>
+                <circle cx="115" cy="209" r="1.6" fill="#fef3c7"/>
+                <circle cx="246" cy="219" r="1.6" fill="#fef3c7"/>
+                <circle cx="238" cy="176" r="1.6" fill="#fef3c7"/>
+                <circle cx="171" cy="177" r="1.6" fill="#fef3c7"/>
+                <circle cx="246" cy="154" r="1.6" fill="#fef3c7"/>
+                <circle cx="202" cy="210" r="1.6" fill="#fef3c7"/>
+                <circle cx="146" cy="116" r="1.6" fill="#fef3c7"/>
+                <circle cx="104" cy="202" r="1.6" fill="#fef3c7"/>
+                <text x="192" y="268" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">Surface: MOIST</text>
+                <text x="192" y="290" fill="#f8fafc" font-size="12.5" text-anchor="middle">Thin even coat over the whole surface</text>
+                <text x="192" y="310" fill="#f8fafc" font-size="12.5" text-anchor="middle">Shake off the excess</text>
+                <text x="192" y="334" fill="#cbd5e1" font-size="12" text-anchor="middle">Acts sooner, cleaner; weaker, shorter</text>
+            </g>
+            <text x="410" y="414" fill="#fda4af" font-size="13" text-anchor="middle" font-weight="700">Least effective amount. Remove daily. Never for a poorly fitting denture.</text>
+        </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -2530,6 +3094,22 @@ LAYMAN_ANALOGIES = {
     "cd_ch12_finishing_polishing": {
         "title": "Sanding a Table",
         "analogy": "Coarse tools first for the shape, finer ones for the scratches, wax for the shine. If you skip a grade, the scratches show through the polish."
+    },
+    "cd_ch13_insertion_fit_function": {
+        "title": "Breaking In New Shoes",
+        "analogy": "A shoe shop dusts the inside to see where the foot rubs. Pressure indicating paste does the same: where the paste is wiped away the denture rubs, and where the brush marks survive nothing touches at all."
+    },
+    "cd_ch13_occlusal_correction_clinical_remount": {
+        "title": "Balancing a Table on a Carpet",
+        "analogy": "On thick carpet a wobbly table feels level, because the pile hides the short leg. Put it on a hard floor and you see it at once. The mucosa is the carpet and the articulator is the hard floor."
+    },
+    "cd_ch13_instructions_recall": {
+        "title": "A Pilot's First Solo",
+        "analogy": "The aircraft is ready, but the pilot is not. Dentures need training too: where to keep the tongue, how to chew on both sides, how to clean, and fixed dates to return for a check."
+    },
+    "cd_ch13_denture_adhesives": {
+        "title": "Double-Sided Tape Under a Rug",
+        "analogy": "A little tape stops a good rug from slipping. It cannot flatten a rug that is the wrong size. If you need more tape each week, it is time to look at the rug."
     }
 }
 
@@ -2839,5 +3419,39 @@ FLASHCARDS = {
         {"q": "Frenal relief bur?", "a": "Straight fissure bur."},
         {"q": "Uniform base thickness?", "a": "2-2.5 mm (TP2)."},
         {"q": "High shine?", "a": "Chamois wheel with gold rouge."}
+    ],
+    "cd_ch13_insertion_fit_function": [
+        {"q": "PIP completely wiped off?", "a": "Pressure spot; trim."},
+        {"q": "PIP with brush streaks?", "a": "No contact; other areas may have more pressure."},
+        {"q": "PIP left without streaks?", "a": "Proper contact."},
+        {"q": "Labial versus buccal frenal relief?", "a": "Labial: deep notch. Buccal: shallow notch (TP2)."},
+        {"q": "Test for the posterior seal?", "a": "Press the anterior teeth perpendicular to the path of insertion."},
+        {"q": "f sounds like v?", "a": "Upper teeth set too high (TP2)."},
+        {"q": "Most important sounds in a complete denture?", "a": "Linguoalveolar; they depend on the base thickness (TP2)."}
+    ],
+    "cd_ch13_occlusal_correction_clinical_remount": [
+        {"q": "Define remount cast (GPT8).", "a": "A cast formed on prosthesis for the purpose of mounting the prosthesis on an articulator."},
+        {"q": "Five causes of occlusal discrepancy?", "a": "Record errors, mounting errors, tissue change, base differences, Realeff."},
+        {"q": "Better than articulating paper?", "a": "Occlusal wax."},
+        {"q": "Mounting of the upper remount cast?", "a": "Remounting jig or new facebow transfer."},
+        {"q": "Mounting of the lower remount cast?", "a": "Interocclusal check record."},
+        {"q": "When does TP2 correct the occlusion?", "a": "After 24 hours of continuous wear."}
+    ],
+    "cd_ch13_instructions_recall": [
+        {"q": "Order of insertion and removal?", "a": "Upper in first; lower out first."},
+        {"q": "Tongue position?", "a": "Forward, against the inside of the flange and the lower front teeth."},
+        {"q": "Time to chew comfortably?", "a": "6-8 weeks."},
+        {"q": "Home-made cleanser?", "a": "Sodium hypochlorite 15 cc, Calgon 4 cc, water 115 cc."},
+        {"q": "Calculus on a denture?", "a": "Overnight soak in white vinegar."},
+        {"q": "When is night wear allowed (TP2)?", "a": "Bruxism; upper complete denture opposing a lower partial denture, both worn."},
+        {"q": "Recall in TPR?", "a": "1-3 days, 1 week, 3-4 months, then yearly."}
+    ],
+    "cd_ch13_denture_adhesives": [
+        {"q": "Define denture adhesive (GPT8).", "a": "A material used to adhere a denture to the oral mucosa."},
+        {"q": "Main present ingredient?", "a": "Short-acting and long-acting salts of polyvinyl methyl ether maleate."},
+        {"q": "Karaya drawbacks?", "a": "Water soluble, short action, allergic potential."},
+        {"q": "Contraindications?", "a": "Poorly made or ill-fitting dentures; allergy."},
+        {"q": "Cream method?", "a": "Dry denture; 1 cm beads in the incisor, molar and midpalatal areas."},
+        {"q": "Powder method?", "a": "Moist denture; thin even coat; shake off the excess."}
     ]
 }

@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion)
 """
 
 CHAPTERS = [
@@ -201,6 +201,18 @@ CHAPTERS = [
 * **Cool:** 30 min bench, 15 min tap water.
 * **Raised incisal pin** = raised vertical dimension. Centric first, then eccentric (**BULL**).
 * **Finish:** fissure bur for frena, 2-2.5 mm against the light, pumice, gold rouge, store in water."""
+            },
+            {
+                "title": "13. Denture Insertion (TPR Ch 13 p813-845 | TP2 Ch 13 p239-243)",
+                "content": """* **PIP (1 min):** wiped = pressure; streaks = no contact; smooth = proper contact.
+* **Frena (TP2):** labial deep notch, buccal shallow notch.
+* **Speech (TP2):** f like v = teeth too high; th tongue **3 mm** (6 mm = teeth too lingual); s = **3-4 kHz**.
+* **Occlusal errors:** records, mounting, tissues, bases, Realeff. **Wax** better than paper; **clinical remount** best.
+* **Remount cast:** upper by jig or facebow, lower by check record; **BULL**.
+* **Use:** upper in first, lower out first; tongue forward; **6-8 weeks** to chew.
+* **Care:** no hot water; hypochlorite **15 cc**, Calgon **4 cc**, water **115 cc**; vinegar for calculus.
+* **Recall:** TPR **1-3 days, 1 week, 3-4 months, yearly**; TP2 **24 h, 1 week, 3-6 months**.
+* **Adhesive:** polyvinyl methyl ether maleate; powder on moist, cream on dry (**1 cm** beads); not for poor fit."""
             }
         ],
         "comparisons": [],

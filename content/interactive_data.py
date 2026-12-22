@@ -979,6 +979,104 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Intermittent light pressure avoids warpage."
             }
         ]
+    },
+    "cd_ch13_insertion_fit_function": {
+        "title": "Reading Pressure Indicating Paste (TPR p817)",
+        "types": [
+            {
+                "name": "Paste Removed",
+                "badge": "Pattern 1",
+                "hemodynamics": "Pressure Spot",
+                "summary": "Trim the area."
+            },
+            {
+                "name": "Brush Streaks",
+                "badge": "Pattern 2",
+                "hemodynamics": "No Contact",
+                "summary": "Other areas may carry more pressure."
+            },
+            {
+                "name": "Paste, No Streaks",
+                "badge": "Pattern 3",
+                "hemodynamics": "Proper Contact",
+                "summary": "No change needed."
+            }
+        ]
+    },
+    "cd_ch13_occlusal_correction_clinical_remount": {
+        "title": "Ways to Correct the Occlusion (TPR p820-828)",
+        "types": [
+            {
+                "name": "Articulating Paper",
+                "badge": "Intraoral",
+                "hemodynamics": "Bilateral Strips",
+                "summary": "Marks cusps well and fossae poorly."
+            },
+            {
+                "name": "Occlusal Wax",
+                "badge": "Intraoral",
+                "hemodynamics": "Wax Penetration",
+                "summary": "A better choice than paper."
+            },
+            {
+                "name": "Clinical Remounting",
+                "badge": "Extraoral",
+                "hemodynamics": "On the Articulator",
+                "summary": "The better method: stable bases, clear view, no saliva."
+            }
+        ]
+    },
+    "cd_ch13_instructions_recall": {
+        "title": "Four Groups of Instructions (TPR p834)",
+        "types": [
+            {
+                "name": "Insertion and Removal",
+                "badge": "Group 1",
+                "hemodynamics": "Upper In First",
+                "summary": "Lower comes out first."
+            },
+            {
+                "name": "What to Expect",
+                "badge": "Group 2",
+                "hemodynamics": "Normal Reactions",
+                "summary": "Fullness, saliva, altered speech."
+            },
+            {
+                "name": "How to Use",
+                "badge": "Group 3",
+                "hemodynamics": "Tongue, Eating, Speech",
+                "summary": "6-8 weeks to chew comfortably."
+            },
+            {
+                "name": "Care",
+                "badge": "Group 4",
+                "hemodynamics": "Brush and Soak",
+                "summary": "Over water, never hot."
+            }
+        ]
+    },
+    "cd_ch13_denture_adhesives": {
+        "title": "Forms of Denture Adhesive (TPR p844)",
+        "types": [
+            {
+                "name": "Powder",
+                "badge": "Soluble",
+                "hemodynamics": "Moist Surface",
+                "summary": "Acts sooner, cleaner, shorter effect."
+            },
+            {
+                "name": "Cream or Gel",
+                "badge": "Soluble",
+                "hemodynamics": "Dry Surface",
+                "summary": "More retentive and longer lasting."
+            },
+            {
+                "name": "Pads and Cushions",
+                "badge": "Insoluble",
+                "hemodynamics": "Not Recommended",
+                "summary": "Also paper cloth and home repair kits."
+            }
+        ]
     }
 }
 
@@ -1246,6 +1344,30 @@ COMPARISON_PAIRS = [
             ["Edge to edge", "Outer inclines of the functional cusps", "Upper cusps move buccally, lower lingually | Height kept"],
             ["Excess overlap", "Inner inclines of the functional cusps", "Palatal cusp narrows, lower buccal cusp moves buccally | Fossae widen"]
         ]
+    },
+    {
+        "id": "comp_lab_vs_clinical_remount",
+        "title": "Laboratory vs Clinical Remounting",
+        "table": [
+            ["Laboratory", "After processing, on index keys", "Corrects processing error | Original mounting"],
+            ["Clinical", "At insertion, with a new check record", "Corrects remaining errors | Remount casts if needed"]
+        ]
+    },
+    {
+        "id": "comp_labial_vs_buccal_frenum_relief",
+        "title": "Labial vs Buccal Frenal Relief",
+        "table": [
+            ["Labial frenum", "Thin, sensitive to compression", "Deep notch | Midline"],
+            ["Buccal frenum", "Compressible, often multiple", "Shallow notch | Active muscle fibres"]
+        ]
+    },
+    {
+        "id": "comp_powder_vs_cream_adhesive",
+        "title": "Powder vs Cream Adhesive",
+        "table": [
+            ["Powder", "Moist denture, thin even coat", "Quick and clean | Shorter effect"],
+            ["Cream", "Dry denture, 1 cm beads", "Stronger and longer lasting | Messier"]
+        ]
     }
 ]
 
@@ -1452,6 +1574,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Investing stone with one cut in the front and one at each back corner.",
         "diagnosis": "Deflasking of the second pour.",
         "viva_pearl": "A plaster knife in the cuts prises the stone away (TPR p786)."
+    },
+    {
+        "id": "spot_ch13_pip",
+        "title": "White Paste on the Tissue Surface",
+        "clue": "Lower denture coated with white paste, with pink base showing at two spots.",
+        "diagnosis": "Pressure indicating paste showing pressure spots.",
+        "viva_pearl": "The bare areas are trimmed; streaks would mean no contact (TPR p817-818)."
+    },
+    {
+        "id": "spot_ch13_remount_cast",
+        "title": "Plaster in a Finished Denture",
+        "clue": "Quick setting plaster filling the tissue surface up to the peripheral roll.",
+        "diagnosis": "Remount cast for clinical remounting.",
+        "viva_pearl": "Undercuts are blocked out first and the external surface is left free (TPR p826-828)."
+    },
+    {
+        "id": "spot_ch13_occlusal_wax",
+        "title": "Wax Strip Over the Lower Teeth",
+        "clue": "Wax strips on the posterior teeth with perforated points after closing in centric.",
+        "diagnosis": "Occlusal wax showing premature contacts.",
+        "viva_pearl": "Mark the penetrations with a pencil and relieve them (TPR p822-824)."
+    },
+    {
+        "id": "spot_ch13_adhesive_beads",
+        "title": "Beads on the Fitting Surface",
+        "clue": "Several short beads of cream spread over the tissue surface of an upper denture.",
+        "diagnosis": "Denture adhesive cream.",
+        "viva_pearl": "The surface is dried first; use the least effective amount (TPR p842-844)."
     }
 ]
 
