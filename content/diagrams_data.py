@@ -1297,6 +1297,196 @@ def generate_svg_schematic(ch_id, title):
             </g>
         </svg>'''
 
+    elif "cd_ch08_denture_occlusion_requirements" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">OCCLUSAL UNITS &amp; LEVER BALANCE (TP2 p203-204; TPR p572-573)</text>
+            <g transform="translate(20, 50)">
+                <rect width="400" height="350" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="200.0" y="26" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">LOWER ARCH, MANDIBLE MOVING TO ONE SIDE</text>
+                <g transform="translate(32,-14)">
+                <circle cx="62" cy="70" r="17" fill="#38bdf8" fill-opacity="0.3" stroke="#38bdf8" stroke-width="2"/>
+                <circle cx="64" cy="104" r="17" fill="#38bdf8" fill-opacity="0.3" stroke="#38bdf8" stroke-width="2"/>
+                <circle cx="72" cy="138" r="13" fill="#38bdf8" fill-opacity="0.3" stroke="#38bdf8" stroke-width="2"/>
+                <circle cx="84" cy="168" r="13" fill="#38bdf8" fill-opacity="0.3" stroke="#38bdf8" stroke-width="2"/>
+                <circle cx="100" cy="194" r="13" fill="#38bdf8" fill-opacity="0.3" stroke="#38bdf8" stroke-width="2"/>
+                <circle cx="124" cy="214" r="13" fill="#f472b6" fill-opacity="0.3" stroke="#f472b6" stroke-width="2"/>
+                <circle cx="152" cy="224" r="13" fill="#f472b6" fill-opacity="0.3" stroke="#f472b6" stroke-width="2"/>
+                <circle cx="184" cy="224" r="13" fill="#f472b6" fill-opacity="0.3" stroke="#f472b6" stroke-width="2"/>
+                <circle cx="212" cy="214" r="13" fill="#f472b6" fill-opacity="0.3" stroke="#f472b6" stroke-width="2"/>
+                <circle cx="236" cy="194" r="13" fill="#fbbf24" fill-opacity="0.3" stroke="#fbbf24" stroke-width="2"/>
+                <circle cx="252" cy="168" r="13" fill="#fbbf24" fill-opacity="0.3" stroke="#fbbf24" stroke-width="2"/>
+                <circle cx="264" cy="138" r="13" fill="#fbbf24" fill-opacity="0.3" stroke="#fbbf24" stroke-width="2"/>
+                <circle cx="272" cy="104" r="17" fill="#fbbf24" fill-opacity="0.3" stroke="#fbbf24" stroke-width="2"/>
+                <circle cx="274" cy="70" r="17" fill="#fbbf24" fill-opacity="0.3" stroke="#fbbf24" stroke-width="2"/>
+                </g>
+                <text x="200" y="134" fill="#f472b6" font-size="12" text-anchor="middle" font-weight="700">Incisal: contact only</text>
+                <text x="200" y="152" fill="#f472b6" font-size="12" text-anchor="middle">in protrusion</text>
+                <text x="20" y="246" fill="#38bdf8" font-size="12" text-anchor="start" font-weight="700">WORKING UNIT</text>
+                <text x="20" y="264" fill="#cbd5e1" font-size="11.5" text-anchor="start">canine + posteriors</text>
+                <text x="380" y="246" fill="#fbbf24" font-size="12" text-anchor="end" font-weight="700">BALANCING UNIT</text>
+                <text x="380" y="264" fill="#cbd5e1" font-size="11.5" text-anchor="end">opposite side</text>
+                <text x="20" y="302" fill="#f8fafc" font-size="12.5" text-anchor="start">Tripod contact: one anterior + two posterior</text>
+                <text x="20" y="324" fill="#cbd5e1" font-size="12" text-anchor="start">Load centre: second premolar and first molar</text>
+            </g>
+            <g transform="translate(434, 50)">
+                <rect width="366" height="350" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="183.0" y="26" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">LEVER BALANCE (CORONAL SECTION)</text>
+                <path d="M40 250 Q60 176 92 176 Q124 176 140 250" fill="#7c2d3a" fill-opacity="0.5" stroke="#fda4af" stroke-width="2"/>
+                <path d="M226 250 Q242 176 274 176 Q306 176 326 250" fill="#7c2d3a" fill-opacity="0.5" stroke="#fda4af" stroke-width="2"/>
+                <path d="M36 236 Q60 160 92 160 Q126 160 146 214 Q183 236 220 214 Q240 160 274 160 Q308 160 330 236" fill="none" stroke="#38bdf8" stroke-width="8"/>
+                <rect x="80" y="122" width="32" height="34" rx="6" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <rect x="254" y="122" width="32" height="34" rx="6" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <ellipse cx="96" cy="106" rx="22" ry="12" fill="#a16207"/>
+                <path d="M96 52 V90 M88 80 L96 92 L104 80" fill="none" stroke="#fbbf24" stroke-width="3"/>
+                <text x="112" y="66" fill="#fbbf24" font-size="12" text-anchor="start">Force on the crest or</text>
+                <text x="112" y="82" fill="#fbbf24" font-size="12" text-anchor="start">slightly lingual</text>
+                <text x="126" y="110" fill="#f8fafc" font-size="12" text-anchor="start">Bolus</text>
+                <text x="270" y="112" fill="#f8fafc" font-size="12" text-anchor="middle">Gap</text>
+                <text x="16" y="284" fill="#f8fafc" font-size="12" text-anchor="start">Teeth close to the ridge, narrow</text>
+                <text x="16" y="304" fill="#f8fafc" font-size="12" text-anchor="start">Wide base coverage</text>
+                <text x="16" y="326" fill="#cbd5e1" font-size="12" text-anchor="start">Differs from bilateral balance</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch08_balanced_occlusion_concepts" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">BALANCED OCCLUSION: CONTACTS &amp; CONCEPTS (TPR p570-573; TP2 p204-211)</text>
+            <g transform="translate(20, 50)">
+                <rect width="470" height="350" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="235.0" y="26" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">WHERE THE TEETH TOUCH (UPPER ABOVE, LOWER BELOW)</text>
+                <text x="20" y="62" fill="#38bdf8" font-size="12.5" text-anchor="start" font-weight="700">Lateral excursion</text>
+                <path d="M60 80 v44 q4 16 14 12 q10 -14 18 -14 q8 0 12 18 q12 4 16 -16 v-44 q-30 -14 -60 0 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <path d="M57 153 q4 -18 16 -16 q10 16 18 16 q10 0 14 -12 q10 -4 12 12 v44 q-30 14 -60 0 Z" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
+                <circle cx="69" cy="136" r="5" fill="#ef4444"/>
+                <circle cx="110" cy="137" r="5" fill="#ef4444"/>
+                <g transform="translate(660,0) scale(-1,1)">
+                <path d="M300 80 v44 q4 16 14 12 q10 -14 18 -14 q8 0 12 18 q12 4 16 -16 v-44 q-30 -14 -60 0 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <path d="M340 153 q4 -18 16 -16 q10 16 18 16 q10 0 14 -12 q10 -4 12 12 v44 q-30 14 -60 0 Z" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
+                <circle cx="352" cy="137" r="5" fill="#ef4444"/>
+                </g>
+                <text x="90" y="236" fill="#f8fafc" font-size="12" text-anchor="middle">Working side</text>
+                <text x="312" y="236" fill="#f8fafc" font-size="12" text-anchor="middle">Balancing side</text>
+                <text x="132" y="128" fill="#cbd5e1" font-size="11.5" text-anchor="start">Cusp to cusp:</text>
+                <text x="132" y="144" fill="#cbd5e1" font-size="11.5" text-anchor="start">even glide</text>
+                <text x="372" y="128" fill="#fbbf24" font-size="11.5" text-anchor="start">Upper palatal</text>
+                <text x="372" y="144" fill="#fbbf24" font-size="11.5" text-anchor="start">with lower</text>
+                <text x="372" y="160" fill="#fbbf24" font-size="11.5" text-anchor="start">buccal cusp</text>
+                <text x="20" y="270" fill="#f8fafc" font-size="12" text-anchor="start">Centric: all posterior teeth together, no anterior contact</text>
+                <text x="20" y="292" fill="#f8fafc" font-size="12" text-anchor="start">Protrusion: one anterior + two posterior contacts (second molars)</text>
+                <text x="20" y="314" fill="#f8fafc" font-size="12" text-anchor="start">Absent in natural teeth: there it is a pathologic prematurity</text>
+                <text x="20" y="336" fill="#94a3b8" font-size="12" text-anchor="start">Enter bolus, exit balance (Sheppard) | 10 min vs 4 h (Brewer)</text>
+            </g>
+            <g transform="translate(504, 50)">
+                <rect width="296" height="350" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="148.0" y="26" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">LADDER OF CONCEPTS</text>
+                <rect x="20" y="46" width="256" height="30" rx="6" fill="#0f2746" stroke="#38bdf8" stroke-width="1.4"/><text x="148.0" y="66" fill="#f8fafc" font-size="12" text-anchor="middle">Gysi 1914: 33 deg teeth</text>
+                <rect x="20" y="86" width="256" height="30" rx="6" fill="#0f2746" stroke="#38bdf8" stroke-width="1.4"/><text x="148.0" y="106" fill="#f8fafc" font-size="12" text-anchor="middle">Hanau: nine laws</text>
+                <rect x="20" y="126" width="256" height="30" rx="6" fill="#0f2746" stroke="#fbbf24" stroke-width="1.4"/><text x="148.0" y="146" fill="#f8fafc" font-size="12" text-anchor="middle">Hanau's quint: five</text>
+                <rect x="34" y="166" width="228" height="30" rx="6" fill="#0f2746" stroke="#38bdf8" stroke-width="1.4"/><text x="148.0" y="186" fill="#f8fafc" font-size="12" text-anchor="middle">Levin's quad: no plane</text>
+                <rect x="48" y="206" width="200" height="30" rx="6" fill="#0f2746" stroke="#38bdf8" stroke-width="1.4"/><text x="148.0" y="226" fill="#f8fafc" font-size="12" text-anchor="middle">Trapozzano's triad</text>
+                <text x="20" y="264" fill="#cbd5e1" font-size="12" text-anchor="start">Triad drops plane and curve</text>
+                <text x="20" y="286" fill="#f472b6" font-size="12" text-anchor="start">Boucher: plane exactly as in</text>
+                <text x="20" y="304" fill="#f472b6" font-size="12" text-anchor="start">the natural dentition</text>
+                <text x="20" y="328" fill="#cbd5e1" font-size="12" text-anchor="start">Lott: separation decides the rest</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch08_factors_balanced_occlusion" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">THIELMAN'S FORMULA &amp; COMPENSATING CURVES (TPR p573-587)</text>
+            <g transform="translate(20, 50)">
+                <rect width="390" height="350" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="195.0" y="26" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">THE BALANCE OF FIVE FACTORS</text>
+                <text x="20" y="58" fill="#ef4444" font-size="12.5" text-anchor="start" font-weight="700">OPEN the posterior gap</text>
+                <rect x="20" y="68" width="170" height="30" rx="6" fill="#0f2746" stroke="#ef4444" stroke-width="1.4"/><text x="105.0" y="88" fill="#f8fafc" font-size="12" text-anchor="middle">Condylar guidance</text>
+                <rect x="200" y="68" width="170" height="30" rx="6" fill="#0f2746" stroke="#ef4444" stroke-width="1.4"/><text x="285.0" y="88" fill="#f8fafc" font-size="12" text-anchor="middle">Incisal guidance</text>
+                <text x="195" y="124" fill="#94a3b8" font-size="12" text-anchor="middle">must be countered by</text>
+                <text x="20" y="150" fill="#34d399" font-size="12.5" text-anchor="start" font-weight="700">CLOSE the posterior gap</text>
+                <rect x="20" y="160" width="110" height="30" rx="6" fill="#0f2746" stroke="#34d399" stroke-width="1.4"/><text x="75.0" y="180" fill="#f8fafc" font-size="12" text-anchor="middle">Occlusal plane</text>
+                <rect x="140" y="160" width="110" height="30" rx="6" fill="#0f2746" stroke="#34d399" stroke-width="1.4"/><text x="195.0" y="180" fill="#f8fafc" font-size="12" text-anchor="middle">Cusp angle</text>
+                <rect x="260" y="160" width="110" height="30" rx="6" fill="#0f2746" stroke="#34d399" stroke-width="1.4"/><text x="315.0" y="180" fill="#f8fafc" font-size="12" text-anchor="middle">Comp. curve</text>
+                <text x="195" y="224" fill="#38bdf8" font-size="12.5" text-anchor="middle" font-weight="700">THIELMAN</text>
+                <text x="195" y="246" fill="#f8fafc" font-size="12.5" text-anchor="middle">Condylar guidance x Incisal guidance</text>
+                <line x1="60" y1="254" x2="330" y2="254" stroke="#f8fafc" stroke-width="1.6"/>
+                <text x="195" y="272" fill="#f8fafc" font-size="12.5" text-anchor="middle">Occlusal plane x Cusp angle x Curve</text>
+                <text x="20" y="306" fill="#fbbf24" font-size="12" text-anchor="start">Condylar guidance: only factor from the patient</text>
+                <text x="20" y="328" fill="#cbd5e1" font-size="12" text-anchor="start">Incisal guidance: flat, never above the condylar</text>
+            </g>
+            <g transform="translate(424, 50)">
+                <rect width="376" height="350" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="188.0" y="26" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MEDIOLATERAL CURVES (LOWER, FRONT VIEW)</text>
+                <text x="98" y="60" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Wilson (TPR)</text>
+                <line x1="28" y1="100" x2="168" y2="100" stroke="#475569" stroke-dasharray="4,4"/>
+                <path d="M28 86 Q98 140 168 86" fill="none" stroke="#f472b6" stroke-width="3"/>
+                <rect x="37" y="105" width="26" height="26" rx="6" fill="#334155" stroke="#cbd5e1" transform="rotate(18 50 118)"/>
+                <rect x="133" y="105" width="26" height="26" rx="6" fill="#334155" stroke="#cbd5e1" transform="rotate(-18 146 118)"/>
+                <text x="278" y="60" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Reverse, anti-Monson</text>
+                <line x1="208" y1="100" x2="348" y2="100" stroke="#475569" stroke-dasharray="4,4"/>
+                <path d="M208 114 Q278 60 348 114" fill="none" stroke="#f472b6" stroke-width="3"/>
+                <rect x="217" y="105" width="26" height="26" rx="6" fill="#334155" stroke="#cbd5e1" transform="rotate(-18 230 118)"/>
+                <rect x="313" y="105" width="26" height="26" rx="6" fill="#334155" stroke="#cbd5e1" transform="rotate(18 326 118)"/>
+                <text x="98" y="154" fill="#cbd5e1" font-size="12" text-anchor="middle">molars</text>
+                <text x="278" y="154" fill="#cbd5e1" font-size="12" text-anchor="middle">first premolars</text>
+                <text x="20" y="190" fill="#fbbf24" font-size="12" text-anchor="start">TP2 calls the convex-up curve Wilson's curve</text>
+                <text x="20" y="218" fill="#f8fafc" font-size="12" text-anchor="start">Monson: 8 inch sphere, centre at glabella;</text>
+                <text x="20" y="236" fill="#f8fafc" font-size="12" text-anchor="start">Spee + Wilson in three dimensions</text>
+                <text x="20" y="264" fill="#f8fafc" font-size="12" text-anchor="start">Pleasure: premolars and first molar reverse,</text>
+                <text x="20" y="282" fill="#f8fafc" font-size="12" text-anchor="start">second molar Monson; nonanatomic teeth</text>
+                <text x="20" y="310" fill="#38bdf8" font-size="12" text-anchor="start">Spee (anteroposterior, 1890): protrusive balance</text>
+                <text x="20" y="330" fill="#38bdf8" font-size="12" text-anchor="start">Mediolateral curves: lateral balance</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch08_monoplane_lingualized" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">THREE SCHEMES IN CENTRIC, CORONAL SECTION (TPR p570-592)</text>
+            <g transform="translate(20, 50)">
+                <rect width="252" height="350" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="126.0" y="26" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">BALANCED</text>
+                <path d="M84 60 v44 q4 16 14 12 q10 -14 18 -14 q8 0 12 18 q12 4 16 -16 v-44 q-30 -14 -60 0 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <path d="M104 120 q4 -18 16 -16 q10 16 18 16 q10 0 14 -12 q10 -4 12 12 v44 q-30 14 -60 0 Z" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
+                <circle cx="116" cy="103" r="5" fill="#ef4444"/>
+                <circle cx="137" cy="117" r="5" fill="#ef4444"/>
+                <text x="16" y="230" fill="#f8fafc" font-size="12" text-anchor="start">Usually anatomic teeth</text>
+                <text x="16" y="252" fill="#f8fafc" font-size="12" text-anchor="start">Centric + eccentric contacts</text>
+                <text x="16" y="274" fill="#cbd5e1" font-size="12" text-anchor="start">Semi-adjustable articulator</text>
+                <text x="16" y="296" fill="#cbd5e1" font-size="12" text-anchor="start">Slightly better chewing</text>
+            </g>
+            <g transform="translate(284, 50)">
+                <rect width="252" height="350" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="126.0" y="26" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MONOPLANE</text>
+                <path d="M96 60 v52 h60 v-52 q-30 -14 -60 0 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <path d="M96 114 v52 q30 14 60 0 v-52 Z" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
+                <circle cx="110" cy="113" r="5" fill="#ef4444"/>
+                <circle cx="126" cy="113" r="5" fill="#ef4444"/>
+                <circle cx="142" cy="113" r="5" fill="#ef4444"/>
+                <text x="16" y="230" fill="#f8fafc" font-size="12" text-anchor="start">Nonanatomic teeth</text>
+                <text x="16" y="252" fill="#f8fafc" font-size="12" text-anchor="start">Overjet 2 mm, no overbite</text>
+                <text x="16" y="274" fill="#cbd5e1" font-size="12" text-anchor="start">For poor records, malrelated</text>
+                <text x="16" y="292" fill="#cbd5e1" font-size="12" text-anchor="start">jaws, resorbed ridges</text>
+                <text x="16" y="314" fill="#cbd5e1" font-size="12" text-anchor="start">Poor appearance</text>
+            </g>
+            <g transform="translate(548, 50)">
+                <rect width="252" height="350" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="126.0" y="26" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">LINGUALIZED</text>
+                <path d="M96 60 v44 q4 16 14 12 q10 -14 18 -14 q8 0 12 18 q12 4 16 -16 v-44 q-30 -14 -60 0 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <path d="M116 108 q8 0 16 9 q16 12 30 -4 q6 -8 14 -8 v52 q-30 14 -60 0 Z" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
+                <circle cx="148" cy="117" r="5" fill="#ef4444"/>
+                <text x="90" y="84" fill="#94a3b8" font-size="11.5" text-anchor="end">Buccal</text>
+                <text x="164" y="84" fill="#94a3b8" font-size="11.5" text-anchor="start">Palatal</text>
+                <text x="16" y="212" fill="#fbbf24" font-size="12" text-anchor="start">Buccal cusps clear</text>
+                <text x="16" y="234" fill="#f8fafc" font-size="12" text-anchor="start">Upper anatomic teeth</text>
+                <text x="16" y="252" fill="#f8fafc" font-size="12" text-anchor="start">Lower nonanatomic teeth</text>
+                <text x="16" y="274" fill="#cbd5e1" font-size="12" text-anchor="start">Payne 1941, Pound (TPR)</text>
+                <text x="16" y="292" fill="#cbd5e1" font-size="12" text-anchor="start">Gysi 1927 (TP2)</text>
+                <text x="16" y="314" fill="#cbd5e1" font-size="12" text-anchor="start">MLI moulds: MC and CC</text>
+            </g>
+        </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -1419,6 +1609,22 @@ LAYMAN_ANALOGIES = {
     "cd_ch07_mounting_programming": {
         "title": "Setting the Seat Before You Drive",
         "analogy": "Before driving a new car you put every control at its standard position, then set the seat and mirrors to your own body. Zeroing is the standard position; the facebow, centric and protrusive records are the adjustments that make the machine fit this patient."
+    },
+    "cd_ch08_denture_occlusion_requirements": {
+        "title": "Fence Posts Versus a Raft",
+        "analogy": "Natural teeth are fence posts, each fixed in its own hole: push one and the rest stay put. Denture teeth are people standing on a raft: if one jumps at the edge, the whole raft tips. So the load must be light, straight down and near the middle."
+    },
+    "cd_ch08_balanced_occlusion_concepts": {
+        "title": "The Three-Legged Stool",
+        "analogy": "A stool stands steady if at least three legs touch the floor. Balanced occlusion keeps at least one front and two back contacts whenever the jaw slides, so the denture does not rock during the many times a day teeth meet without food."
+    },
+    "cd_ch08_factors_balanced_occlusion": {
+        "title": "Two People Opening a Door, Three Closing It",
+        "analogy": "The condylar and incisal guidances push the back teeth apart like two people opening a door. The occlusal plane, compensating curve and cusps push it shut. One opener, the condyle, cannot be asked to stop, so you calm the other one and give the closers just enough strength."
+    },
+    "cd_ch08_monoplane_lingualized": {
+        "title": "Table Top and Pestle",
+        "analogy": "Monoplane teeth are two table tops sliding over each other: nothing catches, but they do not cut well. Lingualized occlusion is a pestle in a wide bowl: one upper cusp works in a broad lower fossa, so it grinds well and still has room to move."
     }
 }
 
@@ -1580,5 +1786,35 @@ FLASHCARDS = {
         {"q": "How is HCI set?", "a": "Seat the protrusive record: loosen the locknuts and move the upper member until rims seat, pin touches the table and stylus meets the protrusive point; read the angle."},
         {"q": "Right lateral record sets which side?", "a": "The left condylar guidance, and vice versa."},
         {"q": "When is incisal guidance set?", "a": "After the anterior try-in: protrusive (edge to edge incisors), then lateral wings (edge to edge canines)."}
+    ],
+    "cd_ch08_denture_occlusion_requirements": [
+        {"q": "Chewing centre in natural teeth and dentures?", "a": "Natural: second molar. Dentures: second premolar and first molar."},
+        {"q": "Minimum contacts for stability?", "a": "Three: one anterior and two posterior (tripod)."},
+        {"q": "Neutrocentric concept?", "a": "Flat occlusal plane parallel to the residual ridge, without anteroposterior or buccolingual inclines."},
+        {"q": "Three occlusal units?", "a": "Incisal (four incisors), working and balancing (canine and posteriors of each side)."},
+        {"q": "Sears on tilted surfaces?", "a": "Vertical force on a tilted occlusal surface or tissue support produces a nonvertical force on the denture."}
+    ],
+    "cd_ch08_balanced_occlusion_concepts": [
+        {"q": "Define balanced occlusion (GPT8).", "a": "The bilateral, simultaneous, anterior and posterior occlusal contact of teeth in centric and eccentric positions."},
+        {"q": "Enter bolus, exit balance: who?", "a": "Sheppard."},
+        {"q": "Brewer's figures?", "a": "10 minutes of chewing contact against 4 hours of total contact in other functions per day."},
+        {"q": "Hanau, Levin, Trapozzano: how many factors?", "a": "Nine then five (quint); four (quad); three (triad)."},
+        {"q": "French's upper tooth inclinations?", "a": "First premolar 5 deg, second premolar 10 deg, molars 15 deg."},
+        {"q": "Boucher on the plane of occlusion?", "a": "Orient it exactly as it was when natural teeth were present."}
+    ],
+    "cd_ch08_factors_balanced_occlusion": [
+        {"q": "Thielman's formula?", "a": "Balanced occlusion = (condylar x incisal guidance) / (occlusal plane x cuspal inclination x compensating curve)."},
+        {"q": "Only factor from the patient?", "a": "Condylar guidance."},
+        {"q": "Rule for incisal guidance?", "a": "As flat as aesthetics and phonetics allow; never greater than the condylar guidance."},
+        {"q": "Which curve gives protrusive balance?", "a": "Anteroposterior curve (curve of Spee, 1890)."},
+        {"q": "Wilson's curve in the two books?", "a": "TPR: convex downwards, for molars. TP2: convex upwards, same as anti-Monson."},
+        {"q": "Pleasure curve?", "a": "Reverse curve for premolars and first molar, Monson's curve for the second molar; for nonanatomic teeth."}
+    ],
+    "cd_ch08_monoplane_lingualized": [
+        {"q": "Overjet and overbite in monoplane?", "a": "2 mm overjet, no overbite."},
+        {"q": "Indications for monoplane?", "a": "Inaccurate centric records (muscle incoordination), skeletal malocclusion, severe ridge resorption."},
+        {"q": "Teeth in lingualized occlusion?", "a": "Upper anatomic, lower nonanatomic; only the upper palatal cusps contact."},
+        {"q": "MC versus CC mould?", "a": "MC for accurate centric position, taller cusps; CC for variable centric position."},
+        {"q": "Upper second molar in the Jones scheme?", "a": "2 mm above the occlusal plane, out of occlusion."}
     ]
 }

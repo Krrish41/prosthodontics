@@ -41,12 +41,13 @@ from content.cd_impressions_part2 import CHAPTERS as c3
 from content.cd_record_bases_occlusal_rims import CHAPTERS as c4
 from content.cd_maxillomandibular_relations import CHAPTERS as c5
 from content.cd_articulation import CHAPTERS as c6
+from content.cd_occlusion import CHAPTERS as c7
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c2 + c3 + c4 + c5 + c6 + c_cheat
+ALL_CHAPTERS = c1 + c2 + c3 + c4 + c5 + c6 + c7 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

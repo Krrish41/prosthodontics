@@ -500,6 +500,116 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Roll pin behind and orbital indicator in front; adjustable incisal table with lateral wings."
             }
         ]
+    },
+    "cd_ch08_denture_occlusion_requirements": {
+        "title": "Occlusal Units of a Complete Denture (TP2 p203-204)",
+        "types": [
+            {
+                "name": "Incisal Unit",
+                "badge": "Four Incisors",
+                "hemodynamics": "Contact in Protrusion Only",
+                "summary": "Sharp units, shallow incisal guidance, increased horizontal overlap for settling."
+            },
+            {
+                "name": "Working Unit",
+                "badge": "Canine + Posteriors",
+                "hemodynamics": "Group Function",
+                "summary": "Side the mandible moves towards; cusps for efficiency, narrow teeth, centred load."
+            },
+            {
+                "name": "Balancing Unit",
+                "badge": "Opposite Side",
+                "hemodynamics": "Smooth Gliding Contacts",
+                "summary": "Second molars contact in protrusion; contact with the working side at the end of the chewing cycle."
+            }
+        ]
+    },
+    "cd_ch08_balanced_occlusion_concepts": {
+        "title": "Types of Balanced Occlusion (TP2 p205-206)",
+        "types": [
+            {
+                "name": "Unilateral",
+                "badge": "Not for CD",
+                "hemodynamics": "One Side Only",
+                "summary": "Smooth simultaneous glide on one side; pertains to fixed partial dentures."
+            },
+            {
+                "name": "Bilateral",
+                "badge": "Complete Dentures",
+                "hemodynamics": "At Least 3 Contacts",
+                "summary": "Both sides in centric and eccentric positions; spreads the load across the arch."
+            },
+            {
+                "name": "Protrusive",
+                "badge": "Bilateral Type",
+                "hemodynamics": "1 Anterior + 2 Posterior",
+                "summary": "Contacts kept as the mandible moves forward; depends on condylar path, incisal angle, plane, curve and cusps."
+            },
+            {
+                "name": "Lateral",
+                "badge": "Bilateral Type",
+                "hemodynamics": "Working + Balancing Side",
+                "summary": "Also depends on cuspid lift, Bennett shift, balancing buccal cusps and working lingual cusps."
+            }
+        ]
+    },
+    "cd_ch08_factors_balanced_occlusion": {
+        "title": "Five Factors of Balanced Occlusion (TPR p573-587)",
+        "types": [
+            {
+                "name": "Condylar Guidance",
+                "badge": "Fixed",
+                "hemodynamics": "Increases Separation",
+                "summary": "The only factor recorded from the patient; not under the dentist's control."
+            },
+            {
+                "name": "Incisal Guidance",
+                "badge": "Set at Try-in",
+                "hemodynamics": "Increases Separation",
+                "summary": "As flat as aesthetics and phonetics allow; never greater than the condylar guidance."
+            },
+            {
+                "name": "Occlusal Plane",
+                "badge": "Little Scope",
+                "hemodynamics": "Decreases Separation",
+                "summary": "Lower canine height in front, retromolar pad behind; tilt not beyond 10 deg (TP2)."
+            },
+            {
+                "name": "Compensating Curve",
+                "badge": "Anteroposterior + Lateral",
+                "hemodynamics": "Decreases Separation",
+                "summary": "Spee for protrusive balance; Wilson, Monson, reverse and pleasure curves for lateral balance."
+            },
+            {
+                "name": "Cuspal Inclination",
+                "badge": "Cusp Angle",
+                "hemodynamics": "Decreases Separation",
+                "summary": "Influenced by the nearer guidance; mesiodistal cusps are reduced to avoid locking."
+            }
+        ]
+    },
+    "cd_ch08_monoplane_lingualized": {
+        "title": "Types of Complete Denture Occlusion (TPR p570-592)",
+        "types": [
+            {
+                "name": "Balanced",
+                "badge": "Anatomic Teeth",
+                "hemodynamics": "Centric + Eccentric Contacts",
+                "summary": "Bilateral simultaneous anterior and posterior contact; semi-adjustable articulator."
+            },
+            {
+                "name": "Monoplane",
+                "badge": "Nonanatomic Teeth",
+                "hemodynamics": "Overjet 2 mm | Overbite 0",
+                "summary": "For poor records, malrelated jaws and severe resorption; poor appearance and less efficiency."
+            },
+            {
+                "name": "Lingualized",
+                "badge": "Mixed Teeth",
+                "hemodynamics": "Upper Palatal Cusps Only",
+                "summary": "Anatomic maxillary against nonanatomic mandibular teeth; Myerson MC and CC moulds."
+            }
+        ]
     }
 }
 
@@ -647,6 +757,38 @@ COMPARISON_PAIRS = [
             ["Stereographic", "Movement engraved in resin by studs", "Class IVA | TMJ articulator"],
             ["Pantographic", "Movement traced graphically by six styli", "Class IVB | Stuart gnathoscope (TP2)"]
         ]
+    },
+    {
+        "id": "comp_natural_vs_denture_occlusion",
+        "title": "Natural vs Complete Denture Occlusion",
+        "table": [
+            ["Natural", "Teeth act individually, proprioception present", "Chewing centre: second molar"],
+            ["Complete denture", "Teeth act as one unit on a moving base", "Chewing centre: second premolar and first molar"]
+        ]
+    },
+    {
+        "id": "comp_condylar_vs_incisal_guidance",
+        "title": "Condylar vs Incisal Guidance",
+        "table": [
+            ["Condylar guidance", "Recorded from the patient, cannot be changed", "Farther from the teeth, less influence (TP2)"],
+            ["Incisal guidance", "Set by the dentist at try-in", "Closer to the teeth, more influence (TP2)"]
+        ]
+    },
+    {
+        "id": "comp_monoplane_vs_lingualized",
+        "title": "Monoplane vs Lingualized Occlusion",
+        "table": [
+            ["Monoplane", "Nonanatomic teeth in both arches", "For difficult ridges and records | Poor appearance"],
+            ["Lingualized", "Upper anatomic, lower nonanatomic", "Needs fair ridges and records | Natural premolars"]
+        ]
+    },
+    {
+        "id": "comp_wilson_vs_reverse_curve",
+        "title": "Curve of Wilson vs Reverse Curve (TPR)",
+        "table": [
+            ["Wilson", "Convex downwards", "Used to arrange molars"],
+            ["Reverse, anti-Monson", "Convex upwards", "Used to arrange first premolars"]
+        ]
     }
 ]
 
@@ -741,6 +883,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Rims on a semi-adjustable articulator with a protrusive record between them; notches do not match and the incisal pin is off the table.",
         "diagnosis": "Horizontal condylar inclination not yet set.",
         "viva_pearl": "Loosen the locknuts and move the upper member until the rims seat and the pin touches; the reading is the HCI (TPR p560-562)."
+    },
+    {
+        "id": "spot_ch08_posterior_gap",
+        "title": "Trial Dentures Moved Forward",
+        "clue": "Trial dentures on an articulator in protrusion: incisors meet edge to edge while the molars are clearly apart.",
+        "diagnosis": "Loss of protrusive balance (Christensen's phenomenon).",
+        "viva_pearl": "Flatten the incisal guidance, or raise the compensating curve, cusp angle or posterior plane (TP2 p212-213)."
+    },
+    {
+        "id": "spot_ch08_lingualized",
+        "title": "Upper Cusped, Lower Flat Teeth",
+        "clue": "Coronal view of dentures with a cusped upper molar whose palatal cusp rests in a wide, shallow lower fossa; the buccal cusps are clear of each other.",
+        "diagnosis": "Lingualized occlusion.",
+        "viva_pearl": "Payne 1941, term by Pound (TPR); Gysi 1927 (TP2). Myerson MC and CC moulds are made for it."
+    },
+    {
+        "id": "spot_ch08_ramp",
+        "title": "Acrylic Slope Behind Flat Lower Teeth",
+        "clue": "Lower denture with nonanatomic teeth and a raised acrylic slope behind the last molar that touches the upper denture in protrusion.",
+        "diagnosis": "Balancing ramp used with monoplane teeth.",
+        "viva_pearl": "Gives posterior contact in protrusion for nonanatomic teeth (Sears; TP2 p207; TPR p588)."
     }
 ]
 

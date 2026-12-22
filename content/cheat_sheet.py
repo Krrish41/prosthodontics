@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion)
 """
 
 CHAPTERS = [
@@ -136,6 +136,19 @@ CHAPTERS = [
 * **Zeroing:** HCI **40**, LCI **20** (TPR); **30/30** (TP2); incisal table 0.
 * **Hanau Wide Vue:** roll pin (posterior reference), orbital indicator (anterior); condylar shaft **12-13 mm** in front of roll pin.
 * **Programming:** protrusive record = HCI; lateral record sets the opposite side, or **L = H/8 + 12**; incisal guidance after anterior try-in."""
+            },
+            {
+                "title": "8. Occlusion (TPR Ch 8 p565-592 | TP2 Ch 10 p201-218)",
+                "content": """* **Natural vs denture:** individual vs one unit; second molar vs **second premolar and first molar**; malocclusion tolerated vs immediate damage.
+* **Tripod:** 1 anterior + 2 posterior. **Units:** incisal, working, balancing. **Neutrocentric:** flat, parallel to ridge.
+* **Sheppard:** enter bolus, exit balance. **Brewer:** **10 min** vs **4 h**. **Realeff:** resiliency-like effect of mucosa.
+* **Concepts:** Gysi **1914** 33 deg; French **1954** 5/10/15 deg; Hanau 9 then 5 (quint); Trapozzano 3 (triad); Levin 4 (quad, plane 1-2 mm); Boucher: plane as in natural teeth.
+* **Thielman:** (condylar x incisal) / (plane x cusp x curve).
+* **Condylar:** fixed, from patient. **Incisal:** flat, never more than condylar. **Plane:** lower canine to retromolar pad, tilt max **10 deg**.
+* **Curves:** Spee **1890** protrusive; Wilson **1911** convex down (TPR) / up (TP2); reverse for first premolars; Monson **8 inch**; pleasure for nonanatomic teeth.
+* **Monoplane:** overjet **2 mm**, overbite 0; poor records, malrelated jaws, resorbed ridges.
+* **Lingualized:** Payne **1941**, Pound (TPR); Gysi **1927** (TP2); Clough **67%**; MLI moulds MC and CC.
+* **Jones:** upper second molar **2 mm** out of occlusion; plane at the upper/middle third junction of the retromolar pad."""
             }
         ],
         "comparisons": [],
