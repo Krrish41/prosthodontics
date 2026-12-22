@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations)
 """
 
 CHAPTERS = [
@@ -111,6 +111,20 @@ CHAPTERS = [
 * **Mand rim:** **18 mm** anterior; up to retromolar pad (TP2 **2/3**); on crest; overjet **2 mm**; level with mouth corner.
 * **Contour:** nasolabial angle **90 deg**; **2 mm** below relaxed lip (TP2 **0-2 mm**); **6 mm** below Stensen's duct (TP2 **1/4 inch**); plane // Camper's + interpupillary (**Fox plane**).
 * **Rolled wax:** **1 cm** roll (TPR); TP2 4 mm rolls, trapezoidal section. **Lines:** midline, low/high lip lines, cuspid lines (No. 7 spatula; inner canthus-ala)."""
+            },
+            {
+                "title": "6. Maxillomandibular Relations (TPR Ch 6 p385-516 | TP2 Ch 9 p128-171)",
+                "content": """* **TMJ:** ginglymoarthrodial; rotation lower compartment, translation upper; pure rotation **12 mm** (TPR) / **10-13 deg, 20-25 mm** (TP2).
+* **Determinants:** condylar path (posterior, fixed), anterior guidance (alterable), neuromuscular. **Christensen's phenomenon:** posterior gap in protrusion.
+* **Bennett angle:** 2-44 deg, mean **16** (TPR); 7.5-12.8 (TP2); **L = H/8 + 12**; shift 1-4 mm, immediate 86%, avg 0.75 mm (TP2).
+* **Envelope:** Posselt (1952); beak / diamond / shield (TP2); chewing tear drop, Murphy 6 phases, **1-2 strokes/s**.
+* **Facebow:** Snow 1802 (TP2); arbitrary within **5 mm**; point **13 mm** anterior to tragus on canthotragal line; fork **3 mm** above (TPR) / below (TP2); zero articulator HCI **40**, Bennett **20**; indicated for balanced occlusion, changing VD.
+* **VD:** FWS **2-4 mm** (1-10 mm dentulous); VDO = VDR - 2-4; Willis: pupil-rima oris = ANS-menton; Niswonger (Thomson 1934); Pound CSS **1-2 mm**; Boos power point **1940** - 2 mm; papilla-lower incisor **4 mm**; ridges **5 deg**.
+* **CR:** GPT5 definition; 7 definitions (TP2); MIP must = CR; Dawson bimanual; requirements: correct, equal pressure, undistorted.
+* **Static:** nick (lateral) + notch (AP) + trough; pins <= **2 mm**; TP2 Aluwax **4.5 mm**, **1.5 mm** projecting. **Check record:** flabby tissue, large tongue, abnormal jaws, uncontrolled movement.
+* **Functional:** Needle-House (4 styli, diamond), Patterson (carborundum:plaster **1:1**), Meyer (soft wax).
+* **Gothic arch:** Hesse **1897**, Gysi **1910**; apex = CR; round apex = weak retrusion; double = VD change; interrupted = heel interference; Coble (intra), Hight (extra).
+* **Eccentric:** protrusive **5-6 mm**; two lateral records (opposite side); pantograph six flags (TP2)."""
             }
         ],
         "comparisons": [],

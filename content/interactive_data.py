@@ -310,6 +310,144 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Impression compound rim made like the rolled wax technique."
             }
         ]
+    },
+    "cd_ch06_tmj_mandibular_movements": {
+        "title": "Determinants of Mandibular Movement (TPR p396-421)",
+        "types": [
+            {
+                "name": "Condylar Path",
+                "badge": "Posterior Determinant",
+                "hemodynamics": "Cannot Be Altered",
+                "summary": "Glenoid fossa slope (S-shaped, TP2), muscles, ligaments, disc, teeth; recorded with protrusive records."
+            },
+            {
+                "name": "Tooth Contact / Anterior Guidance",
+                "badge": "Anterior Determinant",
+                "hemodynamics": "Dentist Can Alter",
+                "summary": "Balanced occlusion prevents deflection; incisal guidance absent in edentulous patients and set arbitrarily."
+            },
+            {
+                "name": "Neuromuscular System",
+                "badge": "Coordination",
+                "hemodynamics": "Voluntary + Involuntary",
+                "summary": "Muscles of mastication and suprahyoids; disorders such as Parkinsonism make movement uncoordinated."
+            }
+        ]
+    },
+    "cd_ch06_border_functional_movements": {
+        "title": "Mandibular Movements by Extent",
+        "types": [
+            {
+                "name": "Border",
+                "badge": "Repeatable",
+                "hemodynamics": "Beak | Diamond | Shield",
+                "summary": "Limits set by anatomy; envelope of motion (Posselt); used to record jaw relations."
+            },
+            {
+                "name": "Functional",
+                "badge": "Within Envelope",
+                "hemodynamics": "Tear Drop | 1-2 strokes/s",
+                "summary": "Chewing (Murphy's 6 phases), swallowing, speech, yawning; used to verify records."
+            },
+            {
+                "name": "Parafunctional",
+                "badge": "Harmful",
+                "hemodynamics": "Bruxism | Clenching",
+                "summary": "Sustained, hard to control; about 4 h/day (TP2); affects records and prognosis."
+            }
+        ]
+    },
+    "cd_ch06_orientation_facebow": {
+        "title": "Facebow Types (TPR p427-433; TP2 p144-146)",
+        "types": [
+            {
+                "name": "Earpiece (Ear Bow)",
+                "badge": "Arbitrary",
+                "hemodynamics": "External Auditory Meatus",
+                "summary": "Easier clinically; mounted behind the condylar centre on the articulator."
+            },
+            {
+                "name": "Facia Type",
+                "badge": "Arbitrary",
+                "hemodynamics": "13 mm Anterior to Tragus",
+                "summary": "Rods on the canthotragal point; mounted at the condylar centre; within 5 mm of the true axis."
+            },
+            {
+                "name": "Kinematic (Hinge Bow)",
+                "badge": "True Axis",
+                "hemodynamics": "Pure Rotation | Opening <= 12 mm",
+                "summary": "Mandibular clutch, rods moved until pure rotation; fully adjustable articulator; full mouth rehabilitation."
+            }
+        ]
+    },
+    "cd_ch06_vertical_relation": {
+        "title": "Methods of Recording VDO (TPR p458-467)",
+        "types": [
+            {
+                "name": "Physiologic: Rest-Based",
+                "badge": "Niswonger",
+                "hemodynamics": "VDO = VDR - 2-4 mm",
+                "summary": "Most commonly used (TPR); verify freeway space by parting the lips at rest."
+            },
+            {
+                "name": "Physiologic: Function-Based",
+                "badge": "Phonetics | Power Point",
+                "hemodynamics": "1-2 mm on 's' | Boos 1940",
+                "summary": "Closest speaking space, swallowing threshold, central bearing tactile sense, bimeter power point, aesthetics."
+            },
+            {
+                "name": "Mechanical",
+                "badge": "Records & Landmarks",
+                "hemodynamics": "Papilla-Incisor ~4 mm | 5 deg",
+                "summary": "Ridge relations, pre-extraction photographs, silhouettes, casts, tattoo marks, former dentures."
+            }
+        ]
+    },
+    "cd_ch06_centric_relation_records": {
+        "title": "Methods of Recording Centric Relation (TPR p477-485)",
+        "types": [
+            {
+                "name": "Static",
+                "badge": "Tentative Record",
+                "hemodynamics": "Nick + Notch | Check Record",
+                "summary": "Simple, one visit; unequal pressure and hard to verify; check record verifies CR at try-in."
+            },
+            {
+                "name": "Functional (Chew-In)",
+                "badge": "VD + CR",
+                "hemodynamics": "Needle-House | Patterson | Meyer",
+                "summary": "Patient grinds the record to height; needs stable bases and good coordination."
+            },
+            {
+                "name": "Graphic",
+                "badge": "Most Accurate",
+                "hemodynamics": "Gothic Arch | Pantograph",
+                "summary": "Central bearing device; apex of arrow point = CR."
+            }
+        ]
+    },
+    "cd_ch06_graphic_eccentric_records": {
+        "title": "Eccentric Records (TPR p512-515)",
+        "types": [
+            {
+                "name": "Protrusive",
+                "badge": "One Record",
+                "hemodynamics": "5-6 mm Forward",
+                "summary": "Sets horizontal condylar inclination; gothic arch record only for semi-adjustable articulators."
+            },
+            {
+                "name": "Lateral",
+                "badge": "Two Records",
+                "hemodynamics": "Right + Left",
+                "summary": "Each sets the lateral condylar inclination of the opposite side; else Hanau L = H/8 + 12."
+            },
+            {
+                "name": "Pantographic",
+                "badge": "Three Planes",
+                "hemodynamics": "Six Flags (TP2)",
+                "summary": "Most accurate; transferred to a fully adjustable articulator; mainly full mouth rehabilitation."
+            }
+        ]
     }
 }
 
@@ -401,6 +539,38 @@ COMPARISON_PAIRS = [
             ["Low lip line", "Upper lip at rest", "Vertical length of incisors"],
             ["High lip line", "Upper lip raised (smile)", "Display of teeth and gums"]
         ]
+    },
+    {
+        "id": "comp_arbitrary_vs_kinematic_facebow",
+        "title": "Arbitrary vs Kinematic Facebow",
+        "table": [
+            ["Arbitrary", "Average axis, within 5 mm", "Complete dentures | Semi-adjustable"],
+            ["Kinematic", "True hinge axis by pure rotation", "Full mouth rehabilitation | Fully adjustable"]
+        ]
+    },
+    {
+        "id": "comp_increased_vs_decreased_vd",
+        "title": "Increased vs Decreased Vertical Dimension",
+        "table": [
+            ["Increased", "Clicking, trauma, resorption, strained lips", "TP2 also lists cheek biting"],
+            ["Decreased", "Angular cheilitis, nose near chin, inefficiency", "TPR lists cheek biting here"]
+        ]
+    },
+    {
+        "id": "comp_cr_vs_co",
+        "title": "Centric Relation vs Centric Occlusion",
+        "table": [
+            ["Centric relation", "Bone-to-bone, independent of teeth", "Reference position, repeatable"],
+            ["Centric occlusion", "Tooth-to-tooth in CR", "Must coincide with CR in dentures"]
+        ]
+    },
+    {
+        "id": "comp_intraoral_vs_extraoral_tracer",
+        "title": "Intraoral vs Extraoral Gothic Arch Tracer",
+        "table": [
+            ["Intraoral (Coble)", "Hidden, small tracing", "No lip or cheek interference"],
+            ["Extraoral (Hight)", "Visible, larger tracing", "Lips and cheeks may interfere"]
+        ]
     }
 ]
 
@@ -467,6 +637,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Metal plate with an extraoral arm resting on the maxillary wax rim, compared with a tongue blade along the ala-tragus line.",
         "diagnosis": "Fox plane checking the occlusal plane.",
         "viva_pearl": "Plane parallel to Camper's (ala-tragal) line in profile and to the interpupillary line from the front (TPR p375-377)."
+    },
+    {
+        "id": "spot_ch06_rounded_apex",
+        "title": "Arrow Tracing With a Blunt Tip",
+        "clue": "Chalk-coated plate showing protrusive and lateral lines that meet in a rounded curve instead of a point.",
+        "diagnosis": "Gothic arch tracing with a round apex.",
+        "viva_pearl": "Weak retrusive movement: retrain the patient and repeat; only a sharp apex gives centric relation (TPR p495)."
+    },
+    {
+        "id": "spot_ch06_nick_notch",
+        "title": "V-Cuts on an Upper Wax Rim",
+        "clue": "Maxillary wax rim with V-shaped cuts across the molar region and a shorter V-cut in the premolar region, opposing a lower rim with a posterior trough.",
+        "diagnosis": "Nick and notch indexing for a static centric relation record.",
+        "viva_pearl": "Notch stops anteroposterior movement, nick stops lateral movement; recommended over heat or pin sealing (TPR p480-481)."
     }
 ]
 

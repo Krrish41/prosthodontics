@@ -957,6 +957,234 @@ def generate_svg_schematic(ch_id, title):
             </g>
         </svg>'''
 
+    elif "cd_ch06_tmj_mandibular_movements" in ch_id:
+        return '''<svg viewBox="0 0 820 430" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="430" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="14.5" font-weight="700" text-anchor="middle">TMJ SECTION &amp; LATERAL MOVEMENT (TPR p391-413)</text>
+
+            <g transform="translate(24, 50)">
+                <rect width="380" height="356" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="190" y="24" fill="#7dd3fc" font-size="11.5" font-weight="700" text-anchor="middle">SAGITTAL SECTION OF TMJ</text>
+                <path d="M30 90 Q110 60 150 120 Q190 170 260 120 Q300 92 350 96" fill="none" stroke="#cbd5e1" stroke-width="5"/>
+                <path d="M118 112 Q150 150 186 150 Q220 146 240 122" fill="none" stroke="#f472b6" stroke-width="9" stroke-linecap="round"/>
+                <path d="M126 250 L134 168 Q150 140 180 140 Q212 142 222 170 L226 250" fill="#475569" stroke="#cbd5e1" stroke-width="1.5"/>
+                <text x="62" y="78" fill="#cbd5e1" font-size="10">Glenoid fossa</text>
+                <text x="268" y="88" fill="#cbd5e1" font-size="10">Articular eminence</text>
+                <text x="246" y="148" fill="#f472b6" font-size="10" font-weight="700">Disc (meniscus)</text>
+                <text x="176" y="210" fill="#f8fafc" font-size="10.4" text-anchor="middle">Condyle</text>
+                <text x="20" y="286" fill="#38bdf8" font-size="10.4">Upper compartment: TRANSLATION (disc-fossa)</text>
+                <text x="20" y="306" fill="#fbbf24" font-size="10.4">Lower compartment: ROTATION (condyle-disc)</text>
+                <text x="20" y="328" fill="#94a3b8" font-size="9.8">Ginglymoarthrodial: hinge + gliding | 12 mm pure rotation</text>
+            </g>
+
+            <g transform="translate(420, 50)">
+                <rect width="376" height="356" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="188" y="24" fill="#38bdf8" font-size="11.5" font-weight="700" text-anchor="middle">RIGHT LATERAL MOVEMENT (TOP VIEW)</text>
+                <line x1="188" y1="40" x2="188" y2="300" stroke="#334155" stroke-dasharray="4,4"/>
+                <text x="196" y="52" fill="#94a3b8" font-size="9.6">sagittal plane</text>
+                <circle cx="80" cy="110" r="16" fill="#38bdf8" fill-opacity="0.35" stroke="#38bdf8" stroke-width="2"/>
+                <line x1="80" y1="110" x2="58" y2="112" stroke="#38bdf8" stroke-width="3"/>
+                <text x="80" y="150" fill="#38bdf8" font-size="10.2" font-weight="700" text-anchor="middle">Working condyle</text>
+                <text x="80" y="166" fill="#cbd5e1" font-size="9.6" text-anchor="middle">rotates + Bennett shift</text>
+                <circle cx="296" cy="110" r="16" fill="#fbbf24" fill-opacity="0.35" stroke="#fbbf24" stroke-width="2"/>
+                <line x1="296" y1="110" x2="270" y2="200" stroke="#fbbf24" stroke-width="3"/>
+                <line x1="296" y1="110" x2="296" y2="210" stroke="#f8fafc" stroke-dasharray="3,3"/>
+                <path d="M296 160 Q288 162 282 158" fill="none" stroke="#f472b6" stroke-width="2"/>
+                <text x="306" y="168" fill="#f472b6" font-size="10.2" font-weight="700">Bennett angle</text>
+                <text x="296" y="230" fill="#fbbf24" font-size="10.2" font-weight="700" text-anchor="middle">Nonworking condyle</text>
+                <text x="296" y="246" fill="#cbd5e1" font-size="9.6" text-anchor="middle">forward, down, medial</text>
+                <text x="20" y="286" fill="#f8fafc" font-size="10.2">L = H/8 + 12 | TPR 2-44 deg (mean 16)</text>
+                <text x="20" y="306" fill="#f8fafc" font-size="10.2">TP2 7.5-12.8 deg | shift 1-4 mm</text>
+                <text x="20" y="326" fill="#94a3b8" font-size="9.8">Side shift: immediate, early (precurrent), progressive</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch06_border_functional_movements" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="14.5" font-weight="700" text-anchor="middle">POSSELT'S SAGITTAL ENVELOPE &amp; CHEWING TEAR DROP (TPR p413-419)</text>
+            <g transform="translate(24, 50)">
+                <rect width="420" height="346" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <path d="M170 50 L176 120 Q190 250 230 300 Q300 230 300 120 Q296 70 270 52 L210 46 Z" fill="#38bdf8" fill-opacity="0.08" stroke="#38bdf8" stroke-width="2.4"/>
+                <line x1="170" y1="50" x2="176" y2="120" stroke="#fbbf24" stroke-width="4"/>
+                <path d="M196 62 Q206 120 214 130 Q228 110 222 64 Z" fill="#f472b6" fill-opacity="0.35" stroke="#f472b6" stroke-width="2"/>
+                <circle cx="170" cy="50" r="5" fill="#f8fafc"/>
+                <circle cx="270" cy="52" r="5" fill="#f8fafc"/>
+                <circle cx="230" cy="300" r="5" fill="#f8fafc"/>
+                <text x="160" y="42" fill="#f8fafc" font-size="10.4" text-anchor="end">CR / CO</text>
+                <text x="282" y="46" fill="#f8fafc" font-size="10.4">Max protrusion</text>
+                <text x="240" y="318" fill="#f8fafc" font-size="10.4">Max opening</text>
+                <text x="40" y="96" fill="#fbbf24" font-size="10.2" font-weight="700">Pure rotation</text>
+                <text x="40" y="110" fill="#fbbf24" font-size="10">~12 mm (hinge axis)</text>
+                <text x="60" y="210" fill="#38bdf8" font-size="10.2">Translation</text>
+                <text x="230" y="150" fill="#f472b6" font-size="10.2" font-weight="700">Tear drop</text>
+                <text x="230" y="164" fill="#f472b6" font-size="9.8">(chewing)</text>
+            </g>
+            <g transform="translate(460, 50)">
+                <rect width="336" height="346" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="168" y="24" fill="#38bdf8" font-size="11.5" font-weight="700" text-anchor="middle">BORDER TRACINGS (TP2 NAMES)</text>
+                <text x="20" y="56" fill="#f8fafc" font-size="10.6">Sagittal: BEAK tracing</text>
+                <text x="20" y="76" fill="#f8fafc" font-size="10.6">Horizontal: DIAMOND / gothic arch</text>
+                <text x="20" y="96" fill="#f8fafc" font-size="10.6">Coronal: SHIELD tracing</text>
+                <text x="20" y="130" fill="#7dd3fc" font-size="10.6" font-weight="700">Murphy's chewing cycle</text>
+                <text x="20" y="150" fill="#cbd5e1" font-size="10.2">1 Preparatory  2 Food contact</text>
+                <text x="20" y="168" fill="#cbd5e1" font-size="10.2">3 Crushing  4 Tooth contact</text>
+                <text x="20" y="186" fill="#cbd5e1" font-size="10.2">5 Grinding  6 Centric occlusion</text>
+                <text x="20" y="206" fill="#cbd5e1" font-size="10.2">1-2 strokes per second</text>
+                <text x="20" y="240" fill="#7dd3fc" font-size="10.6" font-weight="700">Parafunction</text>
+                <text x="20" y="260" fill="#cbd5e1" font-size="10.2">Bruxism, clenching, habits</text>
+                <text x="20" y="278" fill="#cbd5e1" font-size="10.2">~4 h/day vs 10-15 min function (TP2)</text>
+                <text x="20" y="312" fill="#34d399" font-size="10.2">Envelope: Posselt (1952)</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch06_orientation_facebow" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="14.5" font-weight="700" text-anchor="middle">FACIA-TYPE FACEBOW &amp; REFERENCE PLANE (TPR p427-439)</text>
+            <g transform="translate(24, 50)">
+                <rect width="470" height="346" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <path d="M380 40 Q420 90 410 150 L430 180 L410 196 Q414 230 400 250 Q370 300 300 310 L230 310 Q170 300 160 220 Q150 120 200 60 Q260 20 380 40 Z" fill="#1e293b" stroke="#475569"/>
+                <ellipse cx="190" cy="150" rx="14" ry="22" fill="#334155" stroke="#94a3b8"/>
+                <text x="190" y="190" fill="#94a3b8" font-size="9.6" text-anchor="middle">tragus</text>
+                <line x1="190" y1="140" x2="360" y2="112" stroke="#94a3b8" stroke-dasharray="4,3"/>
+                <text x="268" y="112" fill="#94a3b8" font-size="9.4">canthotragal line</text>
+                <circle cx="212" cy="137" r="6" fill="#fbbf24"/>
+                <text x="212" y="124" fill="#fbbf24" font-size="10" font-weight="700" text-anchor="middle">13 mm</text>
+                <circle cx="368" cy="140" r="6" fill="#34d399"/>
+                <text x="376" y="158" fill="#34d399" font-size="9.8">infraorbital notch</text>
+                <path d="M212 137 L212 90 L450 90 L450 230 L400 230" fill="none" stroke="#38bdf8" stroke-width="4"/>
+                <line x1="368" y1="140" x2="450" y2="140" stroke="#34d399" stroke-width="3"/>
+                <line x1="400" y1="230" x2="372" y2="230" stroke="#f472b6" stroke-width="4"/>
+                <rect x="352" y="224" width="22" height="12" fill="#f472b6"/>
+                <text x="300" y="264" fill="#f472b6" font-size="10" font-weight="700">Bite fork in maxillary rim</text>
+                <text x="452" y="84" fill="#38bdf8" font-size="10" text-anchor="end">U-frame</text>
+                <text x="20" y="300" fill="#cbd5e1" font-size="10">Plane: 2 condylar points + 1 anterior point</text>
+                <text x="20" y="318" fill="#cbd5e1" font-size="10">Arbitrary bow: within 5 mm of true axis</text>
+            </g>
+            <g transform="translate(510, 50)">
+                <rect width="286" height="346" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="143" y="24" fill="#38bdf8" font-size="11.5" font-weight="700" text-anchor="middle">KEY NUMBERS</text>
+                <text x="16" y="54" fill="#f8fafc" font-size="10.4">Frame 2-3 inches in front of face</text>
+                <text x="16" y="76" fill="#f8fafc" font-size="10.4">Fork 3 mm above plane (TPR)</text>
+                <text x="16" y="94" fill="#94a3b8" font-size="10">TP2: 3 mm below; wax+fork &lt;= 6 mm</text>
+                <text x="16" y="118" fill="#f8fafc" font-size="10.4">Zero articulator:</text>
+                <text x="16" y="136" fill="#fbbf24" font-size="10.4">HCI 40 deg | Bennett 20 deg</text>
+                <text x="16" y="160" fill="#f8fafc" font-size="10.4">Remove: loosen condylar screws only</text>
+                <text x="16" y="194" fill="#7dd3fc" font-size="10.6" font-weight="700">Arbitrary vs kinematic</text>
+                <text x="16" y="214" fill="#cbd5e1" font-size="10">Arbitrary: CD, semi-adjustable</text>
+                <text x="16" y="232" fill="#cbd5e1" font-size="10">Kinematic: true axis, pure rotation,</text>
+                <text x="16" y="250" fill="#cbd5e1" font-size="10">opening &lt;= 12 mm, fully adjustable</text>
+                <text x="16" y="284" fill="#34d399" font-size="10.2">Indications: balanced occlusion;</text>
+                <text x="16" y="302" fill="#34d399" font-size="10.2">VD may change on articulator</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch06_vertical_relation" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="14.5" font-weight="700" text-anchor="middle">NISWONGER'S METHOD &amp; WILLIS GUIDE (TPR p453-459)</text>
+            <g transform="translate(24, 50)">
+                <rect width="470" height="346" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <path d="M120 50 Q150 60 150 110 L170 130 L150 140 Q156 170 146 190 Q150 240 120 280" fill="none" stroke="#cbd5e1" stroke-width="2.4"/>
+                <circle cx="168" cy="130" r="5" fill="#fbbf24"/>
+                <circle cx="132" cy="276" r="5" fill="#fbbf24"/>
+                <line x1="196" y1="130" x2="196" y2="276" stroke="#38bdf8" stroke-width="3"/>
+                <text x="206" y="206" fill="#38bdf8" font-size="11" font-weight="700">VDR (rest)</text>
+                <path d="M300 50 Q330 60 330 110 L350 130 L330 140 Q336 170 326 190 Q330 226 304 262" fill="none" stroke="#cbd5e1" stroke-width="2.4"/>
+                <circle cx="348" cy="130" r="5" fill="#fbbf24"/>
+                <circle cx="314" cy="258" r="5" fill="#fbbf24"/>
+                <line x1="376" y1="130" x2="376" y2="258" stroke="#34d399" stroke-width="3"/>
+                <text x="386" y="200" fill="#34d399" font-size="11" font-weight="700">VDO</text>
+                <text x="235" y="306" fill="#f8fafc" font-size="11.4" font-weight="700" text-anchor="middle">VDO = VDR - freeway space (2-4 mm)</text>
+                <text x="235" y="326" fill="#94a3b8" font-size="10" text-anchor="middle">Dentulous FWS 1-10 mm, average 2-4 mm</text>
+            </g>
+            <g transform="translate(510, 50)">
+                <rect width="286" height="346" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="143" y="24" fill="#38bdf8" font-size="11.5" font-weight="700" text-anchor="middle">WILLIS GUIDE</text>
+                <text x="16" y="52" fill="#f8fafc" font-size="10.4">Pupil to rima oris (B)</text>
+                <text x="16" y="70" fill="#f8fafc" font-size="10.4">= ANS to lower border of mandible (A)</text>
+                <text x="16" y="88" fill="#94a3b8" font-size="10">at physiologic rest</text>
+                <text x="16" y="120" fill="#7dd3fc" font-size="10.6" font-weight="700">Other VDO guides</text>
+                <text x="16" y="140" fill="#cbd5e1" font-size="10">Closest speaking space 1-2 mm ('s')</text>
+                <text x="16" y="158" fill="#cbd5e1" font-size="10">Power point (Boos 1940) - 2 mm</text>
+                <text x="16" y="176" fill="#cbd5e1" font-size="10">Papilla to lower incisors ~4 mm</text>
+                <text x="16" y="194" fill="#cbd5e1" font-size="10">Ridge parallelism, 5 deg opening</text>
+                <text x="16" y="212" fill="#cbd5e1" font-size="10">Pre-extraction records, old dentures</text>
+                <text x="16" y="246" fill="#ef4444" font-size="10.4" font-weight="700">Too high: clicking, trauma, strain</text>
+                <text x="16" y="266" fill="#fbbf24" font-size="10.4" font-weight="700">Too low: angular cheilitis,</text>
+                <text x="16" y="284" fill="#fbbf24" font-size="10.4" font-weight="700">nose near chin, older look</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch06_centric_relation_records" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="14.5" font-weight="700" text-anchor="middle">NICK AND NOTCH INDEXING &amp; DAWSON'S GRIP (TPR p474-481)</text>
+            <g transform="translate(24, 50)">
+                <rect width="470" height="346" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="120" y="24" fill="#7dd3fc" font-size="11.2" font-weight="700" text-anchor="middle">MAXILLARY RIM</text>
+                <path d="M40 300 C30 170 70 60 120 54 C170 60 210 170 200 300" fill="none" stroke="#f472b6" stroke-width="22" stroke-opacity="0.55"/>
+                <path d="M34 238 L46 246 L34 254" fill="#0b1329" stroke="#fbbf24" stroke-width="2.4"/>
+                <path d="M206 238 L194 246 L206 254" fill="#0b1329" stroke="#fbbf24" stroke-width="2.4"/>
+                <path d="M44 168 L52 174 L46 180" fill="#0b1329" stroke="#38bdf8" stroke-width="2.4"/>
+                <path d="M196 168 L188 174 L194 180" fill="#0b1329" stroke="#38bdf8" stroke-width="2.4"/>
+                <text x="120" y="250" fill="#fbbf24" font-size="10" text-anchor="middle">Notch (molar)</text>
+                <text x="120" y="176" fill="#38bdf8" font-size="10" text-anchor="middle">Nick (premolar)</text>
+                <text x="350" y="24" fill="#7dd3fc" font-size="11.2" font-weight="700" text-anchor="middle">MANDIBULAR RIM</text>
+                <path d="M270 300 C262 180 300 70 350 64 C400 70 438 180 430 300" fill="none" stroke="#f472b6" stroke-width="22" stroke-opacity="0.55"/>
+                <path d="M266 290 C262 230 268 200 274 180" fill="none" stroke="#34d399" stroke-width="8"/>
+                <path d="M434 290 C438 230 432 200 426 180" fill="none" stroke="#34d399" stroke-width="8"/>
+                <text x="350" y="236" fill="#34d399" font-size="10" text-anchor="middle">Trough + medium</text>
+                <text x="20" y="326" fill="#cbd5e1" font-size="10">Notch stops AP movement | nick stops lateral movement</text>
+            </g>
+            <g transform="translate(510, 50)">
+                <rect width="286" height="346" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="143" y="24" fill="#38bdf8" font-size="11.5" font-weight="700" text-anchor="middle">DAWSON'S BIMANUAL</text>
+                <path d="M70 90 Q80 200 150 230 Q210 230 230 190" fill="none" stroke="#cbd5e1" stroke-width="3"/>
+                <line x1="120" y1="250" x2="120" y2="214" stroke="#34d399" stroke-width="4"/>
+                <polygon points="114,218 126,218 120,206" fill="#34d399"/>
+                <line x1="214" y1="160" x2="214" y2="196" stroke="#fbbf24" stroke-width="4"/>
+                <polygon points="208,192 220,192 214,204" fill="#fbbf24"/>
+                <text x="70" y="270" fill="#34d399" font-size="10.2">Fingers: lower border UP</text>
+                <text x="150" y="150" fill="#fbbf24" font-size="10.2">Thumbs: symphysis DOWN</text>
+                <text x="16" y="300" fill="#cbd5e1" font-size="10">Requirements: correct relation,</text>
+                <text x="16" y="318" fill="#cbd5e1" font-size="10">equal pressure, undistorted</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch06_graphic_eccentric_records" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="14.5" font-weight="700" text-anchor="middle">GOTHIC ARCH (ARROW POINT) TRACING &amp; ERRORS (TPR p490-513)</text>
+            <g transform="translate(24, 50)">
+                <rect width="420" height="346" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <path d="M80 80 L210 280 L340 80" fill="none" stroke="#38bdf8" stroke-width="3"/>
+                <line x1="210" y1="280" x2="210" y2="70" stroke="#fbbf24" stroke-width="3"/>
+                <circle cx="210" cy="280" r="7" fill="#34d399"/>
+                <text x="210" y="306" fill="#34d399" font-size="11" font-weight="700" text-anchor="middle">APEX = CENTRIC RELATION</text>
+                <circle cx="210" cy="230" r="5" fill="#f472b6"/>
+                <text x="222" y="234" fill="#f472b6" font-size="10">protrusive mark 5-6 mm</text>
+                <text x="210" y="62" fill="#fbbf24" font-size="10.4" text-anchor="middle">Protrusive line</text>
+                <text x="70" y="72" fill="#38bdf8" font-size="10.4">Right lateral</text>
+                <text x="300" y="72" fill="#38bdf8" font-size="10.4">Left lateral</text>
+                <text x="20" y="330" fill="#94a3b8" font-size="9.8">Hesse 1897, Gysi 1910 | most accurate CR record</text>
+            </g>
+            <g transform="translate(460, 50)">
+                <rect width="336" height="346" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="168" y="24" fill="#38bdf8" font-size="11.5" font-weight="700" text-anchor="middle">ERRORS</text>
+                <path d="M30 50 Q60 110 90 50" fill="none" stroke="#ef4444" stroke-width="3"/>
+                <text x="110" y="70" fill="#cbd5e1" font-size="10">Round apex: weak retrusion</text>
+                <path d="M30 130 L50 170 L70 130 M36 142 L56 182 L76 142" fill="none" stroke="#ef4444" stroke-width="3"/>
+                <text x="110" y="160" fill="#cbd5e1" font-size="10">Double arrow: VD changed,</text>
+                <text x="110" y="176" fill="#cbd5e1" font-size="10">habitual + retruded CR</text>
+                <path d="M30 210 L44 238 M50 250 L58 262 L70 238 M76 226 L88 210" fill="none" stroke="#ef4444" stroke-width="3"/>
+                <text x="110" y="242" fill="#cbd5e1" font-size="10">Interrupted: heel interference</text>
+                <text x="16" y="292" fill="#7dd3fc" font-size="10.4" font-weight="700">Intraoral: Coble | Extraoral: Hight</text>
+                <text x="16" y="312" fill="#f8fafc" font-size="10.2">Lateral records: two; L = H/8 + 12</text>
+            </g>
+        </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -1047,6 +1275,30 @@ LAYMAN_ANALOGIES = {
     "cd_ch05_occlusal_rims": {
         "title": "A Wax Mock-Up of the Smile",
         "analogy": "An architect builds a foam model before cutting stone. The wax rim is the foam model of the teeth: it is shaped to hold the lips like the teeth will, trimmed to the line the lip rests at, levelled to the face, and marked with the midline and canine lines so the technician knows where each tooth goes."
+    },
+    "cd_ch06_tmj_mandibular_movements": {
+        "title": "A Door That Can Also Slide",
+        "analogy": "The jaw joint is a door hinge mounted on a sliding track. For the first small opening the door just swings on its hinge (rotation in the lower compartment); open further and the whole hinge slides forward down the ramp (translation in the upper compartment). In a side movement one hinge pivots while the other slides forward and inward."
+    },
+    "cd_ch06_border_functional_movements": {
+        "title": "The Fence Around the Playground",
+        "analogy": "Border movements are the fence of a playground: the jaw can run up to it and always meets it at the same place. Everyday chewing and talking are the children playing inside: busy, varied and never quite the same twice, which is why we record the fence, not the play."
+    },
+    "cd_ch06_orientation_facebow": {
+        "title": "Hanging the Picture at the Right Tilt",
+        "analogy": "Before hanging a picture you note how it tilts relative to the floor. The facebow notes the tilt of the upper jaw relative to the skull, using two points at the jaw joints and one under the eye, so the model can be hung on the articulator at exactly the same tilt."
+    },
+    "cd_ch06_vertical_relation": {
+        "title": "The Gap a Resting Door Leaves",
+        "analogy": "A good door rests slightly ajar and closes with a small push. The jaw at rest also leaves a small gap (the freeway space); the dentures are made a few millimetres shorter than the resting height, so the teeth meet only when the patient closes, never while resting."
+    },
+    "cd_ch06_centric_relation_records": {
+        "title": "Parking in the Same Garage Every Night",
+        "analogy": "Centric relation is the garage the jaw parks in: the back-most comfortable spot it can return to again and again. Without natural teeth to warn it of bumps, the dentures must meet exactly where the jaw parks, so we teach the patient to back in, then lock the position with nicks and notches."
+    },
+    "cd_ch06_graphic_eccentric_records": {
+        "title": "Reading the Skid Marks",
+        "analogy": "A pen on one rim draws on a plate on the other as the jaw slides forward and to each side. The marks meet at a sharp point like an arrow head, and that point is where the jaw parks. A blunt or doubled tip tells you the driver was not reversing properly."
     }
 }
 
@@ -1152,5 +1404,47 @@ FLASHCARDS = {
         {"q": "Mandibular rim height?", "a": "18 mm anteriorly from the deepest point of the labial flange; posteriorly up to the retromolar pad (TP2: two-thirds of its height)."},
         {"q": "Effect of an under-extended maxillary rim?", "a": "Deep nasolabial sulcus, flat philtrum, obtuse nasolabial angle, drooping commissures."},
         {"q": "How are the cuspid lines marked?", "a": "No. 7 wax spatula at the mouth corners (distal of canine); inner canthus through the ala (canine cusp tip)."}
+    ],
+    "cd_ch06_tmj_mandibular_movements": [
+        {"q": "Where do rotation and translation occur in the TMJ?", "a": "Rotation: lower compartment (condyle-disc). Translation: upper compartment (disc-fossa)."},
+        {"q": "Determinants of mandibular movement?", "a": "Condylar path (posterior, unalterable), tooth contact and anterior guidance (anterior, alterable), neuromuscular system."},
+        {"q": "How much opening is pure rotation?", "a": "About 12 mm (TPR); 10-13 deg rotation, 20-25 mm incisal opening (TP2)."},
+        {"q": "Christensen's phenomenon?", "a": "Space between opposing occlusal surfaces in protrusion; abolished by balanced occlusion in dentures."},
+        {"q": "Bennett angle and Hanau formula?", "a": "Angle of nonworking condyle path with sagittal plane; L = H/8 + 12; TPR 2-44 deg (mean 16); TP2 7.5-12.8 deg."}
+    ],
+    "cd_ch06_border_functional_movements": [
+        {"q": "Define border movement.", "a": "Mandibular movement at the limits dictated by anatomic structures, as viewed in a given plane (GPT8)."},
+        {"q": "Who described the envelope of motion?", "a": "Posselt (1952, TP2)."},
+        {"q": "TP2 names of border tracings?", "a": "Beak (sagittal), diamond (horizontal), shield (coronal)."},
+        {"q": "Murphy's six phases?", "a": "Preparatory, food contact, crushing, tooth contact, grinding, centric occlusion."},
+        {"q": "Shape and rate of the chewing cycle?", "a": "Tear drop; 1-2 strokes per second."}
+    ],
+    "cd_ch06_orientation_facebow": [
+        {"q": "Classify jaw relations.", "a": "Orientation; vertical (rest, occlusion); horizontal (centric, eccentric: protrusive, lateral)."},
+        {"q": "Arbitrary facebow condylar point?", "a": "13 mm anterior to the tragus (TPR) / auditory meatus (TP2) on the canthotragal line; within 5 mm of the true axis."},
+        {"q": "Parts of a facebow?", "a": "U-frame, condylar rods, bite fork, locking devices, orbital pointer."},
+        {"q": "Articulator zero settings before mounting?", "a": "Horizontal condylar inclination 40 deg, Bennett angle 20 deg, incisal pin at zero."},
+        {"q": "Indications of facebow in complete dentures?", "a": "Balanced occlusion desired; vertical dimension subject to change."}
+    ],
+    "cd_ch06_vertical_relation": [
+        {"q": "Freeway space value?", "a": "1-10 mm in dentulous, average 2-4 mm; VDO = VDR - 2-4 mm."},
+        {"q": "Willis guide?", "a": "Pupil to rima oris equals anterior nasal spine to lower border of the mandible at rest."},
+        {"q": "Closest speaking space?", "a": "Pound: 1-2 mm between incisal edges on 's'; Silverman's speaking centric."},
+        {"q": "Power point?", "a": "Boos (1940): maximum biting force on a bimeter; VDO = that position - 2 mm."},
+        {"q": "Signs of decreased VD?", "a": "Inefficient chewing, cheek biting (TPR), TMJ pain, nose near chin, older look, angular cheilitis."}
+    ],
+    "cd_ch06_centric_relation_records": [
+        {"q": "CR vs CO?", "a": "CR bone-to-bone, independent of teeth; CO tooth-to-tooth when the mandible is in CR; must coincide in dentures."},
+        {"q": "Dawson's bimanual palpation?", "a": "Behind patient; fingers lift the lower border, thumbs press down on the symphysis as the patient closes."},
+        {"q": "Requirements of a CR record?", "a": "Correct horizontal relation, equalized vertical pressure, undistorted till mounting."},
+        {"q": "Nick vs notch?", "a": "Notch (molar, full width) stops anteroposterior movement; nick (premolar, partial width) stops lateral movement."},
+        {"q": "Interocclusal check record indications?", "a": "Abnormally related jaws, flabby tissue, large tongue, uncontrolled mandibular movements."}
+    ],
+    "cd_ch06_graphic_eccentric_records": [
+        {"q": "Gothic arch tracing: who?", "a": "Proposed by Hesse (1897), popularized by Gysi (1910); apex = CR."},
+        {"q": "Functions of the central bearing device?", "a": "Maintains VD, equalizes pressure, lets the condyles dictate movement."},
+        {"q": "Double arrow point means?", "a": "Habitual and retruded CR with VD altered during tracing."},
+        {"q": "Intraoral vs extraoral tracer examples?", "a": "Coble (intraoral), Hight (extraoral)."},
+        {"q": "Protrusive and lateral records?", "a": "Protrusive at 5-6 mm sets horizontal condylar inclination; two lateral records set the opposite side; L = H/8 + 12."}
     ]
 }
