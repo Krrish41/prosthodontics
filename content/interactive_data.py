@@ -1077,6 +1077,52 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Also paper cloth and home repair kits."
             }
         ]
+    },
+    "cd_ch14_loose_denture": {
+        "title": "Causes of a Loose Denture (TPR p851)",
+        "types": [
+            {
+                "name": "Decreased Retentive Forces",
+                "badge": "Group 1",
+                "hemodynamics": "Seal, Air, Saliva, Muscle",
+                "summary": "Short borders, poor fit, dry mouth, poor control."
+            },
+            {
+                "name": "Increased Displacing Forces",
+                "badge": "Group 2",
+                "hemodynamics": "Borders and Occlusion",
+                "summary": "Long borders, prematurities, wrong plane."
+            },
+            {
+                "name": "Support Problems",
+                "badge": "Group 3",
+                "hemodynamics": "The Ridge Itself",
+                "summary": "Fibrous ridge, lack of ridge, bony prominence."
+            }
+        ]
+    },
+    "cd_ch14_discomfort_other_complaints": {
+        "title": "Causes of Discomfort (TPR p870-873)",
+        "types": [
+            {
+                "name": "Impression Surface",
+                "badge": "Surface 1",
+                "hemodynamics": "Pressure on Tissue",
+                "summary": "Nodule, undercut, overextension, deep postdam."
+            },
+            {
+                "name": "Polished Surface",
+                "badge": "Surface 2",
+                "hemodynamics": "Coronoid Interference",
+                "summary": "Thick upper distobuccal flange."
+            },
+            {
+                "name": "Occlusal Surface",
+                "badge": "Surface 3",
+                "hemodynamics": "Faulty Contacts",
+                "summary": "Prematurity, CR to MIP slide, small overjet, raised height."
+            }
+        ]
     }
 }
 
@@ -1368,6 +1414,54 @@ COMPARISON_PAIRS = [
             ["Powder", "Moist denture, thin even coat", "Quick and clean | Shorter effect"],
             ["Cream", "Dry denture, 1 cm beads", "Stronger and longer lasting | Messier"]
         ]
+    },
+    {
+        "id": "comp_retentive_vs_displacing",
+        "title": "Decreased Retentive vs Increased Displacing Forces",
+        "table": [
+            [
+                "Decreased retention",
+                "Short borders, air, xerostomia, poor control",
+                "Add material or reline | TP2: decreased retention"
+            ],
+            [
+                "Increased displacement",
+                "Long borders, poor fit, occlusal faults",
+                "Trim or grind | TP2: decreased stability"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ulcer_labial_vs_lingual",
+        "title": "Labial vs Lingual Ulcer, Lower Anterior Ridge",
+        "table": [
+            [
+                "Labial ulcer",
+                "Insufficient incisal overjet",
+                "Trim the lower anterior teeth labially | Incisive papilla also sore"
+            ],
+            [
+                "Lingual ulcer",
+                "CR and MIP do not coincide",
+                "Selective grinding | Slide on closing"
+            ]
+        ]
+    },
+    {
+        "id": "comp_cheek_vs_tongue_biting",
+        "title": "Cheek Biting vs Tongue Biting",
+        "table": [
+            [
+                "Cheek biting",
+                "Small posterior overjet or low vertical height",
+                "Round or reset the buccal cusps | Lip: correct the lower incisors"
+            ],
+            [
+                "Tongue biting",
+                "Teeth lingual to the lower ridge",
+                "Remove the lower lingual cusps | Or reset the teeth"
+            ]
+        ]
     }
 ]
 
@@ -1602,6 +1696,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Several short beads of cream spread over the tissue surface of an upper denture.",
         "diagnosis": "Denture adhesive cream.",
         "viva_pearl": "The surface is dried first; use the least effective amount (TPR p842-844)."
+    },
+    {
+        "id": "spot_ch14_tracing_compound_border",
+        "title": "Green Compound on a Finished Denture",
+        "clue": "A finished lower denture with green compound added at the borders.",
+        "diagnosis": "Correction of underextended borders.",
+        "viva_pearl": "The compound is replaced with new resin (TPR p854-857)."
+    },
+    {
+        "id": "spot_ch14_coronoid_flange",
+        "title": "White Paste on an Upper Flange",
+        "clue": "Paste wiped off on the distobuccal flange after the patient moves the jaw from side to side.",
+        "diagnosis": "Thick distobuccal flange struck by the coronoid process.",
+        "viva_pearl": "Trim the marked area (TPR p871-872)."
+    },
+    {
+        "id": "spot_ch14_overextended_border_pip",
+        "title": "Bare Edge in White Paste",
+        "clue": "Lower denture coated with paste, with pink base showing along the border.",
+        "diagnosis": "Overextended border shown by PIP.",
+        "viva_pearl": "Trim the marked border; overextension displaces the denture (TPR p867-868)."
     }
 ]
 

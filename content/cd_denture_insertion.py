@@ -6,14 +6,15 @@ Sources merged:
 
 - TPR Reference (Textbook of Prosthodontics, 2nd edn), Ch 13, PDF pages 813-845
 - TP2 Reference (Textbook of Prosthodontics, Second Source), Ch 13, PDF pages 239-243
-  (the post-insertion problem table that starts on p243 belongs with TPR Ch 14)
+  (the post-insertion problem table that starts on p243 is in the Ch 14 module);
+  denture adhesives PDF pages 246-249
 
 Batch F Scope, Chapter 13 (4 Essay Topics):
 
 1. Denture Insertion I: Inspection, Adaptation, Borders, Retention, Aesthetics & Speech (TPR p815-819; TP2 p239-241)
 2. Denture Insertion II: Occlusal Correction & Clinical Remounting (TPR p819-832; TP2 p241-242)
 3. Patient Instructions, Denture Care & Recall (TPR p833-840; TP2 p242-243)
-4. Denture Adhesives (TPR p841-844)
+4. Denture Adhesives (TPR p841-844; TP2 p246-249)
 """
 
 CHAPTERS = [
@@ -610,7 +611,7 @@ Store the dentures in **water** or a dilute medicinal solution at night *(TP2 p2
         "title": "Denture Adhesives",
         "badge": "Short Notes Model",
         "category": "Complete Dentures: Denture Insertion",
-        "reading_time": "4 min read",
+        "reading_time": "8 min read",
         "key_points": [
             "Denture adhesive (GPT8): a material used to adhere a denture to the oral mucosa (TPR p841).",
             "Action: greater adhesion, cohesion and viscosity of saliva, and elimination of voids (TPR p841).",
@@ -618,7 +619,9 @@ Store the dentures in **water** or a dilute medicinal solution at night *(TP2 p2
             "Not indicated for improperly fabricated or poorly fitting dentures (TPR p843).",
             "Use the least amount that gives effective retention and remove it daily (TPR p844).",
             "Creams last longer; powders are cleaner and act sooner (TPR p844).",
-            "A rising quantity of adhesive means that the patient needs professional help (TPR p844)."
+            "A rising quantity of adhesive means that the patient needs professional help (TPR p844).",
+            "About 0.5 to 1.5 g is enough; the material swells by 50 to 150 per cent in water (TP2 p247).",
+            "The books differ on xerostomia: TPR lists it as an indication; TP2 also does, but contraindicates adhesives in medication-induced xerostomia (TPR p842; TP2 p247)."
         ],
         "clinical_pearl": "Ask how long a tube of adhesive lasts. A patient who needs more each month is telling you that the ridge or the denture has changed, and that is a reason to examine the fit, not to recommend a stronger product.",
         "sections": [
@@ -627,19 +630,35 @@ Store the dentures in **water** or a dilute medicinal solution at night *(TP2 p2
                 "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss denture adhesives: composition, mechanism of action, indications, contraindications and method of use.
 * **Short Notes (5 Marks each):** (a) Denture adhesives; (b) Indications and contraindications of denture adhesives; (c) Powder and cream adhesives.
-* **Brief Answers (2 Marks each):** (1) Define denture adhesive; (2) Main ingredient of present adhesives; (3) Two contraindications; (4) Function of silicon dioxide; (5) What does an increasing need for adhesive suggest?
+* **Brief Answers (2 Marks each):** (1) Define denture adhesive; (2) Main ingredient of present adhesives; (3) Two contraindications; (4) Function of silicon dioxide; (5) What does an increasing need for adhesive suggest? (6) Four ADA requirements of a denture adhesive.
 
 ### Formal Verbatim Definition
 > **Denture adhesive (GPT8):** "A material used to adhere a denture to the oral mucosa." *(TPR Reference, p841)*
 
-Adhesives are an important **adjunct** in providing retention. The patient must be educated in their use and understand their limits *(TPR p841)*."""
+Adhesives are an important **adjunct** in providing retention. The patient must be educated in their use and understand their limits *(TPR p841)*.
+
+### History and Attitudes *(TP2 p246)*
+* First used in the **late 18th century**. Until the early 19th century they were used only to hold base plates while recording jaw relations, in immediate denture construction until a well-fitting denture was made, and when the dentist could not make a tight-fitting denture.
+* Dentists have been slow to accept them; many see their use as a poor reflection of clinical skill.
+* Their use is now increasing. They help **initial retention** and the **psychological comfort** of the patient.
+
+### ADA Requirements *(TP2 p246)*
+1. The product composition should be supplied.
+2. It should not affect the integrity of the denture.
+3. Biologically acceptable.
+4. Effective function as an adherent."""
             },
             {
                 "title": "2. Mechanism of Action",
                 "content": """They enhance retention by *(TPR p841)*:
 
 1. Increasing the **adhesive and cohesive properties and viscosity of the saliva** between the denture base and the tissues.
-2. **Eliminating voids** between the denture base and the tissues."""
+2. **Eliminating voids** between the denture base and the tissues.
+
+### Physical and Chemical Factors *(TP2 p247)*
+* **Water absorption:** the adhesive swells by **50 to 150 per cent by volume** in water. Absorption forms **anions**, which are attracted to **cationic proteins** in the mucous membrane and produce "stickiness".
+* **Bioadhesion by carbonyl groups:** they give strong bioadhesive and biocohesive forces. Polymethyl vinyl ether maleic anhydride (**PVM/MA**) has a high level of them.
+* **PVM/MA with zinc and calcium salts and CMC** has superior retention, because the divalent interaction gives a stronger covalent bond."""
             },
             {
                 "title": "3. Composition",
@@ -654,7 +673,20 @@ Adhesives are an important **adjunct** in providing retention. The patient must 
 | **Silicon dioxide, calcium stearate** | Minimize slumping |
 | **Menthol, peppermint oil** | Flavouring |
 | **Sodium borate, methylparaben** | Preservatives |
-| **Red dye** | Colouring agent |"""
+| **Red dye** | Colouring agent |
+
+### Seven Basic Ingredients *(TP2 p246-247)*
+TP2 counts seven, and commercial products are different recipes of them.
+
+| Ingredient | Examples and action |
+| :--- | :--- |
+| **1. Basic (swelling) ingredients** | Swell and become viscous: carboxymethyl cellulose (CMC, printed "carbonyl methyl cellulose"); vegetable gums (karaya, tragacanth, xanthan, acacia); PVM/MA salts; polyethylene oxide polymers; cationic polyacrylamide polymers; polyvinyl pyrrolidone (povidone). Long acting, slow releasing, less soluble **calcium-zinc gantrez** salts show molecular cross linking |
+| **2. Colouring agents** | Red dye |
+| **3. Flavouring agents** | Menthol, peppermint |
+| **4. Wetting agents** | Listed without examples |
+| **5. Preservatives** | Sodium borate, methyl paraffin, polyparaffin (as printed; TPR gives methylparaben) |
+| **6. Plasticizers** | Improve handling: polyethylene, mineral oil, petrolatum |
+| **7. Dispersion agents** | Prevent powders from **clumping**: magnesium oxide, sodium phosphate, calcium stearate, calcium silicate, silicon dioxide |"""
             },
             {
                 "title": "4. Indications & Contraindications",
@@ -672,7 +704,27 @@ Adhesives are an important **adjunct** in providing retention. The patient must 
 
 ### Contraindications *(TPR p843)*
 1. **Improperly fabricated or poorly fitting** dentures.
-2. **Allergy** to the adhesive; some reactions to karaya are reported."""
+2. **Allergy** to the adhesive; some reactions to karaya are reported.
+
+### Indications in TP2 *(TP2 p247)*
+For **well fitting and moderately ill-fitting** dentures, to:
+
+1. Improve retention and stability.
+2. Improve stability for a **new or inexperienced** patient.
+3. Stabilize **trial bases** during fabrication and insertion of the trial denture.
+4. Help handicapped patients: **xerostomia**, geriatric patients, poor muscle tone (**Parkinson's disease, tardive dyskinesia, dysarthria**).
+5. Give psychological security to specific patients such as **actors and teachers**.
+6. Simplify insertion in tactile or movement deficiency, for example **cerebral trauma**.
+7. Act as an adjunct to a **maxillary prosthesis**.
+
+### Contraindications in TP2 *(TP2 p247)*
+1. Ill-fitting dentures, or patients who tend to **overuse** adhesives.
+2. **Medication-induced xerostomia**, because adhesives need ample saliva.
+3. **Worn-out** dentures.
+4. As a substitute for a **reliner or tissue conditioner**.
+5. Physical **inability to clean** the dentures.
+6. **Temporary or immediate dentures** where poor hygiene could lead to infection.
+7. **Allergy** to a component, for example karaya."""
             },
             {
                 "title": "5. Advantages & Disadvantages",
@@ -683,7 +735,20 @@ Adhesives are an important **adjunct** in providing retention. The patient must 
 | Increased **incisal bite force** | Improper use can **increase vertical dimension** and occlusal discrepancies |
 | Less frequent dislodgement in chewing | **Not a remedy** for pain and discomfort |
 | Less movement in mastication and speech | May be **messy, grainy** and difficult to remove |
-| More security and confidence in chewing | |"""
+| More security and confidence in chewing | |
+
+### Additional Points in TP2 *(TP2 p247-248)*
+
+| Advantages | Disadvantages or limitations |
+| :--- | :--- |
+| Less irritation with a new denture | **Insoluble** adhesives such as denture pads (synthetic wafers) can destroy tissue; use soluble ones |
+| Greater retention and stability at first in chewing, speaking and swallowing | Believed to support **bacterial growth**, leading to oral pathosis |
+| Better masticatory efficiency | Fails through patient illiteracy, improper use or overuse, and poor oral hygiene |
+| Psychological benefit of a secure denture | |
+| Less vertical and horizontal movement | |
+| **Cushioning** effect; enhances denture service | |
+| **Vehicle for medication** to the oral mucosa | |
+| Better adhesion and cohesion of the denture-bearing surface | |"""
             },
             {
                 "title": "6. Forms & Method of Use",
@@ -701,7 +766,16 @@ Adhesives are an important **adjunct** in providing retention. The patient must 
 * Use the **least amount** that gives effective retention.
 * Remove it **daily** with a brush or gauze under running water.
 * Adhesive does not correct **discomfort**; seek professional advice.
-* Needing **more and more** adhesive is a reason to see the dentist."""
+* Needing **more and more** adhesive is a reason to see the dentist.
+
+### Additional Points in TP2 *(TP2 p246-249)*
+* **Forms:** soluble and insoluble powders, gels, pastes, soluble and insoluble wafers.
+* **Quantity:** about **0.5 to 1.5 g** gives efficient retention.
+* **Powder:** spray an even coat on the moistened denture and wipe away the excess. Moisten the denture again before insertion if saliva is inadequate.
+* **Cream, first approach:** thin beads along the depth of the dry denture in the incisor and molar regions, with an **anteroposterior bead** along the midpalatine groove of the upper. **Second approach:** drops at **5 mm** intervals.
+* **Cleaning the denture:** soak overnight in water or a medicinal solution. The adhesive absorbs more water, becomes more soluble and rinses away in the morning. TP2 also advises rinsing in **hot water** and brushing. TPR warns that hot water **distorts** the denture *(TPR p838)*.
+* **Cleaning the ridge:** wash with warm or hot water, then wipe firmly with gauze or a washcloth.
+* **Recall:** every year, to evaluate the mucosa."""
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
@@ -710,7 +784,9 @@ Adhesives are an important **adjunct** in providing retention. The patient must 
 * **Powder:** wet denture. **Cream:** dry denture.
 * **Cream:** 1 cm beads, or spots 5 mm apart.
 * **Never** to rescue a poorly fitting denture.
-* **Xerostomia:** moisten after application."""
+* **Xerostomia:** moisten after application.
+* **TP2 numbers:** 0.5 to 1.5 g; swells 50 to 150 per cent; seven ingredients.
+* **TP2 trap:** not in medication-induced xerostomia, not with immediate dentures and poor hygiene."""
             },
             {
                 "title": "8. Must-Draw Diagram: Applying Cream Adhesive",
@@ -736,6 +812,17 @@ Adhesives are an important **adjunct** in providing retention. The patient must 
                     ["Duration", "Short; highly water soluble", "Short-acting and long-acting salts combined"],
                     ["Allergy", "Potential, reported", "None listed in the source"]
                 ]
+            },
+            {
+                "title": "Denture Adhesives: Where the Books Differ",
+                "headers": ["Point", "TPR (p841-844)", "TP2 (p246-249)"],
+                "rows": [
+                    ["Fit of the denture", "Not for poorly fitting dentures", "Well fitting and moderately ill-fitting; not for ill-fitting"],
+                    ["Xerostomia", "Indication; moisten the denture after application", "Indication, but contraindicated if medication-induced"],
+                    ["Mineral oil, petrolatum", "Binder", "Plasticizer"],
+                    ["Silicon dioxide, calcium stearate", "Minimize slumping", "Dispersion agents; prevent clumping"],
+                    ["Quantity", "Least effective amount", "0.5 to 1.5 g"]
+                ]
             }
         ],
         "must_draw": "Tissue surface of a maxillary denture showing 1 cm cream beads in the incisor, molar and midpalatal areas, beside the thin even powder coat.",
@@ -755,7 +842,12 @@ Adhesives are an important **adjunct** in providing retention. The patient must 
             "Is the denture wet or dry for cream? (Answer: Dry; for powder it is moistened [TPR p844].)",
             "How is cream placed? (Answer: 1 cm beads in the incisor, molar and midpalatal areas, or small spots at 5 mm intervals [TPR p844].)",
             "Compare powder and cream. (Answer: Powder is less retentive and shorter lasting but cleaner and quicker to act [TPR p844].)",
-            "What does an increasing need for adhesive suggest? (Answer: The patient needs professional help [TPR p844].)"
+            "What does an increasing need for adhesive suggest? (Answer: The patient needs professional help [TPR p844].)",
+            "How much adhesive is needed? (Answer: About 0.5 to 1.5 g [TP2 p247].)",
+            "How do carbonyl groups help? (Answer: They give strong bioadhesive and biocohesive forces; PVM/MA has many of them [TP2 p247].)",
+            "Why is adhesive avoided in medication-induced xerostomia in TP2? (Answer: Adhesives need ample saliva to give retention [TP2 p247].)",
+            "Why are insoluble pads avoided? (Answer: They can cause tissue destruction [TP2 p248].)",
+            "State the ADA requirements. (Answer: Composition supplied, no effect on denture integrity, biologically acceptable, effective adherent [TP2 p246].)"
         ]
     }
 ]

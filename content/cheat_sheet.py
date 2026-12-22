@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems)
 """
 
 CHAPTERS = [
@@ -213,6 +213,18 @@ CHAPTERS = [
 * **Care:** no hot water; hypochlorite **15 cc**, Calgon **4 cc**, water **115 cc**; vinegar for calculus.
 * **Recall:** TPR **1-3 days, 1 week, 3-4 months, yearly**; TP2 **24 h, 1 week, 3-6 months**.
 * **Adhesive:** polyvinyl methyl ether maleate; powder on moist, cream on dry (**1 cm** beads); not for poor fit."""
+            },
+            {
+                "title": "14. Postinsertion Problems (TPR Ch 14 p846-879 | TP2 Ch 13 p243-249)",
+                "content": """* **Looseness:** retention down (seal, air, saliva, muscle), displacement up, or poor support.
+* **Posterior seal:** over = loose on **talking**; shallow = loose on **eating** (bubble test).
+* **Undercut on one side:** rotational path. **Large tuberosities, wrong plane:** remove the second molars.
+* **Xerostomia:** gland works = **pilocarpine**, sour candy; no function = saliva substitute.
+* **Ulcer, lower front:** lingual = CR to MIP slide; labial = small overjet. **One day** without the denture.
+* **Biting:** cheek = small overjet or low height; tongue = teeth lingual to the ridge.
+* **Raised height over 2 mm:** remake. **s with contact:** high vertical dimension or deep overbite.
+* **Gagging:** thick or long posterior end, low plane, psychogenic; **atropine with a mild sedative**.
+* **Adhesive (TP2):** **0.5-1.5 g**; swells **50-150%**; carbonyl groups give bioadhesion."""
             }
         ],
         "comparisons": [],
