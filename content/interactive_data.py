@@ -5,6 +5,146 @@ for Prosthodontics Pro.
 """
 
 CLASSIFICATION_PRESETS = {
+    "cd_ch01_ageing_nutrition": {
+        "title": "Factors Affecting Nutritional Intake (TPR p52-53)",
+        "types": [
+            {
+                "name": "Physiologic",
+                "badge": "Factor 1",
+                "hemodynamics": "Activity, Gut, Taste, Thirst",
+                "summary": "Lower metabolic rate and caloric need."
+            },
+            {
+                "name": "Cognitive",
+                "badge": "Factor 2",
+                "hemodynamics": "Dementia",
+                "summary": "Mastication supports cortical blood flow."
+            },
+            {
+                "name": "Oral",
+                "badge": "Factor 3",
+                "hemodynamics": "Xerostomia, Tooth Loss",
+                "summary": "Soft, fat-rich diet preferred."
+            },
+            {
+                "name": "Economic",
+                "badge": "Factor 4",
+                "hemodynamics": "Access",
+                "summary": "Decides variety and adequacy."
+            },
+            {
+                "name": "Psychological",
+                "badge": "Factor 5",
+                "hemodynamics": "Depression, Loneliness",
+                "summary": "No desire to prepare or eat food."
+            },
+            {
+                "name": "Pharmacological",
+                "badge": "Factor 6",
+                "hemodynamics": "Prescribed Drugs",
+                "summary": "Digoxin, phenytoin, calcium channel blockers, H2 antagonists."
+            }
+        ]
+    },
+    "cd_ch01_residual_ridge_resorption": {
+        "title": "Atwood's Classification of RRR (TPR p45-46)",
+        "types": [
+            {
+                "name": "Order 1",
+                "badge": "Pre-extraction",
+                "hemodynamics": "Tooth Present",
+                "summary": "Tooth in its socket."
+            },
+            {
+                "name": "Order 2",
+                "badge": "Post-extraction",
+                "hemodynamics": "Empty Socket",
+                "summary": "Sharp socket margins."
+            },
+            {
+                "name": "Order 3",
+                "badge": "High, Well Rounded",
+                "hemodynamics": "Healed",
+                "summary": "Good height and width."
+            },
+            {
+                "name": "Order 4",
+                "badge": "Knife-edged",
+                "hemodynamics": "Width Lost",
+                "summary": "Sharp crest."
+            },
+            {
+                "name": "Order 5",
+                "badge": "Low, Well Rounded",
+                "hemodynamics": "Height Lost",
+                "summary": "Short, smooth ridge."
+            },
+            {
+                "name": "Order 6",
+                "badge": "Depressed",
+                "hemodynamics": "Concave",
+                "summary": "Most advanced stage."
+            }
+        ]
+    },
+    "cd_ch01_definitions_surfaces_parts": {
+        "title": "Surfaces of a Complete Denture (Fish 1948, TPR p55)",
+        "types": [
+            {
+                "name": "Impression Surface",
+                "badge": "Intaglio",
+                "hemodynamics": "Retention, Stability, Support",
+                "summary": "Contour determined by the impression."
+            },
+            {
+                "name": "Occlusal Surface",
+                "badge": "Contact",
+                "hemodynamics": "Mastication, Stability",
+                "summary": "Meets the opposing occlusal surface."
+            },
+            {
+                "name": "Polished Surface",
+                "badge": "Cameo",
+                "hemodynamics": "Retention, Stability",
+                "summary": "Contoured to lips, cheeks and tongue."
+            }
+        ]
+    },
+    "cd_ch01_denture_teeth_fabrication_steps": {
+        "title": "Denture Teeth by Morphology (TP2 p27-30)",
+        "types": [
+            {
+                "name": "Anatomic",
+                "badge": "33 Degrees",
+                "hemodynamics": "Balanced Occlusion",
+                "summary": "Efficient, natural; magnifies horizontal force."
+            },
+            {
+                "name": "Semi-anatomic",
+                "badge": "About 20 Degrees",
+                "hemodynamics": "Sears, Avery",
+                "summary": "Channel tooth and scissor bite tooth."
+            },
+            {
+                "name": "Non-anatomic",
+                "badge": "0 Degrees",
+                "hemodynamics": "Hall, Myerson, Nelson, Swenson",
+                "summary": "Bruxism, resorbed ridge, neuromuscular disorder."
+            },
+            {
+                "name": "Cross-bite",
+                "badge": "Gysi 1927",
+                "hemodynamics": "Palatal Cusp Only",
+                "summary": "Posterior cross-bite cases."
+            },
+            {
+                "name": "Metal Insert",
+                "badge": "Hardy",
+                "hemodynamics": "Vitallium Ribbon",
+                "summary": "Metal-to-metal contact cuts better."
+            }
+        ]
+    },
     "cd_ch02_diagnosis_evaluation_history": {
         "title": "M.M. House (1950) Mental Attitude Explorer",
         "types": [
@@ -1284,6 +1424,54 @@ CLASSIFICATION_PRESETS = {
 
 COMPARISON_PAIRS = [
     {
+        "id": "comp_rrr_maxilla_vs_mandible",
+        "title": "Ridge Resorption: Maxilla vs Mandible",
+        "table": [
+            [
+                "Maxilla",
+                "First year 2-3 mm; centripetal",
+                "Arch becomes smaller | Denture moves up and back (TP2)"
+            ],
+            [
+                "Mandible",
+                "First year 4-5 mm; centrifugal",
+                "Wider posteriorly | Later 0.1-0.2 mm a year, four times the maxilla"
+            ]
+        ]
+    },
+    {
+        "id": "comp_acrylic_vs_metal_base",
+        "title": "Acrylic vs Metal Denture Base",
+        "table": [
+            [
+                "Acrylic",
+                "Cheap, easy, rebased easily",
+                "Thick, affects speech | Poor heat conduction"
+            ],
+            [
+                "Metal",
+                "Thin, strong, conducts heat",
+                "Expensive | Cannot be rebased"
+            ]
+        ]
+    },
+    {
+        "id": "comp_channel_vs_scissor",
+        "title": "Channel Tooth vs Scissor Bite Tooth",
+        "table": [
+            [
+                "Channel tooth (Sears)",
+                "Mesiodistal groove",
+                "Protrusive free | Lateral limited"
+            ],
+            [
+                "Scissor bite (Avery Brothers)",
+                "Buccolingual grooves",
+                "Lateral free | Protrusive limited"
+            ]
+        ]
+    },
+    {
         "id": "comp_house_mental_attitude",
         "title": "House Classification of Mental Attitude (Classes I-IV)",
         "table": [
@@ -1686,6 +1874,27 @@ COMPARISON_PAIRS = [
 ]
 
 SPOTTER_HOTSPOTS = [
+    {
+        "id": "spot_ch01_genial_tubercle",
+        "title": "Bony Points Above the Lower Ridge",
+        "clue": "Two small bony projections stand above a flat lower ridge at the midline, on the lingual side.",
+        "diagnosis": "Genial tubercles exposed by residual ridge resorption.",
+        "viva_pearl": "The mental foramen may also lie near the upper border (TPR p48)."
+    },
+    {
+        "id": "spot_ch01_pseudo_class3",
+        "title": "Upper Arch Inside the Lower",
+        "clue": "Edentulous casts where the narrow upper ridge sits within the wider lower ridge.",
+        "diagnosis": "Pseudo-class 3 ridge relation.",
+        "viva_pearl": "The maxilla resorbs centripetally and the mandible centrifugally (TPR p48; TP2 p254)."
+    },
+    {
+        "id": "spot_ch01_labial_notch",
+        "title": "V-Shaped Notch in a Flange",
+        "clue": "A narrow V-shaped notch in the midline of the front flange of an upper denture.",
+        "diagnosis": "Relief for the labial frenum.",
+        "viva_pearl": "The buccal frenum needs wider relief (TPR p61; TP2 p26)."
+    },
     {
         "id": "spot_ch02_atwood_iv",
         "title": "Atwood Order IV Knife-Edge Ridge",

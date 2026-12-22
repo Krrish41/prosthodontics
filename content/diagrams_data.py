@@ -70,6 +70,312 @@ def generate_svg_schematic(ch_id, title):
             <text x="410" y="384" fill="#94a3b8" font-size="10.5" text-anchor="middle">Chief Complaint (Verbatim) • Current Denture &amp; Pre-Extraction Records • Facebow-Mounted &amp; Surveyed Diagnostic Casts</text>
         </svg>'''
 
+    elif "cd_ch01_ageing_nutrition" in ch_id:
+        return '''<svg viewBox="0 0 820 560" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="560" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">AGEING &amp; NUTRITION IN THE EDENTULOUS PATIENT (TPR p44-54)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="276" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">FACE OF THE AGED EDENTULOUS PATIENT</text>
+            <path d="M70 60 Q128 40 150 78 Q160 96 158 108 L182 142 Q184 152 168 154 L170 164 Q178 172 170 180 L164 184 Q174 190 168 200 L160 204 Q168 222 150 236 Q120 246 96 226 Q84 214 82 196 Q56 150 70 60 Z" fill="#fdba74" stroke="#a16207" stroke-width="2" fill-opacity="0.9"/>
+            <path d="M130 104 Q140 98 150 104" fill="none" stroke="#7c2d12" stroke-width="2.5" />
+            <circle cx="142" cy="112" r="3" fill="#7c2d12"/>
+            <path d="M160 156 Q142 168 140 194" fill="none" stroke="#b91c1c" stroke-width="3" />
+            <path d="M126 128 Q134 142 128 158" fill="none" stroke="#7c2d12" stroke-width="1.8" />
+            <path d="M160 186 L150 187" fill="none" stroke="#7c2d12" stroke-width="2" />
+            <path d="M210 74 L138 134 M141.0 125.5 L138 134 L146.9 132.6" fill="none" stroke="#fbbf24" stroke-width="2.5" />
+            <text x="214" y="72" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Middle third sags</text>
+            <path d="M210 106 L150 166 M152.2 157.3 L150 166 L158.7 163.8" fill="none" stroke="#fbbf24" stroke-width="2.5" />
+            <text x="214" y="104" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Nasolabial groove deepens</text>
+            <path d="M214 160 L174 162 M181.5 157.0 L174 162 L181.9 166.2" fill="none" stroke="#fbbf24" stroke-width="2.5" />
+            <text x="218" y="157" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Philtrum flattens</text>
+            <path d="M214 190 L176 176 M184.8 174.3 L176 176 L181.6 183.0" fill="none" stroke="#fbbf24" stroke-width="2.5" />
+            <text x="218" y="194" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Upper lip droops over teeth</text>
+            <text x="192" y="262" fill="#a7f3d0" font-size="12.5" text-anchor="middle" font-weight="700">All are worse with lost vertical dimension</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="276" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">ORAL TISSUES</text>
+            <text x="14" y="54" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Bone</text>
+            <text x="116" y="54" fill="#f8fafc" font-size="12" text-anchor="start">Less quantity and quality</text>
+            <text x="14" y="78" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700"></text>
+            <text x="116" y="78" fill="#f8fafc" font-size="12" text-anchor="start">Osteoblasts, oestrogen, calcium down</text>
+            <text x="14" y="102" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Mucosa</text>
+            <text x="116" y="102" fill="#f8fafc" font-size="12" text-anchor="start">Thin, easily abraded</text>
+            <text x="14" y="126" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Taste buds</text>
+            <text x="116" y="126" fill="#f8fafc" font-size="12" text-anchor="start">60% lost by 75-80 years</text>
+            <text x="14" y="150" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Threshold</text>
+            <text x="116" y="150" fill="#f8fafc" font-size="12" text-anchor="start">Salty and bitter rise</text>
+            <text x="14" y="174" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Saliva</text>
+            <text x="116" y="174" fill="#f8fafc" font-size="12" text-anchor="start">Less flow; often the medicines</text>
+            <text x="14" y="198" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Swallowing</text>
+            <text x="116" y="198" fill="#f8fafc" font-size="12" text-anchor="start">Fewer in a 10 second period</text>
+            <text x="14" y="222" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Chewing</text>
+            <text x="116" y="222" fill="#f8fafc" font-size="12" text-anchor="start">Less power, less muscle bulk</text>
+            <text x="14" y="246" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Opening</text>
+            <text x="116" y="246" fill="#f8fafc" font-size="12" text-anchor="start">Mouth opens less wide</text>
+            </g>
+            <g transform="translate(20, 332)">
+            <rect width="384" height="216" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">SHARE OF TOTAL CALORIES</text>
+            <text x="14" y="59" fill="#f8fafc" font-size="12" text-anchor="start" font-weight="700">Carbohydrate</text>
+            <rect x="120" y="44" width="188" height="20" rx="5" fill="#13223e"/>
+            <rect x="250" y="44" width="58" height="20" rx="4" fill="#38bdf8"/>
+            <text x="322" y="59" fill="#38bdf8" font-size="12.5" text-anchor="start" font-weight="700">45-65%</text>
+            <text x="14" y="91" fill="#f8fafc" font-size="12" text-anchor="start" font-weight="700">Fat</text>
+            <rect x="120" y="76" width="188" height="20" rx="5" fill="#13223e"/>
+            <rect x="178" y="76" width="44" height="20" rx="4" fill="#fbbf24"/>
+            <text x="322" y="91" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">20-35%</text>
+            <text x="14" y="123" fill="#f8fafc" font-size="12" text-anchor="start" font-weight="700">Protein</text>
+            <rect x="120" y="108" width="188" height="20" rx="5" fill="#13223e"/>
+            <rect x="149" y="108" width="72" height="20" rx="4" fill="#a7f3d0"/>
+            <text x="322" y="123" fill="#a7f3d0" font-size="12.5" text-anchor="start" font-weight="700">10-35%</text>
+            <text x="14" y="156" fill="#f8fafc" font-size="12.5" text-anchor="start" font-weight="700">Fluid: 30 mL/kg/day or 1 mL/kcal</text>
+            <text x="14" y="180" fill="#cbd5e1" font-size="12" text-anchor="start">Energy needs fall 30%. Other nutrients do not</text>
+            <text x="14" y="200" fill="#cbd5e1" font-size="12" text-anchor="start">(except carbohydrate).</text>
+            </g>
+            <g transform="translate(416, 332)">
+            <rect width="384" height="216" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">SIX FACTORS AFFECTING INTAKE</text>
+            <text x="14" y="54" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Physiologic</text>
+            <text x="130" y="54" fill="#f8fafc" font-size="12" text-anchor="start">Less activity, thirst and taste</text>
+            <text x="14" y="77" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Cognitive</text>
+            <text x="130" y="77" fill="#f8fafc" font-size="12" text-anchor="start">Dementia</text>
+            <text x="14" y="100" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Oral</text>
+            <text x="130" y="100" fill="#f8fafc" font-size="12" text-anchor="start">Dry mouth, loss of teeth</text>
+            <text x="14" y="123" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Economic</text>
+            <text x="130" y="123" fill="#f8fafc" font-size="12" text-anchor="start">Variety of the diet</text>
+            <text x="14" y="146" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Psychological</text>
+            <text x="130" y="146" fill="#f8fafc" font-size="12" text-anchor="start">Depression, anxiety, loneliness</text>
+            <text x="14" y="169" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Drugs</text>
+            <text x="130" y="169" fill="#f8fafc" font-size="12" text-anchor="start">Digoxin, phenytoin, Ca blockers</text>
+            <text x="192" y="200" fill="#a7f3d0" font-size="12.5" text-anchor="middle" font-weight="700">Counselling starts with a 3-5 day food record</text>
+            </g>
+            </svg>'''
+
+    elif "cd_ch01_residual_ridge_resorption" in ch_id:
+        return '''<svg viewBox="0 0 820 640" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="640" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">RESIDUAL RIDGE RESORPTION (TPR p45-50; TP2 p253-255)</text>
+            <g transform="translate(20, 46)">
+            <rect width="780" height="220" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">ATWOOD'S ORDERS</text>
+            <path d="M31 166 L45 82 L54 136 Q65 152 76 136 L85 82 L99 166 Z" fill="#fde68a" stroke="#fb7185" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M65 146 L55 82 Q49 66 57 44 L73 44 Q81 66 75 82 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" />
+            <text x="65" y="190" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Order 1</text>
+            <text x="65" y="207" fill="#f8fafc" font-size="12" text-anchor="middle">Pre-extraction</text>
+            <path d="M161 166 L175 82 L184 136 Q195 152 206 136 L215 82 L229 166 Z" fill="#fde68a" stroke="#fb7185" stroke-width="4" stroke-linejoin="round"/>
+            <text x="195" y="190" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Order 2</text>
+            <text x="195" y="207" fill="#f8fafc" font-size="12" text-anchor="middle">Post-extraction</text>
+            <path d="M291 166 L300 108 Q307 84 325 84 Q343 84 350 108 L359 166 Z" fill="#fde68a" stroke="#fb7185" stroke-width="4" stroke-linejoin="round"/>
+            <text x="325" y="190" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Order 3</text>
+            <text x="325" y="207" fill="#f8fafc" font-size="12" text-anchor="middle">High, well rounded</text>
+            <path d="M421 166 Q445 136 452 88 Q455 80 458 88 Q465 136 489 166 Z" fill="#fde68a" stroke="#fb7185" stroke-width="4" stroke-linejoin="round"/>
+            <text x="455" y="190" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Order 4</text>
+            <text x="455" y="207" fill="#f8fafc" font-size="12" text-anchor="middle">Knife-edged</text>
+            <path d="M551 166 L557 142 Q565 126 585 126 Q605 126 613 142 L619 166 Z" fill="#fde68a" stroke="#fb7185" stroke-width="4" stroke-linejoin="round"/>
+            <text x="585" y="190" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Order 5</text>
+            <text x="585" y="207" fill="#f8fafc" font-size="12" text-anchor="middle">Low, well rounded</text>
+            <path d="M681 166 L684 148 Q691 138 701 146 Q715 158 729 146 Q739 138 746 148 L749 166 Z" fill="#fde68a" stroke="#fb7185" stroke-width="4" stroke-linejoin="round"/>
+            <text x="715" y="190" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Order 6</text>
+            <text x="715" y="207" fill="#f8fafc" font-size="12" text-anchor="middle">Depressed</text>
+            </g>
+            <g transform="translate(20, 276)">
+            <rect width="384" height="196" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MAXILLARY ARCH, OCCLUSAL VIEW</text>
+            <path d="M70 178 L70 110 Q72 46 132 44 Q192 46 194 110 L194 178" fill="none" stroke="#64748b" stroke-width="2.5" stroke-dasharray="6,4"/>
+            <path d="M88 178 L88 114 Q90 66 132 64 Q174 66 176 114 L176 178" fill="none" stroke="#38bdf8" stroke-width="4" />
+            <path d="M46 130 L80 130 M72.3 134.6 L80 130 L72.3 125.4" fill="none" stroke="#fbbf24" stroke-width="2.5" />
+            <path d="M218 130 L184 130 M191.7 125.4 L184 130 L191.7 134.6" fill="none" stroke="#fbbf24" stroke-width="2.5" />
+            <path d="M132 34 L132 58 M127.4 50.3 L132 58 L136.6 50.3" fill="none" stroke="#fbbf24" stroke-width="2.5" />
+            <text x="230" y="76" fill="#38bdf8" font-size="13" text-anchor="start" font-weight="700">Maxilla</text>
+            <text x="230" y="96" fill="#f8fafc" font-size="12" text-anchor="start">Loses buccal and</text>
+            <text x="230" y="113" fill="#f8fafc" font-size="12" text-anchor="start">labial bone</text>
+            <text x="230" y="138" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">CENTRIPETAL</text>
+            <text x="230" y="156" fill="#f8fafc" font-size="12" text-anchor="start">Arch gets smaller</text>
+            </g>
+            <g transform="translate(416, 276)">
+            <rect width="384" height="196" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MANDIBULAR ARCH, OCCLUSAL VIEW</text>
+            <path d="M92 178 L92 110 Q94 50 142 48 Q190 50 192 110 L192 178" fill="none" stroke="#64748b" stroke-width="2.5" stroke-dasharray="6,4"/>
+            <path d="M66 178 L82 116 Q96 68 142 66 Q188 68 202 116 L218 178" fill="none" stroke="#fda4af" stroke-width="4" />
+            <path d="M142 34 L142 60 M137.4 52.3 L142 60 L146.6 52.3" fill="none" stroke="#fbbf24" stroke-width="2.5" />
+            <path d="M112 162 L78 162 M85.7 157.4 L78 162 L85.7 166.6" fill="none" stroke="#fbbf24" stroke-width="2.5" />
+            <path d="M172 162 L206 162 M198.3 166.6 L206 162 L198.3 157.4" fill="none" stroke="#fbbf24" stroke-width="2.5" />
+            <text x="236" y="66" fill="#fda4af" font-size="13" text-anchor="start" font-weight="700">Mandible</text>
+            <text x="236" y="86" fill="#f8fafc" font-size="12" text-anchor="start">Loses labial bone in</text>
+            <text x="236" y="103" fill="#f8fafc" font-size="12" text-anchor="start">front, lingual behind</text>
+            <text x="236" y="128" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">CENTRIFUGAL</text>
+            <text x="236" y="146" fill="#f8fafc" font-size="12" text-anchor="start">Wider posteriorly</text>
+            </g>
+            <g transform="translate(20, 482)">
+            <rect width="384" height="146" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">RATE</text>
+            <text x="14" y="52" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">First year</text>
+            <text x="110" y="52" fill="#f8fafc" font-size="12" text-anchor="start">Maxilla 2-3 mm, mandible 4-5 mm</text>
+            <text x="14" y="75" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Then yearly</text>
+            <text x="110" y="75" fill="#f8fafc" font-size="12" text-anchor="start">Mandible 0.1-0.2 mm</text>
+            <text x="14" y="98" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Ratio</text>
+            <text x="110" y="98" fill="#f8fafc" font-size="12" text-anchor="start">Mandible four times the maxilla</text>
+            <text x="14" y="121" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Fastest</text>
+            <text x="110" y="121" fill="#f8fafc" font-size="12" text-anchor="start">First 6 months (TP2)</text>
+            </g>
+            <g transform="translate(416, 482)">
+            <rect width="384" height="146" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CAUSE AND PREVENTION</text>
+            <text x="14" y="52" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Anatomic</text>
+            <text x="110" y="52" fill="#f8fafc" font-size="12" text-anchor="start">Mandible; short, square face</text>
+            <text x="14" y="75" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Metabolic</text>
+            <text x="110" y="75" fill="#f8fafc" font-size="12" text-anchor="start">Resorbing up, forming factors down</text>
+            <text x="14" y="98" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Mechanical</text>
+            <text x="110" y="98" fill="#f8fafc" font-size="12" text-anchor="start">Night wear, unstable occlusion</text>
+            <text x="14" y="121" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Prevent</text>
+            <text x="110" y="121" fill="#f8fafc" font-size="12" text-anchor="start">Implants best; overdentures</text>
+            </g>
+            </svg>'''
+
+    elif "cd_ch01_definitions_surfaces_parts" in ch_id:
+        return '''<svg viewBox="0 0 820 470" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="470" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">SURFACES &amp; COMPONENT PARTS OF A COMPLETE DENTURE (TPR p55-62; TP2 p24-27)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="236" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">THREE SURFACES (CORONAL SECTION)</text>
+            <path d="M60 44 L324 44 L324 70 Q318 128 292 132 Q268 128 262 92 Q192 70 122 92 Q116 128 92 132 Q66 128 60 70 Z" fill="#fde68a" stroke="#fb7185" stroke-width="3" />
+            <path d="M56 66 Q62 136 92 139 Q121 134 128 98 Q192 78 256 98 Q263 134 292 139 Q322 136 328 66 L340 68 Q338 150 306 160 L278 160 Q256 146 248 112 Q192 94 136 112 Q128 146 106 160 L78 160 Q46 150 44 68 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="1.5" />
+            <path d="M56 66 Q62 136 92 139 Q121 134 128 98 Q192 78 256 98 Q263 134 292 139 Q322 136 328 66" fill="none" stroke="#38bdf8" stroke-width="4" />
+            <path d="M44 68 Q46 150 78 160 M106 160 Q128 146 136 112 Q192 94 248 112 Q256 146 278 160 M306 160 Q338 150 340 68" fill="none" stroke="#a7f3d0" stroke-width="4" />
+            <path d="M77 160 L107 160 L107 186 L100 194 L92 186 L84 194 L77 186 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" />
+            <path d="M107 186 L100 194 L92 186 L84 194 L77 186" fill="none" stroke="#fbbf24" stroke-width="4" />
+            <path d="M277 160 L307 160 L307 186 L300 194 L292 186 L284 194 L277 186 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" />
+            <path d="M307 186 L300 194 L292 186 L284 194 L277 186" fill="none" stroke="#fbbf24" stroke-width="4" />
+            <text x="192" y="64" fill="#0c4a6e" font-size="12.5" text-anchor="middle" font-weight="700">Impression (intaglio)</text>
+            <path d="M192 68 L192 84 M187.4 76.3 L192 84 L196.6 76.3" fill="none" stroke="#0c4a6e" stroke-width="2" />
+            <text x="192" y="146" fill="#a7f3d0" font-size="12.5" text-anchor="middle" font-weight="700">Polished (cameo)</text>
+            <path d="M192 132 L192 102 M196.6 109.7 L192 102 L187.4 109.7" fill="none" stroke="#a7f3d0" stroke-width="2" />
+            <text x="192" y="184" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Occlusal</text>
+            <path d="M158 184 L114 192 M120.8 186.1 L114 192 L122.4 195.2" fill="none" stroke="#fbbf24" stroke-width="2" />
+            <path d="M226 184 L270 192 M261.6 195.2 L270 192 L263.2 186.1" fill="none" stroke="#fbbf24" stroke-width="2" />
+            <text x="192" y="222" fill="#cbd5e1" font-size="12.5" text-anchor="middle">Fish (1948): three surfaces</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="236" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">FOUR PARTS (FRONT VIEW)</text>
+            <path d="M56 116 Q52 74 74 60 L104 62 L112 82 L122 60 L184 52 L192 78 L200 52 L262 60 L272 82 L280 62 L310 60 Q332 74 328 116 L322 140 L62 140 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="2" stroke-linejoin="round"/>
+            <rect x="66" y="132" width="29" height="27" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="98" y="132" width="29" height="27" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="129" y="132" width="29" height="34" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="161" y="132" width="29" height="34" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="192" y="132" width="29" height="34" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="224" y="132" width="29" height="34" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="256" y="132" width="29" height="27" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <rect x="287" y="132" width="29" height="27" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <text x="192" y="44" fill="#fbbf24" font-size="12" text-anchor="middle" font-weight="700">V-notch: labial frenum</text>
+            <text x="14" y="44" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Buccal frenum</text>
+            <text x="370" y="44" fill="#fbbf24" font-size="12" text-anchor="end" font-weight="700">Buccal frenum</text>
+            <text x="192" y="104" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Flange</text>
+            <text x="192" y="124" fill="#f8fafc" font-size="12" text-anchor="middle">Base carries the teeth</text>
+            <text x="14" y="192" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Border:</text>
+            <text x="64" y="192" fill="#f8fafc" font-size="12" text-anchor="start">junction of the polished and impression surfaces</text>
+            <text x="14" y="212" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Four parts:</text>
+            <text x="84" y="212" fill="#f8fafc" font-size="12" text-anchor="start">base, flange, border, teeth</text>
+            </g>
+            <g transform="translate(20, 292)">
+            <rect width="384" height="166" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">WHAT EACH SURFACE GIVES</text>
+            <text x="14" y="54" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Impression</text>
+            <text x="110" y="54" fill="#f8fafc" font-size="12" text-anchor="start">Retention, stability, support</text>
+            <text x="14" y="78" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Occlusal</text>
+            <text x="110" y="78" fill="#f8fafc" font-size="12" text-anchor="start">Mastication, stability</text>
+            <text x="14" y="102" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Polished</text>
+            <text x="110" y="102" fill="#f8fafc" font-size="12" text-anchor="start">Retention, stability</text>
+            <text x="14" y="126" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Must be</text>
+            <text x="110" y="126" fill="#f8fafc" font-size="12" text-anchor="start">Accurate; balanced; smooth</text>
+            <text x="14" y="150" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Avoid</text>
+            <text x="110" y="150" fill="#f8fafc" font-size="12" text-anchor="start">Voids and nodules</text>
+            </g>
+            <g transform="translate(416, 292)">
+            <rect width="384" height="166" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">FLANGE AND BORDER</text>
+            <text x="14" y="54" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Labial flange</text>
+            <text x="120" y="54" fill="#f8fafc" font-size="12" text-anchor="start">Lip support</text>
+            <text x="14" y="78" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Buccal flange</text>
+            <text x="120" y="78" fill="#f8fafc" font-size="12" text-anchor="start">Cheek support; buccal shelf force</text>
+            <text x="14" y="102" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Lingual flange</text>
+            <text x="120" y="102" fill="#f8fafc" font-size="12" text-anchor="start">Seal with the floor of the mouth</text>
+            <text x="14" y="126" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Border long</text>
+            <text x="120" y="126" fill="#f8fafc" font-size="12" text-anchor="start">Ulcer, hyperplasia</text>
+            <text x="14" y="150" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Border short</text>
+            <text x="120" y="150" fill="#f8fafc" font-size="12" text-anchor="start">Peripheral seal lost</text>
+            </g>
+            </svg>'''
+
+    elif "cd_ch01_denture_teeth_fabrication_steps" in ch_id:
+        return '''<svg viewBox="0 0 820 660" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="660" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">STEPS IN FABRICATION &amp; DENTURE TOOTH FORMS (TPR p64-65; TP2 p27-31)</text>
+            <g transform="translate(20, 46)">
+            <rect width="780" height="412" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">SEQUENCE OF 16 STEPS (TPR TABLE 1.1)</text>
+            <text x="180" y="50" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">CLINIC</text>
+            <text x="590" y="50" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">LABORATORY</text>
+            <rect x="40" y="60" width="280" height="32" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="180.0" y="80.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">1. Diagnosis, treatment plan</text>
+            <rect x="440" y="60" width="300" height="32" rx="7" fill="#4c1d95" stroke="#c4b5fd" stroke-width="1.5"/>
+            <text x="590.0" y="80.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">2. Diagnostic casts</text>
+            <path d="M324 76 L436 76 M428.3 80.6 L436 76 L428.3 71.4" fill="none" stroke="#7dd3fc" stroke-width="2" />
+            <rect x="40" y="103" width="280" height="32" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="180.0" y="123.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">3. Mouth preparation</text>
+            <path d="M440 91 L324 115 M330.6 108.9 L324 115 L332.5 118.0" fill="none" stroke="#7dd3fc" stroke-width="2" />
+            <rect x="40" y="146" width="280" height="32" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="180.0" y="166.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">4. Primary impressions</text>
+            <path d="M180 136 L180 145 M175.4 137.3 L180 145 L184.6 137.3" fill="none" stroke="#7dd3fc" stroke-width="2" />
+            <rect x="440" y="146" width="300" height="32" rx="7" fill="#4c1d95" stroke="#c4b5fd" stroke-width="1.5"/>
+            <text x="590.0" y="166.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">5. Primary cast, 6. Custom trays</text>
+            <path d="M324 162 L436 162 M428.3 166.6 L436 162 L428.3 157.4" fill="none" stroke="#7dd3fc" stroke-width="2" />
+            <rect x="40" y="189" width="280" height="32" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="180.0" y="209.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">7. Secondary impressions</text>
+            <path d="M440 177 L324 201 M330.6 194.9 L324 201 L332.5 204.0" fill="none" stroke="#7dd3fc" stroke-width="2" />
+            <rect x="440" y="189" width="300" height="32" rx="7" fill="#4c1d95" stroke="#c4b5fd" stroke-width="1.5"/>
+            <text x="590.0" y="209.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">8. Master cast, 9. Occlusal rims</text>
+            <path d="M324 205 L436 205 M428.3 209.6 L436 205 L428.3 200.4" fill="none" stroke="#7dd3fc" stroke-width="2" />
+            <rect x="40" y="232" width="280" height="32" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="180.0" y="252.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">10. Jaw relations</text>
+            <path d="M440 220 L324 244 M330.6 237.9 L324 244 L332.5 247.0" fill="none" stroke="#7dd3fc" stroke-width="2" />
+            <rect x="440" y="232" width="300" height="32" rx="7" fill="#4c1d95" stroke="#c4b5fd" stroke-width="1.5"/>
+            <text x="590.0" y="252.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">11. Articulation, 12. Teeth arrangement</text>
+            <path d="M324 248 L436 248 M428.3 252.6 L436 248 L428.3 243.4" fill="none" stroke="#7dd3fc" stroke-width="2" />
+            <rect x="40" y="275" width="280" height="32" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="180.0" y="295.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">13. Try-in</text>
+            <path d="M440 263 L324 287 M330.6 280.9 L324 287 L332.5 290.0" fill="none" stroke="#7dd3fc" stroke-width="2" />
+            <rect x="440" y="275" width="300" height="32" rx="7" fill="#4c1d95" stroke="#c4b5fd" stroke-width="1.5"/>
+            <text x="590.0" y="295.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">14. Processing</text>
+            <path d="M324 291 L436 291 M428.3 295.6 L436 291 L428.3 286.4" fill="none" stroke="#7dd3fc" stroke-width="2" />
+            <rect x="40" y="318" width="280" height="32" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="180.0" y="338.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">15. Denture insertion</text>
+            <path d="M440 306 L324 330 M330.6 323.9 L324 330 L332.5 333.0" fill="none" stroke="#7dd3fc" stroke-width="2" />
+            <rect x="40" y="361" width="280" height="32" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="180.0" y="381.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">16. Review and maintenance</text>
+            <path d="M180 351 L180 360 M175.4 352.3 L180 360 L184.6 352.3" fill="none" stroke="#7dd3fc" stroke-width="2" />
+            </g>
+            <g transform="translate(20, 468)">
+            <rect width="780" height="180" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CUSP FORMS</text>
+            <path d="M86 108 L86 80 L106 54 L130 91.0 L154 54 L174 80 L174 108 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+            <text x="130" y="130" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Anatomic: 33 degrees</text>
+            <text x="130" y="148" fill="#f8fafc" font-size="12" text-anchor="middle">Balance possible</text>
+            <text x="130" y="165" fill="#cbd5e1" font-size="12" text-anchor="middle">Magnifies horizontal force</text>
+            <path d="M346 108 L346 80 L366 66 L390 85.0 L414 66 L434 80 L434 108 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+            <text x="390" y="130" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Semi-anatomic: about 20</text>
+            <text x="390" y="148" fill="#f8fafc" font-size="12" text-anchor="middle">Sears: protrusive free</text>
+            <text x="390" y="165" fill="#cbd5e1" font-size="12" text-anchor="middle">Avery: lateral free</text>
+            <path d="M606 108 L606 80 L694 80 L694 108 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+            <text x="650" y="130" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Non-anatomic: 0 degrees</text>
+            <text x="650" y="148" fill="#f8fafc" font-size="12" text-anchor="middle">Bruxism, resorbed ridge</text>
+            <text x="650" y="165" fill="#cbd5e1" font-size="12" text-anchor="middle">Needs ramps or curves to balance</text>
+            </g>
+            </svg>'''
+
     elif "clinical_examination" in ch_id:
         return '''<div style="display:flex; flex-direction:column; gap:16px;">
         <!-- Panel 1: Face Forms (Leon Williams) & Facial Profiles -->
@@ -3490,6 +3796,22 @@ def generate_svg_schematic(ch_id, title):
 
 
 LAYMAN_ANALOGIES = {
+    "cd_ch01_ageing_nutrition": {
+        "title": "An Old House and Its New Roof",
+        "analogy": "Before fitting a new roof you check whether the walls are still sound. An ageing mouth has thinner walls, weaker supports and less rain in the gutters. Feed and rest the tissues first, then fit the denture."
+    },
+    "cd_ch01_residual_ridge_resorption": {
+        "title": "A Sand Bank Without Its Grass",
+        "analogy": "Grass roots hold a sand bank together. Pull them out and the bank shrinks quickly in the first season, then slowly for ever. Teeth hold the ridge in the same way, which is why a few saved roots or an implant slow the loss."
+    },
+    "cd_ch01_definitions_surfaces_parts": {
+        "title": "A Shoe Has Three Surfaces Too",
+        "analogy": "The insole must match the foot, the sole must meet the ground evenly, and the upper must sit comfortably against the trouser leg. Impression, occlusal and polished surfaces do the same three jobs."
+    },
+    "cd_ch01_denture_teeth_fabrication_steps": {
+        "title": "Tailoring a Suit",
+        "analogy": "The tailor measures you, cuts the cloth, calls you for a trial and then stitches. Measurements and trials happen in the clinic; cutting and stitching happen in the laboratory. Missing one fitting spoils the suit."
+    },
     "cd_ch02_diagnosis_evaluation_history": {
         "title": "Inspecting the Terrain and Driver Before Building the Bridge",
         "analogy": "Fabricating a complete denture without thorough diagnosis and history is like building a highway bridge without testing the soil or interviewing the drivers. Observing gait, complexion, and House's mental attitude reveals who will drive smoothly (Philosophical), who wants every blueprint checked (Exacting), and who needs counselling before construction even starts (Hysterical)."
@@ -3709,6 +4031,46 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "cd_ch01_ageing_nutrition": [
+        {"q": "Three reasons for bone loss with age?", "a": "Less efficient osteoblasts, less oestrogen, less calcium absorption."},
+        {"q": "Taste buds lost by 75-80 years?", "a": "60%."},
+        {"q": "Which taste thresholds rise?", "a": "Salty and bitter."},
+        {"q": "Fall in energy needs in old age?", "a": "30%; needs for nutrients other than carbohydrate do not fall significantly."},
+        {"q": "Calorie shares for the elderly?", "a": "Carbohydrate 45-65%, fat 20-35%, protein 10-35%."},
+        {"q": "Fluid requirement?", "a": "30 mL/kg/day or 1 mL/kcal intake."},
+        {"q": "Six factors affecting intake?", "a": "Physiologic, cognitive, oral, economic, psychological, pharmacological."},
+        {"q": "Length of a diet record?", "a": "3-5 days."}
+    ],
+    "cd_ch01_residual_ridge_resorption": [
+        {"q": "Define RRR (GPT8).", "a": "The diminishing quantity and quality of the residual ridge after teeth are removed."},
+        {"q": "Atwood's Orders 1-6?", "a": "Pre-extraction, post-extraction, high well rounded, knife-edged, low well rounded, depressed."},
+        {"q": "First year loss?", "a": "Maxilla 2-3 mm; mandible 4-5 mm."},
+        {"q": "Later annual loss in the mandible?", "a": "0.1-0.2 mm, four times the maxilla."},
+        {"q": "Direction of resorption?", "a": "Maxilla centripetal; mandible centrifugal."},
+        {"q": "Three groups of causes?", "a": "Anatomic, metabolic, mechanical."},
+        {"q": "Why is night wear harmful?", "a": "Continuous pressure activates osteoclasts."},
+        {"q": "Best way to prevent RRR?", "a": "Osseointegrated implants."}
+    ],
+    "cd_ch01_definitions_surfaces_parts": [
+        {"q": "Define complete denture (GPT8).", "a": "A removable dental prosthesis that replaces the entire dentition and associated structures of the maxilla or mandible."},
+        {"q": "Who described the three surfaces?", "a": "Sir Wilfred Fish, 1948."},
+        {"q": "Intaglio surface?", "a": "Impression surface."},
+        {"q": "Cameo surface?", "a": "Polished or external surface."},
+        {"q": "Four component parts?", "a": "Base, flange, border, teeth."},
+        {"q": "Define denture border (GPT8).", "a": "The margin of the denture base at the junction of the polished surface and the impression surface."},
+        {"q": "Why more relief for the buccal frenum?", "a": "It is attached to active muscle fibres (TP2)."},
+        {"q": "One thing a metal base cannot have?", "a": "Rebasing."}
+    ],
+    "cd_ch01_denture_teeth_fabrication_steps": [
+        {"q": "Anatomic tooth cusp angle?", "a": "33 degrees."},
+        {"q": "Semi-anatomic cusp angle?", "a": "Between 0 and 30 degrees, usually around 20."},
+        {"q": "First semi-anatomic tooth?", "a": "Victor Sears' channel tooth: 1922 in TP2, 1927 in TPR."},
+        {"q": "First cuspless tooth?", "a": "Hall's inverted cusp tooth, 1929."},
+        {"q": "Best material opposite a natural tooth (TP2)?", "a": "Gold occlusals."},
+        {"q": "VO posterior?", "a": "Hardy's Vitallium occlusal with a raised zigzag ribbon."},
+        {"q": "Number of steps in TPR's table?", "a": "16."},
+        {"q": "Recall schedule (TP2)?", "a": "24 hours, one week, then every 3 to 6 months."}
+    ],
     "cd_ch02_diagnosis_evaluation_history": [
         {"q": "What are the 4 classes of M.M. House's (1950) mental attitude classification?", "a": "Class I Philosophical (best), Class II Exacting (good if intelligent/understanding), Class III Indifferent (questionable/unfavourable), Class IV Hysterical (unfavourable; psychiatric counselling required)."},
         {"q": "How many days of food intake are recorded for nutritional history?", "a": "3 to 5 days; well-nourished oral tissues tolerate denture stresses better."},

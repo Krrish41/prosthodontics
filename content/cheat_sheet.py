@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction)
 """
 
 CHAPTERS = [
@@ -237,6 +237,18 @@ CHAPTERS = [
 * **Laboratory:** flask, articulator, jig. Index **2 mm** deep. **Hooper 3 pillars, Jectron 2** (TP2).
 * **Fracture:** dropping most common; midline = teeth outside the ridge or a high labial frenum.
 * **Repair:** sticky wax and sticks, cast, dovetails, outward bevel, wire, cold cure, **30 min** under pressure."""
+            },
+            {
+                "title": "16. Introduction to Complete Dentures (TPR Ch 1 p42-65 | TP2 Ch 1 p24-31, Ch 13 p253-256)",
+                "content": """* **RRR (GPT8):** diminishing **quantity and quality** of the ridge after teeth are removed.
+* **Atwood:** 1 pre, 2 post, 3 high round, 4 knife, 5 low round, 6 depressed.
+* **Loss:** first year maxilla **2-3 mm**, mandible **4-5 mm**; then mandible **0.1-0.2 mm** a year, **four times** the maxilla.
+* **Direction:** maxilla centripetal, mandible centrifugal: **pseudo-class 3**.
+* **Ageing:** taste buds down **60%** by 75-80 years; salty and bitter thresholds rise; energy needs down **30%**.
+* **Diet:** carbohydrate **45-65%**, fat **20-35%**, protein **10-35%**; fluid **30 mL/kg/day**; record **3-5 days**.
+* **Surfaces (Fish 1948):** impression = intaglio, occlusal, polished = cameo. **Parts:** base, flange, border, teeth.
+* **Teeth:** anatomic **33**, semi-anatomic about **20**, non-anatomic **0** degrees.
+* **Steps:** TPR **16**, TP2 **25**."""
             }
         ],
         "comparisons": [],
