@@ -2088,6 +2088,250 @@ def generate_svg_schematic(ch_id, title):
             </g>
         </svg>'''
 
+    elif "cd_ch12_waxing_flasking" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">WAX-UP TO CLOSED FLASK: THREE-POUR TECHNIQUE (TPR p745-770)</text>
+            <g transform="translate(20, 50)">
+                <rect width="424" height="356" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="212.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">FLASK IN SECTION</text>
+                <rect x="60" y="238" width="250" height="60" fill="#475569" stroke="#fcd34d" stroke-width="3"/>
+                <path d="M60 238 L96 226 H274 L310 238 V296 H60 Z" fill="#94a3b8"/>
+                <rect x="63" y="126" width="244" height="112" fill="#5eead4" fill-opacity="0.55"/>
+                <rect x="63" y="70" width="244" height="56" fill="#cbd5e1" fill-opacity="0.75"/>
+                <path d="M96 270 V222 H112 Q120 186 138 184 Q156 186 160 210 Q185 218 210 210 Q214 186 232 184 Q250 186 258 222 H274 V270 Z" fill="#fde68a" stroke="#a16207" stroke-width="2"/>
+                <path d="M108 222 Q112 172 128 162 H148 Q160 178 164 204 Q185 211 206 204 Q210 178 222 162 H242 Q258 172 262 222 H254 Q250 188 232 184 Q214 186 210 210 Q185 218 160 210 Q156 186 138 184 Q120 186 116 222 Z" fill="#db2777" stroke="#f9a8d4" stroke-width="1.5"/>
+                <path d="M126 164 V132 L132 126 L138 132 L144 126 L150 132 V164 Z" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M220 164 V132 L226 126 L232 132 L238 126 L244 132 V164 Z" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M62 238 L96 226 H108" fill="none" stroke="#fb7185" stroke-width="3" stroke-dasharray="6 3"/><path d="M308 238 L274 226 H262" fill="none" stroke="#fb7185" stroke-width="3" stroke-dasharray="6 3"/>
+                <path d="M63 126 H124 M152 126 H218 M246 126 H307" fill="none" stroke="#fb7185" stroke-width="3" stroke-dasharray="6 3"/>
+                <path d="M60 68 V238 M310 68 V238" stroke="#fcd34d" stroke-width="4"/>
+                <path d="M60 238 V298 H310 V238" fill="none" stroke="#f59e0b" stroke-width="4"/>
+                <path d="M54 66 H316" stroke="#fcd34d" stroke-width="6"/>
+                <text x="185" y="102" fill="#0b1329" font-size="13" text-anchor="middle" font-weight="700">3rd pour: plaster</text>
+                <text x="185" y="152" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="700">2nd pour</text>
+                <text x="185" y="170" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="700">stone</text>
+                <text x="185" y="290" fill="#0b1329" font-size="13" text-anchor="middle" font-weight="700">1st pour: plaster</text>
+                <text x="185" y="246" fill="#0b1329" font-size="13" text-anchor="middle" font-weight="700">Cast</text>
+                <text x="320" y="72" fill="#fcd34d" font-size="13" text-anchor="start" font-weight="700">Lid</text>
+                <text x="320" y="152" fill="#fcd34d" font-size="13" text-anchor="start" font-weight="700">Body</text>
+                <text x="320" y="274" fill="#f59e0b" font-size="13" text-anchor="start" font-weight="700">Base</text>
+                <text x="16" y="322" fill="#fda4af" font-size="12" text-anchor="start">Red dashes: separating medium, never on the teeth</text>
+                <text x="16" y="340" fill="#fbbf24" font-size="12" text-anchor="start">Occlusal plane parallel to the base; outer rim exposed</text>
+            </g>
+            <g transform="translate(456, 50)">
+                <rect width="344" height="356" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="172.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">KEY POINTS</text>
+                <text x="16" y="54" fill="#38bdf8" font-size="12.5" text-anchor="start" font-weight="700">Carver angle</text>
+                <text x="16" y="74" fill="#f8fafc" font-size="12" text-anchor="start">60 deg anterior, 45 deg posterior</text>
+                <text x="16" y="92" fill="#f8fafc" font-size="12" text-anchor="start">45 deg at the papilla</text>
+                <text x="16" y="122" fill="#38bdf8" font-size="12.5" text-anchor="start" font-weight="700">Seal the trial base first</text>
+                <text x="16" y="142" fill="#f8fafc" font-size="12" text-anchor="start">2 mm wax strip within the land area</text>
+                <text x="16" y="160" fill="#f8fafc" font-size="12" text-anchor="start">Keep the index grooves intact</text>
+                <text x="16" y="190" fill="#38bdf8" font-size="12.5" text-anchor="start" font-weight="700">Cold mould seal</text>
+                <text x="16" y="210" fill="#f8fafc" font-size="12" text-anchor="start">2% sodium alginate + gypsum</text>
+                <text x="16" y="228" fill="#fbbf24" font-size="12" text-anchor="start">= insoluble calcium alginate film</text>
+                <text x="16" y="246" fill="#f8fafc" font-size="12" text-anchor="start">Pack the resin within 1 hour</text>
+                <text x="16" y="276" fill="#38bdf8" font-size="12.5" text-anchor="start" font-weight="700">Separator keeps</text>
+                <text x="16" y="296" fill="#f8fafc" font-size="12" text-anchor="start">Monomer out of the mould</text>
+                <text x="16" y="314" fill="#f8fafc" font-size="12" text-anchor="start">Water out of the resin</text>
+                <text x="16" y="338" fill="#cbd5e1" font-size="12" text-anchor="start">Third pour eases deflasking</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch12_dewaxing_packing_curing" in ch_id:
+        return '''<svg viewBox="0 0 820 406" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="406" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">DEWAXING, PACKING &amp; CURING (TPR p771-785)</text>
+            <g transform="translate(20, 50)">
+                <rect width="780" height="128" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">STAGES OF POLYMERIZATION</text>
+                <rect x="16" y="38" width="136" height="56" rx="8" fill="#0b1329" stroke="#38bdf8" stroke-width="1.5"/>
+                <text x="84" y="62" fill="#ffffff" font-size="14" text-anchor="middle" font-weight="700">Sandy</text>
+                <text x="84" y="82" fill="#cbd5e1" font-size="12" text-anchor="middle">Grainy</text>
+                <path d="M154 66 H165 M161 61 L166 66 L161 71" fill="none" stroke="#38bdf8" stroke-width="2"/>
+                <rect x="168" y="38" width="136" height="56" rx="8" fill="#0b1329" stroke="#38bdf8" stroke-width="1.5"/>
+                <text x="236" y="62" fill="#ffffff" font-size="14" text-anchor="middle" font-weight="700">Stringy</text>
+                <text x="236" y="82" fill="#cbd5e1" font-size="12" text-anchor="middle">Sticky</text>
+                <path d="M306 66 H317 M313 61 L318 66 L313 71" fill="none" stroke="#38bdf8" stroke-width="2"/>
+                <rect x="320" y="38" width="136" height="56" rx="8" fill="#0c4a6e" stroke="#fbbf24" stroke-width="3"/>
+                <text x="388" y="62" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">Dough</text>
+                <text x="388" y="82" fill="#cbd5e1" font-size="12" text-anchor="middle">Not tacky</text>
+                <path d="M458 66 H469 M465 61 L470 66 L465 71" fill="none" stroke="#38bdf8" stroke-width="2"/>
+                <rect x="472" y="38" width="136" height="56" rx="8" fill="#0b1329" stroke="#38bdf8" stroke-width="1.5"/>
+                <text x="540" y="62" fill="#ffffff" font-size="14" text-anchor="middle" font-weight="700">Rubbery</text>
+                <text x="540" y="82" fill="#cbd5e1" font-size="12" text-anchor="middle">Rebounds</text>
+                <path d="M610 66 H621 M617 61 L622 66 L617 71" fill="none" stroke="#38bdf8" stroke-width="2"/>
+                <rect x="624" y="38" width="136" height="56" rx="8" fill="#0b1329" stroke="#38bdf8" stroke-width="1.5"/>
+                <text x="692" y="62" fill="#ffffff" font-size="14" text-anchor="middle" font-weight="700">Stiff</text>
+                <text x="692" y="82" fill="#cbd5e1" font-size="12" text-anchor="middle">Dry</text>
+                <text x="390" y="114" fill="#fbbf24" font-size="12" text-anchor="middle">Pack in the dough stage (forms in under 10 min, lasts 5 min). TP2 splits stringy into early and late.</text>
+            </g>
+            <g transform="translate(20, 190)">
+                <rect width="424" height="200" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="212.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CURING CYCLES (TPR)</text>
+                <path d="M56 44 V166 H400" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+                <path d="M56 156 L76 84 H370" fill="none" stroke="#38bdf8" stroke-width="3.5"/>
+                <path d="M56 156 L72 79 H140 L152 50 H190" fill="none" stroke="#fbbf24" stroke-width="3.5"/>
+                <text x="50" y="54" fill="#cbd5e1" font-size="12" text-anchor="end">100</text>
+                <text x="50" y="88" fill="#cbd5e1" font-size="12" text-anchor="end">70</text>
+                <text x="380" y="184" fill="#cbd5e1" font-size="12" text-anchor="end">9 h</text>
+                <text x="196" y="54" fill="#fbbf24" font-size="12" text-anchor="start">74 deg 2 h, then 100 deg 1 h</text>
+                <text x="200" y="104" fill="#38bdf8" font-size="12.5" text-anchor="start" font-weight="700">70 deg C for 9 h</text>
+                <text x="228" y="184" fill="#cbd5e1" font-size="12" text-anchor="middle">Time</text>
+            </g>
+            <g transform="translate(456, 190)">
+                <rect width="344" height="200" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="172.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">NUMBERS</text>
+                <text x="16" y="52" fill="#f8fafc" font-size="12" text-anchor="start">5 min in boiling water: soften, not melt</text>
+                <text x="16" y="74" fill="#fbbf24" font-size="12" text-anchor="start">Polymer : monomer 3:1 volume</text>
+                <text x="16" y="96" fill="#f8fafc" font-size="12" text-anchor="start">Trial closure until no flash</text>
+                <text x="16" y="118" fill="#f8fafc" font-size="12" text-anchor="start">Bench cure 30 min</text>
+                <text x="16" y="140" fill="#fda4af" font-size="12" text-anchor="start">Monomer boils at 100.8 deg C: porosity</text>
+                <text x="16" y="162" fill="#f8fafc" font-size="12" text-anchor="start">Cool: 30 min bench + 15 min tap water</text>
+                <text x="16" y="184" fill="#cbd5e1" font-size="12" text-anchor="start">Never cool rapidly: distortion</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch12_remounting_selective_grinding" in ch_id:
+        return '''<svg viewBox="0 0 820 410" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="410" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">SELECTIVE GRINDING AFTER LABORATORY REMOUNT (TPR p796-801)</text>
+            <g transform="translate(20, 46)">
+                <rect width="252" height="160" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CENTRIC 1</text>
+                <path d="M28 36 Q19 66 24 86 L36 98 L56 82 L76 104 L88 86 Q93 66 84 36 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M48 146 Q39 118 44 100 L56 88 L76 104 L96 88 L108 100 Q113 118 104 146 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M66 96 L76 104 L86 96" fill="none" stroke="#f97316" stroke-width="6" stroke-linecap="round"/>
+                <text x="12" y="60" fill="#38bdf8" font-size="13" text-anchor="start" font-weight="700">B</text>
+                <text x="124" y="60" fill="#38bdf8" font-size="13" text-anchor="start" font-weight="700">L</text>
+                <text x="142" y="62" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">One pair too long</text>
+                <text x="142" y="84" fill="#f8fafc" font-size="12" text-anchor="start">Deepen</text>
+                <text x="142" y="102" fill="#f8fafc" font-size="12" text-anchor="start">the fossa</text>
+            </g>
+            <g transform="translate(284, 46)">
+                <rect width="252" height="160" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CENTRIC 2</text>
+                <path d="M40 36 Q31 66 36 86 L48 98 L68 82 L88 98 L100 86 Q105 66 96 36 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M40 156 Q31 128 36 110 L48 98 L68 114 L88 98 L100 110 Q105 128 96 156 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M88 97 L99 87" fill="none" stroke="#f97316" stroke-width="6" stroke-linecap="round"/>
+                <path d="M48 99 L37 109" fill="none" stroke="#f97316" stroke-width="6" stroke-linecap="round"/>
+                <text x="12" y="60" fill="#38bdf8" font-size="13" text-anchor="start" font-weight="700">B</text>
+                <text x="124" y="60" fill="#38bdf8" font-size="13" text-anchor="start" font-weight="700">L</text>
+                <text x="142" y="62" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Edge to edge</text>
+                <text x="142" y="84" fill="#f8fafc" font-size="12" text-anchor="start">Grind the outer</text>
+                <text x="142" y="102" fill="#f8fafc" font-size="12" text-anchor="start">inclines of the</text>
+                <text x="142" y="120" fill="#f8fafc" font-size="12" text-anchor="start">functional</text>
+                <text x="142" y="138" fill="#f8fafc" font-size="12" text-anchor="start">cusps</text>
+            </g>
+            <g transform="translate(548, 46)">
+                <rect width="252" height="160" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CENTRIC 3</text>
+                <path d="M22 36 Q13 66 18 86 L30 98 L50 82 L70 98 L82 86 Q87 66 78 36 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M56 151 Q47 123 52 105 L64 93 L84 109 L104 93 L116 105 Q121 123 112 151 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M69 97 L55 86" fill="none" stroke="#f97316" stroke-width="6" stroke-linecap="round"/>
+                <path d="M66 95 L80 106" fill="none" stroke="#f97316" stroke-width="6" stroke-linecap="round"/>
+                <text x="4" y="56" fill="#38bdf8" font-size="13" text-anchor="start" font-weight="700">B</text>
+                <text x="126" y="56" fill="#38bdf8" font-size="13" text-anchor="start" font-weight="700">L</text>
+                <text x="142" y="62" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Excess overlap</text>
+                <text x="142" y="84" fill="#f8fafc" font-size="12" text-anchor="start">Grind the inner</text>
+                <text x="142" y="102" fill="#f8fafc" font-size="12" text-anchor="start">inclines of the</text>
+                <text x="142" y="120" fill="#f8fafc" font-size="12" text-anchor="start">functional</text>
+                <text x="142" y="138" fill="#f8fafc" font-size="12" text-anchor="start">cusps</text>
+            </g>
+            <g transform="translate(20, 212)">
+                <rect width="252" height="160" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">WORKING SIDE 1</text>
+                <path d="M36 36 Q27 66 32 86 L44 98 L64 82 L84 98 L96 86 Q101 66 92 36 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M44 150 Q35 122 40 104 L52 92 L72 108 L92 92 L104 104 Q109 122 100 150 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M45 97 L60 85" fill="none" stroke="#f97316" stroke-width="6" stroke-linecap="round"/>
+                <path d="M91 93 L77 104" fill="none" stroke="#f97316" stroke-width="6" stroke-linecap="round"/>
+                <text x="12" y="60" fill="#38bdf8" font-size="13" text-anchor="start" font-weight="700">B</text>
+                <text x="124" y="60" fill="#38bdf8" font-size="13" text-anchor="start" font-weight="700">L</text>
+                <text x="142" y="62" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Both too long</text>
+                <text x="142" y="84" fill="#f8fafc" font-size="12" text-anchor="start">Reduce upper</text>
+                <text x="142" y="102" fill="#f8fafc" font-size="12" text-anchor="start">buccal, lower</text>
+                <text x="142" y="120" fill="#f8fafc" font-size="12" text-anchor="start">lingual (BULL)</text>
+            </g>
+            <g transform="translate(284, 212)">
+                <rect width="252" height="160" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">WORKING SIDE 2</text>
+                <path d="M36 36 Q27 66 32 86 L44 98 L64 82 L84 90 L96 86 Q101 66 92 36 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M44 150 Q35 122 40 104 L52 92 L72 108 L92 100 L104 104 Q109 122 100 150 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M45 97 L60 85" fill="none" stroke="#f97316" stroke-width="6" stroke-linecap="round"/>
+                <text x="12" y="60" fill="#38bdf8" font-size="13" text-anchor="start" font-weight="700">B</text>
+                <text x="124" y="60" fill="#38bdf8" font-size="13" text-anchor="start" font-weight="700">L</text>
+                <text x="142" y="62" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Buccal only</text>
+                <text x="142" y="84" fill="#f8fafc" font-size="12" text-anchor="start">Palatal incline</text>
+                <text x="142" y="102" fill="#f8fafc" font-size="12" text-anchor="start">of the upper</text>
+                <text x="142" y="120" fill="#f8fafc" font-size="12" text-anchor="start">buccal cusp</text>
+            </g>
+            <g transform="translate(548, 212)">
+                <rect width="252" height="160" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">WORKING SIDE 3</text>
+                <path d="M36 36 Q27 66 32 86 L44 88 L64 82 L84 98 L96 86 Q101 66 92 36 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M44 150 Q35 122 40 104 L52 92 L72 108 L92 92 L104 104 Q109 122 100 150 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M91 93 L77 104" fill="none" stroke="#f97316" stroke-width="6" stroke-linecap="round"/>
+                <text x="12" y="60" fill="#38bdf8" font-size="13" text-anchor="start" font-weight="700">B</text>
+                <text x="124" y="60" fill="#38bdf8" font-size="13" text-anchor="start" font-weight="700">L</text>
+                <text x="142" y="62" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Lingual only</text>
+                <text x="142" y="84" fill="#f8fafc" font-size="12" text-anchor="start">Buccal incline</text>
+                <text x="142" y="102" fill="#f8fafc" font-size="12" text-anchor="start">of the lower</text>
+                <text x="142" y="120" fill="#f8fafc" font-size="12" text-anchor="start">lingual cusp</text>
+            </g>
+            <text x="410" y="396" fill="#cbd5e1" font-size="12.5" text-anchor="middle">Orange: area ground. Correct centric first, until the incisal pin touches the centre of the table.</text>
+        </svg>'''
+
+    elif "cd_ch12_finishing_polishing" in ch_id:
+        return '''<svg viewBox="0 0 820 392" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="392" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">RECOVERY, FINISHING &amp; POLISHING (TPR p803-809)</text>
+            <rect x="20" y="54" width="180" height="68" rx="10" fill="#101a33" stroke="#38bdf8" stroke-width="2"/>
+            <text x="110" y="82" fill="#ffffff" font-size="13.5" text-anchor="middle" font-weight="700">1 Recover from cast</text>
+            <text x="110" y="104" fill="#7dd3fc" font-size="12.5" text-anchor="middle">Saw, plaster knife</text>
+            <path d="M203 88 H217 M212 83 L218 88 L212 93" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+            <rect x="220" y="54" width="180" height="68" rx="10" fill="#101a33" stroke="#38bdf8" stroke-width="2"/>
+            <text x="310" y="82" fill="#ffffff" font-size="13.5" text-anchor="middle" font-weight="700">2 Remove flash</text>
+            <text x="310" y="104" fill="#7dd3fc" font-size="12.5" text-anchor="middle">Arbor band, large bur</text>
+            <path d="M403 88 H417 M412 83 L418 88 L412 93" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+            <rect x="420" y="54" width="180" height="68" rx="10" fill="#101a33" stroke="#38bdf8" stroke-width="2"/>
+            <text x="510" y="82" fill="#ffffff" font-size="13.5" text-anchor="middle" font-weight="700">3 Clean around teeth</text>
+            <text x="510" y="104" fill="#7dd3fc" font-size="12.5" text-anchor="middle">Round bur or chisel</text>
+            <path d="M603 88 H617 M612 83 L618 88 L612 93" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+            <rect x="620" y="54" width="180" height="68" rx="10" fill="#101a33" stroke="#38bdf8" stroke-width="2"/>
+            <text x="710" y="82" fill="#ffffff" font-size="13.5" text-anchor="middle" font-weight="700">4 Remove nodules</text>
+            <text x="710" y="104" fill="#7dd3fc" font-size="12.5" text-anchor="middle">Round bur, stones</text>
+            <path d="M710 124 V150 M705 144 L710 151 L715 144" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+            <rect x="620" y="154" width="180" height="68" rx="10" fill="#101a33" stroke="#38bdf8" stroke-width="2"/>
+            <text x="710" y="182" fill="#ffffff" font-size="13.5" text-anchor="middle" font-weight="700">5 Relieve the frena</text>
+            <text x="710" y="204" fill="#7dd3fc" font-size="12.5" text-anchor="middle">Straight fissure bur</text>
+            <path d="M617 188 H603 M608 183 L602 188 L608 193" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+            <rect x="420" y="154" width="180" height="68" rx="10" fill="#101a33" stroke="#38bdf8" stroke-width="2"/>
+            <text x="510" y="182" fill="#ffffff" font-size="13.5" text-anchor="middle" font-weight="700">6 Smooth</text>
+            <text x="510" y="204" fill="#7dd3fc" font-size="12.5" text-anchor="middle">Stones, rubber points</text>
+            <path d="M417 188 H403 M408 183 L402 188 L408 193" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+            <rect x="220" y="154" width="180" height="68" rx="10" fill="#101a33" stroke="#38bdf8" stroke-width="2"/>
+            <text x="310" y="182" fill="#ffffff" font-size="13.5" text-anchor="middle" font-weight="700">7 Fine scratches</text>
+            <text x="310" y="204" fill="#7dd3fc" font-size="12.5" text-anchor="middle">Sandpaper</text>
+            <path d="M217 188 H203 M208 183 L202 188 L208 193" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+            <rect x="20" y="154" width="180" height="68" rx="10" fill="#101a33" stroke="#fbbf24" stroke-width="2"/>
+            <text x="110" y="182" fill="#ffffff" font-size="13.5" text-anchor="middle" font-weight="700">8 Polish</text>
+            <text x="110" y="204" fill="#fbbf24" font-size="12.5" text-anchor="middle">Rag wheel, pumice</text>
+            <path d="M110 224 V250 M105 244 L110 251 L115 244" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+            <rect x="20" y="254" width="180" height="68" rx="10" fill="#101a33" stroke="#fbbf24" stroke-width="2"/>
+            <text x="110" y="282" fill="#ffffff" font-size="13.5" text-anchor="middle" font-weight="700">9 High shine</text>
+            <text x="110" y="304" fill="#fbbf24" font-size="12.5" text-anchor="middle">Chamois, gold rouge</text>
+            <path d="M203 288 H217 M212 283 L218 288 L212 293" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+            <rect x="220" y="254" width="180" height="68" rx="10" fill="#101a33" stroke="#fbbf24" stroke-width="2"/>
+            <text x="310" y="282" fill="#ffffff" font-size="13.5" text-anchor="middle" font-weight="700">10 Wash</text>
+            <text x="310" y="304" fill="#fbbf24" font-size="12.5" text-anchor="middle">Soap</text>
+            <path d="M403 288 H417 M412 283 L418 288 L412 293" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+            <rect x="420" y="254" width="180" height="68" rx="10" fill="#101a33" stroke="#fbbf24" stroke-width="2"/>
+            <text x="510" y="282" fill="#ffffff" font-size="13.5" text-anchor="middle" font-weight="700">11 Store</text>
+            <text x="510" y="304" fill="#fbbf24" font-size="12.5" text-anchor="middle">In water</text>
+            <text x="410" y="372" fill="#fbbf24" font-size="12.5" text-anchor="middle">Hold against the light: opaque areas are too thick. Keep 2-2.5 mm; never thin the tissue surface (TP2 p237).</text>
+        </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -2270,6 +2514,22 @@ LAYMAN_ANALOGIES = {
     "cd_ch11_tryin_both_dentures": {
         "title": "Dress Rehearsal Before Opening Night",
         "analogy": "Both actors are on stage for the first time. You check that they meet at the right mark (centric), stand at the right height (vertical), speak clearly (phonetics) and look right to the audience (aesthetics). The patient is the director who must sign off before opening night."
+    },
+    "cd_ch12_waxing_flasking": {
+        "title": "Burying a Shell in Sand",
+        "analogy": "Press a shell in wet sand and you can cast its exact shape. The flask is the sandbox, the waxed denture is the shell, and the separating medium is the oil that stops one layer of the mould sticking to the next. Three layers mean that you can lift the top one off without breaking the rest."
+    },
+    "cd_ch12_dewaxing_packing_curing": {
+        "title": "Baking Bread in a Closed Tin",
+        "analogy": "Mix flour and water, wait until the dough stops sticking, press it into the tin, trim what spills over, let it rest, then bake slowly. Bake too fast and bubbles form inside. Take it out too quickly and it warps."
+    },
+    "cd_ch12_remounting_selective_grinding": {
+        "title": "Rehanging a Door After Painting",
+        "analogy": "Paint makes the door slightly too big, so it no longer shuts. You put it back on its own hinges, find where it rubs and plane only those spots. The index keys are the hinges, the articulating paper marks the rub and the incisal pin tells you when it shuts fully."
+    },
+    "cd_ch12_finishing_polishing": {
+        "title": "Sanding a Table",
+        "analogy": "Coarse tools first for the shape, finer ones for the scratches, wax for the shine. If you skip a grade, the scratches show through the polish."
     }
 }
 
@@ -2546,5 +2806,38 @@ FLASHCARDS = {
         {"q": "Mylar strip and wax knife?", "a": "Strip compares the two sides; knife between the incisors reveals heavy molar contact."},
         {"q": "Teeth in f and v?", "a": "Upper incisal edges on the lower lip at the moist-dry junction, no posterior contact."},
         {"q": "Final mandatory step?", "a": "Patient's approval or consent to the appearance."}
+    ],
+    "cd_ch12_waxing_flasking": [
+        {"q": "Define flasking (GPT8).", "a": "The process of investing the cast and a wax replica of the desired form in a flask preparatory to moulding the restorative material into the desired product."},
+        {"q": "Carver angles?", "a": "60 degrees anterior, 45 degrees posterior."},
+        {"q": "Parts of a flask?", "a": "Base, body (counter) and lid."},
+        {"q": "What is cold mould seal?", "a": "2% sodium alginate; forms insoluble calcium alginate on gypsum."},
+        {"q": "Why keep separator off the teeth?", "a": "It prevents bonding of the teeth with the denture base."},
+        {"q": "Second pour level?", "a": "Up to the occlusal surfaces, which stay exposed."}
+    ],
+    "cd_ch12_dewaxing_packing_curing": [
+        {"q": "Dewaxing time?", "a": "5 minutes in boiling water; soften, not melt."},
+        {"q": "Polymer to monomer ratio?", "a": "3:1 by volume, 2:1 by weight."},
+        {"q": "Packing stage?", "a": "Dough stage."},
+        {"q": "What is trial closure?", "a": "Closing with cellophane, reopening and trimming the flash until none is seen."},
+        {"q": "Boiling point of monomer?", "a": "100.8 degrees C."},
+        {"q": "Two curing cycles (TPR)?", "a": "70 degrees C for 9 hours; 74 degrees C for 2 hours then 100 degrees C for 1 hour."},
+        {"q": "Cooling?", "a": "30 minutes on the bench, then 15 minutes in cool tap water."}
+    ],
+    "cd_ch12_remounting_selective_grinding": [
+        {"q": "Define remounting (GPT8).", "a": "Any method used to relate restorations to an articulator for analysis and/or to assist in development of a plan for occlusal equilibration or reshaping."},
+        {"q": "Sign of raised vertical dimension?", "a": "The incisal pin does not touch the incisal table."},
+        {"q": "BULL rule?", "a": "Grind buccal cusps of upper and lingual cusps of lower teeth."},
+        {"q": "High pair of teeth in centric?", "a": "Deepen the fossa."},
+        {"q": "Edge-to-edge in centric?", "a": "Lingual incline of the upper palatal cusp and buccal incline of the lower buccal cusp."},
+        {"q": "Only lingual contact on the working side?", "a": "Grind the buccal incline of the lower lingual cusp."}
+    ],
+    "cd_ch12_finishing_polishing": [
+        {"q": "Define finishing (GPT8).", "a": "The refinement of form prior to polishing."},
+        {"q": "Define polishing (GPT8).", "a": "The act or process of making a denture or casting smooth and glossy."},
+        {"q": "Shell blaster medium?", "a": "Crushed walnut shells under air pressure."},
+        {"q": "Frenal relief bur?", "a": "Straight fissure bur."},
+        {"q": "Uniform base thickness?", "a": "2-2.5 mm (TP2)."},
+        {"q": "High shine?", "a": "Chamois wheel with gold rouge."}
     ]
 }

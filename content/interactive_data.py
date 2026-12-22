@@ -875,6 +875,110 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Space remains between the teeth."
             }
         ]
+    },
+    "cd_ch12_waxing_flasking": {
+        "title": "Separating Media (TPR p762-763; TP2 p233)",
+        "types": [
+            {
+                "name": "Tin Foil",
+                "badge": "Older",
+                "hemodynamics": "Effective, Slow",
+                "summary": "Once the material of choice; laborious and technique sensitive."
+            },
+            {
+                "name": "Sodium Alginate",
+                "badge": "Cold Mould Seal",
+                "hemodynamics": "Calcium Alginate Film",
+                "summary": "2% solution; the most used today."
+            },
+            {
+                "name": "Other Substitutes",
+                "badge": "Alternatives",
+                "hemodynamics": "Painted Films",
+                "summary": "Cellulose lacquers, sodium silicate, calcium oleate, soaps, starches, evaporated milk."
+            }
+        ]
+    },
+    "cd_ch12_dewaxing_packing_curing": {
+        "title": "Stages of Polymerization (TPR p774)",
+        "types": [
+            {
+                "name": "Sandy",
+                "badge": "Stage 1",
+                "hemodynamics": "Grainy",
+                "summary": "Polymer settles into the monomer."
+            },
+            {
+                "name": "Stringy",
+                "badge": "Stage 2",
+                "hemodynamics": "Sticky",
+                "summary": "Strings form on pulling; TP2 divides it into early and late."
+            },
+            {
+                "name": "Dough",
+                "badge": "Stage 3",
+                "hemodynamics": "Pack Here",
+                "summary": "No longer tacky and pliable."
+            },
+            {
+                "name": "Rubbery",
+                "badge": "Stage 4",
+                "hemodynamics": "Rebounds",
+                "summary": "No longer flows freely."
+            },
+            {
+                "name": "Stiff",
+                "badge": "Stage 5",
+                "hemodynamics": "Dry",
+                "summary": "Resists mechanical deformation."
+            }
+        ]
+    },
+    "cd_ch12_remounting_selective_grinding": {
+        "title": "Errors in Centric Occlusion (TPR p798-799)",
+        "types": [
+            {
+                "name": "Teeth Too Long",
+                "badge": "Error 1",
+                "hemodynamics": "Deepen the Fossa",
+                "summary": "One pair keeps the other teeth apart."
+            },
+            {
+                "name": "Edge to Edge",
+                "badge": "Error 2",
+                "hemodynamics": "Outer Inclines",
+                "summary": "Lingual incline of the upper palatal and buccal incline of the lower buccal cusp."
+            },
+            {
+                "name": "Excess Overlap",
+                "badge": "Error 3",
+                "hemodynamics": "Inner Inclines",
+                "summary": "Buccal incline of the upper palatal and lingual incline of the lower buccal cusp."
+            }
+        ]
+    },
+    "cd_ch12_finishing_polishing": {
+        "title": "Three Parts of Finishing and Polishing (TP2 p237)",
+        "types": [
+            {
+                "name": "Trimming",
+                "badge": "Step a",
+                "hemodynamics": "Arbor Band, Burs",
+                "summary": "Borders, frena and palatal thickness."
+            },
+            {
+                "name": "Sandpapering",
+                "badge": "Step b",
+                "hemodynamics": "Mandrel on Lathe",
+                "summary": "Removes even the finest scratches."
+            },
+            {
+                "name": "Pumice Wash",
+                "badge": "Step c",
+                "hemodynamics": "Rag Wheel",
+                "summary": "Intermittent light pressure avoids warpage."
+            }
+        ]
     }
 }
 
@@ -1118,6 +1222,30 @@ COMPARISON_PAIRS = [
             ["Mylar strip", "Molar then premolar region, both sides", "Compares contact pressure | Similar force is normal"],
             ["Wax knife", "Wedged between the incisors", "Movement means heavy molar contact | Correct the contact"]
         ]
+    },
+    {
+        "id": "comp_two_vs_three_pour",
+        "title": "Two-Pour vs Three-Pour Flasking",
+        "table": [
+            ["Two-pour", "Body filled in a single pour", "Harder to deflask | Fewer steps"],
+            ["Three-pour", "Second pour to the occlusal surfaces, third to the lid", "Easier to deflask | Recommended"]
+        ]
+    },
+    {
+        "id": "comp_long_vs_short_cure",
+        "title": "Long vs Short Curing Cycle",
+        "table": [
+            ["Long cycle", "70 degrees C for 9 hours (TP2: 60-70)", "No terminal boil described | Slow"],
+            ["Short cycle", "74 degrees C for 2 hours, then 100 for 1 hour (TP2: 65 for 90 min, boil 1 hour)", "Boil cures thin portions | Faster"]
+        ]
+    },
+    {
+        "id": "comp_edge_vs_overlap_grinding",
+        "title": "Edge-to-Edge vs Excess Overlap Correction",
+        "table": [
+            ["Edge to edge", "Outer inclines of the functional cusps", "Upper cusps move buccally, lower lingually | Height kept"],
+            ["Excess overlap", "Inner inclines of the functional cusps", "Palatal cusp narrows, lower buccal cusp moves buccally | Fossae widen"]
+        ]
     }
 ]
 
@@ -1296,6 +1424,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Trial dentures in occlusion with the lower midline to one side of the upper midline.",
         "diagnosis": "Error in the centric relation record.",
         "viva_pearl": "The mandible shifted laterally while centric was recorded (TPR p727)."
+    },
+    {
+        "id": "spot_ch12_flask",
+        "title": "Brass Container in Three Parts",
+        "clue": "A rounded box with a base, a body and a lid with holes, held in a clamp.",
+        "diagnosis": "Dental flask.",
+        "viva_pearl": "The three-pour technique makes deflasking easier (TPR p756)."
+    },
+    {
+        "id": "spot_ch12_flash",
+        "title": "Pink Resin Squeezed From a Flask",
+        "clue": "Flask in a bench press with a rim of excess resin along the junction of its halves.",
+        "diagnosis": "Flash during trial closure.",
+        "viva_pearl": "Trim it and repeat until none appears; final closure is without cellophane (TPR p775-776)."
+    },
+    {
+        "id": "spot_ch12_raised_pin",
+        "title": "Incisal Pin Off the Table",
+        "clue": "Processed dentures remounted on their casts; the incisal pin does not reach the incisal table.",
+        "diagnosis": "Increased vertical dimension due to processing error.",
+        "viva_pearl": "Correct by selective grinding until the pin touches the centre of the table (TPR p793-796)."
+    },
+    {
+        "id": "spot_ch12_three_cuts",
+        "title": "Three Saw Cuts in a Stone Mould",
+        "clue": "Investing stone with one cut in the front and one at each back corner.",
+        "diagnosis": "Deflasking of the second pour.",
+        "viva_pearl": "A plaster knife in the cuts prises the stone away (TPR p786)."
     }
 ]
 

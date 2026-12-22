@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting)
 """
 
 CHAPTERS = [
@@ -188,6 +188,19 @@ CHAPTERS = [
 * **Sounds:** s teeth just apart; f, v on the lower lip; p, b lips touch, teeth apart.
 * **Lip line:** incisal third at rest, middle third also on smiling (TP2).
 * **Patient approval** is mandatory."""
+            },
+            {
+                "title": "12. Processing & Remounting (TPR Ch 12 p741-812 | TP2 Ch 12 p230-237)",
+                "content": """* **Waxing:** carver **60** anterior, **45** posterior; palate **2.5 mm**; stipple only the lower anterior teeth.
+* **Flask:** base, body, lid. **Pours:** plaster to the land area, stone to the occlusal surfaces, plaster to the lid.
+* **Cold mould seal:** **2%** sodium alginate forms calcium alginate; not on teeth; pack within **1 h**.
+* **Dewax:** boiling water **5 min**. **Ratio:** **3:1** volume, **2:1** weight.
+* **Dough:** forms in under **10 min**, lasts **5 min**; jar never above **55 degrees C**.
+* **Bench cure:** **30 min** (TPR), **30-60 min** (TP2). **Monomer boils:** **100.8 degrees C**.
+* **Cure:** 70 degrees C for 9 h; or 74 degrees C for 2 h then 100 for 1 h. **TP2:** 60-70 for 9 h; or 65 for 90 min then boil 1 h.
+* **Cool:** 30 min bench, 15 min tap water.
+* **Raised incisal pin** = raised vertical dimension. Centric first, then eccentric (**BULL**).
+* **Finish:** fissure bur for frena, 2-2.5 mm against the light, pumice, gold rouge, store in water."""
             }
         ],
         "comparisons": [],
