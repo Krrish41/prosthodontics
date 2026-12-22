@@ -1674,6 +1674,300 @@ def generate_svg_schematic(ch_id, title):
             </g>
         </svg>'''
 
+    elif "cd_ch10_arrangement_guidelines" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">LANDMARKS FOR TEETH ARRANGEMENT (TPR p646-656)</text>
+            <g transform="translate(20, 50)">
+                <rect width="384" height="350" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MAXILLARY CAST (FROM BELOW)</text>
+                <path d="M84 262 Q64 70 192 70 Q320 70 300 262 Z" fill="#1e293b" stroke="#fda4af" stroke-width="2"/>
+                <path d="M172 44 H190 V66 H168 Z M194 44 H212 L216 66 H194 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <line x1="192" y1="76" x2="192" y2="262" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4"/>
+                <ellipse cx="192" cy="122" rx="7" ry="12" fill="#f472b6"/>
+                <line x1="92" y1="122" x2="292" y2="122" stroke="#fbbf24" stroke-width="2"/>
+                <circle cx="92" cy="118" r="10" fill="#38bdf8"/><circle cx="292" cy="118" r="10" fill="#38bdf8"/>
+                <path d="M182 146 Q164 140 146 148 M202 146 Q220 140 238 148 M182 162 Q166 158 154 166 M202 162 Q218 158 230 166" fill="none" stroke="#fda4af" stroke-width="4"/>
+                <line x1="238" y1="148" x2="298" y2="124" stroke="#a7f3d0" stroke-width="2.5"/>
+                <line x1="226" y1="44" x2="226" y2="122" stroke="#a7f3d0" stroke-width="2.5"/><line x1="218" y1="44" x2="234" y2="44" stroke="#a7f3d0" stroke-width="2.5"/>
+                <text x="240" y="60" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">8-10 mm</text>
+                <text x="262" y="164" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">10.5 mm</text>
+                <text x="16" y="98" fill="#38bdf8" font-size="12" text-anchor="start">Canine tip</text>
+                <text x="152" y="190" fill="#fda4af" font-size="12" text-anchor="end">Rugae</text>
+                <text x="152" y="112" fill="#f472b6" font-size="12" text-anchor="middle">Papilla</text>
+                <text x="200" y="232" fill="#cbd5e1" font-size="12" text-anchor="start">Midline</text>
+                <text x="16" y="288" fill="#f8fafc" font-size="12" text-anchor="start">Nose base width = distance between canine tips</text>
+                <text x="16" y="308" fill="#f8fafc" font-size="12" text-anchor="start">Philtrum width = central incisor width</text>
+                <text x="16" y="328" fill="#f8fafc" font-size="12" text-anchor="start">First molar lies below the parotid duct orifice</text>
+            </g>
+            <g transform="translate(416, 50)">
+                <rect width="384" height="350" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MANDIBULAR CAST (FROM ABOVE)</text>
+                <path d="M70 80 Q80 240 192 246 Q304 240 314 80" fill="none" stroke="#9d4257" stroke-width="40" stroke-linecap="round"/>
+                <path d="M70 92 Q82 238 192 244 Q302 238 314 92" fill="none" stroke="#fda4af" stroke-width="2" stroke-dasharray="6,4"/>
+                <ellipse cx="70" cy="72" rx="16" ry="20" fill="#f9a8d4"/><ellipse cx="314" cy="72" rx="16" ry="20" fill="#f9a8d4"/>
+                <circle cx="134" cy="230" r="9" fill="#38bdf8"/><circle cx="250" cy="230" r="9" fill="#38bdf8"/>
+                <line x1="86" y1="74" x2="144" y2="224" stroke="#fbbf24" stroke-width="3"/><line x1="298" y1="74" x2="240" y2="224" stroke="#fbbf24" stroke-width="3"/>
+                <text x="192" y="62" fill="#f9a8d4" font-size="12" text-anchor="middle">Retromolar pads</text>
+                <text x="192" y="112" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Pound line</text>
+                <text x="192" y="130" fill="#cbd5e1" font-size="12" text-anchor="middle">no lingual cusp</text>
+                <text x="192" y="146" fill="#cbd5e1" font-size="12" text-anchor="middle">beyond this</text>
+                <text x="192" y="218" fill="#38bdf8" font-size="12" text-anchor="middle">Canines</text>
+                <text x="16" y="288" fill="#f8fafc" font-size="12" text-anchor="start">Pad: lingual border to mesial angle of canine</text>
+                <text x="16" y="308" fill="#f8fafc" font-size="12" text-anchor="start">Lower teeth on the crest (dashed line)</text>
+                <text x="16" y="328" fill="#fbbf24" font-size="12" text-anchor="start">Plane: canine tip to upper two-third of the pad</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch10_individual_teeth_class1" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">MAXILLARY TEETH ON THE OCCLUSAL PLANE &amp; KEYS OF OCCLUSION (TPR p660-694)</text>
+            <g transform="translate(20, 46)">
+                <rect width="780" height="184" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">WHICH CUSP TOUCHES THE OCCLUSAL PLANE (B buccal, P palatal)</text>
+                <path d="M28 44 H76 L80 130 H24 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <text x="52" y="152" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Central</text>
+                <text x="52" y="170" fill="#fbbf24" font-size="12" text-anchor="middle">edge touches</text>
+                <path d="M136 44 H184 L188 121 H132 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <text x="160" y="152" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Lateral</text>
+                <text x="160" y="170" fill="#fda4af" font-size="12" text-anchor="middle">1-2 mm up</text>
+                <path d="M238 44 H298 V114 L268 130 L238 114 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <text x="268" y="152" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Canine</text>
+                <text x="268" y="170" fill="#fbbf24" font-size="12" text-anchor="middle">tip touches</text>
+                <path d="M346 44 H406 V108 L391 124 L376 110 L361 130 L346 114 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <text x="361" y="78" fill="#cbd5e1" font-size="12" text-anchor="middle">B</text>
+                <text x="391" y="78" fill="#cbd5e1" font-size="12" text-anchor="middle">P</text>
+                <text x="376" y="152" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Premolar 1</text>
+                <text x="376" y="170" fill="#fbbf24" font-size="12" text-anchor="middle">buccal only</text>
+                <path d="M454 44 H514 V114 L499 130 L484 116 L469 130 L454 114 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <text x="469" y="78" fill="#cbd5e1" font-size="12" text-anchor="middle">B</text>
+                <text x="499" y="78" fill="#cbd5e1" font-size="12" text-anchor="middle">P</text>
+                <text x="484" y="152" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Premolar 2</text>
+                <text x="484" y="170" fill="#fbbf24" font-size="12" text-anchor="middle">both cusps</text>
+                <path d="M562 44 H622 V114 L607 130 L592 111 L577 125 L562 109 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <text x="577" y="78" fill="#cbd5e1" font-size="12" text-anchor="middle">B</text>
+                <text x="607" y="78" fill="#cbd5e1" font-size="12" text-anchor="middle">P</text>
+                <text x="592" y="152" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Molar 1</text>
+                <text x="592" y="170" fill="#fbbf24" font-size="12" text-anchor="middle">mesiopalatal</text>
+                <path d="M670 44 H730 V106 L715 122 L700 102 L685 116 L670 100 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <text x="685" y="78" fill="#cbd5e1" font-size="12" text-anchor="middle">B</text>
+                <text x="715" y="78" fill="#cbd5e1" font-size="12" text-anchor="middle">P</text>
+                <text x="700" y="152" fill="#f8fafc" font-size="12.5" text-anchor="middle" font-weight="700">Molar 2</text>
+                <text x="700" y="170" fill="#fda4af" font-size="12" text-anchor="middle">none</text>
+                <line x1="12" y1="131" x2="768" y2="131" stroke="#38bdf8" stroke-width="2.5"/>
+            </g>
+            <g transform="translate(20, 240)">
+                <rect width="400" height="166" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="200.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MOLAR KEY AND CANINE KEY</text>
+                <path d="M56 36 H152 V72 L130 94 L108 72 L82 98 L56 74 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <path d="M32 108 L56 84 L82 102 L108 80 L130 98 L150 86 V128 H32 Z" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
+                <circle cx="82" cy="100" r="5" fill="#fbbf24"/>
+                <path d="M282 36 H326 V76 L304 102 L282 78 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <path d="M252 108 L276 84 L300 108 V128 H252 Z" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
+                <text x="160" y="62" fill="#cbd5e1" font-size="12" text-anchor="start">Upper 6</text>
+                <text x="160" y="118" fill="#7dd3fc" font-size="12" text-anchor="start">Lower 6</text>
+                <text x="334" y="62" fill="#cbd5e1" font-size="12" text-anchor="start">Upper 3</text>
+                <text x="308" y="122" fill="#7dd3fc" font-size="12" text-anchor="start">Lower 3</text>
+                <text x="92" y="146" fill="#fbbf24" font-size="12" text-anchor="middle">MB cusp in buccal groove</text>
+                <text x="300" y="146" fill="#fbbf24" font-size="12" text-anchor="middle">Lower distal slope to</text>
+                <text x="300" y="160" fill="#fbbf24" font-size="12" text-anchor="middle">upper mesial slope</text>
+            </g>
+            <g transform="translate(432, 240)">
+                <rect width="368" height="166" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="184.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">LOWER TEETH AND SLOPES</text>
+                <text x="16" y="50" fill="#f8fafc" font-size="12" text-anchor="start">Labial slope: central 15 deg, lateral 20 deg</text>
+                <text x="16" y="70" fill="#f8fafc" font-size="12" text-anchor="start">Upper canine: vertical from front and side</text>
+                <text x="16" y="90" fill="#f8fafc" font-size="12" text-anchor="start">Lower anterior teeth: 2 mm above the plane</text>
+                <text x="16" y="110" fill="#fbbf24" font-size="12" text-anchor="start">Order: first molar, second premolar,</text>
+                <text x="16" y="126" fill="#fbbf24" font-size="12" text-anchor="start">second molar, first premolar last</text>
+                <text x="16" y="148" fill="#cbd5e1" font-size="12" text-anchor="start">Lower central fossae: on the ridge crest</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch10_class2_class3_balance" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">CLASS I, II, III INCISOR RELATION &amp; LATERAL BALANCE (TPR p675-704)</text>
+            <g transform="translate(20, 50)">
+                <rect width="252" height="170" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CLASS I</text>
+                <path d="M96 40 Q80 60 78 100 L84 102 Q104 84 116 44 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <path d="M92 94 L98 94 Q112 130 112 146 H90 Q88 122 92 94 Z" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
+                <text x="152" y="64" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Overjet 1-2 mm</text>
+                <text x="152" y="82" fill="#fbbf24" font-size="12" text-anchor="start">Overbite 1-2 mm</text>
+                <text x="152" y="112" fill="#f8fafc" font-size="12" text-anchor="start">All premolars</text>
+                <text x="152" y="130" fill="#f8fafc" font-size="12" text-anchor="start">are set</text>
+            </g>
+            <g transform="translate(284, 50)">
+                <rect width="252" height="170" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CLASS II</text>
+                <path d="M96 40 Q80 60 78 100 L84 102 Q104 84 116 44 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <path d="M126 94 L132 94 Q146 130 146 146 H124 Q122 122 126 94 Z" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
+                <text x="152" y="64" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Overjet 5-6 mm</text>
+                <text x="152" y="82" fill="#fbbf24" font-size="12" text-anchor="start">Overbite 2 mm</text>
+                <text x="152" y="112" fill="#f8fafc" font-size="12" text-anchor="start">One lower</text>
+                <text x="152" y="130" fill="#f8fafc" font-size="12" text-anchor="start">premolar out</text>
+            </g>
+            <g transform="translate(548, 50)">
+                <rect width="252" height="170" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CLASS III</text>
+                <path d="M96 40 Q80 60 78 100 L84 102 Q104 84 116 44 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <path d="M80 105 L86 105 Q100 130 100 146 H78 Q76 122 80 105 Z" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
+                <text x="152" y="64" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Edge to edge</text>
+                <text x="152" y="82" fill="#fbbf24" font-size="12" text-anchor="start">0-1 mm</text>
+                <text x="152" y="112" fill="#f8fafc" font-size="12" text-anchor="start">One upper</text>
+                <text x="152" y="130" fill="#f8fafc" font-size="12" text-anchor="start">premolar out</text>
+            </g>
+            <g transform="translate(20, 232)">
+                <rect width="384" height="174" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">WORKING SIDE</text>
+                <path d="M46 44 H134 V72 L114 90 L90 74 L66 90 L46 72 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <path d="M46 134 V108 L66 92 L90 110 L114 96 L134 112 V134 Z" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
+                <circle cx="66" cy="91" r="6" fill="#fbbf24"/>
+                <text x="52" y="62" fill="#cbd5e1" font-size="12" text-anchor="start">B</text>
+                <text x="112" y="62" fill="#cbd5e1" font-size="12" text-anchor="middle">P</text>
+                <text x="60" y="128" fill="#7dd3fc" font-size="12" text-anchor="start">B</text>
+                <text x="112" y="128" fill="#7dd3fc" font-size="12" text-anchor="middle">L</text>
+                <text x="156" y="78" fill="#f8fafc" font-size="12" text-anchor="start">Upper buccal cusp</text>
+                <text x="156" y="96" fill="#fbbf24" font-size="12" text-anchor="start">meets lower buccal cusp</text>
+                <text x="156" y="122" fill="#cbd5e1" font-size="12" text-anchor="start">Buccal = cheek side</text>
+                <text x="16" y="160" fill="#cbd5e1" font-size="12" text-anchor="start">Mediolateral curve: tilt teeth buccolingually</text>
+            </g>
+            <g transform="translate(416, 232)">
+                <rect width="384" height="174" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">NONWORKING SIDE</text>
+                <path d="M66 44 H154 V72 L134 90 L110 74 L86 90 L66 72 Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <path d="M18 134 V112 L38 98 L62 110 L86 92 L106 108 V134 Z" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
+                <circle cx="86" cy="91" r="6" fill="#fbbf24"/>
+                <text x="86" y="62" fill="#cbd5e1" font-size="12" text-anchor="middle">P</text>
+                <text x="134" y="62" fill="#cbd5e1" font-size="12" text-anchor="middle">B</text>
+                <text x="38" y="128" fill="#7dd3fc" font-size="12" text-anchor="middle">L</text>
+                <text x="86" y="128" fill="#7dd3fc" font-size="12" text-anchor="middle">B</text>
+                <text x="166" y="78" fill="#f8fafc" font-size="12" text-anchor="start">Upper palatal cusp</text>
+                <text x="166" y="96" fill="#fbbf24" font-size="12" text-anchor="start">meets lower buccal cusp</text>
+                <text x="166" y="122" fill="#cbd5e1" font-size="12" text-anchor="start">Also called balancing</text>
+                <text x="16" y="160" fill="#cbd5e1" font-size="12" text-anchor="start">Protrusion: upper mesial down, lower distal up</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch10_neutral_zone" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">NEUTRAL ZONE: BALANCED FORCES &amp; RECORDING SEQUENCE (TPR p704-712)</text>
+            <g transform="translate(20, 50)">
+                <rect width="424" height="350" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="212.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CORONAL SECTION, LOWER DENTURE</text>
+                <path d="M20 60 Q150 40 166 118 Q170 180 130 214 L20 224 Z" fill="#9f1239" fill-opacity="0.75" stroke="#fda4af" stroke-width="2"/>
+                <path d="M404 50 H336 Q300 110 312 170 Q318 210 344 240 H404 Z" fill="#7c2d3a" stroke="#fda4af" stroke-width="2"/>
+                <path d="M170 262 Q178 206 236 200 Q294 206 302 262 Z" fill="#fde68a" fill-opacity="0.8" stroke="#a16207" stroke-width="2"/>
+                <path d="M160 250 Q176 176 210 148 H262 Q296 176 312 250 L302 254 Q292 204 236 198 Q180 204 170 254 Z" fill="#db2777" fill-opacity="0.7" stroke="#f9a8d4" stroke-width="2"/>
+                <path d="M210 148 V104 L222 92 L236 102 L250 90 L262 104 V148 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+                <path d="M172 122 H204 M194 112 L205 122 L194 132 M300 122 H268 M278 112 L267 122 L278 132" fill="none" stroke="#fbbf24" stroke-width="4"/>
+                <text x="84" y="130" fill="#ffffff" font-size="14" text-anchor="middle" font-weight="700">Tongue</text>
+                <text x="364" y="110" fill="#ffffff" font-size="14" text-anchor="middle" font-weight="700">Cheek</text>
+                <text x="364" y="128" fill="#ffffff" font-size="12" text-anchor="middle">Buccinator</text>
+                <text x="236" y="244" fill="#1e293b" font-size="12.5" text-anchor="middle" font-weight="700">Ridge</text>
+                <text x="236" y="66" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Neutral zone</text>
+                <text x="16" y="290" fill="#f8fafc" font-size="12" text-anchor="start">Too buccal: buccinator displaces the denture</text>
+                <text x="16" y="310" fill="#f8fafc" font-size="12" text-anchor="start">Too lingual: tongue displaces it</text>
+                <text x="16" y="330" fill="#f8fafc" font-size="12" text-anchor="start">Lower anterior too labial: lip pushes it backwards</text>
+            </g>
+            <g transform="translate(456, 50)">
+                <rect width="344" height="350" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="172.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">RECORDING SEQUENCE</text>
+                <circle cx="28" cy="52" r="12" fill="#0369a1"/>
+                <text x="28" y="56" fill="#ffffff" font-size="12" text-anchor="middle" font-weight="700">1</text>
+                <text x="50" y="56" fill="#f8fafc" font-size="12" text-anchor="start">Heat cured base, wax removed</text>
+                <line x1="28" y1="64" x2="28" y2="76" stroke="#38bdf8" stroke-width="2"/>
+                <circle cx="28" cy="88" r="12" fill="#0369a1"/>
+                <text x="28" y="92" fill="#ffffff" font-size="12" text-anchor="middle" font-weight="700">2</text>
+                <text x="50" y="92" fill="#f8fafc" font-size="12" text-anchor="start">Resin projections, premolar region</text>
+                <line x1="28" y1="100" x2="28" y2="112" stroke="#38bdf8" stroke-width="2"/>
+                <circle cx="28" cy="124" r="12" fill="#0369a1"/>
+                <text x="28" y="128" fill="#ffffff" font-size="12" text-anchor="middle" font-weight="700">3</text>
+                <text x="50" y="128" fill="#f8fafc" font-size="12" text-anchor="start">Upper rim in; soft compound on base</text>
+                <line x1="28" y1="136" x2="28" y2="148" stroke="#38bdf8" stroke-width="2"/>
+                <circle cx="28" cy="160" r="12" fill="#0369a1"/>
+                <text x="28" y="164" fill="#ffffff" font-size="12" text-anchor="middle" font-weight="700">4</text>
+                <text x="50" y="164" fill="#f8fafc" font-size="12" text-anchor="start">10 min: smile, pout, speak, swallow, lick</text>
+                <line x1="28" y1="172" x2="28" y2="184" stroke="#38bdf8" stroke-width="2"/>
+                <circle cx="28" cy="196" r="12" fill="#0369a1"/>
+                <text x="28" y="200" fill="#ffffff" font-size="12" text-anchor="middle" font-weight="700">5</text>
+                <text x="50" y="200" fill="#f8fafc" font-size="12" text-anchor="start">Centric record, articulate</text>
+                <line x1="28" y1="208" x2="28" y2="220" stroke="#38bdf8" stroke-width="2"/>
+                <circle cx="28" cy="232" r="12" fill="#0369a1"/>
+                <text x="28" y="236" fill="#ffffff" font-size="12" text-anchor="middle" font-weight="700">6</text>
+                <text x="50" y="236" fill="#f8fafc" font-size="12" text-anchor="start">Plaster or putty index</text>
+                <line x1="28" y1="244" x2="28" y2="256" stroke="#38bdf8" stroke-width="2"/>
+                <circle cx="28" cy="268" r="12" fill="#0369a1"/>
+                <text x="28" y="272" fill="#ffffff" font-size="12" text-anchor="middle" font-weight="700">7</text>
+                <text x="50" y="272" fill="#f8fafc" font-size="12" text-anchor="start">Wax replaces the compound</text>
+                <line x1="28" y1="280" x2="28" y2="292" stroke="#38bdf8" stroke-width="2"/>
+                <circle cx="28" cy="304" r="12" fill="#0369a1"/>
+                <text x="28" y="308" fill="#ffffff" font-size="12" text-anchor="middle" font-weight="700">8</text>
+                <text x="50" y="308" fill="#f8fafc" font-size="12" text-anchor="start">Set teeth and contour to the index</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch10_waxup_characterization" in ch_id:
+        return '''<svg viewBox="0 0 820 420" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">WAX-UP OF THE TRIAL DENTURE (TP2 p223-225)</text>
+            <g transform="translate(20, 50)">
+                <rect width="424" height="350" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="212.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">LABIAL AND BUCCAL VIEW</text>
+                <path d="M20 66 Q210 48 404 66 V176 H20 Z" fill="#9d2f55" stroke="#f9a8d4" stroke-width="2"/>
+                <path d="M26 150 Q47.0 122 68 150 L66 206 Q47.0 212 28 206 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M26 148 Q47.0 119 68 148" fill="none" stroke="#fda4af" stroke-width="4"/>
+                <path d="M72 150 Q89.0 122 106 150 L104 206 Q89.0 212 74 206 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M72 148 Q89.0 119 106 148" fill="none" stroke="#fda4af" stroke-width="4"/>
+                <path d="M110 150 Q128.0 122 146 150 L144 206 Q128.0 212 112 206 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M110 148 Q128.0 119 146 148" fill="none" stroke="#fda4af" stroke-width="4"/>
+                <path d="M150 150 Q168.0 122 186 150 L184 206 Q168.0 212 152 206 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M150 148 Q168.0 119 186 148" fill="none" stroke="#fda4af" stroke-width="4"/>
+                <path d="M190 150 Q209.0 122 228 150 L226 206 Q209.0 212 192 206 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M190 148 Q209.0 119 228 148" fill="none" stroke="#fda4af" stroke-width="4"/>
+                <path d="M232 150 Q259.0 122 286 150 L284 206 Q259.0 212 234 206 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+                <path d="M232 148 Q259.0 119 286 148" fill="none" stroke="#fda4af" stroke-width="4"/>
+                <path d="M290 150 Q340 122 390 150 L386 204 Q340 212 294 204 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/><path d="M290 148 Q340 119 390 148" fill="none" stroke="#fda4af" stroke-width="4"/>
+                <ellipse cx="340" cy="98" rx="48" ry="16" fill="#f9a8d4" fill-opacity="0.45"/>
+                <path d="M70 96 Q66 116 70 136" fill="none" stroke="#4c0519" stroke-width="5" stroke-linecap="round"/>
+                <path d="M108 96 Q104 116 108 136" fill="none" stroke="#4c0519" stroke-width="5" stroke-linecap="round"/>
+                <path d="M148 96 Q144 116 148 136" fill="none" stroke="#4c0519" stroke-width="5" stroke-linecap="round"/>
+                <path d="M188 96 Q184 116 188 136" fill="none" stroke="#4c0519" stroke-width="5" stroke-linecap="round"/>
+                <path d="M230 96 Q226 116 230 136" fill="none" stroke="#4c0519" stroke-width="5" stroke-linecap="round"/>
+                <text x="340" y="102" fill="#ffffff" font-size="12" text-anchor="middle" font-weight="700">Molar bulge</text>
+                <text x="148" y="84" fill="#ffffff" font-size="12" text-anchor="middle" font-weight="700">Festooning</text>
+                <text x="16" y="240" fill="#fda4af" font-size="12" text-anchor="start">Pink line: thin wax at the neck, copies free gingiva</text>
+                <text x="16" y="262" fill="#f8fafc" font-size="12" text-anchor="start">Dark grooves: interdental depressions (festooning)</text>
+                <text x="16" y="284" fill="#f8fafc" font-size="12" text-anchor="start">Stippling: toothbrush, interdentally</text>
+                <text x="16" y="306" fill="#f8fafc" font-size="12" text-anchor="start">Also hollow the wax between central and lateral</text>
+                <text x="16" y="328" fill="#cbd5e1" font-size="12" text-anchor="start">Flange convex; many prefer concave</text>
+            </g>
+            <g transform="translate(456, 50)">
+                <rect width="344" height="350" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+                <text x="172.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CARVER ANGLE AND FINISH</text>
+                <line x1="34" y1="130" x2="120" y2="130" stroke="#cbd5e1" stroke-width="2.5"/>
+                <line x1="34" y1="130" x2="69" y2="69" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/>
+                <path d="M62 130 A28 28 0 0 0 48 106" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+                <text x="78" y="116" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">60 deg</text>
+                <text x="74" y="150" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Anterior</text>
+                <line x1="200" y1="130" x2="286" y2="130" stroke="#cbd5e1" stroke-width="2.5"/>
+                <line x1="200" y1="130" x2="249" y2="81" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/>
+                <path d="M228 130 A28 28 0 0 0 220 110" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+                <text x="244" y="116" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">45 deg</text>
+                <text x="240" y="150" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Posterior</text>
+                <text x="16" y="190" fill="#f8fafc" font-size="12" text-anchor="start">Polish: quick flame, then wet cotton</text>
+                <text x="16" y="208" fill="#f8fafc" font-size="12" text-anchor="start">under running water</text>
+                <text x="16" y="234" fill="#fbbf24" font-size="12" text-anchor="start">Palatal thickness: 2-2.5 mm</text>
+                <text x="16" y="264" fill="#38bdf8" font-size="12.5" text-anchor="start" font-weight="700">Characterization</text>
+                <text x="16" y="284" fill="#f8fafc" font-size="12" text-anchor="start">Mild chipping, wear facets, small</text>
+                <text x="16" y="302" fill="#f8fafc" font-size="12" text-anchor="start">restorations, stains, mild rotations</text>
+                <text x="16" y="328" fill="#cbd5e1" font-size="12" text-anchor="start">Must not compromise function</text>
+            </g>
+        </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -1828,6 +2122,26 @@ LAYMAN_ANALOGIES = {
     "cd_ch09_tooth_materials_forms": {
         "title": "Rubber Soles Versus Steel Heels",
         "analogy": "Resin teeth are rubber soles: quiet, kind to the floor and easy to trim, but they wear down. Porcelain teeth are steel heels: they last and stay clean, but they click, chip and scratch any floor softer than themselves."
+    },
+    "cd_ch10_arrangement_guidelines": {
+        "title": "Seating Guests by the Fixed Furniture",
+        "analogy": "The natural teeth have left the room, but the furniture has not moved: the papilla, rugae, nose, philtrum and retromolar pad are still there. Each one tells you where a particular guest used to sit. Follow the furniture and the seating looks natural again."
+    },
+    "cd_ch10_individual_teeth_class1": {
+        "title": "Setting a Row of Chairs on a Floor",
+        "analogy": "The occlusal plane is the floor. Some chairs stand flat on it, some touch with one leg and the last one hangs slightly above it. The pattern is deliberate: it gives the row its curve, just as the raised second molar gives the arch its curve."
+    },
+    "cd_ch10_class2_class3_balance": {
+        "title": "Two Trains on Unequal Platforms",
+        "analogy": "If one platform is shorter than the other, you take a coach off the train that stops there. In Class II the lower platform is short, so a lower premolar goes. In Class III the upper one is short, so an upper premolar goes. The doors, that is the molars, must still line up."
+    },
+    "cd_ch10_neutral_zone": {
+        "title": "A Tent Held Up by Two Teams",
+        "analogy": "A tent pole stays upright when both teams pull with equal force. The tongue is one team and the cheek the other. The neutral zone is the spot where the pole stands still, and the soft compound is how you find it."
+    },
+    "cd_ch10_waxup_characterization": {
+        "title": "Dressing a Mannequin",
+        "analogy": "Teeth on plain wax look like a bare mannequin. The wax-up is the clothing: folds, hollows and texture in the right places. Characterization is the small crease that makes you think a real person is wearing it."
     }
 }
 
@@ -2049,5 +2363,44 @@ FLASHCARDS = {
         {"q": "Channel tooth?", "a": "Sears, 1927: upper mesiodistal channel, lower single ridge of half width."},
         {"q": "VO teeth?", "a": "Vitallium Occlusal, Hardy, 1946: zigzag vitallium ribbon on the occlusal surface."},
         {"q": "Shear-cusp teeth?", "a": "Myerson, 1951: first cross-linked acrylic nonanatomic teeth, 30% more wear resistant."}
+    ],
+    "cd_ch10_arrangement_guidelines": [
+        {"q": "Five factors guiding arrangement?", "a": "Anatomical landmarks, dentogenic concept, ridge relation, balanced occlusion, neutral zone."},
+        {"q": "Pound line?", "a": "Lingual border of the retromolar pad to the mesial angle of the canine."},
+        {"q": "Papilla to central incisor?", "a": "8-10 mm from the middle of the papilla to the labial surface."},
+        {"q": "Rugae to canine?", "a": "10.5 mm from the lateral aspect of the first large pair."},
+        {"q": "Height of the occlusal plane posteriorly?", "a": "Upper two-third of the retromolar pad (TPR); junction of the upper and middle thirds (TP2)."},
+        {"q": "Soft and hard lateral?", "a": "Soft: mesiolabial rotation, looks narrower. Hard: mesiolingual rotation, looks wider."}
+    ],
+    "cd_ch10_individual_teeth_class1": [
+        {"q": "Labial slope of the maxillary central and lateral?", "a": "15 degrees and 20 degrees."},
+        {"q": "Which maxillary teeth do not touch the plane?", "a": "Lateral incisor and second molar."},
+        {"q": "Cusp of the maxillary first molar on the plane?", "a": "Mesiopalatal."},
+        {"q": "Height of the mandibular anterior teeth?", "a": "2 mm above the occlusal plane."},
+        {"q": "Molar key?", "a": "Maxillary mesiobuccal cusp in the mandibular buccal groove, first molars."},
+        {"q": "Last mandibular posterior tooth set?", "a": "First premolar (TPR)."}
+    ],
+    "cd_ch10_class2_class3_balance": [
+        {"q": "Class II overjet and overbite?", "a": "5-6 mm and 2 mm."},
+        {"q": "Class III overjet and overbite?", "a": "0-1 mm, edge to edge."},
+        {"q": "Premolar omitted?", "a": "Class II: one mandibular. Class III: one maxillary, trimmed or removed."},
+        {"q": "Adjustable factors of balance?", "a": "Compensating curves and cusp inclination."},
+        {"q": "Tilt for protrusive balance?", "a": "Maxillary mesial side down, mandibular distal side up."},
+        {"q": "Balancing side contact?", "a": "Mandibular buccal with maxillary palatal cusps."}
+    ],
+    "cd_ch10_neutral_zone": [
+        {"q": "Define neutral zone (GPT8).", "a": "The potential space between the lips and cheeks on one side and the tongue on the other; that area or position where the forces between the tongue and cheeks or lips are equal."},
+        {"q": "Four indications?", "a": "Atrophic ridge, long edentulousness, enlarged tongue, abnormal anatomy."},
+        {"q": "Muscles at the modiolus?", "a": "Orbicularis oris, buccinator, risorius, zygomaticus major, levator and depressor anguli oris."},
+        {"q": "Material mostly used?", "a": "Low-fusing impression compound."},
+        {"q": "Duration of functional movements?", "a": "10 minutes."},
+        {"q": "Purpose of the index?", "a": "Preserves the recorded space while wax and teeth replace the compound."}
+    ],
+    "cd_ch10_waxup_characterization": [
+        {"q": "Define waxing up (GPT, TP2).", "a": "The contouring of a pattern in wax generally applied to shaping in wax of the contours of a trial denture."},
+        {"q": "Carver angles?", "a": "60 degrees anterior, 45 degrees posterior."},
+        {"q": "Festooning?", "a": "Interdental depressions in the wax."},
+        {"q": "Stippling tool?", "a": "Toothbrush."},
+        {"q": "Palatal thickness?", "a": "2-2.5 mm."}
     ]
 }

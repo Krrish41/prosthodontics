@@ -708,6 +708,127 @@ CLASSIFICATION_PRESETS = {
                 "summary": "When aesthetics are paramount and space is adequate; abrades opposing teeth, clicks and chips."
             }
         ]
+    },
+    "cd_ch10_arrangement_guidelines": {
+        "title": "Arch Form and Anterior Arrangement (TPR p650-651)",
+        "types": [
+            {
+                "name": "Square Arch",
+                "badge": "Broad Effect",
+                "hemodynamics": "Nearly Straight | Little Rotation",
+                "summary": "Teeth almost in a line from canine to canine; full face of all the anterior teeth shows."
+            },
+            {
+                "name": "Tapering Arch",
+                "badge": "Pointed",
+                "hemodynamics": "Centrals Forward | Rotated",
+                "summary": "Centrals far ahead of the canines and rotated distally; canine necks prominent."
+            },
+            {
+                "name": "Ovoid Arch",
+                "badge": "Curved",
+                "hemodynamics": "Definite Curve | Little Rotation",
+                "summary": "Centrals moderately forward; canines not very prominent."
+            }
+        ]
+    },
+    "cd_ch10_individual_teeth_class1": {
+        "title": "Maxillary Teeth by Contact With the Occlusal Plane",
+        "types": [
+            {
+                "name": "Touching",
+                "badge": "Full Contact",
+                "hemodynamics": "Central | Canine | Premolar 2",
+                "summary": "Incisal edge, cusp tip and both cusps rest on the plane."
+            },
+            {
+                "name": "Partly Touching",
+                "badge": "One Cusp",
+                "hemodynamics": "Premolar 1 | Molar 1",
+                "summary": "Only the buccal cusp of the first premolar and the mesiopalatal cusp of the first molar touch."
+            },
+            {
+                "name": "Not Touching",
+                "badge": "Raised",
+                "hemodynamics": "Lateral | Molar 2",
+                "summary": "Lateral is 1 mm (TPR) or 2 mm (TP2) up; no cusp of the second molar touches."
+            }
+        ]
+    },
+    "cd_ch10_class2_class3_balance": {
+        "title": "Arrangement by Ridge Relation (TPR p675-698)",
+        "types": [
+            {
+                "name": "Class I",
+                "badge": "Normal",
+                "hemodynamics": "Overjet 1-2 | Overbite 1-2 mm",
+                "summary": "All the teeth are set."
+            },
+            {
+                "name": "Class II",
+                "badge": "Retruded Mandible",
+                "hemodynamics": "Overjet 5-6 | Overbite 2 mm",
+                "summary": "One mandibular premolar is left out."
+            },
+            {
+                "name": "Class III",
+                "badge": "Prognathic Mandible",
+                "hemodynamics": "0-1 mm | Edge to Edge",
+                "summary": "One maxillary premolar is trimmed mesiodistally or removed."
+            }
+        ]
+    },
+    "cd_ch10_neutral_zone": {
+        "title": "Muscles That Shape the Neutral Zone (TPR p705-706)",
+        "types": [
+            {
+                "name": "Buccinator",
+                "badge": "Cheek",
+                "hemodynamics": "Posterior Teeth",
+                "summary": "From the pterygomandibular raphe to the modiolus; displaces teeth set too buccally."
+            },
+            {
+                "name": "Modiolus",
+                "badge": "Angle of Mouth",
+                "hemodynamics": "Premolar Region",
+                "summary": "Meeting point of the muscles at the corner; guides premolars and polished surface."
+            },
+            {
+                "name": "Orbicularis Oris and Mentalis",
+                "badge": "Lower Lip",
+                "hemodynamics": "Anterior Teeth",
+                "summary": "Lip displaces teeth set too labially; mentalis may push the zone lingually."
+            },
+            {
+                "name": "Tongue",
+                "badge": "Lingual Force",
+                "hemodynamics": "All Lower Teeth",
+                "summary": "Displaces the denture if its space is reduced."
+            }
+        ]
+    },
+    "cd_ch10_waxup_characterization": {
+        "title": "Features of the Wax-up (TP2 p224-225)",
+        "types": [
+            {
+                "name": "Festooning",
+                "badge": "Contour",
+                "hemodynamics": "Interdental Depressions",
+                "summary": "Made between the teeth after the flange is contoured."
+            },
+            {
+                "name": "Free Gingiva",
+                "badge": "Margin",
+                "hemodynamics": "Thin Wax",
+                "summary": "Wax is thinned near the necks of the teeth."
+            },
+            {
+                "name": "Stippling",
+                "badge": "Texture",
+                "hemodynamics": "Toothbrush",
+                "summary": "Interdental surface marks made before polishing."
+            }
+        ]
     }
 }
 
@@ -911,6 +1032,30 @@ COMPARISON_PAIRS = [
             ["Female", "Ovoid, rounded, follows the lower lip", "Laterals rotated forward | Mesial third of canine shows"],
             ["Male", "Square, angular, laterals above the plane", "Laterals tucked behind centrals | Canine prominent"]
         ]
+    },
+    {
+        "id": "comp_soft_vs_hard_lateral",
+        "title": "Soft vs Hard Lateral Incisor",
+        "table": [
+            ["Soft lateral", "Mesiolabial rotation, looks narrower", "Female or delicate | Larger embrasures"],
+            ["Hard lateral", "Mesiolingual rotation, looks wider", "Male or vigorous | Central distal angle prominent"]
+        ]
+    },
+    {
+        "id": "comp_class2_vs_class3_arrangement",
+        "title": "Class II vs Class III Arrangement",
+        "table": [
+            ["Class II", "Overjet 5-6 mm, overbite 2 mm", "One mandibular premolar left out | Lower ridge short"],
+            ["Class III", "Overjet and overbite 0-1 mm", "One maxillary premolar trimmed or removed | Upper ridge short"]
+        ]
+    },
+    {
+        "id": "comp_groove_vs_buccal_ridge",
+        "title": "Aligned Groove vs Aligned Buccal Ridge Concept",
+        "table": [
+            ["Occlusal groove", "Central grooves in line with the canine", "Straight to the midpoint of the rim | TP2"],
+            ["Buccal ridge", "Buccal ridges in line, grooves lingual to the canine", "Slight medial curve at first molar | TP2"]
+        ]
     }
 ]
 
@@ -1047,6 +1192,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Porcelain posterior tooth seen from below with a channel opening on its undersurface; the matching anterior tooth has metal pins.",
         "diagnosis": "Diatoric (and pin) retention of porcelain denture teeth.",
         "viva_pearl": "Porcelain does not bond chemically to the base; resin teeth do (TPR p627)."
+    },
+    {
+        "id": "spot_ch10_pound_line",
+        "title": "Line on a Lower Trial Base",
+        "clue": "Lower record base with a line drawn from the lingual side of the retromolar pad to the mesial of the canine.",
+        "diagnosis": "Pound line, the lingual limit for the lower posterior teeth.",
+        "viva_pearl": "Lingual cusps beyond this line restrict tongue space (TPR p650)."
+    },
+    {
+        "id": "spot_ch10_glass_plate",
+        "title": "Upper Set-up on a Glass Plate",
+        "clue": "Maxillary trial denture resting on a glass plate; the lateral incisors and second molars are clear of the glass.",
+        "diagnosis": "Checking the maxillary arrangement against the occlusal plane.",
+        "viva_pearl": "Central, canine, first premolar buccal, second premolar both and first molar mesiopalatal cusps touch (TPR p668-683)."
+    },
+    {
+        "id": "spot_ch10_neutral_projection",
+        "title": "Pillars on a Lower Record Base",
+        "clue": "Lower acrylic base with two vertical resin pillars in the premolar region and compound moulded around them.",
+        "diagnosis": "Neutral zone record.",
+        "viva_pearl": "The pillars hold the vertical dimension and support the low-fusing compound (TPR p711)."
     }
 ]
 

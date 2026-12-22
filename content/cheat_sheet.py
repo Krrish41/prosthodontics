@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up)
 """
 
 CHAPTERS = [
@@ -163,6 +163,18 @@ CHAPTERS = [
 * **Cusps:** **33** anatomic, **30** Pilkington-Turner, **20/10** semi-anatomic (10 anatoline), **0** nonanatomic.
 * **Resin:** chemical bond, wears, kind to opposing teeth. **Porcelain:** pins and diatorics, abrades, clicks, easy rebase.
 * **Forms:** Gysi Trubyte **1914**; Sears channel **1927**; Hall inverted cusp **1929**; French **1935**; Hardy VO **1946**; shear-cusp **1951** (30% more wear resistant); Sosin crossblades **1961**."""
+            },
+            {
+                "title": "10. Teeth Arrangement (TPR Ch 10 p643-712 | TP2 Ch 10 p218-225)",
+                "content": """* **Landmarks:** papilla to central **8-10 mm**; first rugae to canine **10.5 mm**; nose base = canine tips; philtrum = central width; first molar below the parotid duct.
+* **Pound line:** lingual border of retromolar pad to mesial angle of canine. **Plane:** upper two-third of the pad.
+* **Slope:** central **15**, lateral **20** degrees. **Lateral** edge 1 mm (TPR), 2 mm (TP2) up; lower anterior teeth **2 mm** above the plane.
+* **Contacts:** central, canine, premolar 1 buccal, premolar 2 both, molar 1 mesiopalatal, molar 2 none.
+* **Keys:** upper mesiobuccal cusp in lower buccal groove; lower canine distal arm to upper canine mesial arm.
+* **Overjet and overbite:** Class I **1-2** (TPR), TP2 **2** and **0.5**; Class II **5-6** and **2**, lower premolar out; Class III **0-1**, upper premolar out.
+* **Balance:** alter compensating curve and cusp angle; protrusive: upper mesial down, lower distal up.
+* **Neutral zone:** equal tongue and cheek forces; low-fusing compound, **10 min** of function, index.
+* **Wax-up:** carver **60** anterior, **45** posterior; palate **2-2.5 mm**; festooning, stippling."""
             }
         ],
         "comparisons": [],
