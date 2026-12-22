@@ -448,6 +448,58 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Most accurate; transferred to a fully adjustable articulator; mainly full mouth rehabilitation."
             }
         ]
+    },
+    "cd_ch07_articulators_classification": {
+        "title": "Michigan Workshop Classification, 1972 (TPR p524-541)",
+        "types": [
+            {
+                "name": "Class I",
+                "badge": "Nonadjustable",
+                "hemodynamics": "Vertical Motion Only",
+                "summary": "Simple holder, single static registration: slab, hinge (Gariot 1805), barn door hinge."
+            },
+            {
+                "name": "Class II",
+                "badge": "Nonadjustable",
+                "hemodynamics": "No Facebow | A, B, C",
+                "summary": "Eccentric motion not oriented to the TMJ: A average values, B arbitrary theories, C engraved records (House)."
+            },
+            {
+                "name": "Class III",
+                "badge": "Semi-adjustable",
+                "hemodynamics": "Facebow | A, B",
+                "summary": "Part of the condylar motion: A protrusive record only (Hanau H, Dentatus), B protrusive and some lateral records (Panadent)."
+            },
+            {
+                "name": "Class IV",
+                "badge": "Fully Adjustable",
+                "hemodynamics": "3D Dynamic Records",
+                "summary": "A stereographic engraving (TMJ articulator, Swanson 1965), B pantographic tracing (six styli)."
+            }
+        ]
+    },
+    "cd_ch07_mounting_programming": {
+        "title": "Articulators Used for Complete Dentures (TPR p541-563)",
+        "types": [
+            {
+                "name": "Mean Value",
+                "badge": "Centric Balance Only",
+                "hemodynamics": "110 mm | 30 deg | 5 deg",
+                "summary": "Class II three-point articulator; both casts mounted with the tentative centric record and occlusal plane thread."
+            },
+            {
+                "name": "Dentatus",
+                "badge": "Class IIIA Nonarcon",
+                "hemodynamics": "Zero: HCI 40 | LCI 20",
+                "summary": "Fixed 110 mm intercondylar distance, curved calibrated incisal pin, facebow and protrusive record."
+            },
+            {
+                "name": "Hanau Wide Vue",
+                "badge": "Arcon",
+                "hemodynamics": "Zero: 30 | 30 (TP2)",
+                "summary": "Roll pin behind and orbital indicator in front; adjustable incisal table with lateral wings."
+            }
+        ]
     }
 }
 
@@ -571,6 +623,30 @@ COMPARISON_PAIRS = [
             ["Intraoral (Coble)", "Hidden, small tracing", "No lip or cheek interference"],
             ["Extraoral (Hight)", "Visible, larger tracing", "Lips and cheeks may interfere"]
         ]
+    },
+    {
+        "id": "comp_arcon_vs_nonarcon",
+        "title": "Arcon vs Nonarcon Articulator",
+        "table": [
+            ["Arcon", "Condylar element on lower member, guidance on upper", "Like the TMJ | Hanau Wide Vue, Whip-Mix"],
+            ["Nonarcon", "Condylar element on upper member, guidance on lower", "Reverse of the TMJ | Dentatus, Hanau H"]
+        ]
+    },
+    {
+        "id": "comp_mean_value_vs_semiadjustable",
+        "title": "Mean Value vs Semi-adjustable Articulator",
+        "table": [
+            ["Mean value", "Fixed average values, no facebow", "Centric balance only"],
+            ["Semi-adjustable", "Facebow, protrusive and some lateral records", "Eccentric balance"]
+        ]
+    },
+    {
+        "id": "comp_stereographic_vs_pantographic",
+        "title": "Stereographic vs Pantographic Recording",
+        "table": [
+            ["Stereographic", "Movement engraved in resin by studs", "Class IVA | TMJ articulator"],
+            ["Pantographic", "Movement traced graphically by six styli", "Class IVB | Stuart gnathoscope (TP2)"]
+        ]
     }
 ]
 
@@ -651,6 +727,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Maxillary wax rim with V-shaped cuts across the molar region and a shorter V-cut in the premolar region, opposing a lower rim with a posterior trough.",
         "diagnosis": "Nick and notch indexing for a static centric relation record.",
         "viva_pearl": "Notch stops anteroposterior movement, nick stops lateral movement; recommended over heat or pin sealing (TPR p480-481)."
+    },
+    {
+        "id": "spot_ch07_mean_value",
+        "title": "Articulator With a Thread Around It",
+        "clue": "Articulator with spring-loaded condylar slots, a thin horizontal pin through the incisal pin and a thread running from it to the posterior horizontal arms.",
+        "diagnosis": "Mean value articulator (Class IIA) prepared for articulation.",
+        "viva_pearl": "The thread is the occlusal plane; shafts 110 mm apart, slots 30 deg, incisal table 5 deg (TPR p542-545)."
+    },
+    {
+        "id": "spot_ch07_protrusive_gap",
+        "title": "Protrusive Record That Will Not Seat",
+        "clue": "Rims on a semi-adjustable articulator with a protrusive record between them; notches do not match and the incisal pin is off the table.",
+        "diagnosis": "Horizontal condylar inclination not yet set.",
+        "viva_pearl": "Loosen the locknuts and move the upper member until the rims seat and the pin touches; the reading is the HCI (TPR p560-562)."
     }
 ]
 

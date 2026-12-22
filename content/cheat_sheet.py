@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation)
 """
 
 CHAPTERS = [
@@ -125,6 +125,17 @@ CHAPTERS = [
 * **Functional:** Needle-House (4 styli, diamond), Patterson (carborundum:plaster **1:1**), Meyer (soft wax).
 * **Gothic arch:** Hesse **1897**, Gysi **1910**; apex = CR; round apex = weak retrusion; double = VD change; interrupted = heel interference; Coble (intra), Hight (extra).
 * **Eccentric:** protrusive **5-6 mm**; two lateral records (opposite side); pantograph six flags (TP2)."""
+            },
+            {
+                "title": "7. Articulation (TPR Ch 7 p517-564 | TP2 Ch 10 p173-189)",
+                "content": """* **Terms:** articulation = dynamic, occlusion = static. Choice of articulator depends on the occlusion planned.
+* **Michigan 1972:** I holder (slab, hinge **Gariot 1805**); II no facebow: A average (**Grittman 1899, 15 deg**; **Gysi simplex 1914, 30/60 deg**), B theory (Monson, Bonwill, Hall), C engraved (**House 1927**); III facebow: A protrusive only, B some lateral; IV: A stereographic (**Swanson 1965**), B pantographic (**6 styli**).
+* **Theories:** Bonwill **4 inch** triangle; Monson **8 inch** sphere, glabella; Hall **1915** cone, **45 deg**.
+* **Arcon:** Bergstrom **1950**; condyle on lower member. Nonarcon: Dentatus, Hanau H.
+* **Mean value:** **110 mm**, slot **30 deg**, table **5 deg**; thread = occlusal plane; three wax blocks.
+* **Zeroing:** HCI **40**, LCI **20** (TPR); **30/30** (TP2); incisal table 0.
+* **Hanau Wide Vue:** roll pin (posterior reference), orbital indicator (anterior); condylar shaft **12-13 mm** in front of roll pin.
+* **Programming:** protrusive record = HCI; lateral record sets the opposite side, or **L = H/8 + 12**; incisal guidance after anterior try-in."""
             }
         ],
         "comparisons": [],

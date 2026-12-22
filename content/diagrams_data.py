@@ -1185,6 +1185,118 @@ def generate_svg_schematic(ch_id, title):
             </g>
         </svg>'''
 
+    elif "cd_ch07_articulators_classification" in ch_id:
+        return '''<svg viewBox="0 0 820 430" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="430" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="middle">ARCON vs NONARCON &amp; THE BONWILL TRIANGLE (TPR p523-532)</text>
+            <g transform="translate(20, 50)">
+                <rect width="256" height="360" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <text x="128" y="26" fill="#38bdf8" font-size="13" font-weight="700" text-anchor="middle">ARCON</text>
+                <rect x="30" y="90" width="180" height="12" fill="#475569" stroke="#cbd5e1"/>
+                <path d="M178 102 L222 102 L222 142 L206 142 L206 122 L178 116 Z" fill="#475569" stroke="#cbd5e1"/>
+                <circle cx="194" cy="134" r="11" fill="#fbbf24" stroke="#f8fafc"/>
+                <rect x="188" y="145" width="12" height="115" fill="#334155" stroke="#cbd5e1"/>
+                <rect x="30" y="260" width="180" height="12" fill="#334155" stroke="#cbd5e1"/>
+                <line x1="46" y1="84" x2="46" y2="252" stroke="#7dd3fc" stroke-width="4"/>
+                <rect x="34" y="252" width="26" height="8" fill="#7dd3fc"/>
+                <text x="116" y="82" fill="#f8fafc" font-size="11.5" text-anchor="middle">Upper member</text>
+                <text x="116" y="290" fill="#f8fafc" font-size="11.5" text-anchor="middle">Lower member</text>
+                <text x="56" y="180" fill="#7dd3fc" font-size="11.5">Incisal pin</text>
+                <text x="56" y="246" fill="#7dd3fc" font-size="11.5">Incisal table</text>
+                <text x="174" y="150" fill="#fbbf24" font-size="11.5" text-anchor="end">Condyle (ball)</text>
+                <text x="170" y="120" fill="#cbd5e1" font-size="11.5" text-anchor="end">Guidance</text>
+                <text x="16" y="320" fill="#fbbf24" font-size="12">Condyle on LOWER member</text>
+                <text x="16" y="342" fill="#cbd5e1" font-size="11.5">Like the TMJ | Hanau Wide Vue</text>
+            </g>
+            <g transform="translate(284, 50)">
+                <rect width="256" height="360" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="128" y="26" fill="#7dd3fc" font-size="13" font-weight="700" text-anchor="middle">NONARCON</text>
+                <rect x="30" y="118" width="154" height="12" fill="#475569" stroke="#cbd5e1"/>
+                <circle cx="194" cy="124" r="11" fill="#fbbf24" stroke="#f8fafc"/>
+                <path d="M172 104 L216 116 L216 144 L172 134" fill="none" stroke="#cbd5e1" stroke-width="4"/>
+                <rect x="188" y="144" width="12" height="116" fill="#334155" stroke="#cbd5e1"/>
+                <rect x="30" y="260" width="180" height="12" fill="#334155" stroke="#cbd5e1"/>
+                <line x1="46" y1="112" x2="46" y2="252" stroke="#7dd3fc" stroke-width="4"/>
+                <rect x="34" y="252" width="26" height="8" fill="#7dd3fc"/>
+                <text x="100" y="110" fill="#f8fafc" font-size="11.5" text-anchor="middle">Upper member</text>
+                <text x="116" y="290" fill="#f8fafc" font-size="11.5" text-anchor="middle">Lower member</text>
+                <text x="236" y="92" fill="#fbbf24" font-size="11.5" text-anchor="end">Condyle (ball)</text>
+                <text x="178" y="166" fill="#cbd5e1" font-size="11.5" text-anchor="end">Guidance (slot)</text>
+                <text x="16" y="320" fill="#fbbf24" font-size="12">Condyle on UPPER member</text>
+                <text x="16" y="342" fill="#cbd5e1" font-size="11.5">Reverse of TMJ | Dentatus, Hanau H</text>
+            </g>
+            <g transform="translate(548, 50)">
+                <rect width="252" height="360" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="126" y="26" fill="#7dd3fc" font-size="13" font-weight="700" text-anchor="middle">BONWILL TRIANGLE</text>
+                <polygon points="46,76 206,76 126,214" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-width="2.5"/>
+                <circle cx="46" cy="76" r="8" fill="#fbbf24"/><circle cx="206" cy="76" r="8" fill="#fbbf24"/><circle cx="126" cy="214" r="7" fill="#f472b6"/>
+                <text x="46" y="58" fill="#fbbf24" font-size="11.5" text-anchor="middle">Condyle</text>
+                <text x="206" y="58" fill="#fbbf24" font-size="11.5" text-anchor="middle">Condyle</text>
+                <text x="126" y="238" fill="#f472b6" font-size="11.5" text-anchor="middle">Incisal point</text>
+                <text x="126" y="94" fill="#f8fafc" font-size="12" text-anchor="middle">4 inches</text>
+                <text x="66" y="156" fill="#f8fafc" font-size="12" text-anchor="end">4 in</text>
+                <text x="186" y="156" fill="#f8fafc" font-size="12">4 in</text>
+                <text x="16" y="276" fill="#cbd5e1" font-size="11.5">Monson: 8 in sphere, glabella</text>
+                <text x="16" y="298" fill="#cbd5e1" font-size="11.5">Hall: 8 in cone, 45 deg (1915)</text>
+                <text x="16" y="326" fill="#38bdf8" font-size="11.5" font-weight="700">Michigan 1972: Class I to IV</text>
+                <text x="16" y="346" fill="#cbd5e1" font-size="11.5">III and IV accept a facebow</text>
+            </g>
+        </svg>'''
+
+    elif "cd_ch07_mounting_programming" in ch_id:
+        return '''<svg viewBox="0 0 820 430" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="430" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="middle">MEAN VALUE ARTICULATOR &amp; MOUNTING FLOWCHART (TPR p541-564)</text>
+            <g transform="translate(20, 50)">
+                <rect width="370" height="360" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+                <text x="185" y="26" fill="#7dd3fc" font-size="13" font-weight="700" text-anchor="middle">MEAN VALUE ARTICULATOR (SIDE)</text>
+                <rect x="50" y="86" width="230" height="12" fill="#475569" stroke="#cbd5e1"/>
+                <line x1="270" y1="78" x2="322" y2="108" stroke="#cbd5e1" stroke-width="16" stroke-linecap="round"/>
+                <line x1="272" y1="79" x2="320" y2="107" stroke="#101a33" stroke-width="9" stroke-linecap="round"/>
+                <circle cx="280" cy="86" r="8" fill="#fbbf24" stroke="#f8fafc"/>
+                <rect x="292" y="112" width="14" height="156" fill="#334155" stroke="#cbd5e1"/>
+                <rect x="50" y="268" width="256" height="12" fill="#334155" stroke="#cbd5e1"/>
+                <line x1="72" y1="70" x2="72" y2="254" stroke="#7dd3fc" stroke-width="5"/>
+                <path d="M52 252 L72 256 L92 252 L92 268 L52 268 Z" fill="#7dd3fc"/>
+                <line x1="72" y1="176" x2="104" y2="176" stroke="#f472b6" stroke-width="4"/>
+                <line x1="104" y1="176" x2="292" y2="176" stroke="#f472b6" stroke-width="1.8" stroke-dasharray="6,4"/>
+                <text x="160" y="80" fill="#f8fafc" font-size="11.5" text-anchor="middle">Upper member</text>
+                <text x="186" y="262" fill="#f8fafc" font-size="11.5" text-anchor="middle">Lower member</text>
+                <text x="82" y="130" fill="#7dd3fc" font-size="11.5">Incisal pin</text>
+                <text x="100" y="242" fill="#7dd3fc" font-size="11.5">Incisal table 5 deg</text>
+                <text x="110" y="168" fill="#f472b6" font-size="11.5">Midincisal pin</text>
+                <text x="110" y="194" fill="#f472b6" font-size="11.5">Thread = occlusal plane</text>
+                <text x="354" y="60" fill="#fbbf24" font-size="11.5" text-anchor="end">Condylar shaft, 30 deg slot</text>
+                <text x="16" y="308" fill="#f8fafc" font-size="12">Shafts 110 mm apart; spring holds centric relation</text>
+                <text x="16" y="330" fill="#cbd5e1" font-size="11.5">Class II | three-point articulator | no facebow</text>
+            </g>
+            <g transform="translate(404, 50)">
+                <rect width="396" height="360" fill="#101a33" stroke="#0284c7" stroke-width="1.5" rx="10"/>
+                <g fill="#0f2746" stroke="#38bdf8" stroke-width="1.3">
+                    <rect x="14" y="16" width="130" height="30" rx="6"/><rect x="14" y="66" width="130" height="92" rx="6"/>
+                    <rect x="162" y="16" width="220" height="30" rx="6"/><rect x="162" y="62" width="220" height="30" rx="6"/>
+                    <rect x="162" y="108" width="220" height="30" rx="6"/><rect x="162" y="154" width="220" height="30" rx="6"/>
+                    <rect x="14" y="214" width="116" height="84" rx="6"/><rect x="140" y="214" width="116" height="84" rx="6"/><rect x="266" y="214" width="116" height="84" rx="6"/>
+                </g>
+                <g stroke="#fbbf24" stroke-width="2" fill="none">
+                    <path d="M79 46 V66 M272 46 V62 M272 92 V108 M272 138 V154 M272 184 V199 M72 214 V199 H324 V214 M198 199 V214"/>
+                </g>
+                <g font-size="12" text-anchor="middle" fill="#f8fafc">
+                    <text x="79" y="36" font-weight="700">Mean value</text>
+                    <text x="79" y="88">Both casts with</text><text x="79" y="106">tentative centric;</text><text x="79" y="124">occlusal plane</text><text x="79" y="142">as guide</text>
+                    <text x="272" y="36" font-weight="700">Semi-adjustable</text>
+                    <text x="272" y="82">Maxillary cast: facebow</text>
+                    <text x="272" y="128">Mandibular: tentative centric</text>
+                    <text x="272" y="174">Set graphic tracers</text>
+                    <text x="72" y="236" fill="#38bdf8" font-weight="700">Centric</text><text x="72" y="258">Rearticulate</text><text x="72" y="276">lower cast</text>
+                    <text x="198" y="236" fill="#38bdf8" font-weight="700">Protrusive</text><text x="198" y="258">Horizontal</text><text x="198" y="276">inclination</text>
+                    <text x="324" y="236" fill="#38bdf8" font-weight="700">Lateral</text><text x="324" y="258">Opposite side</text><text x="324" y="276">L = H/8 + 12</text>
+                </g>
+                <text x="16" y="326" fill="#fbbf24" font-size="12">Zero first: HCI 40, LCI 20 (TPR) | 30, 30 (TP2)</text>
+                <text x="16" y="346" fill="#cbd5e1" font-size="11.5">Incisal guidance last, after the anterior try-in</text>
+            </g>
+        </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -1299,6 +1411,14 @@ LAYMAN_ANALOGIES = {
     "cd_ch06_graphic_eccentric_records": {
         "title": "Reading the Skid Marks",
         "analogy": "A pen on one rim draws on a plate on the other as the jaw slides forward and to each side. The marks meet at a sharp point like an arrow head, and that point is where the jaw parks. A blunt or doubled tip tells you the driver was not reversing properly."
+    },
+    "cd_ch07_articulators_classification": {
+        "title": "From a Door Hinge to a Flight Simulator",
+        "analogy": "A slab or hinge articulator is a door hinge: it only opens and shuts. A mean value instrument is a one-size-fits-all mannequin, a semi-adjustable one is a suit altered to your main measurements, and a fully adjustable one is a flight simulator loaded with your own flight data."
+    },
+    "cd_ch07_mounting_programming": {
+        "title": "Setting the Seat Before You Drive",
+        "analogy": "Before driving a new car you put every control at its standard position, then set the seat and mirrors to your own body. Zeroing is the standard position; the facebow, centric and protrusive records are the adjustments that make the machine fit this patient."
     }
 }
 
@@ -1446,5 +1566,19 @@ FLASHCARDS = {
         {"q": "Double arrow point means?", "a": "Habitual and retruded CR with VD altered during tracing."},
         {"q": "Intraoral vs extraoral tracer examples?", "a": "Coble (intraoral), Hight (extraoral)."},
         {"q": "Protrusive and lateral records?", "a": "Protrusive at 5-6 mm sets horizontal condylar inclination; two lateral records set the opposite side; L = H/8 + 12."}
+    ],
+    "cd_ch07_articulators_classification": [
+        {"q": "Define articulator (GPT8).", "a": "A mechanical device which represents the temporomandibular joints and the jaw members to which maxillary and mandibular casts may be attached to simulate jaw movements."},
+        {"q": "Michigan 1972 classes in one line each?", "a": "I simple holder; II eccentric motion, no facebow; III facebow, part of condylar motion; IV full three-dimensional dynamic registration."},
+        {"q": "Arcon: meaning, author, year?", "a": "Articulator plus condyle; Bergstrom, 1950; condylar element on the lower member."},
+        {"q": "Three theories used in articulator design?", "a": "Bonwill: 4 inch equilateral triangle. Monson: 8 inch diameter sphere, centre at the glabella. Hall: cone, 45 deg."},
+        {"q": "Three limitations of articulators?", "a": "Tooling errors, fatigue and wear; cannot duplicate condylar movement exactly; cannot compensate for wrong records."}
+    ],
+    "cd_ch07_mounting_programming": [
+        {"q": "Mean value articulator dimensions?", "a": "Condylar shafts 110 mm apart, slots 30 deg, incisal table 5 deg on all sides."},
+        {"q": "Zeroing values?", "a": "TPR (Dentatus): HCI 40, LCI 20 deg. TP2 (Hanau Wide Vue): condylar track 30, Bennett 30 deg. Incisal table zero."},
+        {"q": "How is HCI set?", "a": "Seat the protrusive record: loosen the locknuts and move the upper member until rims seat, pin touches the table and stylus meets the protrusive point; read the angle."},
+        {"q": "Right lateral record sets which side?", "a": "The left condylar guidance, and vice versa."},
+        {"q": "When is incisal guidance set?", "a": "After the anterior try-in: protrusive (edge to edge incisors), then lateral wings (edge to edge canines)."}
     ]
 }

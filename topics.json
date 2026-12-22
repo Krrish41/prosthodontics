@@ -380,18 +380,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
-    "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 9,
-    "readingTime": "9 min read",
+    "id": "articulators-definitions-functions-requirements-limitations-classification",
+    "title": "Articulators: Definitions, Functions, Requirements, Limitations & Classification",
+    "category": "Complete Dentures: Articulation",
+    "readMinutes": 16,
+    "readingTime": "16 min read",
     "portal": "prosthodontics",
     "portalName": "Prosthodontics Pro",
     "paper": "Year IV \u00b7 Prosthodontics",
     "chapter": 21,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/articulators-definitions-functions-requirements-limitations-classification",
+    "order": 21,
+    "tags": [
+      "Complete Dentures: Articulation",
+      "prosthodontics",
+      "articulators-definitions-functions-requirements-limitations-classification"
+    ]
+  },
+  {
+    "id": "articulation-mean-value-semi-adjustable-articulators-mounting-of-casts-programming",
+    "title": "Articulation: Mean Value & Semi-adjustable Articulators, Mounting of Casts & Programming",
+    "category": "Complete Dentures: Articulation",
+    "readMinutes": 15,
+    "readingTime": "15 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 22,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/articulation-mean-value-semi-adjustable-articulators-mounting-of-casts-programming",
+    "order": 22,
+    "tags": [
+      "Complete Dentures: Articulation",
+      "prosthodontics",
+      "articulation-mean-value-semi-adjustable-articulators-mounting-of-casts-programming"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
+    "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 23,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/prosthodontics/#/topic/rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
-    "order": 21,
+    "order": 23,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "prosthodontics",
