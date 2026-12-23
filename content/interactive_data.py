@@ -4658,6 +4658,318 @@ CLASSIFICATION_PRESETS = {
                 "summary": "After lateral."
             }
         ]
+    },
+    "fpd_ch35_biologic_principles": {
+        "title": "Principles of Tooth Preparation (TPR p1919)",
+        "types": [
+            {
+                "name": "Biologic",
+                "badge": "Health of Tissues",
+                "hemodynamics": "Damage, Conservation, Margin",
+                "summary": "Protects pulp, neighbour, gingiva."
+            },
+            {
+                "name": "Mechanical",
+                "badge": "Holds and Lasts",
+                "hemodynamics": "Retention, Resistance, Durability",
+                "summary": "Geometry before cement."
+            },
+            {
+                "name": "Aesthetic",
+                "badge": "Natural Look",
+                "hemodynamics": "Partial, Metal-Ceramic, All-Ceramic",
+                "summary": "Never at the cost of health."
+            }
+        ]
+    },
+    "fpd_ch35_finish_lines_margins": {
+        "title": "Finish Line Configurations (TPR p1938)",
+        "types": [
+            {
+                "name": "Chamfer",
+                "badge": "Metal",
+                "hemodynamics": "Obtuse, Least Stress",
+                "summary": "Most conservative common line."
+            },
+            {
+                "name": "Heavy Chamfer",
+                "badge": "All-Ceramic",
+                "hemodynamics": "Larger Diamond",
+                "summary": "May leave an enamel lip."
+            },
+            {
+                "name": "Shoulder",
+                "badge": "Ceramic",
+                "hemodynamics": "Right Angle",
+                "summary": "Wide ledge; more tooth lost."
+            },
+            {
+                "name": "Shoulder With Bevel",
+                "badge": "Inlay, Onlay, Facial",
+                "hemodynamics": "Smaller Gap",
+                "summary": "Gold can be burnished."
+            },
+            {
+                "name": "Radial Shoulder",
+                "badge": "All-Ceramic",
+                "hemodynamics": "Rounded Inside",
+                "summary": "Less stress."
+            },
+            {
+                "name": "Sloped Shoulder",
+                "badge": "Facial, Metal-Ceramic",
+                "hemodynamics": "120 Degrees (TP2)",
+                "summary": "Obtuse shoulder."
+            },
+            {
+                "name": "Knife-Edge",
+                "badge": "Rarely Used",
+                "hemodynamics": "Thin",
+                "summary": "Tilted or convex teeth."
+            }
+        ]
+    },
+    "fpd_ch35_retention_resistance": {
+        "title": "Types of Retention (TP2 p587)",
+        "types": [
+            {
+                "name": "Sleeve",
+                "badge": "Primary",
+                "hemodynamics": "Opposing Walls",
+                "summary": "Complete crowns."
+            },
+            {
+                "name": "Wedge",
+                "badge": "Primary",
+                "hemodynamics": "Intracoronal",
+                "summary": "Inlays."
+            },
+            {
+                "name": "Secondary",
+                "badge": "Added Features",
+                "hemodynamics": "Pins, Boxes, Grooves",
+                "summary": "Overtapered or partial preparations."
+            }
+        ]
+    },
+    "fpd_ch35_structural_durability_instruments": {
+        "title": "Rotary Instruments (TPR p1964)",
+        "types": [
+            {
+                "name": "Diamond Stones",
+                "badge": "Cutting",
+                "hemodynamics": "Coarse",
+                "summary": "Depth grooves, gross reduction."
+            },
+            {
+                "name": "Carbide Burs",
+                "badge": "Finishing",
+                "hemodynamics": "Fluted",
+                "summary": "Grooves, offsets, smooth walls."
+            },
+            {
+                "name": "Twist Drills",
+                "badge": "Pinholes",
+                "hemodynamics": "0.6 mm",
+                "summary": "Small holes only."
+            }
+        ]
+    },
+    "fpd_ch35_complete_metal_crown": {
+        "title": "Types of Complete Crown (TPR p1968-1970)",
+        "types": [
+            {
+                "name": "All-Metal",
+                "badge": "Posterior",
+                "hemodynamics": "Chamfer",
+                "summary": "Least reduction."
+            },
+            {
+                "name": "Metal-Ceramic",
+                "badge": "Anterior and Posterior",
+                "hemodynamics": "Shoulder and Chamfer",
+                "summary": "Strength with aesthetics."
+            },
+            {
+                "name": "All-Ceramic",
+                "badge": "Mostly Anterior",
+                "hemodynamics": "Shoulder All Round",
+                "summary": "Best aesthetics."
+            }
+        ]
+    },
+    "fpd_ch35_metal_ceramic_anterior": {
+        "title": "Types of Metal-Ceramic Crown (TPR p1990)",
+        "types": [
+            {
+                "name": "Complete Ceramic Coverage",
+                "badge": "Like All-Ceramic",
+                "hemodynamics": "More Reduction",
+                "summary": "Ceramic on all sides."
+            },
+            {
+                "name": "Ceramic Facing",
+                "badge": "Labial Only",
+                "hemodynamics": "Wing Present",
+                "summary": "Lingual surface in metal."
+            }
+        ]
+    },
+    "fpd_ch35_metal_ceramic_posterior": {
+        "title": "Facial Finish Lines, Posterior (TPR p2020; TP2 p603)",
+        "types": [
+            {
+                "name": "Shoulder",
+                "badge": "Standard",
+                "hemodynamics": "1-1.5 mm",
+                "summary": "End-cutting diamond."
+            },
+            {
+                "name": "Radial Shoulder",
+                "badge": "TP2",
+                "hemodynamics": "Rounded Angle",
+                "summary": "RS-1 chisel."
+            },
+            {
+                "name": "Shoulder With Bevel",
+                "badge": "Optional",
+                "hemodynamics": "0.3 mm, 45 Degrees",
+                "summary": "Flame diamond tip."
+            }
+        ]
+    },
+    "fpd_ch35_all_ceramic": {
+        "title": "Causes of Half-Moon Fracture (TP2 p603)",
+        "types": [
+            {
+                "name": "Edge-to-Edge Bite",
+                "badge": "Occlusion",
+                "hemodynamics": "Labiogingival Stress",
+                "summary": "Check before choosing."
+            },
+            {
+                "name": "Cervical Fifth Contact",
+                "badge": "Occlusion",
+                "hemodynamics": "Lingual Load",
+                "summary": "Adjust the contact."
+            },
+            {
+                "name": "Short Crown",
+                "badge": "Tooth",
+                "hemodynamics": "Little Support",
+                "summary": "Choose metal-ceramic."
+            },
+            {
+                "name": "Overshortened Preparation",
+                "badge": "Operator",
+                "hemodynamics": "Little Support",
+                "summary": "Keep the length."
+            }
+        ]
+    },
+    "fpd_ch35_partial_veneer_posterior": {
+        "title": "Added Features of a Three-Quarter Crown (TPR p2046-2053)",
+        "types": [
+            {
+                "name": "Proximal Groove",
+                "badge": "1 mm",
+                "hemodynamics": "Retention, Resistance",
+                "summary": "Fissure bur."
+            },
+            {
+                "name": "Flare",
+                "badge": "Flat Plane",
+                "hemodynamics": "Marginal Integrity",
+                "summary": "Flame diamond."
+            },
+            {
+                "name": "Occlusal Offset",
+                "badge": "1 mm Ledge",
+                "hemodynamics": "Durability",
+                "summary": "Inverted V."
+            },
+            {
+                "name": "Buccal Bevel",
+                "badge": "0.5 mm",
+                "hemodynamics": "Marginal Integrity",
+                "summary": "Flame diamond."
+            }
+        ]
+    },
+    "fpd_ch35_partial_veneer_modifications": {
+        "title": "Types of Partial Veneer Crown (TPR p2054-2060)",
+        "types": [
+            {
+                "name": "Three-Quarter",
+                "badge": "Buccal Left",
+                "hemodynamics": "Mesial and Distal Grooves",
+                "summary": "Upper posteriors."
+            },
+            {
+                "name": "Mandibular",
+                "badge": "Buccal Cusp Covered",
+                "hemodynamics": "Occlusal Shoulder",
+                "summary": "Functional cusp."
+            },
+            {
+                "name": "Reverse",
+                "badge": "Lingual Left",
+                "hemodynamics": "Lingual Tilt",
+                "summary": "Lower molar."
+            },
+            {
+                "name": "Seven-Eighths",
+                "badge": "Mesiobuccal Left",
+                "hemodynamics": "Distobuccal Damage",
+                "summary": "Upper molar."
+            },
+            {
+                "name": "Proximal Half",
+                "badge": "Distal Left",
+                "hemodynamics": "Mesial Tilt",
+                "summary": "Good hygiene only."
+            }
+        ]
+    },
+    "fpd_ch35_partial_veneer_anterior": {
+        "title": "Canine and Incisor Forms (TPR p2065-2072; TP2 p611-613)",
+        "types": [
+            {
+                "name": "Canine",
+                "badge": "Two Planes",
+                "hemodynamics": "V Offset",
+                "summary": "Contrabevel allowed distally."
+            },
+            {
+                "name": "Incisor",
+                "badge": "One Concave Plane",
+                "hemodynamics": "Straight Offset",
+                "summary": "No contrabevel."
+            }
+        ]
+    },
+    "fpd_ch35_pin_pinledge": {
+        "title": "Pinledge Designs (TPR p2081)",
+        "types": [
+            {
+                "name": "Conventional",
+                "badge": "Single Tooth",
+                "hemodynamics": "Three Pinholes",
+                "summary": "No proximal cut."
+            },
+            {
+                "name": "Proximal Slice",
+                "badge": "Retainer",
+                "hemodynamics": "Connector Space",
+                "summary": "Slice is cut first."
+            },
+            {
+                "name": "Proximal Groove",
+                "badge": "Retainer",
+                "hemodynamics": "Most Retention",
+                "summary": "Groove replaces a pinhole."
+            }
+        ]
     }
 }
 
@@ -6890,6 +7202,182 @@ COMPARISON_PAIRS = [
                 "Six grids"
             ]
         ]
+    },
+    {
+        "id": "comp_ch35_chamfer_shoulder",
+        "title": "Chamfer vs Shoulder",
+        "table": [
+            [
+                "Chamfer",
+                "Metal margin",
+                "Half the diamond"
+            ],
+            [
+                "Shoulder",
+                "Ceramic margin",
+                "The whole diamond"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch35_supra_sub",
+        "title": "Supragingival vs Subgingival Margin",
+        "table": [
+            [
+                "Supragingival",
+                "Preferred",
+                "Easy to finish and clean"
+            ],
+            [
+                "Subgingival",
+                "Only if indicated",
+                "Gingival inflammation"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch35_retention_resistance",
+        "title": "Retention vs Resistance",
+        "table": [
+            [
+                "Retention",
+                "Along the path",
+                "Taper"
+            ],
+            [
+                "Resistance",
+                "Any other axis",
+                "Wall length"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch35_band_lip",
+        "title": "Matrix Band vs Lip of Enamel",
+        "table": [
+            [
+                "Matrix band",
+                "Metal",
+                "May perforate"
+            ],
+            [
+                "Lip of enamel",
+                "Own tooth",
+                "Preferred"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch35_mc_ac",
+        "title": "Metal-Ceramic vs All-Ceramic Incisor",
+        "table": [
+            [
+                "Metal-ceramic",
+                "Shoulder and chamfer",
+                "Wing present"
+            ],
+            [
+                "All-ceramic",
+                "Shoulder all round",
+                "No wing"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch35_full_partial",
+        "title": "Full vs Partial Veneer Crown",
+        "table": [
+            [
+                "Full veneer",
+                "1080",
+                "Most tooth lost"
+            ],
+            [
+                "Partial veneer",
+                "409-507",
+                "Pulp test possible"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch35_groove_box",
+        "title": "Proximal Groove vs Proximal Box",
+        "table": [
+            [
+                "Groove",
+                "1 mm wide",
+                "Conservative"
+            ],
+            [
+                "Box",
+                "1.3-1.7 mm wide",
+                "Damaged surface"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch35_offset_bevel",
+        "title": "Occlusal Offset vs Buccal Bevel",
+        "table": [
+            [
+                "Offset",
+                "1 mm ledge",
+                "Structural durability"
+            ],
+            [
+                "Bevel",
+                "0.5 mm",
+                "Marginal integrity"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch35_reverse_half",
+        "title": "Reverse Three-Quarter vs Proximal Half",
+        "table": [
+            [
+                "Reverse",
+                "Lingual tilt",
+                "Lingual surface left"
+            ],
+            [
+                "Proximal half",
+                "Mesial tilt",
+                "Distal surface left"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch35_canine_incisor",
+        "title": "Canine vs Incisor Three-Quarter",
+        "table": [
+            [
+                "Canine",
+                "V offset",
+                "Two lingual planes"
+            ],
+            [
+                "Incisor",
+                "Straight offset",
+                "One concave plane"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch35_slice_groove",
+        "title": "Pinledge: Slice vs Groove",
+        "table": [
+            [
+                "Slice",
+                "Connector space",
+                "Three pinholes"
+            ],
+            [
+                "Groove",
+                "More retention",
+                "Groove replaces a pinhole"
+            ]
+        ]
     }
 ]
 
@@ -7936,6 +8424,69 @@ SPOTTER_HOTSPOTS = [
         "clue": "Thin curved lines drawn by a stylus on a small grid near the condyle.",
         "diagnosis": "Pantogram.",
         "viva_pearl": "Programmes a fully adjustable articulator (TP2 p558)."
+    },
+    {
+        "id": "spot_ch35_lip",
+        "title": "Thin White Wall",
+        "clue": "A thin sliver of enamel stands between the cut tooth and its neighbour.",
+        "diagnosis": "Lip of enamel left for protection.",
+        "viva_pearl": "It is removed with a probe (TPR p1984)."
+    },
+    {
+        "id": "spot_ch35_lipping",
+        "title": "Sharp Edge at the Margin",
+        "clue": "A fragile ridge of enamel stands at the outer edge of a chamfer.",
+        "diagnosis": "Lipping.",
+        "viva_pearl": "More than half the diamond was sunk (TP2 p591)."
+    },
+    {
+        "id": "spot_ch35_jorgensen",
+        "title": "Falling Curve",
+        "clue": "A graph falls steeply at first and then flattens as the taper increases.",
+        "diagnosis": "Jorgensen's taper and retention curve.",
+        "viva_pearl": "Hyperbolic; 1955 (TPR p1941)."
+    },
+    {
+        "id": "spot_ch35_seating",
+        "title": "Slot on the Buccal Wall",
+        "clue": "A single 1 mm vertical groove in the middle of a prepared lower molar.",
+        "diagnosis": "Seating groove.",
+        "viva_pearl": "Stops rotation during cementation (TPR p1988)."
+    },
+    {
+        "id": "spot_ch35_wing",
+        "title": "Step Near the Contact",
+        "clue": "A small vertical step where a deep labial cut meets a shallow lingual cut.",
+        "diagnosis": "Wing of a metal-ceramic preparation.",
+        "viva_pearl": "Conserves tooth structure (TP2 p599)."
+    },
+    {
+        "id": "spot_ch35_halfmoon",
+        "title": "Curved Crack Near the Gum",
+        "clue": "A crescent-shaped break on the labial side of a jacket crown.",
+        "diagnosis": "Half-moon fracture.",
+        "viva_pearl": "Often in edge-to-edge occlusion (TP2 p603)."
+    },
+    {
+        "id": "spot_ch35_offset",
+        "title": "Inverted V on the Cusp",
+        "clue": "A narrow ledge joins two proximal grooves on an upper premolar.",
+        "diagnosis": "Occlusal offset.",
+        "viva_pearl": "Forms a reinforcing staple of metal (TP2 p608)."
+    },
+    {
+        "id": "spot_ch35_countersink",
+        "title": "Small Seat in the Distal Fossa",
+        "clue": "A tilted lower molar with an uncut distal surface and a small occlusal recess.",
+        "diagnosis": "Proximal half crown with countersink.",
+        "viva_pearl": "Resists mesial displacement (TPR p2060)."
+    },
+    {
+        "id": "spot_ch35_pinledge",
+        "title": "Three Tiny Holes",
+        "clue": "Lingual surface of an upper incisor with two ledges and three small holes.",
+        "diagnosis": "Conventional pinledge.",
+        "viva_pearl": "A nylon bristle keeps them parallel (TPR p2089)."
     }
 ]
 

@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests + Ch 21 Part 2 / TP2 Ch 18 Retainers, Denture Base and Artificial Teeth + Ch 22 / TP2 Ch 17 Diagnosis and Treatment Planning + Ch 23 / TP2 Ch 18 Surveying + Ch 24 / TP2 Ch 18 Principles and Design + Ch 25 / TP2 Ch 17 and Ch 19 Mouth Preparation + Ch 26 / TP2 Ch 20 Secondary Impressions and Master Cast + Ch 27 / TP2 Ch 21 Fabrication of Removable Partial Denture + Ch 28 / TP2 Ch 21 Denture Insertion + Ch 29 / TP2 Ch 23 Refitting and Repair + Ch 30 / TP2 Ch 22 Forms of Removable Partial Dentures + Fixed Partial Dentures Ch 31 / TP2 Ch 24 and Ch 30 Introduction + Ch 32 / TP2 Ch 25 Component Parts + Ch 33 / TP2 Ch 24, Ch 26 and Ch 28 Diagnosis and Treatment Planning + Ch 34 / TP2 Ch 27 Occlusion)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests + Ch 21 Part 2 / TP2 Ch 18 Retainers, Denture Base and Artificial Teeth + Ch 22 / TP2 Ch 17 Diagnosis and Treatment Planning + Ch 23 / TP2 Ch 18 Surveying + Ch 24 / TP2 Ch 18 Principles and Design + Ch 25 / TP2 Ch 17 and Ch 19 Mouth Preparation + Ch 26 / TP2 Ch 20 Secondary Impressions and Master Cast + Ch 27 / TP2 Ch 21 Fabrication of Removable Partial Denture + Ch 28 / TP2 Ch 21 Denture Insertion + Ch 29 / TP2 Ch 23 Refitting and Repair + Ch 30 / TP2 Ch 22 Forms of Removable Partial Dentures + Fixed Partial Dentures Ch 31 / TP2 Ch 24 and Ch 30 Introduction + Ch 32 / TP2 Ch 25 Component Parts + Ch 33 / TP2 Ch 24, Ch 26 and Ch 28 Diagnosis and Treatment Planning + Ch 34 / TP2 Ch 27 Occlusion + Ch 35 / TP2 Ch 29 Tooth Preparation)
 """
 
 CHAPTERS = [
@@ -551,6 +551,22 @@ CHAPTERS = [
 * **Kinematic bow** *(TP2)*: clutches, 13 mm, 20 mm opening, stylus spins. **Pantograph:** three planes.
 * **Full mouth** *(TP2)*: three impression sets; only condylar guidance is fixed.
 * **Grinding** *(TP2)*: centric fossa, working BULL, protrusive last; paste on flat teeth only. **L = H/8 + 12.**"""
+            },
+            {
+                "title": "38. Tooth Preparation (TPR Ch 35 p1916-2102 | TP2 Ch 29 p587-621)",
+                "content": """* **Principles:** biologic, mechanical, aesthetic. **Lip of enamel** protects the neighbour. Crest distance: 2 mm TPR, 3 mm TP2.
+* **Lines:** chamfer (metal, half sunk); shoulder (ceramic, fully sunk); radial shoulder and heavy chamfer (all-ceramic); bevel (burnish gold); knife-edge (rare). **Gap:** 10 microns metal, 50 ceramic.
+* **Taper:** 2.5-6.5 degrees, up to 15; TP2 4-10. **Jorgensen, 1955.** Check with **one eye, 30 cm**.
+* **Cements, retention:** resin, GIC, polycarboxylate, zinc phosphate, ZOE. **Resistance:** zinc phosphate moves above polycarboxylate.
+* **Clearance (functional / nonfunctional):** metal 1.5 / 1; metal-ceramic 1.5-2 / 1-1.5; all-ceramic 2. **Bevel** 45 degrees, 1.5 mm.
+* **All-metal:** axial 0.8-1, cervical 0.3-0.5; seating groove 1 mm; 2 mm wax.
+* **Metal-ceramic incisor:** incisal 2, labial 1.2-1.5 in two planes, fossa 0.8-1; shoulder, chamfer, **wing**.
+* **All-ceramic:** incisal 2, rest 1.5; shoulder all round. **Half-moon fracture.** Not in bruxism.
+* **Three-quarter:** occlusal, lingual, proximal, groove 1, flare, offset 1, bevel 0.5. Hard groove first.
+* **Types:** reverse (lingual tilt), seven-eighths (mesiobuccal left), proximal half (mesial tilt), lower (buccal cusps covered).
+* **Canine:** incisal 0.7; path along the labial surface; V offset; hatchet breaks the contact.
+* **Pinledge:** 2 ledges, 3 indentations, 3 pinholes; 0.6 mm drill; 2 mm TPR, 3 mm TP2; nylon bristle.
+* **Removal force:** 3/4 409, with grooves 471; 7/8 418, 507; complete 1080."""
             }
         ],
         "comparisons": [],
