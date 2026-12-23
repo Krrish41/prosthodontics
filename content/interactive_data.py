@@ -3956,6 +3956,174 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Two parts; complex."
             }
         ]
+    },
+    "fpd_ch31_definitions_indications": {
+        "title": "Fixed Restorations (TPR p1704-1705; TP2 p510-511)",
+        "types": [
+            {
+                "name": "Crown",
+                "badge": "Extracoronal",
+                "hemodynamics": "Full or Partial Veneer",
+                "summary": "Surrounds all or part of the tooth."
+            },
+            {
+                "name": "Laminate Veneer",
+                "badge": "Facial Surface",
+                "hemodynamics": "Etched Enamel",
+                "summary": "Thin, bonded, for aesthetics."
+            },
+            {
+                "name": "Resin-Bonded",
+                "badge": "Lingual Surface",
+                "hemodynamics": "Minimal Preparation",
+                "summary": "FPD luted to etched enamel."
+            },
+            {
+                "name": "Radicular Retained",
+                "badge": "Post and Core",
+                "hemodynamics": "Root Canal Space",
+                "summary": "For endodontically treated teeth."
+            },
+            {
+                "name": "Inlay and Onlay",
+                "badge": "Intracoronal",
+                "hemodynamics": "Onlay Covers Cusps",
+                "summary": "Gold alloy or ceramic."
+            }
+        ]
+    },
+    "fpd_ch31_classification": {
+        "title": "TP2 Sub-divisions: Abutment Condition (TP2 p518-519)",
+        "types": [
+            {
+                "name": "Sub-division I",
+                "badge": "Ideal",
+                "hemodynamics": "Healthy Tooth",
+                "summary": "Good support."
+            },
+            {
+                "name": "Sub-division II",
+                "badge": "Tilted",
+                "hemodynamics": "Change Design",
+                "summary": "Or correct the tilt."
+            },
+            {
+                "name": "Sub-division III",
+                "badge": "Weak",
+                "hemodynamics": "Periodontal Loss",
+                "summary": "Takes less load."
+            },
+            {
+                "name": "Sub-division IV",
+                "badge": "Damaged",
+                "hemodynamics": "Good Bone",
+                "summary": "Inlay, onlay or dowel core."
+            },
+            {
+                "name": "Sub-division V",
+                "badge": "Implant",
+                "hemodynamics": "Modified Design",
+                "summary": "Implant abutment."
+            }
+        ]
+    },
+    "fpd_ch31_designs_connector_abutment": {
+        "title": "Location of Abutment (TPR p1715)",
+        "types": [
+            {
+                "name": "Conventional",
+                "badge": "Both Sides",
+                "hemodynamics": "Adjacent",
+                "summary": "Majority of FPDs."
+            },
+            {
+                "name": "Cantilever",
+                "badge": "One Side",
+                "hemodynamics": "Adjacent",
+                "summary": "Torque on the abutment."
+            },
+            {
+                "name": "Spring Cantilever",
+                "badge": "One Side",
+                "hemodynamics": "Not Adjacent",
+                "summary": "Palatal bar; diastema cases."
+            }
+        ]
+    },
+    "fpd_ch31_fixed_removable_andrews": {
+        "title": "Removable Parts in a Bridge (TPR p1717; TP2 p625-626)",
+        "types": [
+            {
+                "name": "Fixed Removable",
+                "badge": "Dentist Removes",
+                "hemodynamics": "Screws and Copings",
+                "summary": "Saves the bridge if one abutment fails."
+            },
+            {
+                "name": "Andrews Bridge",
+                "badge": "Bar and Sleeve",
+                "hemodynamics": "Teeth With Flange",
+                "summary": "For severe vertical ridge loss."
+            }
+        ]
+    },
+    "fpd_ch31_types_by_material": {
+        "title": "FPDs by Material (TPR p1721-1722)",
+        "types": [
+            {
+                "name": "All Metal",
+                "badge": "Posterior",
+                "hemodynamics": "Strongest",
+                "summary": "Not aesthetic."
+            },
+            {
+                "name": "Metal-Ceramic",
+                "badge": "PFM",
+                "hemodynamics": "Full or Facing",
+                "summary": "Strong with good aesthetics."
+            },
+            {
+                "name": "All Ceramic",
+                "badge": "Metal Free",
+                "hemodynamics": "Large Connectors",
+                "summary": "Best aesthetics, brittle."
+            },
+            {
+                "name": "Resin Facing",
+                "badge": "Beads or Loops",
+                "hemodynamics": "Metal Edge",
+                "summary": "Wears and discolours."
+            },
+            {
+                "name": "Acrylic, Composite, FRC",
+                "badge": "Provisional",
+                "hemodynamics": "TPR",
+                "summary": "TP2 also describes FRC bridges."
+            }
+        ]
+    },
+    "fpd_ch31_provisional_splints": {
+        "title": "FPDs by Duration (TPR p1725-1726)",
+        "types": [
+            {
+                "name": "Provisional",
+                "badge": "Acrylic",
+                "hemodynamics": "Temporary Cement",
+                "summary": "Until the definitive one is ready."
+            },
+            {
+                "name": "Long-Term Temporary",
+                "badge": "Strengthened Acrylic",
+                "hemodynamics": "Weeks to Months",
+                "summary": "Weak teeth or healing period."
+            },
+            {
+                "name": "Definitive",
+                "badge": "Ceramic or Metal",
+                "hemodynamics": "Final Phase",
+                "summary": "Serves for a longer period."
+            }
+        ]
     }
 }
 
@@ -5751,6 +5919,86 @@ COMPARISON_PAIRS = [
                 "3 mm | Poor strength"
             ]
         ]
+    },
+    {
+        "id": "comp_ch31_fixedfixed_vs_movable",
+        "title": "Fixed-Fixed vs Fixed-Movable FPD",
+        "table": [
+            [
+                "Fixed-fixed",
+                "All connectors rigid",
+                "Parallel preparations | Not on a pier"
+            ],
+            [
+                "Fixed-movable",
+                "One or more nonrigid",
+                "Pier, tilted, weak abutments"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch31_cantilever_vs_spring",
+        "title": "Cantilever vs Spring Cantilever",
+        "table": [
+            [
+                "Cantilever",
+                "Abutment beside the space",
+                "Torque on the abutment"
+            ],
+            [
+                "Spring cantilever",
+                "Abutment away from the space",
+                "Palatal bar | Diastema"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch31_ceramic_vs_resin_facing",
+        "title": "Ceramic Facing vs Resin Facing",
+        "table": [
+            [
+                "Ceramic",
+                "Chemical bond",
+                "Can cover the incisal edge"
+            ],
+            [
+                "Resin",
+                "Beads or loops",
+                "Metal incisal edge | Wears"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch31_unilateral_vs_crossarch",
+        "title": "Unilateral vs Cross-Arch Splint",
+        "table": [
+            [
+                "Unilateral",
+                "One segment",
+                "Poor against buccolingual force"
+            ],
+            [
+                "Cross-arch",
+                "Crosses the midline",
+                "Resists all directions"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch31_inlay_vs_onlay",
+        "title": "Inlay vs Onlay",
+        "table": [
+            [
+                "Inlay",
+                "Medium lesion",
+                "Within the crown"
+            ],
+            [
+                "Onlay",
+                "Wide MOD lesion",
+                "Inlay plus occlusal veneer"
+            ]
+        ]
     }
 ]
 
@@ -6657,6 +6905,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Anterior metal part with bars running back to separate posterior saddles.",
         "diagnosis": "Disjunct denture.",
         "viva_pearl": "The connecting bar acts as a stress breaker (TPR p1696)."
+    },
+    {
+        "id": "spot_ch31_spring",
+        "title": "Palatal Bar to a Single Incisor",
+        "clue": "Metal bar running over the palate from a premolar crown to an upper central incisor.",
+        "diagnosis": "Spring cantilever fixed partial denture.",
+        "viva_pearl": "Used to keep a diastema; not for the mandible (TPR p1715-1716)."
+    },
+    {
+        "id": "spot_ch31_andrews",
+        "title": "Bar Between Two Crowns",
+        "clue": "Two cemented crowns joined by a bar, with a separate set of teeth on a pink flange.",
+        "diagnosis": "Andrews bridge.",
+        "viva_pearl": "For extensive ridge loss; the sleeve clips onto the bar (TPR p1717)."
+    },
+    {
+        "id": "spot_ch31_resin_facing",
+        "title": "Tooth-Coloured Facing, Metal Edge",
+        "clue": "Crown with a tooth-coloured labial surface and metal showing at the incisal edge.",
+        "diagnosis": "Metal crown with resin facing.",
+        "viva_pearl": "Contact must be on metal; resin wears (TPR p1721-1722)."
+    },
+    {
+        "id": "spot_ch31_telescope",
+        "title": "Gold Cap Under a Crown",
+        "clue": "Thin gold coping cemented on a tipped tooth, with a second crown that slides over it.",
+        "diagnosis": "Telescopic crown.",
+        "viva_pearl": "Introduced by Peeso in 1916 (TP2 p630)."
     }
 ]
 
