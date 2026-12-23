@@ -7115,6 +7115,64 @@ def generate_svg_schematic(ch_id, title):
             </g>
             </svg>'''
 
+    elif "rpd_ch29_need_relining" in ch_id:
+        return '''<svg viewBox="0 0 820 474" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="474" fill="#0b1329" stroke="none" stroke-width="0" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">DOES THIS DENTURE NEED RELINING? (TPR p1617-1621; TP2 p499-501)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="384" height="288" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">ALGINATE TEST</text>
+            <path d="M20 176 H196 Q230 178 250 196 Q300 206 366 200 V252 H20 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M20 214 H366 V252 H20 Z" fill="#d6b98c" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M40 112 Q46 104 52 113 Q58 104 64 112 Q69 136 63 174 Q61 209 52 224 Q43 209 41 174 Q35 136 40 112 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M78 116 Q85 108 92 117 Q99 108 106 116 Q112 138 104 174 Q102 209 92 224 Q82 209 80 174 Q72 138 78 116 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M120 118 Q128 110 136 119 Q144 110 152 118 Q159 139 150 174 Q148 209 136 224 Q124 209 122 174 Q113 139 120 118 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M163 120 Q172 112 180 121 Q188 112 197 120 Q204 140 195 174 Q192 209 180 224 Q168 209 165 174 Q156 140 163 120 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M206 170 Q230 168 252 176 Q290 184 356 178 V200 Q300 206 250 196 Q230 178 206 176 Z" fill="#fbbf24" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M206 158 H356 V178 Q290 184 252 176 Q230 168 206 170 Z" fill="#fb7185" stroke="#be123c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M218 126 Q225 118 232 127 Q239 118 246 126 Q252 138 244 160 Q242 162 232 163 Q222 162 220 160 Q212 138 218 126 Z" fill="#fde68a" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M256 126 Q263 118 270 127 Q277 118 284 126 Q290 138 282 160 Q280 162 270 163 Q260 162 258 160 Q250 138 256 126 Z" fill="#fde68a" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M296 126 Q303 118 310 127 Q317 118 324 126 Q330 138 322 160 Q320 162 310 163 Q300 162 298 160 Q290 138 296 126 Z" fill="#fde68a" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M336 180 L336.0 195.0" fill="none" stroke="#4ade80" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M336.0 200.0 L331.6 191.0 L340.4 191.0 Z" fill="#4ade80" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M336.0 180.0 L340.4 189.0 L331.6 189.0 Z" fill="#4ade80" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="300" y="238" fill="#14532d" font-size="14" text-anchor="middle" font-weight="700">2 to 3 mm</text><text x="192" y="66" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="500">Alginate (yellow) fills the gap</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect x="0" y="0" width="384" height="288" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">PRESSURE TEST</text>
+            <path d="M20 176 H196 Q230 178 250 196 Q300 206 366 200 V252 H20 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M20 214 H366 V252 H20 Z" fill="#d6b98c" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M40 112 Q46 104 52 113 Q58 104 64 112 Q69 136 63 174 Q61 209 52 224 Q43 209 41 174 Q35 136 40 112 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M78 116 Q85 108 92 117 Q99 108 106 116 Q112 138 104 174 Q102 209 92 224 Q82 209 80 174 Q72 138 78 116 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M120 118 Q128 110 136 119 Q144 110 152 118 Q159 139 150 174 Q148 209 136 224 Q124 209 122 174 Q113 139 120 118 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M163 120 Q172 112 180 121 Q188 112 197 120 Q204 140 195 174 Q192 209 180 224 Q168 209 165 174 Q156 140 163 120 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M206 162 L356 178 V198 Q290 202 250 192 Q230 176 206 174 Z" fill="#fb7185" stroke="#be123c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M218 130 Q225 122 232 131 Q239 122 246 130 Q252 142 244 164 Q242 166 232 167 Q222 166 220 164 Q212 142 218 130 Z" fill="#fde68a" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M256 135 Q263 127 270 136 Q277 127 284 135 Q290 147 282 169 Q280 171 270 172 Q260 171 258 169 Q250 147 256 135 Z" fill="#fde68a" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M296 140 Q303 132 310 141 Q317 132 324 140 Q330 152 322 174 Q320 176 310 177 Q300 176 298 174 Q290 152 296 140 Z" fill="#fde68a" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M206 166 Q150 150 104 104 L62 90" fill="none" stroke="#94a3b8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M44 86 H72 V94 H44 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M338 82 L338.0 127.0" fill="none" stroke="#ef4444" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M338.0 132.0 L333.6 123.0 L342.4 123.0 Z" fill="#ef4444" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="338" y="72" fill="#ef4444" font-size="14" text-anchor="middle" font-weight="700">Press</text><path d="M58 90 L58.0 105.0" fill="none" stroke="#4ade80" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M58.0 110.0 L53.6 101.0 L62.4 101.0 Z" fill="#4ade80" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M58.0 90.0 L62.4 99.0 L53.6 99.0 Z" fill="#4ade80" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="120" y="58" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">Rest lifts 2 mm or more</text><circle cx="180" cy="118" r="5" fill="#fbbf24" stroke="none" stroke-width="1.5"/><text x="212" y="104" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="500">Fulcrum</text>
+            </g>
+            <g transform="translate(20, 346)">
+            <rect x="0" y="0" width="780" height="114" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">RELINING IN SHORT</text>
+            <text x="20" y="54" fill="#fbbf24" font-size="14" text-anchor="start" font-weight="500">Mobile crest: zinc oxide eugenol</text><text x="20" y="74" fill="#4ade80" font-size="14" text-anchor="start" font-weight="500">Firm ridge: polysulphide, silicone, wax</text><text x="20" y="94" fill="#cbd5e1" font-size="14" text-anchor="start" font-weight="500">Hold the framework on the teeth, not the base down</text><text x="420" y="54" fill="#cbd5e1" font-size="14" text-anchor="start" font-weight="500">Laboratory: heat cure resin, better quality</text><text x="420" y="74" fill="#fb923c" font-size="14" text-anchor="start" font-weight="500">Chairside: 12 to 15 minutes, porous, temporary</text><text x="420" y="94" fill="#cbd5e1" font-size="14" text-anchor="start" font-weight="500">Framework does not fit: new denture</text>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch29_rebasing_reconstruction" in ch_id:
+        return '''<svg viewBox="0 0 820 504" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="504" fill="#0b1329" stroke="none" stroke-width="0" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">RELINE, REBASE, RECONSTRUCT (GREEN IS NEW) (TPR p1618-1624)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="780" height="330" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">SECTION THROUGH THE SADDLE</text>
+            <path d="M54 250 Q58 168 90 148 Q128 132 164 148 Q198 168 202 250 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M80 250 Q86 190 106 172 Q128 162 150 172 Q170 190 176 250 Z" fill="#d6b98c" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M38 222 Q40 150 86 112 H170 Q216 150 218 222 L203 222 Q198 166 164 146 Q128 130 90 146 Q58 166 53 222 Z" fill="#fb7185" stroke="#475569" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M44 222 Q50 160 89 138 Q128 120 166 138 Q206 160 212 222 L203 222 Q198 166 164 146 Q128 130 90 146 Q58 166 53 222 Z" fill="#4ade80" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M116 126 H140" fill="none" stroke="#94a3b8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M106 70 Q117 62 128 71 Q139 62 150 70 Q159 87 147 116 Q144 120 128 122 Q112 120 109 116 Q97 87 106 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><text x="128" y="56" fill="#7dd3fc" font-size="14" text-anchor="middle" font-weight="700">RELINE</text><text x="128" y="276" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Tissue surface only</text><text x="128" y="296" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Base in good condition</text><text x="128" y="316" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Laboratory or chairside</text><path d="M316 250 Q320 168 352 148 Q390 132 426 148 Q460 168 464 250 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M342 250 Q348 190 368 172 Q390 162 412 172 Q432 190 438 250 Z" fill="#d6b98c" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M300 222 Q302 150 348 112 H432 Q478 150 480 222 L465 222 Q460 166 426 146 Q390 130 352 146 Q320 166 315 222 Z" fill="#4ade80" stroke="#475569" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M356 112 H424 L420 120 H360 Z" fill="#fb7185" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M378 126 H402" fill="none" stroke="#94a3b8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M368 70 Q379 62 390 71 Q401 62 412 70 Q421 87 409 116 Q406 120 390 122 Q374 120 371 116 Q359 87 368 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><text x="390" y="56" fill="#7dd3fc" font-size="14" text-anchor="middle" font-weight="700">REBASE</text><text x="390" y="276" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Almost the entire base</text><text x="390" y="296" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Short, fractured, stained</text><text x="390" y="316" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Laboratory only</text><path d="M578 250 Q582 168 614 148 Q652 132 688 148 Q722 168 726 250 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M604 250 Q610 190 630 172 Q652 162 674 172 Q694 190 700 250 Z" fill="#d6b98c" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M562 222 Q564 150 610 112 H694 Q740 150 742 222 L727 222 Q722 166 688 146 Q652 130 614 146 Q582 166 577 222 Z" fill="#4ade80" stroke="#475569" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M640 126 H664" fill="none" stroke="#94a3b8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M630 70 Q641 62 652 71 Q663 62 674 70 Q683 87 671 116 Q668 120 652 122 Q636 120 633 116 Q621 87 630 70 Z" fill="#4ade80" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><text x="652" y="56" fill="#7dd3fc" font-size="14" text-anchor="middle" font-weight="700">RECONSTRUCTION</text><text x="652" y="276" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Base and teeth</text><text x="652" y="296" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Extensive damage, worn teeth</text><text x="652" y="316" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Resin heated off, sandblast</text>
+            </g>
+            <g transform="translate(20, 388)">
+            <rect x="0" y="0" width="780" height="102" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">JUNCTION OF OLD AND NEW RESIN (TP2 p501-502)</text>
+            <rect x="30" y="46" width="90" height="40" fill="#fb7185" stroke="none" stroke-width="0" rx="0"/><rect x="120" y="46" width="90" height="40" fill="#4ade80" stroke="none" stroke-width="0" rx="0"/><text x="226" y="60" fill="#7dd3fc" font-size="13.5" text-anchor="start" font-weight="500">Butt joint, 90 degrees</text><text x="226" y="80" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Front: line shows less</text><path d="M420 46 H500 Q520 66 500 86 H420 Z" fill="#fb7185" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M500 46 H600 V86 H500 Q520 66 500 46 Z" fill="#4ade80" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="616" y="60" fill="#7dd3fc" font-size="13.5" text-anchor="start" font-weight="500">Rounded joint</text><text x="616" y="80" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Stronger (TP2)</text>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch29_repair" in ch_id:
+        return '''<svg viewBox="0 0 820 494" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="494" fill="#0b1329" stroke="none" stroke-width="0" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">REPAIR OF A PARTIAL DENTURE (TPR p1625-1631; TP2 p502-506)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="384" height="288" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">FRACTURED BASE</text>
+            <rect x="30" y="200" width="324" height="40" fill="#e7d3b1" stroke="#92400e" stroke-width="1.4" rx="4"/><path d="M44 200 Q60 120 110 104 H172 V118 L160 122 V140 L172 144 V158 L160 162 V180 L172 184 V200 Z" fill="#fb7185" stroke="#be123c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M340 200 Q324 120 274 104 H212 V118 L224 122 V140 L212 144 V158 L224 162 V180 L212 184 V200 Z" fill="#fb7185" stroke="#be123c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M172 104 H212 V118 L224 122 V140 L212 144 V158 L224 162 V180 L212 184 V200 H172 V184 L160 180 V162 L172 158 V144 L160 140 V122 L172 118 Z" fill="#fbbf24" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M82 68 Q89 60 96 69 Q103 60 110 68 Q116 82 108 106 Q106 108 96 109 Q86 108 84 106 Q76 82 82 68 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M120 68 Q127 60 134 69 Q141 60 148 68 Q154 82 146 106 Q144 108 134 109 Q124 108 122 106 Q114 82 120 68 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M236 68 Q243 60 250 69 Q257 60 264 68 Q270 82 262 106 Q260 108 250 109 Q240 108 238 106 Q230 82 236 68 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M274 68 Q281 60 288 69 Q295 60 302 68 Q308 82 300 106 Q298 108 288 109 Q278 108 276 106 Q268 82 274 68 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M192 74 L192.0 95.0" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M192.0 100.0 L187.6 91.0 L196.4 91.0 Z" fill="#fbbf24" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="192" y="62" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="500">Resin sprinkled on</text><text x="192" y="225" fill="#78350f" font-size="13.5" text-anchor="middle" font-weight="700">Stone cast keeps the relationship</text><text x="192" y="264" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Dovetailed edges hold the new resin</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect x="0" y="0" width="384" height="288" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">ADDING A TOOTH TO A LINGUAL PLATE</text>
+            <path d="M106 210 Q112 112 192 104 Q272 112 278 210 L262 212 Q256 132 192 126 Q128 132 122 212 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="84" cy="146" r="14" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/><circle cx="101" cy="116" r="14" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/><circle cx="124" cy="92" r="14" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/><circle cx="178" cy="67" r="14" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/><circle cx="206" cy="67" r="14" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/><circle cx="234" cy="76" r="14" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/><circle cx="260" cy="92" r="14" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/><circle cx="283" cy="116" r="14" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/><circle cx="300" cy="146" r="14" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/><path d="M154 108 Q138 88 148 74 Q162 82 164 106" fill="none" stroke="#fbbf24" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="150" cy="76" r="15" fill="none" stroke="#4ade80" stroke-width="2.4"/><text x="192" y="234" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="500">Yellow: loop soldered</text><text x="192" y="254" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">to the lingual plate</text><text x="192" y="274" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">Green: site of new tooth</text>
+            </g>
+            <g transform="translate(20, 346)">
+            <rect x="0" y="0" width="780" height="134" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">OTHER REPAIRS</text>
+            <text x="20" y="54" fill="#fbbf24" font-size="14" text-anchor="start" font-weight="500">Clasp arm: wrought wire in acrylic (simplest)</text><text x="20" y="74" fill="#cbd5e1" font-size="14" text-anchor="start" font-weight="500">Clasp: solder wire, or new cast clasp (definitive)</text><text x="20" y="94" fill="#cbd5e1" font-size="14" text-anchor="start" font-weight="500">Distorted frame: cut, index, solder</text><text x="20" y="114" fill="#ef4444" font-size="14" text-anchor="start" font-weight="500">Rest: deepen the seat first</text><text x="420" y="54" fill="#cbd5e1" font-size="14" text-anchor="start" font-weight="500">New minor connector: 18-gauge loops, finish lines</text><text x="420" y="74" fill="#cbd5e1" font-size="14" text-anchor="start" font-weight="500">New denture tooth: lingual access, 2 mm relief</text><text x="420" y="94" fill="#cbd5e1" font-size="14" text-anchor="start" font-weight="500">Lost fragment: rebase</text><text x="420" y="114" fill="#cbd5e1" font-size="14" text-anchor="start" font-weight="500">Crown under a clasp: impression with denture in</text>
+            </g>
+            </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -7665,6 +7723,18 @@ LAYMAN_ANALOGIES = {
     "rpd_ch28_instructions_postinsertion_problems": {
         "title": "Breaking In New Shoes",
         "analogy": "New shoes need the right way of putting on, a few days of patience and a quick visit to the cobbler if they rub."
+    },
+    "rpd_ch29_need_relining": {
+        "title": "A Seesaw With Sunken Ground",
+        "analogy": "When the ground sinks under one end of a plank, that end drops and the other end rises. The ridge sinks, the base drops and the indirect retainer lifts."
+    },
+    "rpd_ch29_rebasing_reconstruction": {
+        "title": "Repairing a Sofa",
+        "analogy": "You can change the cover, change the cushion, or keep only the frame. These are relining, rebasing and reconstruction."
+    },
+    "rpd_ch29_repair": {
+        "title": "Mending a Broken Cup",
+        "analogy": "Fit the pieces first, hold them still, then glue. If a piece is lost you must build that part again."
     }
 }
 
@@ -8930,5 +9000,44 @@ FLASHCARDS = {
         {"q": "Cheek biting with correct teeth?", "a": "Round lower buccal cusps."},
         {"q": "Speech adaptation?", "a": "1 to 2 weeks."},
         {"q": "Most common cause of looseness?", "a": "Ill-fitting prosthesis."}
+    ],
+    "rpd_ch29_need_relining": [
+        {"q": "Check before any refit?", "a": "Framework fit."},
+        {"q": "Dentures relined routinely?", "a": "Mandibular class I and II."},
+        {"q": "Alginate test limit?", "a": "2 to 3 mm; TP2 2 mm or more."},
+        {"q": "Indirect retainer lift?", "a": "2 mm or more."},
+        {"q": "Thin alginate mix?", "a": "1 scoop, 2 measures of hot water (TP2)."},
+        {"q": "Mobile crest?", "a": "Zinc oxide eugenol."},
+        {"q": "Firm ridge?", "a": "Polysulphide, silicone or wax."},
+        {"q": "What is held during setting?", "a": "Framework against the abutments."},
+        {"q": "Outer surface protected by?", "a": "Adhesive tape."},
+        {"q": "Mouth cure time?", "a": "12 to 15 minutes."},
+        {"q": "Chairside reline is used for?", "a": "Temporary situations."}
+    ],
+    "rpd_ch29_rebasing_reconstruction": [
+        {"q": "Rebase replaces?", "a": "The base; teeth are kept."},
+        {"q": "Where is it done?", "a": "Laboratory only."},
+        {"q": "Three special indications?", "a": "Short, fractured or stained base."},
+        {"q": "Border trimmed by?", "a": "2 mm."},
+        {"q": "Border material?", "a": "Modelling plastic."},
+        {"q": "Joint in front?", "a": "Butt joint, 90 degrees."},
+        {"q": "Joint for strength?", "a": "Rounded (TP2)."},
+        {"q": "Reconstruction replaces?", "a": "Base and teeth."},
+        {"q": "Resin removed by?", "a": "Heat, then sandblasting."},
+        {"q": "Framework stays in the mouth?", "a": "Loosen clasps; repeat (TP2)."}
+    ],
+    "rpd_ch29_repair": [
+        {"q": "Simple repair?", "a": "No impression."},
+        {"q": "Complex repair?", "a": "Impression and cast."},
+        {"q": "Fragments joined with?", "a": "Sticky wax."},
+        {"q": "Edges shaped as?", "a": "Dovetails."},
+        {"q": "Fragment lost?", "a": "Rebase."},
+        {"q": "Ridge lap relief?", "a": "At least 2 mm."},
+        {"q": "Access for a new tooth?", "a": "Lingual."},
+        {"q": "Most common metal repair?", "a": "Retentive clasp arm."},
+        {"q": "Lingual bar breaks where?", "a": "Junction with the lattice."},
+        {"q": "Wire loops?", "a": "18 gauge."},
+        {"q": "Rest fracture cause?", "a": "Shallow rest seat."},
+        {"q": "Platinum foil?", "a": "0.001 inch (TP2)."}
     ]
 }

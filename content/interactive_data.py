@@ -3657,6 +3657,69 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Repeat, adjust or correct."
             }
         ]
+    },
+    "rpd_ch29_need_relining": {
+        "title": "Impression Material for a Reline (TPR p1619)",
+        "types": [
+            {
+                "name": "Zinc Oxide Eugenol",
+                "badge": "Mobile Tissue",
+                "hemodynamics": "Free Flowing",
+                "summary": "Crest of the ridge."
+            },
+            {
+                "name": "Polysulphide, Silicone, Wax",
+                "badge": "Firm Ridge",
+                "hemodynamics": "Dense Tissue",
+                "summary": "Mouth temperature wax."
+            },
+            {
+                "name": "Tissue Conditioner",
+                "badge": "Both",
+                "hemodynamics": "Distorts Easily",
+                "summary": "Use with care."
+            }
+        ]
+    },
+    "rpd_ch29_rebasing_reconstruction": {
+        "title": "Levels of Refitting (TPR p1618-1624)",
+        "types": [
+            {
+                "name": "Relining",
+                "badge": "Surface",
+                "hemodynamics": "Base Is Sound",
+                "summary": "Laboratory or chairside."
+            },
+            {
+                "name": "Rebasing",
+                "badge": "Whole Base",
+                "hemodynamics": "Short, Fractured, Stained",
+                "summary": "Laboratory only."
+            },
+            {
+                "name": "Reconstruction",
+                "badge": "Base and Teeth",
+                "hemodynamics": "Extensive Damage",
+                "summary": "Framework is reused."
+            }
+        ]
+    },
+    "rpd_ch29_repair": {
+        "title": "Types of Repair (TPR p1625)",
+        "types": [
+            {
+                "name": "Simple",
+                "badge": "No Impression",
+                "hemodynamics": "Base, Teeth, Facings",
+                "summary": "Autopolymerizing resin or cement."
+            },
+            {
+                "name": "Complex",
+                "badge": "Impression and Cast",
+                "hemodynamics": "Clasp, Connector, Rest",
+                "summary": "Mostly soldered."
+            }
+        ]
     }
 }
 
@@ -5276,6 +5339,70 @@ COMPARISON_PAIRS = [
                 "Add resin"
             ]
         ]
+    },
+    {
+        "id": "comp_ch29_lab_vs_chairside",
+        "title": "Laboratory vs Chairside Reline",
+        "table": [
+            [
+                "Laboratory",
+                "Heat cure resin",
+                "Better quality"
+            ],
+            [
+                "Chairside",
+                "Autopolymerizing",
+                "Porous | Temporary"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch29_reline_vs_rebase",
+        "title": "Relining vs Rebasing of an RPD",
+        "table": [
+            [
+                "Relining",
+                "Tissue surface",
+                "Base is sound"
+            ],
+            [
+                "Rebasing",
+                "Whole base",
+                "Short, fractured or stained"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch29_rebase_vs_reconstruct",
+        "title": "Rebasing vs Reconstruction",
+        "table": [
+            [
+                "Rebasing",
+                "Teeth kept",
+                "Border moulding"
+            ],
+            [
+                "Reconstruction",
+                "Teeth replaced",
+                "Framework picked up in alginate"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch29_simple_vs_complex",
+        "title": "Simple vs Complex Repair",
+        "table": [
+            [
+                "Simple",
+                "No impression",
+                "Base and teeth"
+            ],
+            [
+                "Complex",
+                "Impression and cast",
+                "Metal parts"
+            ]
+        ]
     }
 ]
 
@@ -6105,6 +6232,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Pencil mark around a red area beside a denture border.",
         "diagnosis": "Indelible pencil marking of a sore spot.",
         "viva_pearl": "It transfers to the denture base (TPR p1608)."
+    },
+    {
+        "id": "spot_ch29_alginate",
+        "title": "Set Alginate Under a Saddle",
+        "clue": "Partial denture turned over, with a layer of alginate 3 mm thick on the tissue side.",
+        "diagnosis": "Test showing the need for a reline.",
+        "viva_pearl": "Two to three millimetres is the indication (TPR p1617)."
+    },
+    {
+        "id": "spot_ch29_dovetail",
+        "title": "Notched Fracture Line",
+        "clue": "Two pieces of pink base on a stone cast with interlocking cuts along the break.",
+        "diagnosis": "Dovetailed fracture ready for repair resin.",
+        "viva_pearl": "The cuts hold the new resin (TPR p1625)."
+    },
+    {
+        "id": "spot_ch29_tape",
+        "title": "Tape on the Outside of a Denture",
+        "clue": "Partial denture with adhesive tape on its polished surface and fresh resin inside.",
+        "diagnosis": "Chairside reline.",
+        "viva_pearl": "Tape keeps resin off the outer surface (TPR p1620)."
+    },
+    {
+        "id": "spot_ch29_facing",
+        "title": "Chipped Porcelain on a Metal Backing",
+        "clue": "Denture incisor with metal showing where the porcelain has broken away.",
+        "diagnosis": "Fractured porcelain facing.",
+        "viva_pearl": "Replace the whole facing with the same shade and mould (TPR p1627)."
     }
 ]
 

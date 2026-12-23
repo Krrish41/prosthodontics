@@ -2451,18 +2451,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
-    "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 32,
-    "readingTime": "32 min read",
+    "id": "refitting-i-need-for-refitting-relining",
+    "title": "Refitting I: Need for Refitting & Relining",
+    "category": "Removable Partial Dentures: Refitting and Repair",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
     "portal": "prosthodontics",
     "portalName": "Prosthodontics Pro",
     "paper": "Year IV \u00b7 Prosthodontics",
     "chapter": 130,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/refitting-i-need-for-refitting-relining",
+    "order": 130,
+    "tags": [
+      "Removable Partial Dentures: Refitting and Repair",
+      "prosthodontics",
+      "refitting-i-need-for-refitting-relining"
+    ]
+  },
+  {
+    "id": "refitting-ii-rebasing-reconstruction",
+    "title": "Refitting II: Rebasing & Reconstruction",
+    "category": "Removable Partial Dentures: Refitting and Repair",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 131,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/refitting-ii-rebasing-reconstruction",
+    "order": 131,
+    "tags": [
+      "Removable Partial Dentures: Refitting and Repair",
+      "prosthodontics",
+      "refitting-ii-rebasing-reconstruction"
+    ]
+  },
+  {
+    "id": "repair-of-removable-partial-dentures",
+    "title": "Repair of Removable Partial Dentures",
+    "category": "Removable Partial Dentures: Refitting and Repair",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 132,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/repair-of-removable-partial-dentures",
+    "order": 132,
+    "tags": [
+      "Removable Partial Dentures: Refitting and Repair",
+      "prosthodontics",
+      "repair-of-removable-partial-dentures"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
+    "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 33,
+    "readingTime": "33 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 133,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/prosthodontics/#/topic/rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
-    "order": 130,
+    "order": 133,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "prosthodontics",
