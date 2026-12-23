@@ -6214,6 +6214,69 @@ def generate_svg_schematic(ch_id, title):
             </g>
             </svg>'''
 
+    elif "rpd_ch22_history_examination" in ch_id:
+        return '''<svg viewBox="0 0 820 416" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="416" fill="#0b1329" rx="12"/>
+<text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">THE DIAGNOSTIC PATHWAY (TPR p1285-1300; TP2 p313-319)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="356" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">FROM COMPLAINT TO PLAN</text>
+            <rect x="52" y="44" width="280" height="30" rx="6" fill="#17294d" stroke="#38bdf8" stroke-width="1.4"/><text x="192.0" y="63.5" fill="#f8fafc" font-size="12.5" text-anchor="middle">Chief complaint and concerns</text><path d="M192.0 74 V83" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="52" y="83" width="280" height="30" rx="6" fill="#17294d" stroke="#38bdf8" stroke-width="1.4"/><text x="192.0" y="102.5" fill="#f8fafc" font-size="12.5" text-anchor="middle">History: general, medical, dental</text><path d="M192.0 113 V122" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="52" y="122" width="280" height="30" rx="6" fill="#17294d" stroke="#38bdf8" stroke-width="1.4"/><text x="192.0" y="141.5" fill="#f8fafc" font-size="12.5" text-anchor="middle">Preliminary examination (1st visit)</text><path d="M192.0 152 V161" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="52" y="161" width="280" height="30" rx="6" fill="#17294d" stroke="#38bdf8" stroke-width="1.4"/><text x="192.0" y="180.5" fill="#f8fafc" font-size="12.5" text-anchor="middle">Radiographs: OPG and periapical</text><path d="M192.0 191 V200" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="52" y="200" width="280" height="30" rx="6" fill="#17294d" stroke="#fbbf24" stroke-width="1.4"/><text x="192.0" y="219.5" fill="#f8fafc" font-size="12.5" text-anchor="middle">Diagnostic casts: survey and mount</text><path d="M192.0 230 V239" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="52" y="239" width="280" height="30" rx="6" fill="#17294d" stroke="#fbbf24" stroke-width="1.4"/><text x="192.0" y="258.5" fill="#f8fafc" font-size="12.5" text-anchor="middle">Definitive examination (2nd visit)</text><path d="M192.0 269 V278" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="52" y="278" width="280" height="30" rx="6" fill="#17294d" stroke="#22c55e" stroke-width="1.4"/><text x="192.0" y="297.5" fill="#f8fafc" font-size="12.5" text-anchor="middle">Derived diagnosis</text><path d="M192.0 308 V317" fill="none" stroke="#22c55e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="52" y="317" width="280" height="30" rx="6" fill="#17294d" stroke="#22c55e" stroke-width="1.4"/><text x="192.0" y="336.5" fill="#f8fafc" font-size="12.5" text-anchor="middle">Treatment plan: six phases</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="356" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">WHAT TO CHECK ON AN ABUTMENT</text>
+            <path d="M20 178 Q50 170 78 178 H140 Q170 170 200 178 V300 H20 Z" fill="#d6b48a" stroke="#92704a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M20 160 Q56 148 76 140 L77 176 Q50 170 20 178 Z" fill="#be5a6e" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M200 160 Q164 148 144 140 L141 176 Q170 170 200 178 Z" fill="#be5a6e" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M70 92 Q70 62 92 64 Q108 74 124 64 Q148 62 148 92 Q150 122 140 146 L134 236 Q128 250 122 236 L112 172 Q109 164 106 172 L96 236 Q90 250 84 236 L78 146 Q68 122 70 92 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="134" cy="84" r="8" fill="#7c2d12" stroke="none" stroke-width="1.4"/><circle cx="109" cy="178" r="5" fill="#fca5a5" stroke="none" stroke-width="1.4"/><path d="M218 78 L146 83 M153.3 86.3 L146 83 L152.7 78.7" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M218 128 L150 142 M157.6 144.3 L150 142 L156.1 136.8" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M218 178 L117 178 M124.0 181.8 L117 178 L124.0 174.2" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M218 228 L164 186 M167.2 193.3 L164 186 L171.9 187.3" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M218 278 L136 240 M140.8 246.4 L136 240 L144.0 239.5" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><text x="224" y="82" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Caries, restorations</text><text x="224" y="132" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Pocket depth</text><text x="224" y="182" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Furcation</text><text x="224" y="232" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Bone level</text><text x="224" y="282" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Root length, form</text><text x="192" y="332" fill="#a7f3d0" font-size="13" text-anchor="middle" font-weight="700">Also: vitality, mobility, occlusion</text>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch22_diagnostic_impressions_casts" in ch_id:
+        return '''<svg viewBox="0 0 820 504" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="504" fill="#0b1329" rx="12"/>
+<text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">DIAGNOSTIC CAST: DIMENSIONS AND BASE (TPR p1315-1318; TP2 p317)</text>
+            <g transform="translate(20, 46)">
+            <rect width="780" height="190" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CROSS-SECTION</text>
+            <path d="M60 176 V84 H92 Q94 112 106 112 Q118 110 118 76 L112 52 Q126 44 140 52 L148 92 Q160 128 192 128 H588 Q620 128 632 92 L640 52 Q654 44 668 52 L662 76 Q662 110 674 112 Q686 112 688 84 H720 V176 Z" fill="#86c99a" stroke="#166534" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M390 130 V174 M385 138 L390 130 L395 138 M385 166 L390 174 L395 166" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><text x="402" y="158" fill="#0b1329" font-size="13.5" text-anchor="start" font-weight="700">10 mm at the thinnest point</text><path d="M60 72 H92 M60 66 V78 M92 66 V78" fill="none" stroke="#fbbf24" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><text x="76" y="58" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">3 mm</text><path d="M688 72 H720 M688 66 V78 M720 66 V78" fill="none" stroke="#fbbf24" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><text x="704" y="58" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">3 mm</text><text x="390" y="72" fill="#a7f3d0" font-size="13" text-anchor="middle" font-weight="700">Thinnest point: centre of the palate, or depth of the lingual sulcus</text><text x="390" y="96" fill="#f8fafc" font-size="13" text-anchor="middle">Land area 2-3 mm (TPR), 3 mm (TP2)</text>
+            </g>
+            <g transform="translate(20, 248)">
+            <rect width="384" height="244" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">MAXILLARY BASE: SEVEN SIDES</text>
+            <path d="M192 48 L272 92 L288 158 L246 196 H138 L96 158 L112 92 Z" fill="#17294d" stroke="#e2e8f0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M130 176 Q116 84 192 78 Q268 84 254 176" fill="none" stroke="#94a3b8" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/><text x="146" y="64" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">1</text><text x="238" y="64" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">2</text><text x="292" y="124" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">3</text><text x="272" y="186" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">4</text><text x="192" y="214" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">5</text><text x="112" y="186" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">6</text><text x="92" y="124" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">7</text><text x="192" y="236" fill="#a7f3d0" font-size="13" text-anchor="middle" font-weight="700">Two front surfaces meet at the midline</text>
+            </g>
+            <g transform="translate(416, 248)">
+            <rect width="384" height="244" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">MANDIBULAR BASE: SIX SIDES</text>
+            <path d="M108 92 Q192 26 276 92 L288 158 L246 196 H138 L96 158 Z" fill="#17294d" stroke="#e2e8f0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M130 176 Q116 92 192 84 Q268 92 254 176" fill="none" stroke="#94a3b8" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/><text x="192" y="52" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">1</text><text x="294" y="124" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">2</text><text x="272" y="186" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">3</text><text x="192" y="214" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">4</text><text x="112" y="186" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">5</text><text x="90" y="124" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">6</text><text x="192" y="150" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">Tongue space flat</text><text x="192" y="236" fill="#a7f3d0" font-size="13" text-anchor="middle" font-weight="700">One curve, canine to canine</text>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch22_treatment_planning" in ch_id:
+        return '''<svg viewBox="0 0 820 574" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="574" fill="#0b1329" rx="12"/>
+<text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">SIX PHASES OF TREATMENT PLANNING (TPR p1320-1321; TP2 p318-325)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="300" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">TPR REFERENCE</text>
+            <rect x="24" y="44" width="336" height="32" rx="6" fill="#17294d" stroke="#38bdf8" stroke-width="1.4"/><text x="192.0" y="64.5" fill="#f8fafc" font-size="13" text-anchor="middle">I  Emergency, data, design and plan</text><path d="M192.0 76 V85" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="24" y="85" width="336" height="32" rx="6" fill="#17294d" stroke="#38bdf8" stroke-width="1.4"/><text x="192.0" y="105.5" fill="#f8fafc" font-size="13" text-anchor="middle">II  Mouth preparation</text><path d="M192.0 117 V126" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="24" y="126" width="336" height="32" rx="6" fill="#17294d" stroke="#38bdf8" stroke-width="1.4"/><text x="192.0" y="146.5" fill="#f8fafc" font-size="13" text-anchor="middle">III  Abutments, impression, master cast</text><path d="M192.0 158 V167" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="24" y="167" width="336" height="32" rx="6" fill="#17294d" stroke="#fbbf24" stroke-width="1.4"/><text x="192.0" y="187.5" fill="#f8fafc" font-size="13" text-anchor="middle">IV  Fabrication</text><path d="M192.0 199 V208" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="24" y="208" width="336" height="32" rx="6" fill="#17294d" stroke="#22c55e" stroke-width="1.4"/><text x="192.0" y="228.5" fill="#f8fafc" font-size="13" text-anchor="middle">V  Insertion and instructions</text><path d="M192.0 240 V249" fill="none" stroke="#22c55e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="24" y="249" width="336" height="32" rx="6" fill="#17294d" stroke="#22c55e" stroke-width="1.4"/><text x="192.0" y="269.5" fill="#f8fafc" font-size="13" text-anchor="middle">VI  Maintenance and recall</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="300" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">TP2 REFERENCE</text>
+            <rect x="24" y="44" width="336" height="32" rx="6" fill="#17294d" stroke="#38bdf8" stroke-width="1.4"/><text x="192.0" y="64.5" fill="#f8fafc" font-size="13" text-anchor="middle">I  Data, emergency, type of prosthesis</text><path d="M192.0 76 V85" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="24" y="85" width="336" height="32" rx="6" fill="#17294d" stroke="#38bdf8" stroke-width="1.4"/><text x="192.0" y="105.5" fill="#f8fafc" font-size="13" text-anchor="middle">II  Preprosthetic preparation, impression</text><path d="M192.0 117 V126" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="24" y="126" width="336" height="32" rx="6" fill="#17294d" stroke="#38bdf8" stroke-width="1.4"/><text x="192.0" y="146.5" fill="#f8fafc" font-size="13" text-anchor="middle">III  Designing the RPD</text><path d="M192.0 158 V167" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="24" y="167" width="336" height="32" rx="6" fill="#17294d" stroke="#38bdf8" stroke-width="1.4"/><text x="192.0" y="187.5" fill="#f8fafc" font-size="13" text-anchor="middle">IV  Prosthetic preparation, impression</text><path d="M192.0 199 V208" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="24" y="208" width="336" height="32" rx="6" fill="#17294d" stroke="#fbbf24" stroke-width="1.4"/><text x="192.0" y="228.5" fill="#f8fafc" font-size="13" text-anchor="middle">V  Fabrication</text><path d="M192.0 240 V249" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="24" y="249" width="336" height="32" rx="6" fill="#17294d" stroke="#22c55e" stroke-width="1.4"/><text x="192.0" y="269.5" fill="#f8fafc" font-size="13" text-anchor="middle">VI  Insertion, management, recall</text>
+            </g>
+            <g transform="translate(20, 358)">
+            <rect width="384" height="204" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">MOCK SURGERY ON THE CAST</text>
+            <path d="M40 190 V120 Q58 118 72 102 Q60 74 88 54 Q128 40 164 58 Q184 80 176 118 Q184 150 214 160 V190 Z" fill="#86c99a" stroke="#166534" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M72 102 Q60 74 88 54 Q82 80 84 118 Q78 112 72 102 Z" fill="#fca5a5" stroke="#7f1d1d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M84 46 V150" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/><text x="232" y="66" fill="#cbd5e1" font-size="13" text-anchor="start" font-weight="700">Tuberosity</text><text x="232" y="92" fill="#f8fafc" font-size="13" text-anchor="start">1. Mark the height</text><text x="232" y="112" fill="#f8fafc" font-size="13" text-anchor="start">    of contour</text><text x="232" y="132" fill="#f8fafc" font-size="13" text-anchor="start">2. Gauge the undercut</text><text x="232" y="152" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">3. Scrape the cast</text><text x="232" y="172" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">4. Shaded part =</text><text x="232" y="192" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">    surgery needed</text><text x="14" y="62" fill="#fca5a5" font-size="12" text-anchor="start" font-weight="700">Undercut</text>
+            </g>
+            <g transform="translate(416, 358)">
+            <rect width="384" height="204" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">DECISIONS TO REMEMBER</text>
+            <text x="24" y="62" fill="#7dd3fc" font-size="13" text-anchor="start" font-weight="700">Maximum tilt</text><text x="24" y="87" fill="#7dd3fc" font-size="13" text-anchor="start" font-weight="700">Posterior teeth remain</text><text x="24" y="112" fill="#7dd3fc" font-size="13" text-anchor="start" font-weight="700">Centric stops missing</text><text x="24" y="137" fill="#7dd3fc" font-size="13" text-anchor="start" font-weight="700">Primary impression</text><text x="24" y="162" fill="#7dd3fc" font-size="13" text-anchor="start" font-weight="700">Primary cast</text><text x="24" y="187" fill="#7dd3fc" font-size="13" text-anchor="start" font-weight="700">No Phase II needed</text><text x="196" y="62" fill="#f8fafc" font-size="13" text-anchor="start">10 degrees</text><text x="196" y="87" fill="#f8fafc" font-size="13" text-anchor="start">Intercuspal position</text><text x="196" y="112" fill="#f8fafc" font-size="13" text-anchor="start">Centric relation</text><text x="196" y="137" fill="#f8fafc" font-size="13" text-anchor="start">6 weeks after surgery</text><text x="196" y="162" fill="#f8fafc" font-size="13" text-anchor="start">Dental plaster</text><text x="196" y="187" fill="#f8fafc" font-size="13" text-anchor="start">Use diagnostic cast</text>
+            </g>
+            </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -6624,6 +6687,18 @@ LAYMAN_ANALOGIES = {
     "rpd_ch21_tooth_replacements": {
         "title": "Hanging a Picture",
         "analogy": "A normal picture is glued to the wall, a facing is a poster on a steel plate, a tube tooth slides on a peg, and a RAP is cast around a hook. How much wall you have decides which one you use."
+    },
+    "rpd_ch22_history_examination": {
+        "title": "Checking a House Before Adding a Floor",
+        "analogy": "A builder checks the old pillars, the soil and the pipes before adding a floor. The remaining teeth are the pillars, the bone is the soil, and general health is the plumbing."
+    },
+    "rpd_ch22_diagnostic_impressions_casts": {
+        "title": "A Footprint in Wet Sand",
+        "analogy": "A footprint is accurate only for a short time. Fill it with plaster at once and you keep the foot forever. Alginate is the same: pour it within 12 minutes."
+    },
+    "rpd_ch22_treatment_planning": {
+        "title": "Planning a Journey",
+        "analogy": "You fix the destination first, then the route, then the stops. If a road is already clear you skip the repair. The six phases work in the same way."
     }
 }
 
@@ -7460,5 +7535,42 @@ FLASHCARDS = {
         {"q": "Which cannot be relined?", "a": "Facings, tube teeth, RAPs."},
         {"q": "Metal pontics are used where?", "a": "Posterior teeth only."},
         {"q": "Cover for a chrome occlusal surface?", "a": "Tooth-coloured resin."}
+    ],
+    "rpd_ch22_history_examination": [
+        {"q": "Clinical diagnosis includes?", "a": "Personality evaluation, clinical and radiographic examination."},
+        {"q": "Diabetes in the mouth?", "a": "Xerostomia, macroglossia, rapid periodontal breakdown."},
+        {"q": "Denture material in epilepsy?", "a": "Must be radiopaque."},
+        {"q": "Drug causing gingival hypertrophy?", "a": "Diphenylhydantoin."},
+        {"q": "Side effect of antihypertensives?", "a": "Postural hypotension; dry mouth."},
+        {"q": "Atropine is contraindicated in?", "a": "Cardiac disease, prostatic hypertrophy, glaucoma."},
+        {"q": "Worse prognosis: caries or periodontal loss?", "a": "Periodontal loss."},
+        {"q": "Definitive examination is done when?", "a": "Second appointment, with radiographs and mounted casts."},
+        {"q": "Index for mobility and breakdown?", "a": "Russell's index (TP2)."},
+        {"q": "Mobility that can be reversed?", "a": "From trauma from occlusion."}
+    ],
+    "rpd_ch22_diagnostic_impressions_casts": [
+        {"q": "Alginate W:P ratio?", "a": "38 mL:16 g (TPR); 40 mL:15 g (TP2)."},
+        {"q": "Reactor in alginate?", "a": "Calcium sulphate, 16%."},
+        {"q": "Accelerator?", "a": "Potassium titanium fluoride, 3%."},
+        {"q": "Largest component?", "a": "Diatomaceous earth, 60%."},
+        {"q": "Tray clearance?", "a": "5-7 mm (TPR); 2 mm (TP2)."},
+        {"q": "Spatulation?", "a": "45 seconds, figure of eight."},
+        {"q": "Pour within?", "a": "12 minutes."},
+        {"q": "Stone and water?", "a": "150 g to 42 mL."},
+        {"q": "First layer of stone?", "a": "6-8 mm."},
+        {"q": "Separate the cast at?", "a": "45-60 minutes."},
+        {"q": "Base thickness?", "a": "10 mm at the thinnest point."},
+        {"q": "Sides of the bases?", "a": "Seven maxillary, six mandibular."}
+    ],
+    "rpd_ch22_treatment_planning": [
+        {"q": "Two ways to evaluate a cast?", "a": "Survey it and mount it."},
+        {"q": "Mock surgery?", "a": "Reducing the cast to find the surgical reduction needed."},
+        {"q": "Limit of altering the path?", "a": "10 degrees."},
+        {"q": "Centric stops missing: which position?", "a": "Intercuspation in harmony with centric relation."},
+        {"q": "Phases of treatment?", "a": "Six."},
+        {"q": "Insertion is which phase?", "a": "V (TPR), VI (TP2)."},
+        {"q": "Design is made in?", "a": "Phase I (TPR), Phase III (TP2)."},
+        {"q": "Primary cast is used for?", "a": "Designing the RPD."},
+        {"q": "Wait after surgery?", "a": "At least six weeks."}
     ]
 }

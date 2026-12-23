@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests + Ch 21 Part 2 / TP2 Ch 18 Retainers, Denture Base and Artificial Teeth)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests + Ch 21 Part 2 / TP2 Ch 18 Retainers, Denture Base and Artificial Teeth + Ch 22 / TP2 Ch 17 Diagnosis and Treatment Planning)
 """
 
 CHAPTERS = [
@@ -350,6 +350,19 @@ CHAPTERS = [
 * **Indirect retainer:** stops **rotation**; far from the fulcrum line. **Class I** both first premolars; **Class II** opposite first premolar. Lifts on pressing the base: **reline**.
 * **Base:** metal-acrylic (commonest, distal extension, relinable); metal (tooth-supported, deep bite). Acrylic **1.5 mm** *(TP2)*.
 * **Teeth:** acrylic commonest; facing for deep bite; tube tooth for one premolar; RAP for restricted space; metal posterior only."""
+            },
+            {
+                "title": "25. Diagnosis & Treatment Planning (TPR Ch 22 p1282-1321 | TP2 Ch 17 p313-320, p325)",
+                "content": """* **Clinical diagnosis:** personality, clinical, radiographic. **Derived:** diagnostic cast, surveyed and mounted.
+* **Diabetes:** xerostomia, macroglossia, periodontal breakdown. **Epilepsy:** radiopaque materials. **Atropine:** not in cardiac disease, prostatic hypertrophy, glaucoma.
+* **Periodontal tooth loss:** worse prognosis than caries. Choose rest seat abutments **before** restoring them.
+* **Alginate:** soluble alginate 15, calcium sulphate 16, zinc oxide 4, potassium titanium fluoride 3, diatomaceous earth 60, sodium phosphate 2%. **38 mL:16 g** *(TPR)*, **40 mL:15 g** *(TP2)*.
+* **Tray:** 5-7 mm clearance *(TPR)*, at least 2 mm *(TP2)*; tuberosity and retromolar pad covered. Seat far side, front, near side.
+* **Pour within 12 min;** 150 g:42 mL; 6-8 mm first layer; second pour at 10-12 min; separate at **45-60 min**.
+* **Base 10 mm;** land area 2-3 mm; **seven** sides above, **six** below.
+* **Mock surgery** on the cast. Tilt no more than **10 degrees**.
+* **Few centric stops:** intercuspation in harmony with centric relation.
+* **Six phases:** insertion is V *(TPR)* or VI *(TP2)*. Primary impression **six weeks** after surgery."""
             }
         ],
         "comparisons": [],

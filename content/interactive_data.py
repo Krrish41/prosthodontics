@@ -2588,6 +2588,135 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Acrylic window for aesthetics."
             }
         ]
+    },
+    "rpd_ch22_history_examination": {
+        "title": "Systemic Diseases That Affect Treatment (TPR p1287-1289)",
+        "types": [
+            {
+                "name": "Diabetes",
+                "badge": "Systemic",
+                "hemodynamics": "Periodontal Breakdown",
+                "summary": "Xerostomia, macroglossia, slow healing."
+            },
+            {
+                "name": "Arthritis",
+                "badge": "Systemic",
+                "hemodynamics": "Joint Changes",
+                "summary": "Jaw relation is hard to record."
+            },
+            {
+                "name": "Anaemia",
+                "badge": "Systemic",
+                "hemodynamics": "Pale, Sore Mucosa",
+                "summary": "Denture is harder to wear."
+            },
+            {
+                "name": "Epilepsy",
+                "badge": "Systemic",
+                "hemodynamics": "Aspiration Risk",
+                "summary": "Radiopaque materials only."
+            },
+            {
+                "name": "Cardiovascular Disease",
+                "badge": "Systemic",
+                "hemodynamics": "Medical Approval",
+                "summary": "Five conditions need consent first."
+            },
+            {
+                "name": "Cancer Therapy",
+                "badge": "Systemic",
+                "hemodynamics": "Mucosal Irritation",
+                "summary": "Xerostomia and infections."
+            },
+            {
+                "name": "Transmissible Disease",
+                "badge": "Systemic",
+                "hemodynamics": "Blood, Saliva, Aerosol",
+                "summary": "Risk to clinic and laboratory."
+            }
+        ]
+    },
+    "rpd_ch22_diagnostic_impressions_casts": {
+        "title": "Components of Alginate (TPR p1303; TP2 p316)",
+        "types": [
+            {
+                "name": "Soluble Alginate",
+                "badge": "15%",
+                "hemodynamics": "Gel Former",
+                "summary": "Potassium, or sodium (TP2)."
+            },
+            {
+                "name": "Calcium Sulphate",
+                "badge": "16%",
+                "hemodynamics": "Reactor",
+                "summary": "Forms insoluble calcium alginate."
+            },
+            {
+                "name": "Diatomaceous Earth",
+                "badge": "60%",
+                "hemodynamics": "Filler",
+                "summary": "The largest part."
+            },
+            {
+                "name": "Zinc Oxide",
+                "badge": "4%",
+                "hemodynamics": "Filler",
+                "summary": "The second filler."
+            },
+            {
+                "name": "Potassium Titanium Fluoride",
+                "badge": "3%",
+                "hemodynamics": "Accelerator",
+                "summary": "Speeds the set."
+            },
+            {
+                "name": "Sodium Phosphate",
+                "badge": "2%",
+                "hemodynamics": "Retarder",
+                "summary": "Gives working time."
+            }
+        ]
+    },
+    "rpd_ch22_treatment_planning": {
+        "title": "Phases of Treatment (TPR p1320-1321)",
+        "types": [
+            {
+                "name": "Phase I",
+                "badge": "Diagnosis",
+                "hemodynamics": "Emergency, Data, Design",
+                "summary": "Pain and infection come first."
+            },
+            {
+                "name": "Phase II",
+                "badge": "Preparation",
+                "hemodynamics": "Mouth Preparation",
+                "summary": "Preprosthetic stage in TP2."
+            },
+            {
+                "name": "Phase III",
+                "badge": "Preparation",
+                "hemodynamics": "Abutments, Final Impression",
+                "summary": "TP2 makes the design here."
+            },
+            {
+                "name": "Phase IV",
+                "badge": "Laboratory",
+                "hemodynamics": "Fabrication",
+                "summary": "Phase V in TP2."
+            },
+            {
+                "name": "Phase V",
+                "badge": "Clinical",
+                "hemodynamics": "Insertion, Instructions",
+                "summary": "Phase VI in TP2."
+            },
+            {
+                "name": "Phase VI",
+                "badge": "Follow-up",
+                "hemodynamics": "Maintenance, Recall",
+                "summary": "Its own phase only in TPR."
+            }
+        ]
     }
 }
 
@@ -3583,6 +3712,54 @@ COMPARISON_PAIRS = [
                 "Anterior deep bite | Strongest"
             ]
         ]
+    },
+    {
+        "id": "comp_ch22_clinical_vs_derived",
+        "title": "Clinical vs Derived Diagnosis",
+        "table": [
+            [
+                "Clinical",
+                "Examines the patient",
+                "Personality, clinical, radiographs | Probe and tester"
+            ],
+            [
+                "Derived",
+                "Analyses collected data",
+                "Diagnostic cast | Surveyor and articulator"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch22_maxillary_vs_mandibular_cast",
+        "title": "Maxillary vs Mandibular Dentulous Cast",
+        "table": [
+            [
+                "Maxillary",
+                "Seven sides",
+                "Two front surfaces | 10 mm at the palate"
+            ],
+            [
+                "Mandibular",
+                "Six sides",
+                "One front curve | 10 mm at the lingual sulcus"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch22_diagnostic_vs_primary_cast",
+        "title": "Diagnostic vs Primary Cast",
+        "table": [
+            [
+                "Diagnostic",
+                "Before the plan",
+                "Diagnosis, mock surgery | Dental stone"
+            ],
+            [
+                "Primary",
+                "After preprosthetic preparation",
+                "Design of the RPD | Dental plaster"
+            ]
+        ]
     }
 ]
 
@@ -4146,6 +4323,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Denture premolar with a vertical hole in its ridge surface, and a metal post on the framework.",
         "diagnosis": "Tube tooth.",
         "viva_pearl": "For a single premolar; cannot be relined (TPR p1277-1278)."
+    },
+    {
+        "id": "spot_ch22_macroglossia_diabetes",
+        "title": "Loose Teeth, Dry Mouth",
+        "clue": "Partially edentulous patient with a dry mouth, large tongue and rapid bone loss.",
+        "diagnosis": "Uncontrolled diabetes.",
+        "viva_pearl": "Bruises easily and heals slowly, so the denture is less comfortable (TPR p1287)."
+    },
+    {
+        "id": "spot_ch22_cast_base",
+        "title": "Seven-Sided Base",
+        "clue": "Dentulous cast whose base has two front surfaces meeting at the midline.",
+        "diagnosis": "Trimmed maxillary diagnostic cast.",
+        "viva_pearl": "The mandibular base has six sides (TP2 p317)."
+    },
+    {
+        "id": "spot_ch22_extended_tray",
+        "title": "Tray With Wax at the Back",
+        "clue": "Perforated stock tray with red wax added along its posterior border.",
+        "diagnosis": "Stock tray extended with baseplate wax.",
+        "viva_pearl": "Green stick compound is the alternative (TPR p1307)."
+    },
+    {
+        "id": "spot_ch22_mock_surgery",
+        "title": "Scraped Tuberosity on a Cast",
+        "clue": "Knife in a surveyor removes stone from the buccal side of the tuberosity.",
+        "diagnosis": "Mock surgery.",
+        "viva_pearl": "Shows how much surgical reduction is needed (TP2 p318)."
     }
 ]
 

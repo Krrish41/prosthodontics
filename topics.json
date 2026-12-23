@@ -1786,18 +1786,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
-    "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 25,
-    "readingTime": "25 min read",
+    "id": "diagnosis-i-history-examination-for-a-removable-partial-denture",
+    "title": "Diagnosis I: History & Examination for a Removable Partial Denture",
+    "category": "Removable Partial Dentures: Diagnosis and Treatment Planning",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
     "portal": "prosthodontics",
     "portalName": "Prosthodontics Pro",
     "paper": "Year IV \u00b7 Prosthodontics",
     "chapter": 95,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/diagnosis-i-history-examination-for-a-removable-partial-denture",
+    "order": 95,
+    "tags": [
+      "Removable Partial Dentures: Diagnosis and Treatment Planning",
+      "prosthodontics",
+      "diagnosis-i-history-examination-for-a-removable-partial-denture"
+    ]
+  },
+  {
+    "id": "diagnosis-ii-diagnostic-impressions-diagnostic-casts",
+    "title": "Diagnosis II: Diagnostic Impressions & Diagnostic Casts",
+    "category": "Removable Partial Dentures: Diagnosis and Treatment Planning",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 96,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/diagnosis-ii-diagnostic-impressions-diagnostic-casts",
+    "order": 96,
+    "tags": [
+      "Removable Partial Dentures: Diagnosis and Treatment Planning",
+      "prosthodontics",
+      "diagnosis-ii-diagnostic-impressions-diagnostic-casts"
+    ]
+  },
+  {
+    "id": "diagnosis-iii-derived-diagnosis-treatment-planning",
+    "title": "Diagnosis III: Derived Diagnosis & Treatment Planning",
+    "category": "Removable Partial Dentures: Diagnosis and Treatment Planning",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 97,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/diagnosis-iii-derived-diagnosis-treatment-planning",
+    "order": 97,
+    "tags": [
+      "Removable Partial Dentures: Diagnosis and Treatment Planning",
+      "prosthodontics",
+      "diagnosis-iii-derived-diagnosis-treatment-planning"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
+    "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 26,
+    "readingTime": "26 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 98,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/prosthodontics/#/topic/rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
-    "order": 95,
+    "order": 98,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "prosthodontics",
