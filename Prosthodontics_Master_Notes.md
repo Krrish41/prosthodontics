@@ -76,7 +76,9 @@
 71. [Removable Partial Dentures II: Indications & Contraindications](#rpd_ch18_indications_contraindications) - *Removable Partial Dentures: Introduction*
 72. [Removable Partial Dentures III: Steps in Fabrication of a Cast Partial Denture](#rpd_ch18_fabrication_steps) - *Removable Partial Dentures: Introduction*
 73. [Removable Partial Dentures IV: Overview of Component Parts](#rpd_ch18_component_parts_overview) - *Removable Partial Dentures: Introduction*
-74. [Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+74. [Sequelae of Partial Edentulism](#rpd_ch19_sequelae_tooth_loss) - *Removable Partial Dentures: Sequelae of Partial Edentulism*
+75. [Tipped Molars & Supraerupted Teeth: Classification & Management](#rpd_ch19_tipped_supraerupted_teeth) - *Removable Partial Dentures: Sequelae of Partial Edentulism*
+76. [Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -15688,7 +15690,7 @@ Draw an impression with wax filling the tooth spaces and stone above it. Beside 
 
 <a id='rpd_ch18_definitions_types'></a>
 ## Removable Partial Dentures I: Definitions, Terminology & Types
-**Category:** Removable Partial Dentures: Introduction | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+**Category:** Removable Partial Dentures: Introduction | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
 
 ### High-Yield Key Points
 - A removable partial denture (RPD) replaces some teeth in a partially dentate arch and can be removed and replaced at will (GPT8, TPR p999).
@@ -15712,6 +15714,7 @@ Draw an impression with wax filling the tooth spaces and stone above it. Beside 
 #### 1. Likely Exam Questions & Core Definitions
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
+
 * **Long Essay (15 Marks):** Define removable partial denture. Classify removable partial dentures and describe the types of temporary partial dentures.
 * **Short Notes (5 Marks each):** (a) Temporary removable partial dentures; (b) Acrylic versus cast partial dentures; (c) Distal extension partial denture; (d) Retention, support and stability.
 * **Brief Answers (2 Marks each):** (1) Define abutment; (2) What is a gum stripper? (3) Appliance versus prosthesis; (4) Cast versus model; (5) Define cross-arch stabilization.
@@ -15742,6 +15745,7 @@ Removable prosthodontics is divided into **complete** denture and **partial** de
 2. **Attachment retained:** prefabricated attachments give retention.
 
 ### Extracoronal and Intracoronal
+
 | Point | Extracoronal partial denture | Intracoronal partial denture |
 | :--- | :--- | :--- |
 | **Retentive part** | External; **encircles** the existing teeth *(TP2 p286)* | Internal; **locked within** the tooth *(TP2 p286)* |
@@ -15907,7 +15911,7 @@ Draw a tree: RPD divides into acrylic (without clasps, with wrought wire clasps)
 
 <a id='rpd_ch18_indications_contraindications'></a>
 ## Removable Partial Dentures II: Indications & Contraindications
-**Category:** Removable Partial Dentures: Introduction | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+**Category:** Removable Partial Dentures: Introduction | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
 - When all factors are favourable, the treatment of choice for a partially edentulous patient is a fixed partial denture (TPR p1008).
@@ -15932,9 +15936,11 @@ Draw a tree: RPD divides into acrylic (without clasps, with wrought wire clasps)
 
 ### Likely Questions
 **From the textbook's question bank** (TPR p3151; not a past university paper):
+
 * **Short Note:** Indications of removable partial dentures.
 
 **Predicted** (no past university papers in workspace):
+
 * **Long Essay (15 Marks):** Discuss the indications and contraindications of removable partial dentures. When is an RPD preferred to a fixed partial denture?
 * **Short Notes (5 Marks each):** (a) Intraoral factors indicating an RPD; (b) Contraindications of RPD; (c) Ante's law and its bearing on the choice of prosthesis.
 * **Brief Answers (2 Marks each):** (1) De Van's statement; (2) Why no fixed partial denture below 17 years? (3) Ante's law; (4) Why is an RPD avoided in epilepsy? (5) How is vertical dimension altered?
@@ -15996,6 +16002,7 @@ The text adds one more intraoral factor that is not in the table: **abutments wi
 It is used to assess the periodontal support available for an FPD *(TPR p1010)*.
 
 **Worked example** *(TP2 p288, Fig 16.2)*:
+
 * Tooth **4** missing: area of 3 + 5 must be equal to or greater than that of 4.
 * Teeth **3 and 4** missing: area of 2 + 5 must equal that of 3 + 4. If it does not, the prosthesis fails.
 * The law can then be met by **adding tooth 1** as an abutment: 1 + 2 + 5 = 3 + 4.
@@ -16108,7 +16115,7 @@ Draw two boxes headed Extraoral (age, sex, health, occupation, desires, time) an
 
 <a id='rpd_ch18_fabrication_steps'></a>
 ## Removable Partial Dentures III: Steps in Fabrication of a Cast Partial Denture
-**Category:** Removable Partial Dentures: Introduction | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+**Category:** Removable Partial Dentures: Introduction | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
 - TPR gives 15 clinical and laboratory steps, from examination to maintenance and recall (TPR p1013-1015).
@@ -16133,9 +16140,11 @@ Draw two boxes headed Extraoral (age, sex, health, occupation, desires, time) an
 
 ### Likely Questions
 **From the textbook's question bank** (TPR p3151; not a past university paper):
+
 * **Short Note:** Steps in the fabrication of a cast removable partial denture.
 
 **Predicted** (no past university papers in workspace):
+
 * **Long Essay (15 Marks):** Enumerate and describe the clinical and laboratory steps in the fabrication of a clasp-retained cast partial denture.
 * **Short Notes (5 Marks each):** (a) Refractory cast; (b) Diagnostic casts for RPD; (c) Mouth preparation for RPD; (d) Framework try-in.
 * **Brief Answers (2 Marks each):** (1) Material used to duplicate the master cast; (2) Why wait 6 weeks? (3) What is beading used for? (4) Define rest seat; (5) What is a guide plane?
@@ -16332,6 +16341,7 @@ Draw a flowchart with two colours: clinical steps (examination, mouth preparatio
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
+
 * **Long Essay (15 Marks):** Enumerate the component parts of a cast removable partial denture and give the function of each.
 * **Short Notes (5 Marks each):** (a) Functions of the components of an RPD; (b) Types of minor connector; (c) Rest and rest seat.
 * **Brief Answers (2 Marks each):** (1) Define major connector; (2) Define rest; (3) Define direct retainer; (4) Define indirect retainer; (5) Which components are cast in metal?
@@ -16379,6 +16389,7 @@ The textbook's question bank asks "Write the components of removable partial den
 
 ### The Rest Seat *(TP2 p311)*
 It is the depression into which the rest fits. Its purposes:
+
 1. Avoid **occlusal interference**.
 2. **Protect and position** the rest.
 3. Direct the forces along the **long axis** of the abutment.
@@ -16472,6 +16483,363 @@ Draw an upper arch with a free-end space on one side. Label: major connector, mi
 - In which RPD is an indirect retainer a must? (Answer: Distal extension [TP2 p311].)
 - Two functions of the denture base? (Answer: It distributes force over the entire residual ridge and holds the replacement teeth [TP2 p311].)
 - What does the term attachment usually refer to? (Answer: An intracoronal retainer [TP2 p311].)
+
+
+---
+
+<a id='rpd_ch19_sequelae_tooth_loss'></a>
+## Sequelae of Partial Edentulism
+**Category:** Removable Partial Dentures: Sequelae of Partial Edentulism | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Ten consequences are listed: aesthetics, speech, drifting and tilting, supraeruption, overloading, loss of masticatory efficiency, loss of vertical dimension, mandibular deviation, loss of alveolar bone and combination syndrome (TPR p1033).
+- Poor appearance is the most frequent cause of patients seeking treatment (TPR p1034).
+- Loss of anterior teeth affects sibilants (s, sh) and labiodentals (f, v) most obviously (TPR p1036).
+- Neighbours tilt into the gap and opposing teeth erupt into it (TPR p1036).
+- Loss of molars has more impact on masticatory performance; the patient swallows larger particles (TPR p1041).
+- Vertical dimension is lost mostly when posterior teeth are lost (TPR p1041).
+- Mandibular deviation to avoid deflective contacts leads to muscle and TMJ pain (TPR p1042).
+- Bone loss continues throughout life at varying rates (TPR p1042).
+
+> [!TIP]
+> **Clinical Pearl:** Group the ten sequelae for the essay: what the patient notices (face, speech, chewing), what the teeth do (tilt, extrude, overload), and what the jaws do (height, deviation, bone loss, combination syndrome).
+
+> [!NOTE]
+> **Layman's Intuition — One Book Taken Off the Shelf:**
+> Pull one book from a tightly packed shelf and leave the gap. The neighbours lean into it, the row loosens, and soon others fall. Slide the right book back early and nothing moves.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definition
+
+### Likely Questions
+**From the textbook's question bank** (TPR p3151; not a past university paper):
+
+* **Long Essay:** Discuss in detail the sequelae of tooth loss or partial edentulism.
+* **Short Note:** Classify supraerupted teeth (see the next topic).
+
+**Predicted** (no past university papers in workspace):
+
+* **Short Notes (5 Marks each):** (a) Effect of tooth loss on speech; (b) Loss of masticatory efficiency; (c) Loss of vertical dimension after loss of posterior teeth; (d) Mandibular deviation.
+* **Brief Answers (2 Marks each):** (1) Define edentulism; (2) Which sounds are affected by anterior tooth loss? (3) What is masticatory efficiency? (4) What is combination syndrome? (5) Why is the ridge uneven in a partially edentulous arch?
+
+### Definition
+> **Edentulism:** "The condition of being toothless to at least some degree; it is the result of tooth loss." *(TPR Reference, p1033)*
+
+Loss of **some** teeth is **partial edentulism**. Losing baby teeth is normal, as adult teeth replace them. Losing an adult tooth is unfavourable and is the result of **injury, tooth decay or disease** *(TPR p1033)*.
+
+Tooth loss directly affects **self-esteem**, because it changes the smile and face as well as speech and mastication *(TPR p1033)*.
+
+
+#### 2. Classification: Ten Sequelae in Three Groups
+
+TPR lists ten consequences *(p1033)*. The grouping here is only a memory aid.
+
+| What the patient notices | What the teeth do | What the jaws do |
+| :--- | :--- | :--- |
+| 1. Aesthetics | 3. Drifting and tilting | 7. Loss of vertical dimension |
+| 2. Speech | 4. Supraerupted teeth | 8. Mandibular deviation |
+| 6. Loss of masticatory efficiency | 5. Overloading of remaining teeth | 9. Loss of alveolar bone |
+| | | 10. Combination syndrome |
+
+
+#### 3. What the Patient Notices
+
+### Aesthetics *(TPR p1034)*
+
+* Impact is greatest with loss of **anterior** teeth. It is the **most frequent cause** of patients seeking treatment.
+* It depends on the value a community or society places on the missing teeth.
+* Cheeks look **sunken in**; **wrinkles** form at the commissures.
+* Anterior teeth support the lips and give an **acute nasolabial angle**; this support is lost.
+* Age adds loss of **muscle tone** and **skin elasticity**, which makes it worse.
+
+### Speech *(TPR p1036)*
+Some sounds need the lips or tongue to touch the teeth.
+
+| Sounds | Examples |
+| :--- | :--- |
+| **Sibilant** | s, sh |
+| **Labiodental** | f, v |
+
+These are the sounds most obviously affected by **anterior** tooth loss.
+
+### Loss of Masticatory Efficiency *(TPR p1040-1041)*
+> **Masticatory efficiency:** "An index of food reduction is known as 'masticatory efficiency'." *(TPR Reference, p1041)*
+
+* Chewing increases the **surface area** of food for the enzymes of saliva, stomach and intestine.
+* It is strongly correlated with **occlusal contact**.
+* Loss of **molars** has more impact.
+* Food is broken down poorly, **larger particles are swallowed**, and digestive problems follow.
+
+
+#### 4. What the Teeth Do
+
+### Drifting and Tilting *(TPR p1036)*
+Teeth on either side of the space tilt towards the gap, and opposing teeth may continue to erupt into it. Function is considerably disrupted, and replacement becomes difficult when the occlusal scheme is out of order. **Tipped molars** are discussed in the next topic.
+
+### Supraerupted Teeth *(TPR p1038)*
+* Posterior loss: defect in the **occlusal plane**.
+* Anterior loss: poor **aesthetics**.
+* Problems: **insufficient space** for the opposing teeth, and **occlusal trauma**.
+* Classified as Class I to IV; see the next topic.
+
+### Overloading of the Remaining Teeth *(TPR p1040)*
+* **When:** advanced loss of periodontal support, or only a few teeth left to bear **functional and parafunctional** demands.
+* **Result:** the remaining periodontium is overloaded; **excessive wear and mobility** may follow.
+
+
+#### 5. What the Jaws Do
+
+### Loss of Vertical Dimension *(TPR p1041)*
+Loss of contacts changes the vertical dimension. It is common after loss of **posterior** teeth. In some patients the **anterior teeth maintain the height**; they compensate for the lost posterior support without wearing the remaining teeth excessively.
+
+### Mandibular Deviation *(TPR p1041-1042)*
+Disrupted occlusion makes the mandible take a new path to **avoid deflective occlusal contacts**. Deviation with loss of occlusal support causes pain in the **muscles of mastication** and the **temporomandibular joint**.
+
+### Loss of the Alveolar Ridge *(TPR p1042)*
+* Extraction leads to loss of the **periodontal ligament** and **alveolar bone**.
+* Residual bone loss **continues throughout life** at varying rates in different individuals.
+* The edentulous areas end up with **different heights** and **different capacities to support loads**, so denture components are difficult to place.
+
+### Combination Syndrome *(TPR p1043)*
+Specific destructive changes in patients with a **maxillary complete denture** and a **mandibular distal extension partial denture**, identified by **Kelly in 1972**. It is described fully in the Section 1 topic on combination syndrome (Chapter 16).
+
+
+#### 6. The Chain After One Missing Posterior Tooth
+
+The chapter summary gives the sequence *(TPR p1043)*:
+
+1. A missing posterior tooth is **not replaced**; the balance of the stomatognathic system is assumed to be disrupted.
+2. **Opposing tooth extrudes:** occlusion is disrupted, and replacement is complicated.
+3. **Adjacent teeth tilt or collapse:** periodontal problems or a higher risk of caries.
+4. Restoration becomes harder: **orthodontic uprighting**, or **more reduction** of the abutments for a fixed partial denture.
+5. More reduction harms **pulpal health** and **retention** of the prosthesis.
+6. These changes are thought to **hasten the loss of the remaining teeth**.
+
+
+#### 7. Sequelae and the Problem They Create for the Denture
+
+| Sequela | Problem in treatment | What the chapter advises |
+| :--- | :--- | :--- |
+| **Tipped molar** | Interferes with connectors and clasps; food trap | Selective grinding; orthodontic repositioning if severe *(p1037)* |
+| **Supraeruption** | No space for opposing teeth; occlusal trauma | By class: none, enameloplasty, cast restoration, extraction or repositioning *(p1039-1040)* |
+| **Few teeth, weak support** | Overload, mobility, wear | Share the load; see the indications for RPD *(p1010)* |
+| **Uneven ridge resorption** | Components hard to place; unequal load bearing | Consider in the design *(p1042)* |
+| **Loss of vertical dimension** | Height must be restored gradually | Two or three increments with a removable prosthesis *(p1012)* |
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Ten** sequelae.
+* **Aesthetics** brings most patients.
+* **s, sh, f, v:** the sounds affected.
+* **Molars** matter most for chewing.
+* **Posterior** loss lowers the vertical dimension.
+* **Bone loss** never stops; the rate varies.
+* **Kelly, 1972:** combination syndrome.
+* **Summary line:** extrusion of the opposing tooth, tilting of the neighbours, disturbed supporting structures.
+
+
+#### 9. Must-Draw Diagram: Effects of One Missing Lower Molar
+
+Draw a side view of both arches with a lower first molar missing. Show the second molar tilting mesially, the premolar drifting distally, the upper molar over-erupting, a food trap beside the tilted molar, and the lowered ridge. View the vector version in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Loss of Anterior vs Posterior Teeth (TPR p1034-1041)
+
+| Point | Anterior loss | Posterior loss |
+| --- | --- | --- |
+| Main complaint | Appearance and speech | Chewing |
+| Lips and cheeks | Lip support and nasolabial angle lost | Cheeks look sunken |
+| Supraeruption shows as | Poor aesthetics | Defective occlusal plane |
+| Vertical dimension | May be maintained by the anterior teeth when they are present | Commonly lost |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Side view with a missing lower first molar: mesially tilted second molar, drifting premolar, over-erupted upper molar, food trap and resorbed ridge.
+
+
+### High-Yield Viva Voce Pearls
+- Define edentulism. (Answer: The condition of being toothless to at least some degree; it is the result of tooth loss [TPR p1033].)
+- Name the consequences of partial tooth loss. (Answer: Aesthetics, speech, drifting and tilting, supraeruption, overloading, loss of masticatory efficiency, loss of vertical dimension, mandibular deviation, loss of alveolar bone and combination syndrome [TPR p1033].)
+- Which sequela most often brings the patient for treatment? (Answer: Loss of aesthetics [TPR p1034].)
+- How does tooth loss change the face? (Answer: Sunken cheeks, wrinkles at the commissures and loss of lip support [TPR p1034].)
+- Which feature of the profile depends on the anterior teeth? (Answer: An acute nasolabial angle [TPR p1034].)
+- Which sounds are most affected by anterior tooth loss? (Answer: Sibilants s and sh, and labiodentals f and v [TPR p1036].)
+- What is masticatory efficiency? (Answer: An index of food reduction [TPR p1041].)
+- Which teeth matter most for masticatory performance? (Answer: Molars [TPR p1041].)
+- How does loss of teeth affect digestion? (Answer: Food is poorly reduced and larger particles are swallowed, which leads to digestive problems [TPR p1041].)
+- When are the remaining teeth overloaded? (Answer: When periodontal support is badly reduced or only a few teeth remain to bear functional and parafunctional demands [TPR p1040].)
+- What are the signs of overloading? (Answer: Excessive wear and mobility [TPR p1040].)
+- When is vertical dimension commonly lost? (Answer: When posterior teeth are lost [TPR p1041].)
+- Why does vertical dimension not fall in some patients? (Answer: The anterior teeth compensate and maintain the height [TPR p1041].)
+- Why does the mandible deviate? (Answer: To avoid deflective occlusal contacts [TPR p1042].)
+- What are the effects of mandibular deviation? (Answer: Pain in the muscles of mastication and the TMJ [TPR p1042].)
+- How long does residual ridge loss continue? (Answer: Throughout life, at varying rates [TPR p1042].)
+- What is combination syndrome, and who identified it? (Answer: Destructive changes with a maxillary complete denture against a mandibular distal extension partial denture; Kelly, 1972 [TPR p1043].)
+
+
+---
+
+<a id='rpd_ch19_tipped_supraerupted_teeth'></a>
+## Tipped Molars & Supraerupted Teeth: Classification & Management
+**Category:** Removable Partial Dentures: Sequelae of Partial Edentulism | **Standard:** Short-Note Pair | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Tipped molars usually tip mesially and have a high mesial survey line (TPR p1037).
+- Maxillary molars generally tip buccally; mandibular molars tilt lingually (TPR p1037).
+- They interfere with connectors, particularly the mandibular lingual bar, and with the clasp assembly, and they trap food (TPR p1037).
+- Selective grinding: 5-10 degrees for moderate tilt, 15 degrees or more for severe tilt; severe tilt is best repositioned orthodontically (TPR p1037).
+- Supraerupted teeth: Class I needs no treatment; Class II enameloplasty; Class III a cast restoration (TPR p1039).
+- Class IV is severely extruded and divides into nonessential, IV(E) and IV(O) (TPR p1039-1040).
+- Class IV(E): endodontic therapy, then used as an overdenture abutment (TPR p1040).
+- Class IV(O): essential tooth, repositioned by surgery or surgical orthodontics (TPR p1040).
+
+> [!TIP]
+> **Clinical Pearl:** For the class of a supraerupted tooth, ask how deep you must cut. No cut is Class I, enamel only is Class II, into dentine is Class III, and too much to cut is Class IV.
+
+> [!NOTE]
+> **Layman's Intuition — A Nail Standing Proud:**
+> A nail that is level needs nothing. One slightly high is filed, one higher is cut and capped, and one that stands far out is pulled out, cut down to a stump, or hammered back. These are Classes I to IV.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+**From the textbook's question bank** (TPR p3151; not a past university paper):
+
+* **Short Note:** Classify supraerupted teeth.
+
+**Predicted** (no past university papers in workspace):
+
+* **Short Notes (5 Marks each):** (a) Tipped molars and their effect on RPD design; (b) Management of supraerupted teeth.
+* **Brief Answers (2 Marks each):** (1) Direction of tilt of upper and lower molars; (2) What is Class IV(E)? (3) What is Class IV(O)? (4) What is enameloplasty used for? (5) Which major connector is obstructed by a tipped lower molar?
+
+
+#### 2. Classification of Supraerupted Teeth
+
+*(TPR p1039-1040)*
+
+| Class | Situation | Treatment |
+| :--- | :--- | :--- |
+| **Class I** | No appreciable problem in positioning the opposing teeth; no potential for occlusal trauma | **None** |
+| **Class II** | A definite problem, but manageable | **Enameloplasty** to reduce the crown height (incisal edge, cusp tips) |
+| **Class III** | Moderately severe | Tooth reduced until **enamel is penetrated**; needs a **cast restoration** |
+| **Class IV** | **Severely extruded** | Depends on whether the tooth is needed |
+
+### Class IV in Detail
+
+| Type | Value of the tooth | Treatment |
+| :--- | :--- | :--- |
+| **Class IV, not needed** | Nonessential or useless to the RPD | **Extraction** is permissible |
+| **Class IV(E)** | Nonessential for bracing or retention, but **desirable for support** | **Endodontic therapy**; abutment for a removable partial **overdenture** |
+| **Class IV(O)** | **Essential** for bracing, retention and support | Repositioning by **surgery or surgical orthodontics** |
+
+**Memory aid (extra):** E for Endodontic, O for Orthodontic.
+
+**Unclear line in the source:** TPR also says that extruded teeth are considered "nonessential for support in eliminating distal extension RPD" *(p1040)*. The sentence is not explained there. Quote the three treatments above.
+
+
+#### 3. Problems Caused by Supraerupted Teeth
+
+* **Posterior teeth:** defect in the **occlusal plane** *(TPR p1038)*.
+* **Anterior teeth:** affected **aesthetics** *(TPR p1038)*.
+* **Insufficient space** to position the opposing teeth *(TPR p1038)*.
+* **Occlusal trauma** *(TPR p1038)*.
+
+
+#### 4. Tipped Molars: Features and Problems
+
+| Feature *(TPR p1037)* | Detail | Significance |
+| :--- | :--- | :--- |
+| **Usual direction** | **Mesial** | High **mesial survey line** |
+| **Maxillary molars** | Generally tip **buccally** | Undercut lies on the buccal side (explanatory) |
+| **Mandibular molars** | Tilt **lingually** | Obstructs the **lingual bar** |
+| **Severity** | Problem is **directly proportional** to the degree of tipping | Decides the treatment |
+
+**Problems in RPD design** *(TPR p1037)*:
+
+1. Interference with **major and minor connectors**, particularly the mandibular lingual bar.
+2. Difficult placement of the **clasp assembly**.
+3. **Food trap.**
+
+
+#### 5. Management of Tipped Molars
+
+1. **Clasp choice:** when the undercut lies **mesially**, use an assembly that approaches it **distally** *(TPR p1037)*.
+2. **Moderate tilt:** selective grinding of **5-10 degrees** *(TPR p1037)*.
+3. **Severe tilt:** **15 degrees or more** of grinding; the tooth is best **repositioned orthodontically** *(TPR p1037)*.
+4. **If a fixed partial denture is planned:** uprighting, or more reduction of the abutment, which can harm the **pulp** and reduce **retention** *(TPR p1043)*.
+
+
+#### 6. Errors & Consequences
+
+| Error | Consequence |
+| :--- | :--- |
+| Ignoring the tilt when placing a lingual bar | The connector cannot seat past the lingually tilted molar |
+| Leaving a mesial space beside a tipped molar | Food trap, caries, periodontal breakdown |
+| Reducing a Class III tooth without a restoration | Exposed dentine |
+| Leaving an extruded tooth uncorrected | No space for opposing teeth; occlusal trauma |
+
+*(The consequences follow from TPR p1037-1039; the table itself is not printed in the source.)*
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **I none, II enamel, III crown, IV extract / endodontic / orthodontic.**
+* **Mesial** tip, high mesial survey line.
+* **Upper buccal, lower lingual.**
+* **5-10 degrees** moderate; **15 degrees or more** severe.
+* **Lingual bar** is the connector most affected.
+
+
+#### 8. Must-Draw Diagram: Four Classes of Supraeruption
+
+Draw four upper molars against a line for the occlusal plane, each lower than the one before. Under them write the treatment: none, enameloplasty, cast restoration, and Class IV with its three choices. View the vector version in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Class IV(E) vs Class IV(O) (TPR p1040)
+
+| Point | Class IV(E) | Class IV(O) |
+| --- | --- | --- |
+| Bracing and retention | Not essential | Essential |
+| Support | Desirable | Essential |
+| Treatment | Endodontic therapy | Surgery or surgical orthodontics |
+| Final role | Abutment under a partial overdenture | Normal abutment after repositioning |
+
+
+##### Moderately vs Severely Tilted Molar (TPR p1037)
+
+| Moderate tilt | Severe tilt |
+| --- | --- |
+| Selective grinding of 5-10 degrees | Grinding of 15 degrees or more |
+| Managed in the mouth preparation | Best repositioned orthodontically |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four upper molars at increasing levels below the occlusal plane, labelled Class I to IV with the treatment of each, and a mesially tipped lower molar with its high mesial survey line.
+
+
+### High-Yield Viva Voce Pearls
+- Classify supraerupted teeth. (Answer: Class I no problem; Class II managed by enameloplasty; Class III needs a cast restoration; Class IV severely extruded [TPR p1039].)
+- Treatment of Class I supraeruption? (Answer: None [TPR p1039].)
+- What is enameloplasty used for here? (Answer: To reduce the crown height of a Class II supraerupted tooth at the incisal edge or cusp tips [TPR p1039].)
+- Why does Class III need a cast restoration? (Answer: Enamel is penetrated during the correction [TPR p1039].)
+- When is a Class IV tooth extracted? (Answer: When it is nonessential or useless to the success of the RPD [TPR p1039-1040].)
+- What is Class IV(E)? (Answer: A tooth nonessential for bracing or retention but desirable for support; treated endodontically and used under a partial overdenture [TPR p1040].)
+- What is Class IV(O)? (Answer: A tooth essential for bracing, retention and support, repositioned by surgery or surgical orthodontics [TPR p1040].)
+- Two problems caused by supraerupted teeth? (Answer: Insufficient space for the opposing teeth and occlusal trauma [TPR p1038].)
+- In which direction do molars usually tip? (Answer: Mesially, with a high mesial survey line [TPR p1037].)
+- How do upper and lower molars differ in tilt? (Answer: Maxillary molars tip buccally, mandibular molars lingually [TPR p1037].)
+- Which major connector is most affected by a tipped molar? (Answer: The mandibular lingual bar [TPR p1037].)
+- How should a clasp engage a mesial undercut in a tipped molar? (Answer: With an assembly that approaches the undercut distally [TPR p1037].)
+- How much grinding for a moderately tilted tooth? (Answer: 5-10 degrees [TPR p1037].)
+- How is a severely tilted molar best treated? (Answer: Orthodontic repositioning [TPR p1037].)
+- Why is a tilted abutment bad for a fixed partial denture? (Answer: It needs more reduction, which harms the pulp and the retention of the prosthesis [TPR p1043].)
 
 
 ---
@@ -16780,6 +17148,16 @@ Draw an upper arch with a free-end space on one side. Label: major connector, mi
 * **Avoid:** poor dexterity, poor hygiene, epilepsy (TPR); large tongue (TP2).
 * **15 steps:** wait **6 weeks** after surgery; design **before** cutting rests; agar duplication; investment refractory cast; induction casting; framework try-in, then trial denture.
 * **7 parts,** first **5** metal. Major connector largest; direct retainer most critical; indirect retainer a must in free-end cases.
+
+
+#### 21. Sequelae of Partial Edentulism (TPR Ch 19 p1031-1043)
+
+* **Ten:** aesthetics, speech, drifting and tilting, supraeruption, overload, chewing, vertical dimension, mandibular deviation, bone loss, combination syndrome.
+* **Aesthetics** brings most patients. **Speech:** s, sh, f, v. **Molars** matter most for chewing.
+* **Tipped molar:** mesial, high mesial survey line; upper **buccal**, lower **lingual**; blocks the **lingual bar**.
+* **Grind 5-10 degrees** (moderate); **15 or more** (severe), orthodontics best.
+* **Supraeruption:** I none, II **enameloplasty**, III **cast restoration**, IV extract; **IV(E)** endodontics and overdenture; **IV(O)** surgical orthodontics.
+* **Combination syndrome:** Kelly **1972**.
 
 
 > [!IMPORTANT]

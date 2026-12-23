@@ -1847,6 +1847,58 @@ CLASSIFICATION_PRESETS = {
                 "summary": "The connector itself is the clasp arm."
             }
         ]
+    },
+    "rpd_ch19_sequelae_tooth_loss": {
+        "title": "Sequelae of Partial Edentulism (TPR p1033)",
+        "types": [
+            {
+                "name": "Patient Notices",
+                "badge": "Three",
+                "hemodynamics": "Face, Speech, Chewing",
+                "summary": "Aesthetics brings most patients."
+            },
+            {
+                "name": "Teeth",
+                "badge": "Three",
+                "hemodynamics": "Tilt, Extrude, Overload",
+                "summary": "Wear and mobility follow."
+            },
+            {
+                "name": "Jaws",
+                "badge": "Four",
+                "hemodynamics": "Height, Deviation, Bone, Combination",
+                "summary": "Bone loss continues for life."
+            }
+        ]
+    },
+    "rpd_ch19_tipped_supraerupted_teeth": {
+        "title": "Classification of Supraerupted Teeth (TPR p1039-1040)",
+        "types": [
+            {
+                "name": "Class I",
+                "badge": "No Problem",
+                "hemodynamics": "No Treatment",
+                "summary": "No occlusal trauma expected."
+            },
+            {
+                "name": "Class II",
+                "badge": "Definite Problem",
+                "hemodynamics": "Enameloplasty",
+                "summary": "Reduce the incisal edge or cusp tips."
+            },
+            {
+                "name": "Class III",
+                "badge": "Moderately Severe",
+                "hemodynamics": "Cast Restoration",
+                "summary": "Enamel is penetrated."
+            },
+            {
+                "name": "Class IV",
+                "badge": "Severe",
+                "hemodynamics": "Extract, IV(E) or IV(O)",
+                "summary": "Endodontic abutment, or repositioning."
+            }
+        ]
     }
 }
 
@@ -2522,6 +2574,38 @@ COMPARISON_PAIRS = [
                 "Stops rotation | Must in distal extension"
             ]
         ]
+    },
+    {
+        "id": "comp_class4e_vs_4o",
+        "title": "Class IV(E) vs Class IV(O) Supraerupted Tooth",
+        "table": [
+            [
+                "IV(E)",
+                "Desirable for support only",
+                "Endodontic therapy | Overdenture abutment"
+            ],
+            [
+                "IV(O)",
+                "Essential for bracing, retention, support",
+                "Surgery or surgical orthodontics | Repositioned"
+            ]
+        ]
+    },
+    {
+        "id": "comp_anterior_vs_posterior_loss",
+        "title": "Anterior vs Posterior Tooth Loss",
+        "table": [
+            [
+                "Anterior",
+                "Lip support and speech lost",
+                "s, sh, f, v | Main aesthetic complaint"
+            ],
+            [
+                "Posterior",
+                "Chewing and height lost",
+                "Molars matter most | Occlusal plane defect"
+            ]
+        ]
     }
 ]
 
@@ -2952,6 +3036,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "A master cast being copied in a thick gel inside a flask.",
         "diagnosis": "Duplication of the master cast with agar.",
         "viva_pearl": "Reversible hydrocolloid is the material of choice (TPR p1014)."
+    },
+    {
+        "id": "spot_ch19_overerupted",
+        "title": "Molar Hanging Into the Gap",
+        "clue": "An upper molar lies well below its neighbours, opposite a lower edentulous space.",
+        "diagnosis": "Supraerupted tooth.",
+        "viva_pearl": "Class I none, II enameloplasty, III cast restoration, IV extract, endodontics or repositioning (TPR p1039-1040)."
+    },
+    {
+        "id": "spot_ch19_tipped_molar",
+        "title": "Leaning Molar",
+        "clue": "A lower second molar leans forward over an edentulous first molar site.",
+        "diagnosis": "Mesially tipped molar.",
+        "viva_pearl": "High mesial survey line; blocks the lingual bar and traps food (TPR p1037)."
+    },
+    {
+        "id": "spot_ch19_lip_support",
+        "title": "Flat Upper Lip",
+        "clue": "Profile photograph before and after an upper anterior partial denture.",
+        "diagnosis": "Loss of lip support from anterior tooth loss.",
+        "viva_pearl": "Anterior teeth give the acute nasolabial angle (TPR p1034-1036)."
     }
 ]
 

@@ -4837,6 +4837,141 @@ def generate_svg_schematic(ch_id, title):
             </g>
             </svg>'''
 
+    elif "rpd_ch19_sequelae_tooth_loss" in ch_id:
+        return '''<svg viewBox="0 0 820 578" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="578" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">WHAT HAPPENS AFTER ONE MOLAR IS LOST (TPR p1033-1043)</text>
+            <g transform="translate(20, 46)">
+            <rect width="780" height="346" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">LOWER FIRST MOLAR MISSING, NOT REPLACED</text>
+            <path d="M30 40 H442 V136 H326 Q316 176 306 178 H256 Q246 176 236 136 H30 Z" fill="#fde68a" stroke="#fb7185" stroke-width="3" />
+            <g transform="matrix(1 0 0 -1 0 190.0)"><path d="M60 54 Q57 24.3 70.8 4 Q78.0 -5 85.2 4 Q99 24.3 96 54 L79.8 120 L76.2 120 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/></g>
+            <g transform="matrix(1 0 0 -1 0 190.0)"><path d="M112 52 Q109 23.400000000000002 122.8 4 Q130.0 -5 137.2 4 Q151 23.400000000000002 148 52 L131.8 116 L128.2 116 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/></g>
+            <g transform="matrix(1 0 0 -1 0 190.0)"><path d="M160 50 Q157 22.5 172.0 4 Q180.0 -5 188.0 4 Q203 22.5 200 50 L182.0 112 L178.0 112 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/></g>
+            <g transform="matrix(1 0 0 -1 0 232.0)"><path d="M252 52 Q247 20.8 255 3 Q266.5 -6 281.0 4 Q295.5 -6 307 3 Q315 20.8 310 52 L301.88 150 L294.92 150 L281.0 86.3 L267.08 150 L260.12 150 Z" fill="#fed7aa" stroke="#64748b" stroke-width="1.6"/></g>
+            <g transform="matrix(1 0 0 -1 0 190.0)"><path d="M344 50 Q339 20.0 347 3 Q358.5 -6 373.0 4 Q387.5 -6 399 3 Q407 20.0 402 50 L393.88 112 L386.92 112 L373.0 71.7 L359.08 112 L352.12 112 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/></g>
+            <path d="M30 262 H232 Q246 262 256 286 Q290 296 320 284 Q330 262 344 262 H442 V330 H30 Z" fill="#fde68a" stroke="#fb7185" stroke-width="3" />
+            <path d="M60 254 Q57 224.3 70.2 204 Q77.0 195 83.8 204 Q97 224.3 94 254 L78.7 312 L75.3 312 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+            <path d="M108 252 Q105 224.5 118.2 206 Q125.0 197 131.8 206 Q145 224.5 142 252 L126.7 308 L123.3 308 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+            <path d="M160 252 Q157 224.5 171.4 206 Q179.0 197 186.6 206 Q201 224.5 198 252 L180.9 308 L177.1 308 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" transform="rotate(8 179.0 252)"/>
+            <path d="M350 252 Q345 220.8 353 203 Q365.0 194 380.0 204 Q395.0 194 407 203 Q415 220.8 410 252 L401.6 306 L394.4 306 L380.0 270.9 L365.6 306 L358.4 306 Z" fill="#fecaca" stroke="#64748b" stroke-width="1.6" transform="rotate(-20 380.0 252)"/>
+            
+            
+            <path d="M452 78 L312 196" fill="none" stroke="#cbd5e1" stroke-width="1.2" />
+            <text x="460" y="74" fill="#fdba74" font-size="12.5" text-anchor="start" font-weight="700">Opposing tooth erupts</text>
+            <text x="460" y="91" fill="#f8fafc" font-size="12" text-anchor="start">no space, occlusal trauma</text>
+            <path d="M452 132 L198 214" fill="none" stroke="#cbd5e1" stroke-width="1.2" />
+            <text x="460" y="128" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Premolar drifts</text>
+            <text x="460" y="145" fill="#f8fafc" font-size="12" text-anchor="start">contact lost, occlusion disturbed</text>
+            <path d="M452 190 L392 214" fill="none" stroke="#cbd5e1" stroke-width="1.2" />
+            <text x="460" y="186" fill="#fca5a5" font-size="12.5" text-anchor="start" font-weight="700">Second molar tips mesially</text>
+            <text x="460" y="203" fill="#f8fafc" font-size="12" text-anchor="start">blocks lingual bar and clasps</text>
+            <path d="M452 246 L336 254" fill="none" stroke="#cbd5e1" stroke-width="1.2" />
+            <text x="460" y="242" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Food trap</text>
+            <text x="460" y="259" fill="#f8fafc" font-size="12" text-anchor="start">caries, periodontal breakdown</text>
+            <path d="M452 300 L300 294" fill="none" stroke="#cbd5e1" stroke-width="1.2" />
+            <text x="460" y="298" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Ridge resorbs for life</text>
+            <text x="460" y="315" fill="#f8fafc" font-size="12" text-anchor="start">uneven height, uneven load</text>
+            </g>
+            <g transform="translate(20, 402)">
+            <rect width="252" height="164" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">PATIENT NOTICES</text>
+            <text x="14" y="56" fill="#f8fafc" font-size="12" text-anchor="start">Face: sunken cheeks, thin lip</text>
+            <text x="14" y="82" fill="#f8fafc" font-size="12" text-anchor="start">Speech: s, sh, f, v</text>
+            <text x="14" y="108" fill="#f8fafc" font-size="12" text-anchor="start">Chewing: large particles</text>
+            <text x="14" y="134" fill="#a7f3d0" font-size="12" text-anchor="start" font-weight="700">Most come for appearance</text>
+            </g>
+            <g transform="translate(284, 402)">
+            <rect width="252" height="164" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">TEETH</text>
+            <text x="14" y="56" fill="#f8fafc" font-size="12" text-anchor="start">Drift and tilt</text>
+            <text x="14" y="82" fill="#f8fafc" font-size="12" text-anchor="start">Supraerupt: Class I to IV</text>
+            <text x="14" y="108" fill="#f8fafc" font-size="12" text-anchor="start">Overload: wear, mobility</text>
+            <text x="14" y="134" fill="#a7f3d0" font-size="12" text-anchor="start" font-weight="700">Few teeth carry all the load</text>
+            </g>
+            <g transform="translate(548, 402)">
+            <rect width="252" height="164" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">JAWS</text>
+            <text x="14" y="56" fill="#f8fafc" font-size="12" text-anchor="start">Vertical dimension falls</text>
+            <text x="14" y="82" fill="#f8fafc" font-size="12" text-anchor="start">Deviation: muscle, TMJ pain</text>
+            <text x="14" y="108" fill="#f8fafc" font-size="12" text-anchor="start">Alveolar bone is lost</text>
+            <text x="14" y="134" fill="#a7f3d0" font-size="12" text-anchor="start" font-weight="700">Kelly 1972: combination</text>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch19_tipped_supraerupted_teeth" in ch_id:
+        return '''<svg viewBox="0 0 820 662" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="662" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">SUPRAERUPTED AND TIPPED TEETH (TPR p1037-1040)</text>
+            <g transform="translate(20, 46)">
+            <rect width="780" height="280" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">SUPRAERUPTED UPPER MOLAR: FOUR CLASSES</text>
+            <path d="M24 32 H756 V66 H24 Z" fill="#fde68a" stroke="#fb7185" stroke-width="2.5" />
+            <path d="M64 64 Q76 76 84 78 H148 Q156 76 168 64 Z" fill="#fde68a" stroke="#fde68a" stroke-width="1" />
+            <path d="M64 66 Q76 76 84 78 H148 Q156 76 168 66" fill="none" stroke="#fb7185" stroke-width="2.5" />
+            <g transform="matrix(1 0 0 -1 0 118.0)"><path d="M88 44 Q83 17.6 91 3 Q102.0 -6 116.0 4 Q130.0 -6 141 3 Q149 17.6 144 44 L136.16 88 L129.44 88 L116.0 59.4 L102.56 88 L95.84 88 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/></g>
+            <text x="116" y="226" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Class I</text>
+            <text x="116" y="246" fill="#f8fafc" font-size="12" text-anchor="middle">No problem</text>
+            <text x="116" y="263" fill="#f8fafc" font-size="12" text-anchor="middle">No treatment</text>
+            <path d="M246 64 Q258 90 266 92 H330 Q338 90 350 64 Z" fill="#fde68a" stroke="#fde68a" stroke-width="1" />
+            <path d="M246 66 Q258 90 266 92 H330 Q338 90 350 66" fill="none" stroke="#fb7185" stroke-width="2.5" />
+            <g transform="matrix(1 0 0 -1 0 132.0)"><path d="M270 44 Q265 17.6 273 3 Q284.0 -6 298.0 4 Q312.0 -6 323 3 Q331 17.6 326 44 L318.15999999999997 88 L311.44 88 L298.0 59.4 L284.56 88 L277.84 88 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/></g>
+            <text x="298" y="226" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Class II</text>
+            <text x="298" y="246" fill="#f8fafc" font-size="12" text-anchor="middle">Enameloplasty</text>
+            <text x="298" y="263" fill="#f8fafc" font-size="12" text-anchor="middle">reduce cusp tips</text>
+            <path d="M428 64 Q440 110 448 112 H512 Q520 110 532 64 Z" fill="#fde68a" stroke="#fde68a" stroke-width="1" />
+            <path d="M428 66 Q440 110 448 112 H512 Q520 110 532 66" fill="none" stroke="#fb7185" stroke-width="2.5" />
+            <g transform="matrix(1 0 0 -1 0 152.0)"><path d="M452 44 Q447 17.6 455 3 Q466.0 -6 480.0 4 Q494.0 -6 505 3 Q513 17.6 508 44 L500.15999999999997 88 L493.44 88 L480.0 59.4 L466.56 88 L459.84 88 Z" fill="#fed7aa" stroke="#64748b" stroke-width="1.6"/></g>
+            <text x="480" y="226" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Class III</text>
+            <text x="480" y="246" fill="#f8fafc" font-size="12" text-anchor="middle">Cut into dentine</text>
+            <text x="480" y="263" fill="#f8fafc" font-size="12" text-anchor="middle">cast restoration</text>
+            <path d="M610 64 Q622 138 630 140 H694 Q702 138 714 64 Z" fill="#fde68a" stroke="#fde68a" stroke-width="1" />
+            <path d="M610 66 Q622 138 630 140 H694 Q702 138 714 66" fill="none" stroke="#fb7185" stroke-width="2.5" />
+            <g transform="matrix(1 0 0 -1 0 180.0)"><path d="M634 44 Q629 17.6 637 3 Q648.0 -6 662.0 4 Q676.0 -6 687 3 Q695 17.6 690 44 L682.16 88 L675.44 88 L662.0 59.4 L648.56 88 L641.84 88 Z" fill="#fecaca" stroke="#64748b" stroke-width="1.6"/></g>
+            <text x="662" y="226" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Class IV</text>
+            <text x="662" y="246" fill="#f8fafc" font-size="12" text-anchor="middle">Severe extrusion</text>
+            <text x="662" y="263" fill="#f8fafc" font-size="12" text-anchor="middle">see below</text>
+            <path d="M24 121 H756" fill="none" stroke="#4ade80" stroke-width="2" stroke-dasharray="7 5" />
+            <text x="200" y="142" fill="#86efac" font-size="12" text-anchor="middle" font-weight="700">Occlusal</text>
+            <text x="200" y="157" fill="#86efac" font-size="12" text-anchor="middle" font-weight="700">plane</text>
+            </g>
+            <g transform="translate(20, 336)">
+            <rect width="780" height="96" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CLASS IV: THREE CHOICES</text>
+            <rect x="14" y="38" width="240" height="46" rx="7" fill="#450a0a" stroke="#ef4444" stroke-width="1.5"/><text x="134.0" y="58.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Not needed</text><text x="134.0" y="74.0" fill="#f8fafc" font-size="12" text-anchor="middle">extract</text>
+            <rect x="270" y="38" width="240" height="46" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="390.0" y="58.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">IV(E): useful for support</text><text x="390.0" y="74.0" fill="#f8fafc" font-size="12" text-anchor="middle">endodontics, overdenture abutment</text>
+            <rect x="526" y="38" width="240" height="46" rx="7" fill="#14532d" stroke="#4ade80" stroke-width="1.5"/><text x="646.0" y="58.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">IV(O): essential</text><text x="646.0" y="74.0" fill="#f8fafc" font-size="12" text-anchor="middle">surgical or orthodontic repositioning</text>
+            </g>
+            <g transform="translate(20, 442)">
+            <rect width="384" height="208" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">TIPPED LOWER MOLAR</text>
+            <path d="M30 146 H354 V192 H30 Z" fill="#fde68a" stroke="#fb7185" stroke-width="2.5" />
+            <path d="M60 140 Q57 109.2 71.4 88 Q79.0 79 86.6 88 Q101 109.2 98 140 L80.9 184 L77.1 184 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+            <path d="M236 140 Q231 104.0 239 83 Q254.0 74 272.0 84 Q290.0 74 305 83 Q313 104.0 308 140 L297.92 182 L289.28 182 L272.0 154.7 L254.72 182 L246.08 182 Z" fill="#fecaca" stroke="#64748b" stroke-width="1.6" transform="rotate(-22 272.0 140)"/>
+            <path d="M206 112 Q244 96 292 134" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-dasharray="6 4" />
+            <text x="16" y="58" fill="#cbd5e1" font-size="12" text-anchor="start">Mesial</text>
+            <text x="366" y="58" fill="#cbd5e1" font-size="12" text-anchor="end">Distal</text>
+            <path d="M170 84 L212 108" fill="none" stroke="#bae6fd" stroke-width="1.2" />
+            <text x="150" y="62" fill="#7dd3fc" font-size="12" text-anchor="middle" font-weight="700">Survey line</text>
+            <text x="150" y="78" fill="#7dd3fc" font-size="12" text-anchor="middle" font-weight="700">high mesially</text>
+            <text x="158" y="138" fill="#fca5a5" font-size="12" text-anchor="middle" font-weight="700">Food trap</text>
+            </g>
+            <g transform="translate(416, 442)">
+            <rect width="384" height="208" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">WHAT TO REMEMBER</text>
+            <text x="14" y="56" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Tilt</text>
+            <text x="88" y="56" fill="#f8fafc" font-size="12" text-anchor="start">Mesial; upper buccal, lower lingual</text>
+            <text x="14" y="85" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Blocks</text>
+            <text x="88" y="85" fill="#f8fafc" font-size="12" text-anchor="start">Lingual bar, minor connector, clasp</text>
+            <text x="14" y="114" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Clasp</text>
+            <text x="88" y="114" fill="#f8fafc" font-size="12" text-anchor="start">Approach the mesial undercut distally</text>
+            <text x="14" y="143" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Moderate</text>
+            <text x="88" y="143" fill="#f8fafc" font-size="12" text-anchor="start">Grind 5-10 degrees</text>
+            <text x="14" y="172" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Severe</text>
+            <text x="88" y="172" fill="#f8fafc" font-size="12" text-anchor="start">15 degrees or more; orthodontics best</text>
+            </g>
+            </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -5163,6 +5298,14 @@ LAYMAN_ANALOGIES = {
     "rpd_ch18_component_parts_overview": {
         "title": "Parts of a Backpack",
         "analogy": "The frame joins both sides (major connector), small stitched links hold the straps to it (minor connectors), the shoulder straps stop it falling off (direct retainers), the waist belt stops it swinging (indirect retainer), and the padding spreads the load (denture base)."
+    },
+    "rpd_ch19_sequelae_tooth_loss": {
+        "title": "One Book Taken Off the Shelf",
+        "analogy": "Pull one book from a tightly packed shelf and leave the gap. The neighbours lean into it, the row loosens, and soon others fall. Slide the right book back early and nothing moves."
+    },
+    "rpd_ch19_tipped_supraerupted_teeth": {
+        "title": "A Nail Standing Proud",
+        "analogy": "A nail that is level needs nothing. One slightly high is filed, one higher is cut and capped, and one that stands far out is pulled out, cut down to a stump, or hammered back. These are Classes I to IV."
     }
 }
 
@@ -5778,5 +5921,25 @@ FLASHCARDS = {
         {"q": "Types of minor connector?", "a": "Four."},
         {"q": "Indirect retainer is a must in?", "a": "Distal extension dentures."},
         {"q": "Purpose of a rest?", "a": "Sends load along the long axis of the abutment."}
+    ],
+    "rpd_ch19_sequelae_tooth_loss": [
+        {"q": "How many sequelae does TPR list?", "a": "Ten."},
+        {"q": "Commonest reason for seeking treatment?", "a": "Aesthetics."},
+        {"q": "Sounds affected?", "a": "s, sh, f, v."},
+        {"q": "Masticatory efficiency?", "a": "An index of food reduction."},
+        {"q": "Which teeth affect chewing most?", "a": "Molars."},
+        {"q": "Why does the mandible deviate?", "a": "To avoid deflective occlusal contacts."},
+        {"q": "Signs of overloading?", "a": "Excessive wear and mobility."},
+        {"q": "Combination syndrome: who and when?", "a": "Kelly, 1972."}
+    ],
+    "rpd_ch19_tipped_supraerupted_teeth": [
+        {"q": "Class I supraeruption?", "a": "No treatment."},
+        {"q": "Class II?", "a": "Enameloplasty."},
+        {"q": "Class III?", "a": "Enamel penetrated; cast restoration."},
+        {"q": "Class IV(E)?", "a": "Endodontic therapy; overdenture abutment."},
+        {"q": "Class IV(O)?", "a": "Repositioning by surgery or surgical orthodontics."},
+        {"q": "Usual tilt of molars?", "a": "Mesial."},
+        {"q": "Upper versus lower molar tilt?", "a": "Upper buccal, lower lingual."},
+        {"q": "Grinding for a moderate tilt?", "a": "5-10 degrees."}
     ]
 }

@@ -21,7 +21,7 @@ CHAPTERS = [
         "title": "Removable Partial Dentures I: Definitions, Terminology & Types",
         "badge": "15-Mark Essay Model",
         "category": "Removable Partial Dentures: Introduction",
-        "reading_time": "9 min read",
+        "reading_time": "12 min read",
         "key_points": [
             "A removable partial denture (RPD) replaces some teeth in a partially dentate arch and can be removed and replaced at will (GPT8, TPR p999).",
             "Two basic types: acrylic partial dentures and cast partial dentures (TPR p999).",
@@ -37,6 +37,7 @@ CHAPTERS = [
             {
                 "title": "1. Likely Exam Questions & Core Definitions",
                 "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+
 * **Long Essay (15 Marks):** Define removable partial denture. Classify removable partial dentures and describe the types of temporary partial dentures.
 * **Short Notes (5 Marks each):** (a) Temporary removable partial dentures; (b) Acrylic versus cast partial dentures; (c) Distal extension partial denture; (d) Retention, support and stability.
 * **Brief Answers (2 Marks each):** (1) Define abutment; (2) What is a gum stripper? (3) Appliance versus prosthesis; (4) Cast versus model; (5) Define cross-arch stabilization.
@@ -66,6 +67,7 @@ The aim is wider than filling a gap: promote oral health, preserve the remaining
 2. **Attachment retained:** prefabricated attachments give retention.
 
 ### Extracoronal and Intracoronal
+
 | Point | Extracoronal partial denture | Intracoronal partial denture |
 | :--- | :--- | :--- |
 | **Retentive part** | External; **encircles** the existing teeth *(TP2 p286)* | Internal; **locked within** the tooth *(TP2 p286)* |
@@ -222,7 +224,7 @@ The latest term for centric occlusion is **intercuspal position (ICP)** or **max
         "title": "Removable Partial Dentures II: Indications & Contraindications",
         "badge": "15-Mark Essay Model",
         "category": "Removable Partial Dentures: Introduction",
-        "reading_time": "10 min read",
+        "reading_time": "11 min read",
         "key_points": [
             "When all factors are favourable, the treatment of choice for a partially edentulous patient is a fixed partial denture (TPR p1008).",
             "Indications are grouped as extraoral and intraoral factors (TPR p1008, Table 18.1).",
@@ -239,9 +241,11 @@ The latest term for centric occlusion is **intercuspal position (ICP)** or **max
                 "title": "1. Likely Exam Questions & the Guiding Statement",
                 "content": """### Likely Questions
 **From the textbook's question bank** (TPR p3151; not a past university paper):
+
 * **Short Note:** Indications of removable partial dentures.
 
 **Predicted** (no past university papers in workspace):
+
 * **Long Essay (15 Marks):** Discuss the indications and contraindications of removable partial dentures. When is an RPD preferred to a fixed partial denture?
 * **Short Notes (5 Marks each):** (a) Intraoral factors indicating an RPD; (b) Contraindications of RPD; (c) Ante's law and its bearing on the choice of prosthesis.
 * **Brief Answers (2 Marks each):** (1) De Van's statement; (2) Why no fixed partial denture below 17 years? (3) Ante's law; (4) Why is an RPD avoided in epilepsy? (5) How is vertical dimension altered?
@@ -300,6 +304,7 @@ The text adds one more intraoral factor that is not in the table: **abutments wi
 It is used to assess the periodontal support available for an FPD *(TPR p1010)*.
 
 **Worked example** *(TP2 p288, Fig 16.2)*:
+
 * Tooth **4** missing: area of 3 + 5 must be equal to or greater than that of 4.
 * Teeth **3 and 4** missing: area of 2 + 5 must equal that of 3 + 4. If it does not, the prosthesis fails.
 * The law can then be met by **adding tooth 1** as an abutment: 1 + 2 + 5 = 3 + 4."""
@@ -405,7 +410,7 @@ It is used to assess the periodontal support available for an FPD *(TPR p1010)*.
         "title": "Removable Partial Dentures III: Steps in Fabrication of a Cast Partial Denture",
         "badge": "15-Mark Essay Model",
         "category": "Removable Partial Dentures: Introduction",
-        "reading_time": "11 min read",
+        "reading_time": "10 min read",
         "key_points": [
             "TPR gives 15 clinical and laboratory steps, from examination to maintenance and recall (TPR p1013-1015).",
             "Irreversible hydrocolloid is the material of choice for the diagnostic impression (TPR p1013; TP2 p308).",
@@ -422,9 +427,11 @@ It is used to assess the periodontal support available for an FPD *(TPR p1010)*.
                 "title": "1. Likely Exam Questions & Outline",
                 "content": """### Likely Questions
 **From the textbook's question bank** (TPR p3151; not a past university paper):
+
 * **Short Note:** Steps in the fabrication of a cast removable partial denture.
 
 **Predicted** (no past university papers in workspace):
+
 * **Long Essay (15 Marks):** Enumerate and describe the clinical and laboratory steps in the fabrication of a clasp-retained cast partial denture.
 * **Short Notes (5 Marks each):** (a) Refractory cast; (b) Diagnostic casts for RPD; (c) Mouth preparation for RPD; (d) Framework try-in.
 * **Brief Answers (2 Marks each):** (1) Material used to duplicate the master cast; (2) Why wait 6 weeks? (3) What is beading used for? (4) Define rest seat; (5) What is a guide plane?
@@ -437,12 +444,12 @@ The stages resemble a complete denture, with a few additional procedures *(TP2 p
             {
                 "title": "2. Phase One: Diagnosis, Survey and Design (Steps 1-2)",
                 "content": """1. **Examination**, usually **two appointments** *(TPR p1013)*:
-   * Diagnostic data, patient's attitude and expectations, general health, intraoral and extraoral examination, radiographs.
-   * Diagnostic impressions in **irreversible hydrocolloid**, the material of choice.
+    * Diagnostic data, patient's attitude and expectations, general health, intraoral and extraoral examination, radiographs.
+    * Diagnostic impressions in **irreversible hydrocolloid**, the material of choice.
 2. **Diagnostic casts, survey and design** *(TPR p1013)*:
-   * Pour the casts and analyse them on a **surveyor**.
-   * Find the most favourable **path of insertion** from four factors: **guide planes, retentive undercuts, interferences and aesthetics**.
-   * Plan and design the denture that suits the patient.
+    * Pour the casts and analyse them on a **surveyor**.
+    * Find the most favourable **path of insertion** from four factors: **guide planes, retentive undercuts, interferences and aesthetics**.
+    * Plan and design the denture that suits the patient.
 
 ### What TP2 Adds *(p308-309)*
 > **Diagnosis:** "The determination of the nature of the disease" - GPT. *(TP2 Reference, p308)*
@@ -456,13 +463,13 @@ The stages resemble a complete denture, with a few additional procedures *(TP2 p
             {
                 "title": "3. Phase Two: Preparing the Mouth and the Abutments (Steps 3-4)",
                 "content": """3. **Preparation of the mouth** *(TPR p1013)*: all procedures that eliminate pain and interference or act as an adjunct to success:
-   * extractions and surgery
-   * restorations and endodontic treatment
-   * periodontal treatment
-   * interim prosthesis and FPDs
-   * orthodontic realignment of abutments *(TP2 p308)*
-   * **Wait at least 6 weeks** after surgery before the preliminary impression.
-   * If nothing is needed, the **diagnostic casts serve as the preliminary casts**, and custom trays, if needed, are made on them. If procedures were done, make a new preliminary impression.
+    * extractions and surgery
+    * restorations and endodontic treatment
+    * periodontal treatment
+    * interim prosthesis and FPDs
+    * orthodontic realignment of abutments *(TP2 p308)*
+    * **Wait at least 6 weeks** after surgery before the preliminary impression.
+    * If nothing is needed, the **diagnostic casts serve as the preliminary casts**, and custom trays, if needed, are made on them. If procedures were done, make a new preliminary impression.
 4. **Preparing the abutment teeth** *(TPR p1014)*: rests, guide planes and other planned modifications.
 
 > **Preprosthetic:** "all the nonprosthetic procedures done prior to the beginning of prosthetic treatment in order to eliminate interference and/or act as an adjunct to the success of the prosthetic treatment." *(TP2 Reference, p308)*
@@ -477,9 +484,9 @@ The stages resemble a complete denture, with a few additional procedures *(TP2 p
             {
                 "title": "4. Phase Three: Final Impression to Refractory Cast (Steps 5-8)",
                 "content": """5. **Secondary impressions and master cast** *(TPR p1014)*:
-   * **Functional impression:** custom tray.
-   * **Anatomical impression:** putty-wash in a **stock tray**.
-   * Record a **tentative jaw relation**, so that the framework does not interfere with the opposing teeth.
+    * **Functional impression:** custom tray.
+    * **Anatomical impression:** putty-wash in a **stock tray**.
+    * Record a **tentative jaw relation**, so that the framework does not interfere with the opposing teeth.
 6. **Survey of the master cast** *(TPR p1014)*: transfer the design from the diagnostic cast, then **relief, blockout and beading** (beading only for **maxillary** dentures).
 7. **Duplication of the master cast:** **reversible hydrocolloid** (agar), the material of choice.
 8. **Refractory cast:** usually an **investment material**, which withstands the high heat of casting.
@@ -603,6 +610,7 @@ The stages resemble a complete denture, with a few additional procedures *(TP2 p
             {
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+
 * **Long Essay (15 Marks):** Enumerate the component parts of a cast removable partial denture and give the function of each.
 * **Short Notes (5 Marks each):** (a) Functions of the components of an RPD; (b) Types of minor connector; (c) Rest and rest seat.
 * **Brief Answers (2 Marks each):** (1) Define major connector; (2) Define rest; (3) Define direct retainer; (4) Define indirect retainer; (5) Which components are cast in metal?
@@ -648,6 +656,7 @@ The textbook's question bank asks "Write the components of removable partial den
 
 ### The Rest Seat *(TP2 p311)*
 It is the depression into which the rest fits. Its purposes:
+
 1. Avoid **occlusal interference**.
 2. **Protect and position** the rest.
 3. Direct the forces along the **long axis** of the abutment.
