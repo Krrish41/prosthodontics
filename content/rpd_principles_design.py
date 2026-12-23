@@ -997,7 +997,20 @@ For essay (b), the indications are in the topic **Removable Partial Dentures II:
 * Principle 5: **recall and review** the patient even after insertion."""
             },
             {
-                "title": "3. Philosophies of Design: Overview",
+                "title": "3. Advantages & Disadvantages of a Removable Partial Denture",
+                "content": """Needed for question bank essay (b). **Neither book gives a ready list.** These points are collected from different chapters, mostly from comparisons with a fixed partial denture.
+
+| Advantages | Disadvantages |
+| :--- | :--- |
+| **No cutting of sound healthy teeth** for retainers *(TPR p1010; TP2 p289)* | **Less aesthetic** than a fixed denture *(TPR p1712)* |
+| **Lower cost** *(TPR p1009-1010; TP2 p289)* | Patient feels **less secure** *(TPR p1712)* |
+| Can restore **distal extension** and **long spans** *(TPR p1008)* | **Moves in function**, so stress is greater in Class I, II and IV *(TPR p1388)* |
+| **Cross-arch stabilization** *(TPR p1008)* | Always has some **destructive effect** in the mouth; design only minimizes it *(TP2 p406)* |
+| **Easily taken out**, for example during contact sport *(TPR p1009)* | More tooth coverage can lead to **caries** if hygiene is poor *(TPR p1429)* |
+| **Shorter, less demanding appointments** *(TP2 p289)* | Excessive load can cause **ridge resorption** *(TP2 p401)* |"""
+            },
+            {
+                "title": "4. Philosophies of Design: Overview",
                 "content": """*(TPR p1422; TP2 p412)*
 
 * These are ideas of dentists with **long clinical experience**. **None is backed by research or statistics**.
@@ -1014,7 +1027,7 @@ For essay (b), the indications are in the topic **Removable Partial Dentures II:
 **TPR's verdict** *(p1429)*: stress equalization has **few advocates**. **Broad stress distribution** is the **most widely used**."""
             },
             {
-                "title": "4. Conventional Rigid Design",
+                "title": "5. Conventional Rigid Design",
                 "content": """*(TP2 p412-413; not listed in TPR)*
 
 All parts are **rigid**, and act like a raft. The **only flexible part** is the **retentive terminal**. Used in all general cases.
@@ -1028,7 +1041,7 @@ All parts are **rigid**, and act like a raft. The **only flexible part** is the 
 | Less likely to distort | Relining is **difficult**; poor relining damages the abutments |"""
             },
             {
-                "title": "5. Stress Equalization: Rationale & Types",
+                "title": "6. Stress Equalization: Rationale & Types",
                 "content": """**Rationale** *(TPR p1423; TP2 p413)*: the mucosa is **more resilient** than the periodontal ligament. When the base is loaded, the ridge tissue sinks but the tooth hardly moves. A **rigid** joint would put the extra stress on the tooth. A **stress breaker** replaces the rigid connection and moves the load to the ridge.
 
 With the breaker, the combined resiliency of the periodontal ligament and the stress director **equals that of the mucosa** *(TP2)*.
@@ -1048,7 +1061,7 @@ With the breaker, the combined resiliency of the periodontal ligament and the st
 The example "split lingual plate or bar" is **extra**; the books only name the split major connector."""
             },
             {
-                "title": "6. Stress Equalization: Merits & Demerits",
+                "title": "7. Stress Equalization: Merits & Demerits",
                 "content": """**Advantages** *(TPR p1425; TP2 p414)*
 
 1. **Minimal direct retention**, as the base acts independently.
@@ -1071,7 +1084,7 @@ The example "split lingual plate or bar" is **extra**; the books only name the s
 8. TP2: counters only **vertical** force; less stable against **horizontal** force."""
             },
             {
-                "title": "7. Physiologic Basing",
+                "title": "8. Physiologic Basing",
                 "content": """**Idea** *(TPR p1426; TP2 p414)*: depress the ridge mucosa **during the impression**, or by **relining** the finished base. The tissue surface is recorded in **functional**, not anatomic, form. Tissue that is already compressed resists further load about as much as the **periodontal ligament** does *(TP2)*.
 
 **Result at rest:** the denture sits **above the plane of occlusion**. So clasps must be **few** and have **minimum retention**, to let the base move from rest to function.
@@ -1092,7 +1105,7 @@ The example "split lingual plate or bar" is **extra**; the books only name the s
 | **Good adaptation** of the base *(TP2)* | |"""
             },
             {
-                "title": "8. Broad Stress Distribution",
+                "title": "9. Broad Stress Distribution",
                 "content": """**Idea** *(TPR p1428; TP2 p415)*: spread occlusal force over **as many teeth and as much soft tissue** as possible. Use **additional rests, indirect retainers, clasps and broad bases**.
 
 | Advantages | Disadvantages |
@@ -1104,7 +1117,7 @@ The example "split lingual plate or bar" is **extra**; the books only name the s
 | **Less relining** | |"""
             },
             {
-                "title": "9. High-Yield Viva Pearls & Rapid Review",
+                "title": "10. High-Yield Viva Pearls & Rapid Review",
                 "content": """* **Schmidt 1956:** five principles.
 * **Treatment, not a cure.**
 * **Dalbo, Crismani, ASC 52:** hinges.
@@ -1114,7 +1127,7 @@ The example "split lingual plate or bar" is **extra**; the books only name the s
 * **Raft foundation:** rigid design *(TP2)*."""
             },
             {
-                "title": "10. Must-Draw Diagram: Philosophies of Design",
+                "title": "11. Must-Draw Diagram: Philosophies of Design",
                 "content": """Draw four small sections of a terminal abutment with its base: rigid, hinged, functionally recorded ridge, and broad coverage with extra rests. Label where the load goes. View the vector version in the **Diagrams & Spotters** tab."""
             }
         ],
