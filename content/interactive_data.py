@@ -3379,6 +3379,203 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Tray without spacer."
             }
         ]
+    },
+    "rpd_ch27_master_cast_duplication": {
+        "title": "Types of Block Out (TP2 p447-448)",
+        "types": [
+            {
+                "name": "Parallel",
+                "badge": "Teeth",
+                "hemodynamics": "Parallel to the Path",
+                "summary": "Below the height of contour."
+            },
+            {
+                "name": "Arbitrary",
+                "badge": "Soft Tissue",
+                "hemodynamics": "Not Parallel",
+                "summary": "Ridge and tissue undercuts."
+            },
+            {
+                "name": "Formed",
+                "badge": "Clasp",
+                "hemodynamics": "Ledge",
+                "summary": "Guides the retentive arm pattern."
+            }
+        ]
+    },
+    "rpd_ch27_waxing_spruing": {
+        "title": "Types of Spruing (TPR p1548)",
+        "types": [
+            {
+                "name": "Single",
+                "badge": "Palatal Plate",
+                "hemodynamics": "Extra Long Ring",
+                "summary": "Posterior entry in TP2."
+            },
+            {
+                "name": "Multiple: Main",
+                "badge": "8 to 12 Gauge",
+                "hemodynamics": "Through the Cast",
+                "summary": "Most often used."
+            },
+            {
+                "name": "Multiple: Auxiliary",
+                "badge": "12 to 18 Gauge",
+                "hemodynamics": "Branches",
+                "summary": "Mesh spans and metal pontics."
+            }
+        ]
+    },
+    "rpd_ch27_investing_casting_finishing": {
+        "title": "Burnout Stages (TP2 p455-456)",
+        "types": [
+            {
+                "name": "Drying",
+                "badge": "100 C",
+                "hemodynamics": "1 Hour",
+                "summary": "Vaporizes moisture."
+            },
+            {
+                "name": "Expansion",
+                "badge": "538 C",
+                "hemodynamics": "1 Hour",
+                "summary": "Compensates for shrinkage."
+            },
+            {
+                "name": "Elimination",
+                "badge": "675 to 710 C",
+                "hemodynamics": "1 to 2 Hours",
+                "summary": "Removes wax and plastic."
+            }
+        ]
+    },
+    "rpd_ch27_framework_try_in": {
+        "title": "Fits the Cast, Not the Mouth (TPR p1561; TP2 p456)",
+        "types": [
+            {
+                "name": "Impression",
+                "badge": "Cause 1",
+                "hemodynamics": "Incorrect",
+                "summary": "Repeat it."
+            },
+            {
+                "name": "Cast",
+                "badge": "Cause 2",
+                "hemodynamics": "Poorly Poured",
+                "summary": "Repeat it."
+            },
+            {
+                "name": "Abrasion",
+                "badge": "Cause 3",
+                "hemodynamics": "Laboratory Fitting",
+                "summary": "Use disclosing medium."
+            },
+            {
+                "name": "Moved Teeth",
+                "badge": "Cause 4",
+                "hemodynamics": "Too Little Healing Time",
+                "summary": "After surgery or extraction."
+            },
+            {
+                "name": "Altered Cast",
+                "badge": "Cause 5 (TP2)",
+                "hemodynamics": "Wrongly Altered",
+                "summary": "Dual impression cases."
+            }
+        ]
+    },
+    "rpd_ch27_record_bases_occlusal_registration": {
+        "title": "Occlusal Registration (TPR p1570-1573)",
+        "types": [
+            {
+                "name": "Hand Articulation",
+                "badge": "Few Teeth",
+                "hemodynamics": "Class III",
+                "summary": "No record needed."
+            },
+            {
+                "name": "Functionally Generated Path",
+                "badge": "Wax Rim",
+                "hemodynamics": "All Movements",
+                "summary": "Chew or wear for 24 hours."
+            },
+            {
+                "name": "Static",
+                "badge": "Most Used",
+                "hemodynamics": "Maximal Intercuspation",
+                "summary": "Zinc oxide eugenol paste."
+            },
+            {
+                "name": "As Complete Denture",
+                "badge": "No Natural Contact",
+                "hemodynamics": "Opposing Complete Denture",
+                "summary": "Usual complete denture records."
+            }
+        ]
+    },
+    "rpd_ch27_denture_base_teeth_selection": {
+        "title": "Denture Base Materials (TP2 p458-459)",
+        "types": [
+            {
+                "name": "Acrylic",
+                "badge": "Relining",
+                "hemodynamics": "Distal Extension",
+                "summary": "Also for metal allergy."
+            },
+            {
+                "name": "Metal",
+                "badge": "Strength",
+                "hemodynamics": "Little Space",
+                "summary": "Also for acrylic allergy."
+            },
+            {
+                "name": "Metal-Acrylic",
+                "badge": "Most Common",
+                "hemodynamics": "Aesthetics and Strength",
+                "summary": "Lighter than all metal."
+            }
+        ]
+    },
+    "rpd_ch27_teeth_arrangement_occlusion_processing": {
+        "title": "Occlusion by Class (TPR p1581-1582)",
+        "types": [
+            {
+                "name": "Class III",
+                "badge": "Existing Pattern",
+                "hemodynamics": "Canine or Mutual",
+                "summary": "Do not change it."
+            },
+            {
+                "name": "Lower Class I, II",
+                "badge": "Working Side",
+                "hemodynamics": "Simultaneous",
+                "summary": "Natural and artificial teeth."
+            },
+            {
+                "name": "Upper Class I",
+                "badge": "Both Sides",
+                "hemodynamics": "Working and Balancing",
+                "summary": "Steadies the base."
+            },
+            {
+                "name": "Upper Class II",
+                "badge": "Working Side Only",
+                "hemodynamics": "Edentulous Side",
+                "summary": "No balancing contact."
+            },
+            {
+                "name": "Upper Class IV",
+                "badge": "Light Centric",
+                "hemodynamics": "No Eccentric",
+                "summary": "Prevents supraeruption."
+            },
+            {
+                "name": "Against Complete Denture",
+                "badge": "Balanced",
+                "hemodynamics": "Bilateral",
+                "summary": "In eccentric relations."
+            }
+        ]
     }
 }
 
@@ -4838,6 +5035,102 @@ COMPARISON_PAIRS = [
                 "Framework made first"
             ]
         ]
+    },
+    {
+        "id": "comp_ch27_master_vs_refractory",
+        "title": "Master Cast vs Refractory Cast",
+        "table": [
+            [
+                "Master cast",
+                "Dental stone",
+                "Undercuts filled with wax"
+            ],
+            [
+                "Refractory cast",
+                "Investment",
+                "Undercuts absent | Relief raised"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch27_gypsum_vs_phosphate",
+        "title": "Gypsum- vs Phosphate-Bonded Investment",
+        "table": [
+            [
+                "Gypsum-bonded",
+                "Type IV gold",
+                "Low heat"
+            ],
+            [
+                "Phosphate-bonded",
+                "Chrome-cobalt, base metals",
+                "High heat"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch27_single_vs_multiple_sprue",
+        "title": "Single vs Multiple Sprues",
+        "table": [
+            [
+                "Single",
+                "Palatal plate",
+                "Extra long ring"
+            ],
+            [
+                "Multiple",
+                "Most frameworks",
+                "Main and auxiliary sprues"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch27_induction_vs_flame",
+        "title": "Induction vs Flame Casting",
+        "table": [
+            [
+                "Induction",
+                "Electric coil",
+                "Safe | Expensive"
+            ],
+            [
+                "Flame",
+                "Torch",
+                "Open flame | Flux"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch27_fgp_vs_static",
+        "title": "Functionally Generated Path vs Static Record",
+        "table": [
+            [
+                "Functional path",
+                "All movements in wax",
+                "0.5 to 0.75 mm high rim"
+            ],
+            [
+                "Static",
+                "One position in paste",
+                "Rim just out of contact"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch27_upper_vs_lower_class1",
+        "title": "Occlusion: Upper vs Lower Class I",
+        "table": [
+            [
+                "Upper class I",
+                "Working and balancing",
+                "Both together"
+            ],
+            [
+                "Lower class I",
+                "Working side",
+                "Natural and artificial teeth"
+            ]
+        ]
     }
 ]
 
@@ -5597,6 +5890,48 @@ SPOTTER_HOTSPOTS = [
         "clue": "Tooth part in one stone and both distal ridges in another colour.",
         "diagnosis": "Altered cast.",
         "viva_pearl": "Ridge is in functional form and teeth are in anatomic form (TPR p1519)."
+    },
+    {
+        "id": "spot_ch27_duplicator",
+        "title": "Machine With a Tap Above a Flask",
+        "clue": "Heated tank with a nozzle over a round flask, with a fan below the table.",
+        "diagnosis": "Agar duplicator.",
+        "viva_pearl": "Agar is liquefied at 100 degrees C and poured at 50 to 60 (TPR p1530)."
+    },
+    {
+        "id": "spot_ch27_sprue_roll",
+        "title": "Pink Wax Rod Through a Cast",
+        "clue": "Refractory cast with a wax roll passing through its base and yellow wax branches on top.",
+        "diagnosis": "Multiple spruing of a framework.",
+        "viva_pearl": "The hole is 9 mm and the roll projects 10 mm (TPR p1548-1549)."
+    },
+    {
+        "id": "spot_ch27_induction",
+        "title": "Casting Arm With a Copper Coil",
+        "clue": "Casting machine with a crucible above a coil and counterweights on one end.",
+        "diagnosis": "Induction casting machine.",
+        "viva_pearl": "Metal is watched through a blue lens (TPR p1556)."
+    },
+    {
+        "id": "spot_ch27_paste",
+        "title": "White Paste Rubbed Off the Metal",
+        "clue": "Fitting surface of a framework coated white, with shiny metal at one spot.",
+        "diagnosis": "Interference shown by pressure indicating paste.",
+        "viva_pearl": "Trim there and repeat until the rests seat (TPR p1561)."
+    },
+    {
+        "id": "spot_ch27_wax_paths",
+        "title": "Grooved Wax Rim",
+        "clue": "Wide hard wax rim on a framework with smooth grooves cut by opposing cusps.",
+        "diagnosis": "Functionally generated path.",
+        "viva_pearl": "It is boxed and poured in stone (TPR p1571)."
+    },
+    {
+        "id": "spot_ch27_shade",
+        "title": "Row of Shade Tabs",
+        "clue": "Tooth-coloured tabs on a holder beside a natural incisor.",
+        "diagnosis": "Shade guide.",
+        "viva_pearl": "Moisten the tab, use daylight and decide quickly (TPR p1576)."
     }
 ]
 
