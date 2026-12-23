@@ -3720,6 +3720,242 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Mostly soldered."
             }
         ]
+    },
+    "rpd_ch30_interim": {
+        "title": "Temporary Partial Dentures (TPR p1636)",
+        "types": [
+            {
+                "name": "Interim",
+                "badge": "Limited Time",
+                "hemodynamics": "Until Definitive Work",
+                "summary": "Young, ill or waiting patient."
+            },
+            {
+                "name": "Transitional",
+                "badge": "Teeth Added",
+                "hemodynamics": "Poor Prognosis",
+                "summary": "Partly to fully edentulous."
+            },
+            {
+                "name": "Treatment",
+                "badge": "Tissue or Bite",
+                "hemodynamics": "Conditioner, Splint",
+                "summary": "Prepares the mouth."
+            }
+        ]
+    },
+    "rpd_ch30_transitional": {
+        "title": "Holding an Added Tooth (TP2 p487-488)",
+        "types": [
+            {
+                "name": "Acrylic Base",
+                "badge": "Simple",
+                "hemodynamics": "Resin to Resin",
+                "summary": "Autopolymerizing resin."
+            },
+            {
+                "name": "Soldered Loop",
+                "badge": "Metal Base",
+                "hemodynamics": "Lingual Plate",
+                "summary": "Superior retention."
+            },
+            {
+                "name": "Drilled Hole",
+                "badge": "Metal Base",
+                "hemodynamics": "Through the Plate",
+                "summary": "Point of retention."
+            }
+        ]
+    },
+    "rpd_ch30_treatment": {
+        "title": "Uses of a Treatment Denture (TPR p1658-1663; TP2 p489)",
+        "types": [
+            {
+                "name": "Conditioning",
+                "badge": "2 mm",
+                "hemodynamics": "Change in 4 to 5 Days",
+                "summary": "Abused tissue."
+            },
+            {
+                "name": "Vertical Dimension",
+                "badge": "Overlays",
+                "hemodynamics": "Adjustable Resin",
+                "summary": "Before rehabilitation."
+            },
+            {
+                "name": "Surgical Splint",
+                "badge": "Mock Surgery",
+                "hemodynamics": "After Tori Removal",
+                "summary": "Soothing dressing."
+            },
+            {
+                "name": "Interridge Space",
+                "badge": "Bite Plane",
+                "hemodynamics": "Young Patients",
+                "summary": "TPR only."
+            },
+            {
+                "name": "Night Guard",
+                "badge": "Hard Acrylic",
+                "hemodynamics": "Bruxism",
+                "summary": "TP2 only."
+            }
+        ]
+    },
+    "rpd_ch30_immediate": {
+        "title": "Immediate Partial Dentures (TPR p1664)",
+        "types": [
+            {
+                "name": "Definitive",
+                "badge": "Cast Metal",
+                "hemodynamics": "Good Prognosis",
+                "summary": "Rarely indicated."
+            },
+            {
+                "name": "Temporary",
+                "badge": "Acrylic",
+                "hemodynamics": "Reline During Healing",
+                "summary": "Most common."
+            }
+        ]
+    },
+    "rpd_ch30_guide_plane_swing_lock": {
+        "title": "Dentures for Weak Teeth (TPR p1667-1670)",
+        "types": [
+            {
+                "name": "Guide Plane",
+                "badge": "Removable Splint",
+                "hemodynamics": "Many Rests",
+                "summary": "Two retentive clasps per side."
+            },
+            {
+                "name": "Swing-Lock",
+                "badge": "Labial Bar",
+                "hemodynamics": "Hinge and Latch",
+                "summary": "Few or mobile teeth."
+            }
+        ]
+    },
+    "rpd_ch30_ibar": {
+        "title": "Kratochvil's Components (TPR p1671)",
+        "types": [
+            {
+                "name": "Mesial Rest",
+                "badge": "Class II Lever",
+                "hemodynamics": "Fulcrum Forward",
+                "summary": "Mesial fossa."
+            },
+            {
+                "name": "I-bar",
+                "badge": "Minimal Contact",
+                "hemodynamics": "Disengages",
+                "summary": "Mid-buccal."
+            },
+            {
+                "name": "Proximal Plate",
+                "badge": "Long",
+                "hemodynamics": "Reciprocation",
+                "summary": "2 mm onto the gingiva."
+            }
+        ]
+    },
+    "rpd_ch30_rpi_rpa": {
+        "title": "RPI Plate Designs (TP2 p480)",
+        "types": [
+            {
+                "name": "Design I",
+                "badge": "Upper Two-Thirds",
+                "hemodynamics": "Stops Short",
+                "summary": "Middle and cervical third junction."
+            },
+            {
+                "name": "Design II",
+                "badge": "Full Length",
+                "hemodynamics": "Relief",
+                "summary": "Relieved at the gingiva."
+            },
+            {
+                "name": "Design III",
+                "badge": "1 mm",
+                "hemodynamics": "Gingival Third",
+                "summary": "Best for gingival health."
+            }
+        ]
+    },
+    "rpd_ch30_overdenture_implant": {
+        "title": "Overdenture Abutment Criteria (TPR p1682-1683)",
+        "types": [
+            {
+                "name": "Position",
+                "badge": "Less Stress",
+                "hemodynamics": "Length of Span",
+                "summary": "Undercut is not critical."
+            },
+            {
+                "name": "Periodontal",
+                "badge": "2 mm",
+                "hemodynamics": "Attached Gingiva",
+                "summary": "Mobility is acceptable."
+            },
+            {
+                "name": "Endodontic",
+                "badge": "2 to 3 mm",
+                "hemodynamics": "Root Filled",
+                "summary": "Unless calcified."
+            },
+            {
+                "name": "Caries",
+                "badge": "Coping",
+                "hemodynamics": "Not Rampant",
+                "summary": "Watch root caries."
+            },
+            {
+                "name": "Hygiene",
+                "badge": "Essential",
+                "hemodynamics": "Fluoride",
+                "summary": "Decides success."
+            }
+        ]
+    },
+    "rpd_ch30_unilateral_two_part_claspless": {
+        "title": "Using Proximal Undercuts (TPR p1694-1696; TP2 p495-497)",
+        "types": [
+            {
+                "name": "Two-Part",
+                "badge": "Lee",
+                "hemodynamics": "Two Paths",
+                "summary": "Locked by a bolt."
+            },
+            {
+                "name": "ZA Anchor",
+                "badge": "Claspless",
+                "hemodynamics": "Spring Nipple",
+                "summary": "Nylon or metal."
+            }
+        ]
+    },
+    "rpd_ch30_spoon_every_disjunct": {
+        "title": "Miscellaneous Dentures (TPR p1691-1698)",
+        "types": [
+            {
+                "name": "Spoon",
+                "badge": "Class IV",
+                "hemodynamics": "Mucosa Borne",
+                "summary": "Children; poor retention."
+            },
+            {
+                "name": "Every",
+                "badge": "Class III Modified",
+                "hemodynamics": "3 mm Clearance",
+                "summary": "Wire stops; poor strength."
+            },
+            {
+                "name": "Disjunct",
+                "badge": "Lower I and II",
+                "hemodynamics": "Stress Breaker",
+                "summary": "Two parts; complex."
+            }
+        ]
     }
 }
 
@@ -5403,6 +5639,118 @@ COMPARISON_PAIRS = [
                 "Metal parts"
             ]
         ]
+    },
+    {
+        "id": "comp_ch30_interim_vs_transitional",
+        "title": "Interim vs Transitional Denture",
+        "table": [
+            [
+                "Interim",
+                "Waits for treatment",
+                "Teeth not added"
+            ],
+            [
+                "Transitional",
+                "Teeth are being lost",
+                "Teeth added in stages"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch30_definitive_vs_temporary_immediate",
+        "title": "Definitive vs Temporary Immediate Denture",
+        "table": [
+            [
+                "Definitive",
+                "Cast metal",
+                "Rare"
+            ],
+            [
+                "Temporary",
+                "Acrylic",
+                "Common | Relined"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch30_guide_plane_vs_swing_lock",
+        "title": "Guide Plane vs Swing-Lock Denture",
+        "table": [
+            [
+                "Guide plane",
+                "Rests and clasps",
+                "Two retentive clasps per side"
+            ],
+            [
+                "Swing-lock",
+                "Hinged labial bar",
+                "Few or mobile teeth"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch30_mesial_vs_distal_rest",
+        "title": "Mesial vs Distal Rest",
+        "table": [
+            [
+                "Mesial",
+                "Class II lever",
+                "Tip disengages"
+            ],
+            [
+                "Distal",
+                "Class I lever",
+                "Tip wrenches the tooth"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch30_ibar_vs_rpi",
+        "title": "I-bar Denture vs RPI",
+        "table": [
+            [
+                "I-bar (Kratochvil)",
+                "Long plate",
+                "2 mm onto gingiva"
+            ],
+            [
+                "RPI (Krol)",
+                "1 mm contact",
+                "Relieved | Pod tip"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch30_rpi_vs_rpa",
+        "title": "RPI vs RPA",
+        "table": [
+            [
+                "RPI",
+                "I-bar",
+                "Disengages"
+            ],
+            [
+                "RPA",
+                "Akers clasp",
+                "Flexes | Tissue undercut"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch30_spoon_vs_every",
+        "title": "Spoon vs Every Denture",
+        "table": [
+            [
+                "Spoon",
+                "Class IV",
+                "3 to 4 mm | Poor retention"
+            ],
+            [
+                "Every",
+                "Class III modified",
+                "3 mm | Poor strength"
+            ]
+        ]
     }
 ]
 
@@ -6260,6 +6608,55 @@ SPOTTER_HOTSPOTS = [
         "clue": "Denture incisor with metal showing where the porcelain has broken away.",
         "diagnosis": "Fractured porcelain facing.",
         "viva_pearl": "Replace the whole facing with the same shade and mould (TPR p1627)."
+    },
+    {
+        "id": "spot_ch30_matrix",
+        "title": "Stone Block Against the Labial Side of a Cast",
+        "clue": "Cast with a V-notch and a stone piece holding an acrylic incisor with two holes.",
+        "diagnosis": "Stone matrix technique for an interim denture.",
+        "viva_pearl": "The matrix is 8 to 10 mm thick; the holes are diatorics (TPR p1647)."
+    },
+    {
+        "id": "spot_ch30_swinglock",
+        "title": "Framework With a Bar in Front of the Teeth",
+        "clue": "Mandibular framework with a lingual plate and a labial bar hinged at one end.",
+        "diagnosis": "Swing-lock removable partial denture.",
+        "viva_pearl": "Described by Simmons in 1963 (TPR p1668)."
+    },
+    {
+        "id": "spot_ch30_rpi",
+        "title": "Small Bar Rising to the Middle of the Tooth",
+        "clue": "Premolar beside a saddle with a mesial rest, a short distal plate and an I-shaped bar.",
+        "diagnosis": "RPI assembly.",
+        "viva_pearl": "Krol, 1973: the plate contacts only 1 mm (TPR p1678)."
+    },
+    {
+        "id": "spot_ch30_clip",
+        "title": "Metal Clip Inside a Denture",
+        "clue": "Tissue surface of a denture with a metal sleeve that fits over a bar.",
+        "diagnosis": "Clip of a bar-retained implant overdenture.",
+        "viva_pearl": "Hader clips are used in the tissue surface (TP2 p471)."
+    },
+    {
+        "id": "spot_ch30_clasp_bridge",
+        "title": "Tiny Denture With Four Clasp Arms",
+        "clue": "Cast with one short saddle on one side and clasps on both neighbouring teeth.",
+        "diagnosis": "Unilateral denture (clasp bridge).",
+        "viva_pearl": "Danger of aspiration (TPR p1670)."
+    },
+    {
+        "id": "spot_ch30_spoon",
+        "title": "Pink Plate Clear of All Teeth",
+        "clue": "Acrylic palate with two incisors, its border away from the gingival margins.",
+        "diagnosis": "Spoon denture.",
+        "viva_pearl": "Border is 3 to 4 mm from the gingiva (TPR p1692)."
+    },
+    {
+        "id": "spot_ch30_disjunct",
+        "title": "Two Saddles Pinned to a Bar",
+        "clue": "Anterior metal part with bars running back to separate posterior saddles.",
+        "diagnosis": "Disjunct denture.",
+        "viva_pearl": "The connecting bar acts as a stress breaker (TPR p1696)."
     }
 ]
 

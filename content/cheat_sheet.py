@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests + Ch 21 Part 2 / TP2 Ch 18 Retainers, Denture Base and Artificial Teeth + Ch 22 / TP2 Ch 17 Diagnosis and Treatment Planning + Ch 23 / TP2 Ch 18 Surveying + Ch 24 / TP2 Ch 18 Principles and Design + Ch 25 / TP2 Ch 17 and Ch 19 Mouth Preparation + Ch 26 / TP2 Ch 20 Secondary Impressions and Master Cast + Ch 27 / TP2 Ch 21 Fabrication of Removable Partial Denture + Ch 28 / TP2 Ch 21 Denture Insertion + Ch 29 / TP2 Ch 23 Refitting and Repair)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests + Ch 21 Part 2 / TP2 Ch 18 Retainers, Denture Base and Artificial Teeth + Ch 22 / TP2 Ch 17 Diagnosis and Treatment Planning + Ch 23 / TP2 Ch 18 Surveying + Ch 24 / TP2 Ch 18 Principles and Design + Ch 25 / TP2 Ch 17 and Ch 19 Mouth Preparation + Ch 26 / TP2 Ch 20 Secondary Impressions and Master Cast + Ch 27 / TP2 Ch 21 Fabrication of Removable Partial Denture + Ch 28 / TP2 Ch 21 Denture Insertion + Ch 29 / TP2 Ch 23 Refitting and Repair + Ch 30 / TP2 Ch 22 Forms of Removable Partial Dentures)
 """
 
 CHAPTERS = [
@@ -470,6 +470,22 @@ CHAPTERS = [
 * **Base:** sticky wax, stone, dovetail, sprinkle-on. **Tooth:** lingual access, 2 mm.
 * **Metal:** clasp arm most common; lingual bar breaks at the lattice; loops 18 gauge.
 * **Rest fracture:** shallow seat. **Foil** *(TP2)*: 0.001 inch platinum."""
+            },
+            {
+                "title": "33. Forms of Partial Dentures (TPR Ch 30 p1632-1698 | TP2 Ch 22 p469-497)",
+                "content": """* **Temporary:** interim (patient waits), transitional (teeth added), treatment (tissue or bite).
+* **Matrix** 8-10 mm; pot **20 pounds, 20 min**; wire 0.040 inch *(TPR)*, 0.020 *(TP2)*.
+* **Transitional:** lingual plate, loops; 24 hours, then 3 months *(TP2)*.
+* **Conditioner:** 2 mm, 1 min, bite 4-5 min, change in 4-5 days.
+* **Immediate:** scrape 4-5 mm by 1 mm; no tooth try-in; temporary type is usual.
+* **Guide plane:** removable splint; two retentive clasps per side.
+* **Swing-lock:** Simmons 1963; hinge and latch; chrome; alginate. No: shallow vestibule, high frenum, short lip.
+* **I-bar:** Kratochvil 1963; mesial rest (class II lever); plate 2 mm onto gingiva.
+* **RPI:** Krol 1973; 1 mm plate contact, pod tip. **RPA:** Akers clasp; 1976 *(TPR)*, 1980 *(TP2)*.
+* **Overdenture:** 2 mm attached gingiva, stump 2-3 mm, taper 25-35 and 10-15 degrees, resin to tooth.
+* **Implant** *(TP2)*: ridge 5 by 8 mm, 4 months. Class I becomes III.
+* **Unilateral:** aspiration. **Two-part:** Lee, bolt. **ZA anchor:** spring nipple.
+* **Spoon:** class IV, 3-4 mm. **Every:** class III modified, 3 mm, wire stops. **Disjunct:** lower I and II, weak teeth."""
             }
         ],
         "comparisons": [],
