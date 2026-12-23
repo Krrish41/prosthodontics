@@ -4124,6 +4124,181 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Serves for a longer period."
             }
         ]
+    },
+    "fpd_ch32_retainers": {
+        "title": "Selecting a Retainer (TPR p1739-1742)",
+        "types": [
+            {
+                "name": "Parallel Abutments",
+                "badge": "Full Veneer",
+                "hemodynamics": "Single Path",
+                "summary": "Fixed-fixed bridge is possible."
+            },
+            {
+                "name": "Nonparallel",
+                "badge": "Partial Veneer",
+                "hemodynamics": "Proximal Half Crown",
+                "summary": "Pin-retained crown in TP2."
+            },
+            {
+                "name": "Damaged or Root Filled",
+                "badge": "Full Veneer",
+                "hemodynamics": "Core or Post First",
+                "summary": "Maximum retention."
+            },
+            {
+                "name": "Root Exposed",
+                "badge": "Resin-Bonded",
+                "hemodynamics": "Conservative",
+                "summary": "Periodontally weak abutment."
+            },
+            {
+                "name": "Anterior",
+                "badge": "All Ceramic",
+                "hemodynamics": "Best Aesthetics",
+                "summary": "Metal-ceramic if cost matters."
+            }
+        ]
+    },
+    "fpd_ch32_pontics_mucosal_contact": {
+        "title": "Pontics by Mucosal Contact (TPR p1743-1754)",
+        "types": [
+            {
+                "name": "Saddle",
+                "badge": "Not Recommended",
+                "hemodynamics": "Buccal and Lingual",
+                "summary": "Aesthetic but cannot be cleaned."
+            },
+            {
+                "name": "Modified Ridge Lap",
+                "badge": "Appearance Zone",
+                "hemodynamics": "T-Shaped Contact",
+                "summary": "Buccal contact only."
+            },
+            {
+                "name": "Ovate",
+                "badge": "Fresh Socket",
+                "hemodynamics": "Inside the Ridge",
+                "summary": "Most aesthetic."
+            },
+            {
+                "name": "Conical",
+                "badge": "Knife-Edged Ridge",
+                "hemodynamics": "One Point",
+                "summary": "Posterior teeth."
+            },
+            {
+                "name": "Sanitary",
+                "badge": "Lower Molars",
+                "hemodynamics": "No Contact",
+                "summary": "More than 3 mm thick."
+            },
+            {
+                "name": "Modified Sanitary",
+                "badge": "Perel",
+                "hemodynamics": "No Contact",
+                "summary": "Concave mesiodistally."
+            }
+        ]
+    },
+    "fpd_ch32_pontics_materials_facings": {
+        "title": "Pontics by Material (TPR p1755-1760)",
+        "types": [
+            {
+                "name": "All Metal",
+                "badge": "Lower Molars",
+                "hemodynamics": "Bruxism",
+                "summary": "Strong, poor aesthetics."
+            },
+            {
+                "name": "All Ceramic",
+                "badge": "Upper Anteriors",
+                "hemodynamics": "Alumina, Zirconia",
+                "summary": "Not for long spans."
+            },
+            {
+                "name": "Metal-Ceramic",
+                "badge": "Most Cases",
+                "hemodynamics": "Most Common",
+                "summary": "Good looks and strength."
+            },
+            {
+                "name": "Resin Facing",
+                "badge": "Provisional",
+                "hemodynamics": "Long Term",
+                "summary": "Wears and stains."
+            },
+            {
+                "name": "Fibre-Reinforced",
+                "badge": "Young Patients",
+                "hemodynamics": "Single Anterior",
+                "summary": "Minimal preparation."
+            }
+        ]
+    },
+    "fpd_ch32_pontic_design_ridge": {
+        "title": "Siebert's Ridge Classes (TPR p1764)",
+        "types": [
+            {
+                "name": "Class I",
+                "badge": "Width",
+                "hemodynamics": "Faciolingual",
+                "summary": "Normal height."
+            },
+            {
+                "name": "Class II",
+                "badge": "Height",
+                "hemodynamics": "Apicocoronal",
+                "summary": "Normal width."
+            },
+            {
+                "name": "Class III",
+                "badge": "Both",
+                "hemodynamics": "Height and Width",
+                "summary": "Augmentation is often needed."
+            }
+        ]
+    },
+    "fpd_ch32_connectors": {
+        "title": "Types of Connector (TPR p1771-1776)",
+        "types": [
+            {
+                "name": "Cast",
+                "badge": "Rigid",
+                "hemodynamics": "Multiunit Pattern",
+                "summary": "No joint alloy."
+            },
+            {
+                "name": "Soldered",
+                "badge": "Rigid",
+                "hemodynamics": "0.13 mm Gap",
+                "summary": "Flat, parallel surfaces (TP2)."
+            },
+            {
+                "name": "Loop",
+                "badge": "Diastema",
+                "hemodynamics": "Rigid in TPR",
+                "summary": "Nonrigid in TP2."
+            },
+            {
+                "name": "Tenon-Mortise",
+                "badge": "Nonrigid",
+                "hemodynamics": "Key and Keyway",
+                "summary": "Parallel to the path."
+            },
+            {
+                "name": "Split Pontic",
+                "badge": "Nonrigid",
+                "hemodynamics": "Pier Abutment",
+                "summary": "Shoe in the mesial half."
+            },
+            {
+                "name": "Cross-Pin and Wing",
+                "badge": "Nonrigid",
+                "hemodynamics": "Tilted Abutment",
+                "summary": "0.7 mm pin (TP2)."
+            }
+        ]
     }
 }
 
@@ -5999,6 +6174,102 @@ COMPARISON_PAIRS = [
                 "Inlay plus occlusal veneer"
             ]
         ]
+    },
+    {
+        "id": "comp_ch32_full_vs_partial_veneer",
+        "title": "Full Veneer vs Partial Veneer Retainer",
+        "table": [
+            [
+                "Full veneer",
+                "Maximum retention",
+                "More reduction"
+            ],
+            [
+                "Partial veneer",
+                "Less retention",
+                "Conservative | Metal may show"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch32_saddle_vs_modified",
+        "title": "Saddle vs Modified Ridge Lap Pontic",
+        "table": [
+            [
+                "Saddle",
+                "Buccal and lingual contact",
+                "Cannot be cleaned"
+            ],
+            [
+                "Modified ridge lap",
+                "Buccal T-shaped contact",
+                "Can be cleaned"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch32_ovate_vs_conical",
+        "title": "Ovate vs Conical Pontic",
+        "table": [
+            [
+                "Ovate",
+                "Inside the ridge",
+                "Broad ridge | Anterior"
+            ],
+            [
+                "Conical",
+                "One point",
+                "Knife-edged ridge | Posterior"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch32_fishbelly_vs_perel",
+        "title": "Fish Belly vs Perel Pontic",
+        "table": [
+            [
+                "Fish belly",
+                "Convex both ways",
+                "Smaller connector"
+            ],
+            [
+                "Perel",
+                "Concave mesiodistally",
+                "Larger, stronger connector"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch32_modified_pin_vs_harmony",
+        "title": "Modified Pin vs Harmony Facing",
+        "table": [
+            [
+                "Modified pin",
+                "Whole gingival bulk custom made",
+                "Low height"
+            ],
+            [
+                "Harmony",
+                "Part of the gingival bulk custom made",
+                "Not in low height"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch32_rigid_vs_nonrigid",
+        "title": "Rigid vs Nonrigid Connector",
+        "table": [
+            [
+                "Rigid",
+                "No movement",
+                "Full load to abutments"
+            ],
+            [
+                "Nonrigid",
+                "Limited movement",
+                "Pier, tilted, weak abutments"
+            ]
+        ]
     }
 ]
 
@@ -6933,6 +7204,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "Thin gold coping cemented on a tipped tooth, with a second crown that slides over it.",
         "diagnosis": "Telescopic crown.",
         "viva_pearl": "Introduced by Peeso in 1916 (TP2 p630)."
+    },
+    {
+        "id": "spot_ch32_ovate",
+        "title": "Pontic Rising From the Gum",
+        "clue": "Upper incisor pontic whose rounded base sits in a dip in the ridge.",
+        "diagnosis": "Ovate pontic.",
+        "viva_pearl": "For fresh sockets and broad flat ridges; needs meticulous hygiene (TPR p1749-1750)."
+    },
+    {
+        "id": "spot_ch32_sanitary",
+        "title": "Bridge With a Gap Beneath",
+        "clue": "Lower molar pontic with a rounded undersurface clear of the ridge.",
+        "diagnosis": "Sanitary (fish belly) pontic.",
+        "viva_pearl": "Thickness more than 3 mm (TPR p1752)."
+    },
+    {
+        "id": "spot_ch32_tenon",
+        "title": "Dovetail Slot in a Crown",
+        "clue": "Crown with a vertical keyway on its distal surface and a pontic with a matching key.",
+        "diagnosis": "Tenon-mortise nonrigid connector.",
+        "viva_pearl": "The segment with the mortise is cemented first (TPR p1777)."
+    },
+    {
+        "id": "spot_ch32_siebert",
+        "title": "Hollow on the Facial Side of the Ridge",
+        "clue": "Edentulous ridge of normal height but thin faciolingually.",
+        "diagnosis": "Siebert Class I ridge defect.",
+        "viva_pearl": "Class II is loss of height; Class III is both (TPR p1764)."
+    },
+    {
+        "id": "spot_ch32_trupontic",
+        "title": "Porcelain Tooth With a Horizontal Slot",
+        "clue": "Porcelain facing with a tubular horizontal slot in the lingual surface.",
+        "diagnosis": "Trupontic.",
+        "viva_pearl": "Slot and proximal bevels give retention (TP2 p533)."
     }
 ]
 

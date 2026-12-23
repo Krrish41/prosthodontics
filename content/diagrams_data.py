@@ -7489,6 +7489,126 @@ def generate_svg_schematic(ch_id, title):
             </g>
             </svg>'''
 
+    elif "fpd_ch32_retainers" in ch_id:
+        return '''<svg viewBox="0 0 820 516" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="516" fill="#0b1329" stroke="none" stroke-width="0" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">RETAINERS: MECHANISM AND CHOICE (TPR p1733-1742; TP2 p523-526)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="780" height="302" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">WHERE DOES THE RETENTION COME FROM?</text>
+            <path d="M80 150 Q78 214 88 242 Q105 214 110 179 Q115 214 132 242 Q142 214 140 150 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M80 150 L88 86 Q110 98 132 86 L140 150 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M80 150 Q60 118 70 82 Q88 52 110 72 Q132 52 150 82 Q160 118 140 150 L132 86 Q110 98 88 86 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M310 150 Q308 214 318 242 Q335 214 340 179 Q345 214 362 242 Q372 214 370 150 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M310 150 Q290 118 300 82 Q318 52 326 64 L330 96 H346 V116 H372 L380 100 Q386 124 370 150 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M326 64 Q340 76 352 64 Q370 58 380 84 L380 100 L372 116 H346 V96 H330 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M540 150 Q542 205 570 242 Q598 205 600 150 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M560 78 Q570 70 580 78 L590 118 H577 L574 212 Q570 218 566 212 L563 118 H550 Z" fill="#fbbf24" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M540 150 L542 122 H598 L600 150 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M563 118 H577 L574 212 Q570 218 566 212 Z" fill="#fbbf24" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M540 150 Q522 112 550 60 Q570 46 590 60 Q618 112 600 150 L598 122 L590 118 L580 78 Q570 70 560 78 L550 118 L542 122 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="110" y="266" fill="#7dd3fc" font-size="14" text-anchor="middle" font-weight="700">EXTRACORONAL</text><text x="110" y="286" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Crown: grips the outside</text><text x="340" y="266" fill="#7dd3fc" font-size="14" text-anchor="middle" font-weight="700">INTRACORONAL</text><text x="340" y="286" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Inlay: sits inside</text><text x="570" y="266" fill="#7dd3fc" font-size="14" text-anchor="middle" font-weight="700">RADICULAR</text><text x="570" y="286" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Post in the root holds the core</text><text x="682" y="96" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Grey: retainer</text><text x="682" y="118" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="500">Yellow: post, core</text><text x="682" y="140" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">White: tooth</text>
+            </g>
+            <g transform="translate(20, 360)">
+            <rect x="0" y="0" width="384" height="146" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">LEAST TO MOST</text>
+            <text x="16" y="56" fill="#7dd3fc" font-size="13.5" text-anchor="start" font-weight="700">Reduction</text><text x="16" y="80" fill="#cbd5e1" font-size="13" text-anchor="start" font-weight="500">Metal, then metal-ceramic, then ceramic</text><text x="16" y="108" fill="#7dd3fc" font-size="13.5" text-anchor="start" font-weight="700">Retention</text><text x="16" y="132" fill="#cbd5e1" font-size="13" text-anchor="start" font-weight="500">Conservative, then partial, then full veneer</text>
+            </g>
+            <g transform="translate(416, 360)">
+            <rect x="0" y="0" width="384" height="146" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CHOICE</text>
+            <text x="16" y="52" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Parallel: full veneer</text><text x="16" y="72" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Not parallel: proximal half crown</text><text x="16" y="92" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Damaged, root filled: full veneer</text><text x="16" y="112" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Root exposed: resin bonded</text><text x="16" y="132" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Anterior: ceramic; posterior: metal</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch32_pontics_mucosal_contact" in ch_id:
+        return '''<svg viewBox="0 0 820 620" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="620" fill="#0b1329" stroke="none" stroke-width="0" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">PONTICS BY MUCOSAL CONTACT (TPR p1743-1754; TP2 p529-532)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="780" height="312" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">BUCCOLINGUAL SECTIONS (BUCCAL SIDE ON THE LEFT)</text>
+            <path d="M32 236 Q28 160 82 156 Q136 160 132 236 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M48 84 Q62 62 80 82 Q100 62 114 86 Q134 130 132 172 Q112 153 82 152 Q50 153 30 176 Q28 130 48 84 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M186 236 Q182 160 236 156 Q290 160 286 236 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M202 84 Q216 62 234 82 Q254 62 268 86 Q278 112 262 134 Q248 150 236 153 Q204 154 185 176 Q182 130 202 84 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M336 236 Q332 160 354 152 Q364 150 370 160 Q390 184 410 160 Q416 150 426 152 Q448 160 444 236 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M356 84 Q370 62 388 82 Q408 62 422 86 Q434 126 410 157 Q390 180 370 157 Q344 126 356 84 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M498 236 Q510 190 536 158 Q544 150 552 158 Q578 190 590 236 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M510 84 Q524 62 542 82 Q562 62 576 86 Q586 118 548 151 Q544 154 540 151 Q500 118 510 84 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M648 236 Q644 160 698 156 Q752 160 748 236 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M664 84 Q678 62 696 82 Q716 62 730 86 Q734 116 698 124 Q660 116 664 84 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M756 140 L756.0 135.0" fill="none" stroke="#4ade80" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M756 126 L760.6 135.0 L751.4 135.0 Z" fill="#4ade80" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M756 140 L756.0 145.0" fill="none" stroke="#4ade80" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M756 154 L751.4 145.0 L760.6 145.0 Z" fill="#4ade80" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="82" y="260" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">SADDLE</text><text x="82" y="280" fill="#ef4444" font-size="13" text-anchor="middle" font-weight="500">Both sides</text><text x="82" y="298" fill="#ef4444" font-size="13" text-anchor="middle" font-weight="500">Not recommended</text><text x="236" y="260" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MODIFIED RIDGE LAP</text><text x="236" y="280" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="500">Buccal only</text><text x="236" y="298" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="500">Appearance zone</text><text x="390" y="260" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">OVATE</text><text x="390" y="280" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="500">Inside the ridge</text><text x="390" y="298" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="500">Socket, broad ridge</text><text x="544" y="260" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CONICAL</text><text x="544" y="280" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">One point</text><text x="544" y="298" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Knife-edged ridge</text><text x="698" y="260" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">SANITARY</text><text x="698" y="280" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">No contact</text><text x="698" y="298" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Lower molars</text>
+            </g>
+            <g transform="translate(20, 370)">
+            <rect x="0" y="0" width="284" height="240" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="142.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">FISH BELLY</text>
+            <path d="M14 156 Q132.0 168 250 156 V196 H14 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M19.0 76 Q33.5 56 48 74 Q62.5 56 77.0 76 Q80.0 101 69 124 Q48 129 27 124 Q16.0 101 19.0 76 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M187.0 76 Q201.5 56 216 74 Q230.5 56 245.0 76 Q248.0 101 237 124 Q216 129 195 124 Q184.0 101 187.0 76 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M27 124 Q25 155 33 168 Q45 155 48 138 Q51 155 63 168 Q71 155 69 124 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M195 124 Q193 155 201 168 Q213 155 216 138 Q219 155 231 168 Q239 155 237 124 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M78 78 Q104 56 132 74 Q160 56 187 78 Q190 122 132 128 Q74 122 78 84 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="132" y="220" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Convex: small connector</text>
+            </g>
+            <g transform="translate(312, 370)">
+            <rect x="0" y="0" width="284" height="240" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="142.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">PEREL (MODIFIED SANITARY)</text>
+            <path d="M14 156 Q132.0 168 250 156 V196 H14 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M19.0 76 Q33.5 56 48 74 Q62.5 56 77.0 76 Q80.0 101 69 124 Q48 129 27 124 Q16.0 101 19.0 76 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M187.0 76 Q201.5 56 216 74 Q230.5 56 245.0 76 Q248.0 101 237 124 Q216 129 195 124 Q184.0 101 187.0 76 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M27 124 Q25 155 33 168 Q45 155 48 138 Q51 155 63 168 Q71 155 69 124 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M195 124 Q193 155 201 168 Q213 155 216 138 Q219 155 231 168 Q239 155 237 124 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M78 78 Q104 56 132 74 Q160 56 187 78 L187 120 Q132 84 77 120 L78 78 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="132" y="220" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="500">Arch: large, strong connector</text>
+            </g>
+            <g transform="translate(604, 370)">
+            <rect x="0" y="0" width="196" height="240" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="98.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">T-SHAPED CONTACT</text>
+            <path d="M20 60 H160 V130 H20 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M20 95 H160" fill="none" stroke="#be123c" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M36 74 H144 V88 H100 V96 H80 V88 H36 Z" fill="#38bdf8" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="90" y="122" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="500">Lingual</text><text x="90" y="72" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="500">Buccal</text><text x="90" y="156" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">T ends at the</text><text x="90" y="174" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">ridge crest</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch32_pontics_materials_facings" in ch_id:
+        return '''<svg viewBox="0 0 820 498" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="498" fill="#0b1329" stroke="none" stroke-width="0" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">PREFABRICATED PONTIC FACINGS (TP2 p533-535) AND MATERIALS (TPR p1755-1760)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="780" height="312" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">YELLOW: PORCELAIN FACING. GREY: METAL BACKING</text>
+            <path d="M30 236 Q32 190 82 186 Q132 190 134 236 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M76 70 Q36 110 40 170 Q72 192 112 176 L112 150 L80 134 V70 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M80 70 Q88 64 94 80 L116 150 L112 150 L80 134 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="72" cy="112" r="8" fill="#94a3b8" stroke="#475569" stroke-width="1.6"/><path d="M76 108 H84 V116 H76 Z" fill="#94a3b8" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="82" y="260" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="700">TRUPONTIC</text><text x="82" y="280" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Horizontal slot</text><text x="82" y="298" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Big gingival bulk</text><path d="M184 236 Q186 190 236 186 Q286 190 288 236 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M230 70 Q192 110 196 178 L232 178 L232 70 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M232 70 Q240 64 246 80 L274 150 Q272 176 240 184 L232 184 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M222 92 H232 V160 H222 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="236" y="260" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="700">FLAT BACK</text><text x="236" y="280" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Vertical slot, lug</text><text x="236" y="298" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Collects plaque</text><path d="M338 236 Q340 190 390 186 Q440 190 442 236 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M384 70 Q346 110 350 178 L386 178 L386 70 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M386 70 Q394 64 400 80 L428 150 Q426 176 394 184 L386 184 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><rect x="376" y="108" width="28" height="5" fill="#0b1329" stroke="#e2e8f0" stroke-width="1" rx="1"/><rect x="376" y="142" width="28" height="5" fill="#0b1329" stroke="#e2e8f0" stroke-width="1" rx="1"/><text x="390" y="260" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="700">PIN FACING</text><text x="390" y="280" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Pins on the facing</text><text x="390" y="298" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Low height</text><path d="M492 236 Q494 190 544 186 Q594 190 596 236 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M538 70 Q500 110 504 178 L540 178 L540 70 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M540 70 Q548 64 554 80 L582 150 Q580 176 548 184 L540 184 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><rect x="522" y="108" width="20" height="6" fill="#94a3b8" stroke="#475569" stroke-width="1.2" rx="1"/><rect x="522" y="142" width="20" height="6" fill="#94a3b8" stroke="#475569" stroke-width="1.2" rx="1"/><text x="544" y="260" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="700">REVERSE PIN</text><text x="544" y="280" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Pins on the backing</text><text x="544" y="298" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Deep overbite</text><path d="M646 236 Q648 190 698 186 Q748 190 750 236 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M692 70 Q654 110 658 178 L694 178 L694 70 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M694 70 Q702 64 708 80 L736 150 Q734 176 702 184 L694 184 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><rect x="684" y="104" width="28" height="5" fill="#0b1329" stroke="#e2e8f0" stroke-width="1" rx="1"/><rect x="684" y="130" width="28" height="5" fill="#0b1329" stroke="#e2e8f0" stroke-width="1" rx="1"/><path d="M658 164 L694 164 L694 184 Q668 192 658 178 Z" fill="#fb923c" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="698" y="260" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="700">HARMONY</text><text x="698" y="280" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Two pins; orange:</text><text x="698" y="298" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">porcelain added</text>
+            </g>
+            <g transform="translate(20, 370)">
+            <rect x="0" y="0" width="384" height="118" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">RULE</text>
+            <text x="192" y="54" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="500">The junction of facing and backing</text><text x="192" y="74" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="500">must never touch the tissue</text><text x="192" y="94" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="500">(plaque and inflammation)</text>
+            </g>
+            <g transform="translate(416, 370)">
+            <rect x="0" y="0" width="384" height="118" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">MATERIAL IN ONE LINE</text>
+            <text x="192" y="54" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Bruxism, small space: metal</text><text x="192" y="74" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Upper anterior: ceramic. Most cases: metal-ceramic</text><text x="192" y="94" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Young, single anterior: fibre-reinforced</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch32_pontic_design_ridge" in ch_id:
+        return '''<svg viewBox="0 0 820 510" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="510" fill="#0b1329" stroke="none" stroke-width="0" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">PONTIC DESIGN AND THE RESIDUAL RIDGE (TPR p1763-1769; TP2 p526-529)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="384" height="284" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">SIEBERT'S RIDGE CLASSES</text>
+            <path d="M68 190 Q62 100 84 86 Q126 92 122 190 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M30 190 Q26 92 76 84 Q126 92 122 190 Z" fill="none" stroke="#cbd5e1" stroke-width="1.6" stroke-dasharray="5 4"/><text x="76" y="214" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="700">CLASS I</text><text x="76" y="234" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Width lost</text><path d="M146 190 Q144 140 192 134 Q240 140 238 190 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M146 190 Q142 92 192 84 Q242 92 238 190 Z" fill="none" stroke="#cbd5e1" stroke-width="1.6" stroke-dasharray="5 4"/><text x="192" y="214" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="700">CLASS II</text><text x="192" y="234" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Height lost</text><path d="M300 190 Q296 144 320 138 Q356 142 354 190 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M262 190 Q258 92 308 84 Q358 92 354 190 Z" fill="none" stroke="#cbd5e1" stroke-width="1.6" stroke-dasharray="5 4"/><text x="308" y="214" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="700">CLASS III</text><text x="308" y="234" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Both lost</text><text x="192" y="56" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Dotted: normal ridge. Facial side on the left</text><text x="192" y="264" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="500">Mild: pink porcelain. Severe: augmentation</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect x="0" y="0" width="384" height="284" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">FOUR SURFACES OF THE PONTIC</text>
+            <path d="M116 262 Q112 196 190 190 Q268 196 264 262 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M144 98 Q164 66 188 92 Q214 66 234 100 Q246 136 224 162 Q204 184 190 187 Q150 188 124 208 Q116 150 144 98 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="190" y="56" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Occlusal: functional cusps, stable stop</text><text x="56" y="122" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="500">Facial:</text><text x="56" y="140" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="500">aesthetics</text><text x="320" y="122" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="500">Lingual:</text><text x="320" y="140" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="500">hygiene</text><text x="190" y="222" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="500">Gingival: glazed,</text><text x="190" y="240" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="500">light contact</text>
+            </g>
+            <g transform="translate(20, 342)">
+            <rect x="0" y="0" width="384" height="158" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CUSPS THAT PROTECT</text>
+            <text x="192" y="56" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Upper buccal cusp: prevents cheek biting</text><text x="192" y="76" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Lower lingual cusp: protects the tongue</text><text x="192" y="96" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Upper palatal, lower buccal: functional</text><text x="192" y="130" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="500">Narrowing the table does not reduce load</text>
+            </g>
+            <g transform="translate(416, 342)">
+            <rect x="0" y="0" width="384" height="158" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">WHICH PONTIC WHERE</text>
+            <text x="192" y="56" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Anterior, upper posterior: modified ridge lap</text><text x="192" y="76" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Lower posterior: conical</text><text x="192" y="96" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Lower posterior, bone loss: hygienic (3 mm)</text><text x="192" y="130" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">Embrasures: small in front, wide behind</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch32_connectors" in ch_id:
+        return '''<svg viewBox="0 0 820 604" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="604" fill="#0b1329" stroke="none" stroke-width="0" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">CONNECTORS (TPR p1771-1780; TP2 p535-538). NUMBERS SHOW ORDER OF CEMENTATION</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="384" height="266" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">TENON-MORTISE</text>
+            <path d="M12 150 Q192.0 150 372 150 V206 H12 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M46 146 Q44 180 53 194 Q66 180 70 161 Q74 180 87 194 Q96 180 94 146 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M180 146 Q178 180 187 194 Q200 180 204 161 Q208 180 221 194 Q230 180 228 146 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M316 146 Q314 180 322 194 Q334 180 338 161 Q342 180 354 194 Q362 180 360 146 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M37.0 96 Q53.5 76 70 94 Q86.5 76 103.0 96 Q106.0 122 94 146 Q70 151 46 146 Q34.0 122 37.0 96 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M104.0 96 Q120.5 76 137 94 Q153.5 76 170.0 96 Q173.0 121 161 144 Q137 149 113 144 Q101.0 121 104.0 96 Z" fill="#fde68a" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M171.0 96 Q187.5 76 204 94 Q220.5 76 237.0 96 Q240.0 122 228 146 Q204 151 180 146 Q168.0 122 171.0 96 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M226 96 H238 V126 H222 Z" fill="#0b1329" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><rect x="96" y="105" width="16" height="18" fill="#38bdf8" stroke="#0369a1" stroke-width="1.2" rx="4"/><rect x="163" y="105" width="16" height="18" fill="#38bdf8" stroke="#0369a1" stroke-width="1.2" rx="4"/><path d="M249.0 96 Q263.5 76 278 94 Q292.5 76 307.0 96 Q310.0 121 299 144 Q278 149 257 144 Q246.0 121 249.0 96 Z" fill="#fde68a" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M310.0 96 Q324.0 76 338 94 Q352.0 76 366.0 96 Q369.0 122 358 146 Q338 151 318 146 Q307.0 122 310.0 96 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M250 98 H240 L236 122 H250 Z" fill="#fbbf24" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><rect x="300" y="105" width="16" height="18" fill="#38bdf8" stroke="#0369a1" stroke-width="1.2" rx="4"/><circle cx="137" cy="62" r="11" fill="#4ade80" stroke="#166534" stroke-width="1.6"/><text x="137" y="67" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="700">1</text><circle cx="308" cy="62" r="11" fill="#4ade80" stroke="#166534" stroke-width="1.6"/><text x="308" y="67" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="700">2</text><text x="192" y="232" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Dark slot: mortise (female) on the retainer</text><text x="192" y="252" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="500">Yellow: tenon (male) on the pontic</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect x="0" y="0" width="384" height="266" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">SPLIT PONTIC</text>
+            <path d="M12 150 Q192.0 150 372 150 V206 H12 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M34 146 Q32 180 40 194 Q52 180 56 161 Q60 180 72 194 Q80 180 78 146 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M166 146 Q164 180 172 194 Q184 180 188 161 Q192 180 204 194 Q212 180 210 146 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M302 146 Q300 180 309 194 Q322 180 326 161 Q330 180 343 194 Q352 180 350 146 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M25.0 96 Q40.5 76 56 94 Q71.5 76 87.0 96 Q90.0 122 78 146 Q56 151 34 146 Q22.0 122 25.0 96 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M89.0 96 Q105.5 76 122 94 Q138.5 76 155.0 96 Q158.0 121 146 144 Q122 149 98 144 Q86.0 121 89.0 96 Z" fill="#fde68a" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M157.0 96 Q172.5 76 188 94 Q203.5 76 219.0 96 Q222.0 122 210 146 Q188 151 166 146 Q154.0 122 157.0 96 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M293.0 96 Q309.5 76 326 94 Q342.5 76 359.0 96 Q362.0 122 350 146 Q326 151 302 146 Q290.0 122 293.0 96 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M220 104 Q232 104 232 120 Q234 130 248 130 H284 Q276 148 252 148 Q222 146 220 124 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><rect x="250" y="106" width="9" height="25" fill="#fbbf24" stroke="#b45309" stroke-width="1.2" rx="2"/><path d="M230 86 Q244 72 258 88 Q274 72 292 90 Q296 112 287 126 H263 V102 H246 V126 Q236 126 236 112 Q234 100 226 98 Z" fill="#fcd34d" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><rect x="82" y="105" width="16" height="18" fill="#38bdf8" stroke="#0369a1" stroke-width="1.2" rx="4"/><rect x="147" y="105" width="16" height="18" fill="#38bdf8" stroke="#0369a1" stroke-width="1.2" rx="4"/><rect x="286" y="99" width="16" height="18" fill="#38bdf8" stroke="#0369a1" stroke-width="1.2" rx="4"/><circle cx="122" cy="62" r="11" fill="#4ade80" stroke="#166534" stroke-width="1.6"/><text x="122" y="67" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="700">1</text><circle cx="292" cy="62" r="11" fill="#4ade80" stroke="#166534" stroke-width="1.6"/><text x="292" y="67" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="700">2</text><text x="192" y="232" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">1: mesial half with the shoe and key</text><text x="192" y="252" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">2: distal half fits over it. Pier abutment</text>
+            </g>
+            <g transform="translate(20, 324)">
+            <rect x="0" y="0" width="384" height="266" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CROSS-PIN AND WING</text>
+            <path d="M12 150 Q192.0 150 372 150 V206 H12 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><g transform="rotate(-18 310 150)"><path d="M283 146 Q281 184 290 200 Q305 184 310 163 Q315 184 330 200 Q339 184 337 146 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M272.0 94 Q291.0 74 310 92 Q329.0 74 348.0 94 Q351.0 122 337 146 Q310 151 283 146 Q269.0 122 272.0 94 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></g><path d="M58 146 Q60 175 80 194 Q100 175 102 146 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M49.0 96 Q64.5 76 80 94 Q95.5 76 111.0 96 Q114.0 122 102 146 Q80 151 58 146 Q46.0 122 49.0 96 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M112 92 Q140 70 166 88 Q196 70 220 92 L218 136 Q170 152 116 138 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M276 92 L196 96 L200 130 L280 134 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="216" cy="113" r="6" fill="#fbbf24" stroke="#b45309" stroke-width="1.6"/><rect x="104" y="105" width="16" height="18" fill="#38bdf8" stroke="#0369a1" stroke-width="1.2" rx="4"/><circle cx="310" cy="58" r="11" fill="#4ade80" stroke="#166534" stroke-width="1.6"/><text x="310" y="63" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="700">1</text><circle cx="140" cy="58" r="11" fill="#4ade80" stroke="#166534" stroke-width="1.6"/><text x="140" y="63" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="700">2</text><text x="192" y="232" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">1: distal retainer with wing. 2: retainer and pontic</text><text x="192" y="252" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="500">Yellow: 0.7 mm pin, seated last. Tilted abutment</text>
+            </g>
+            <g transform="translate(416, 324)">
+            <rect x="0" y="0" width="384" height="266" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">RIGID CONNECTOR: DESIGN</text>
+            <path d="M60 60 Q100 50 140 60 Q160 110 130 172 Q100 184 70 172 Q40 110 60 60 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="110" cy="106" rx="24" ry="32" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/><text x="100" y="206" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Proximal view</text><text x="180" y="72" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Elliptical buccolingually</text><text x="180" y="96" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Meniscus shape mesiodistally</text><text x="180" y="120" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Curved tissue surface</text><text x="180" y="144" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Anterior: towards lingual</text><text x="180" y="168" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Solder gap 0.13 mm (TP2)</text><text x="192" y="238" fill="#ef4444" font-size="13" text-anchor="middle" font-weight="500">Too small breaks; too large holds plaque</text>
+            </g>
+            </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -8115,6 +8235,26 @@ LAYMAN_ANALOGIES = {
     "fpd_ch31_provisional_splints": {
         "title": "Friends Linking Arms in a Crowd",
         "analogy": "One person is pushed over easily. A row with linked arms holds. A circle with linked arms holds against a push from any side."
+    },
+    "fpd_ch32_retainers": {
+        "title": "Ways to Hold a Handle",
+        "analogy": "A cap over the end holds best. A half cap spares the wood. A peg inside the wood is the last choice when the end has broken off."
+    },
+    "fpd_ch32_pontics_mucosal_contact": {
+        "title": "Chairs on a Lawn",
+        "analogy": "A wide flat seat on the grass kills it and cannot be swept under. One thin leg hardly marks it. A hanging swing never touches it."
+    },
+    "fpd_ch32_pontics_materials_facings": {
+        "title": "Choosing a Plate",
+        "analogy": "Steel for daily rough use, bone china for guests, coated steel for both. The paper plate is only for the picnic."
+    },
+    "fpd_ch32_pontic_design_ridge": {
+        "title": "Repairing a Road Edge",
+        "analogy": "If only the width is lost, widen it. If it has sunk, raise it. If both, rebuild. Paint on top hides only a small dip."
+    },
+    "fpd_ch32_connectors": {
+        "title": "Train Couplings",
+        "analogy": "Coaches welded together would crack on a bend. A coupling lets each move a little, yet the train stays together."
     }
 }
 
@@ -9625,5 +9765,77 @@ FLASHCARDS = {
         {"q": "Do splints cure?", "a": "No; they slow the disease."},
         {"q": "Telescopic crown?", "a": "Peeso, 1916."},
         {"q": "Contraindication of copings?", "a": "Short teeth, narrow embrasures."}
+    ],
+    "fpd_ch32_retainers": [
+        {"q": "Most retentive retainer?", "a": "Full veneer."},
+        {"q": "Example of a conservative retainer?", "a": "Resin-bonded FPD."},
+        {"q": "Inlay is which type?", "a": "Intracoronal; minor retainer."},
+        {"q": "Post is which type?", "a": "Radicular."},
+        {"q": "Least tooth reduction?", "a": "All metal."},
+        {"q": "Most tooth reduction?", "a": "All ceramic."},
+        {"q": "Nonparallel abutment?", "a": "Partial veneer (proximal half crown)."},
+        {"q": "Root exposed abutment?", "a": "Resin-bonded retainer."},
+        {"q": "Telescopic: inner coping does what?", "a": "Changes the path of insertion."},
+        {"q": "Copings are made parallel by?", "a": "Milling machine."},
+        {"q": "Apical gutta-percha left?", "a": "4 mm."},
+        {"q": "Why no acrylic?", "a": "Weak, stains, wears, poor tissue response."}
+    ],
+    "fpd_ch32_pontics_mucosal_contact": [
+        {"q": "Pons means?", "a": "Bridge."},
+        {"q": "T-shaped contact?", "a": "Modified ridge lap."},
+        {"q": "Point contact?", "a": "Conical."},
+        {"q": "Set in the ridge?", "a": "Ovate."},
+        {"q": "No contact?", "a": "Sanitary and modified sanitary."},
+        {"q": "Not recommended?", "a": "Saddle."},
+        {"q": "Tinker, 1918?", "a": "Sanitary dummy, related to conical."},
+        {"q": "Sanitary pontic thickness?", "a": "More than 3 mm."},
+        {"q": "Fish belly undersurface?", "a": "Convex both ways."},
+        {"q": "Perel undersurface?", "a": "Concave mesiodistally."},
+        {"q": "Knife-edged ridge?", "a": "Conical."},
+        {"q": "Fresh socket?", "a": "Ovate."},
+        {"q": "Low vertical dimension with sanitary?", "a": "Connector failure."}
+    ],
+    "fpd_ch32_pontics_materials_facings": [
+        {"q": "Most used pontic?", "a": "Metal-ceramic."},
+        {"q": "Bruxism?", "a": "All metal."},
+        {"q": "Two metals in the mouth?", "a": "Galvanism."},
+        {"q": "Core of all ceramic?", "a": "Alumina or zirconia."},
+        {"q": "Resin facing is for?", "a": "Long-term provisional use."},
+        {"q": "Young patient, one incisor?", "a": "Fibre-reinforced composite."},
+        {"q": "Deep bite and FRC?", "a": "Contraindicated."},
+        {"q": "Backing metal?", "a": "Usually gold."},
+        {"q": "Horizontal tubular slot?", "a": "Trupontic."},
+        {"q": "Vertical slot?", "a": "Interchangeable facing."},
+        {"q": "Deep overbite facing?", "a": "Reverse pin."},
+        {"q": "Tissue must not touch?", "a": "The facing-backing junction."}
+    ],
+    "fpd_ch32_pontic_design_ridge": [
+        {"q": "Siebert I?", "a": "Loss of width."},
+        {"q": "Siebert II?", "a": "Loss of height."},
+        {"q": "Siebert III?", "a": "Loss of both."},
+        {"q": "Ideal ridge?", "a": "Smooth, rounded, well formed."},
+        {"q": "Mild defect mask?", "a": "Pink porcelain."},
+        {"q": "Best for a deficient ridge?", "a": "Augmentation."},
+        {"q": "Best gingival material?", "a": "Glazed porcelain."},
+        {"q": "Lower posterior pontic?", "a": "Conical."},
+        {"q": "Lower posterior with bone loss?", "a": "Hygienic, 3 mm space."},
+        {"q": "Upper functional cusp?", "a": "Palatal."},
+        {"q": "Upper buccal cusp prevents?", "a": "Cheek biting."},
+        {"q": "Lower lingual cusp protects?", "a": "Tongue."},
+        {"q": "What controls the load?", "a": "Proprioception."}
+    ],
+    "fpd_ch32_connectors": [
+        {"q": "Male part?", "a": "Tenon, on the pontic."},
+        {"q": "Female part?", "a": "Mortise, on the retainer."},
+        {"q": "Solder gap?", "a": "0.13 mm."},
+        {"q": "Diastema?", "a": "Loop connector."},
+        {"q": "Pier abutment?", "a": "Split pontic or tenon-mortise."},
+        {"q": "Tilted abutment?", "a": "Cross-pin and wing."},
+        {"q": "Pin diameter?", "a": "0.7 mm."},
+        {"q": "Pin alloy?", "a": "Same as the FPD."},
+        {"q": "Split pontic: first cemented?", "a": "Mesial segment with the shoe."},
+        {"q": "Cross-pin: first cemented?", "a": "Distal retainer with the wing."},
+        {"q": "Buccolingual shape?", "a": "Elliptical."},
+        {"q": "Anterior connector goes?", "a": "Towards the lingual embrasure."}
     ]
 }
