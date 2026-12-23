@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction)
 """
 
 CHAPTERS = [
@@ -288,6 +288,18 @@ CHAPTERS = [
 * **Insertion:** clear guide, blanching = pressure; keep in for **24 h**; gross occlusion only.
 * **Recall:** **24 h, 1 week, 1 month**; reline **6 months**; healing **8-12 months**.
 * **Interim casts:** wax teeth for processing, stone for records; one resin for one shade."""
+            },
+            {
+                "title": "20. RPD: Introduction (TPR Ch 18 p996-1030 | TP2 Ch 16 p286-290, p307-311)",
+                "content": """* **RPD (GPT8):** replaces **some teeth** in a partially dentate arch; removed and replaced **at will**.
+* **Acrylic** = flipper = gum stripper, temporary. **Cast** = clasp or attachment retained.
+* **Temporary (3):** interim, transitional (teeth added), treatment (conditioner).
+* **Retention** up, **support** down, **stability** sideways. **Cast** accurate, **model** for display.
+* **FPD first** if favourable. **De Van 1952:** preserve what remains. **Ante:** abutment root area equal or more.
+* **RPD for:** free end, long span, weak periodontium, cross-arch need, ridge loss, defects, under **17** years, raising height in **2-3 increments**.
+* **Avoid:** poor dexterity, poor hygiene, epilepsy (TPR); large tongue (TP2).
+* **15 steps:** wait **6 weeks** after surgery; design **before** cutting rests; agar duplication; investment refractory cast; induction casting; framework try-in, then trial denture.
+* **7 parts,** first **5** metal. Major connector largest; direct retainer most critical; indirect retainer a must in free-end cases."""
             }
         ],
         "comparisons": [],

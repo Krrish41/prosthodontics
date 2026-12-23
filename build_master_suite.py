@@ -53,12 +53,13 @@ from content.cd_postinsertion_problems import CHAPTERS as c13
 from content.cd_refitting_repair import CHAPTERS as c14
 from content.cd_single_complete_denture import CHAPTERS as c15
 from content.cd_immediate_dentures import CHAPTERS as c16
+from content.rpd_introduction import CHAPTERS as c17
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c0 + c1 + c1b + c2 + c3 + c4 + c5 + c6 + c7 + c8 + c9 + c10 + c11 + c12 + c13 + c14 + c15 + c16 + c_cheat
+ALL_CHAPTERS = c0 + c1 + c1b + c2 + c3 + c4 + c5 + c6 + c7 + c8 + c9 + c10 + c11 + c12 + c13 + c14 + c15 + c16 + c17 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

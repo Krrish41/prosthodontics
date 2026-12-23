@@ -1737,6 +1737,116 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Record base and reference for the new denture."
             }
         ]
+    },
+    "rpd_ch18_definitions_types": {
+        "title": "Types of Removable Partial Denture (TPR p999-1003)",
+        "types": [
+            {
+                "name": "Acrylic",
+                "badge": "Flipper",
+                "hemodynamics": "Tissue Supported",
+                "summary": "Temporary only; causes recession."
+            },
+            {
+                "name": "Clasp-retained Cast",
+                "badge": "Cast RPD",
+                "hemodynamics": "Cast Metal Clasps",
+                "summary": "The usual definitive RPD."
+            },
+            {
+                "name": "Attachment-retained Cast",
+                "badge": "Cast RPD",
+                "hemodynamics": "Prefabricated Attachments",
+                "summary": "Retention from attachments on the abutments."
+            },
+            {
+                "name": "Temporary RPD",
+                "badge": "Three Types",
+                "hemodynamics": "Tissue Changes Expected",
+                "summary": "Interim, transitional and treatment dentures."
+            }
+        ]
+    },
+    "rpd_ch18_indications_contraindications": {
+        "title": "Indications for RPD (TPR p1008)",
+        "types": [
+            {
+                "name": "Extraoral",
+                "badge": "Patient",
+                "hemodynamics": "Age, Health, Cost",
+                "summary": "Also sex, occupation, desires and time."
+            },
+            {
+                "name": "Intraoral: Support",
+                "badge": "Teeth and Ridge",
+                "hemodynamics": "Free End, Long Span",
+                "summary": "Also weak periodontium and cross-arch need."
+            },
+            {
+                "name": "Intraoral: Tissue",
+                "badge": "Contour",
+                "hemodynamics": "Ridge Loss, Defects",
+                "summary": "Also aesthetics and immediate replacement."
+            },
+            {
+                "name": "Avoid",
+                "badge": "Caution",
+                "hemodynamics": "Dexterity, Hygiene, Epilepsy",
+                "summary": "TP2 adds a large tongue."
+            }
+        ]
+    },
+    "rpd_ch18_fabrication_steps": {
+        "title": "Three Casts in RPD Fabrication (TPR p1013-1014; TP2 p308-309)",
+        "types": [
+            {
+                "name": "Diagnostic Cast",
+                "badge": "Plaster",
+                "hemodynamics": "Survey and Design",
+                "summary": "From an alginate impression."
+            },
+            {
+                "name": "Master Cast",
+                "badge": "Stone",
+                "hemodynamics": "Relief, Blockout, Beading",
+                "summary": "Fits the finished framework."
+            },
+            {
+                "name": "Refractory Cast",
+                "badge": "Investment",
+                "hemodynamics": "Waxing and Casting",
+                "summary": "Poured in a mould duplicated in agar."
+            }
+        ]
+    },
+    "rpd_ch18_component_parts_overview": {
+        "title": "Four Minor Connectors (TP2 p310)",
+        "types": [
+            {
+                "name": "To the Direct Retainer",
+                "badge": "Type 1",
+                "hemodynamics": "Clasp",
+                "summary": "Joins the clasp to the major connector."
+            },
+            {
+                "name": "To Auxiliary Rests",
+                "badge": "Type 2",
+                "hemodynamics": "Rest",
+                "summary": "Joins the rests to the major connector."
+            },
+            {
+                "name": "To the Denture Base",
+                "badge": "Type 3",
+                "hemodynamics": "Base",
+                "summary": "Joins the base to the major connector."
+            },
+            {
+                "name": "Approach Arm",
+                "badge": "Type 4",
+                "hemodynamics": "Bar Clasp",
+                "summary": "The connector itself is the clasp arm."
+            }
+        ]
     }
 }
 
@@ -2348,6 +2458,70 @@ COMPARISON_PAIRS = [
                 "Teeth set freely | Natural position ignored"
             ]
         ]
+    },
+    {
+        "id": "comp_rpd_acrylic_vs_cast",
+        "title": "Acrylic vs Cast Partial Denture",
+        "table": [
+            [
+                "Acrylic",
+                "Tissue supported, wrought clasps",
+                "Temporary | Gum stripper"
+            ],
+            [
+                "Cast",
+                "Metal framework, cast clasps",
+                "Definitive | Teeth share the load"
+            ]
+        ]
+    },
+    {
+        "id": "comp_rpd_vs_fpd",
+        "title": "Removable vs Fixed Partial Denture",
+        "table": [
+            [
+                "Removable",
+                "Teeth and ridge support",
+                "Free end, long span | Cross-arch stability"
+            ],
+            [
+                "Fixed",
+                "Abutment teeth only",
+                "First choice if favourable | Limited lateral stability"
+            ]
+        ]
+    },
+    {
+        "id": "comp_rpd_master_vs_refractory",
+        "title": "Master Cast vs Refractory Cast",
+        "table": [
+            [
+                "Master",
+                "Dental stone",
+                "Blockout, fitting | From the final impression"
+            ],
+            [
+                "Refractory",
+                "Investment material",
+                "Waxing, casting | From an agar mould"
+            ]
+        ]
+    },
+    {
+        "id": "comp_rpd_direct_vs_indirect_retainer",
+        "title": "Direct vs Indirect Retainer",
+        "table": [
+            [
+                "Direct",
+                "Clasp or attachment on the abutment",
+                "Stops lifting | Most critical part"
+            ],
+            [
+                "Indirect",
+                "Opposite side of the fulcrum line",
+                "Stops rotation | Must in distal extension"
+            ]
+        ]
     }
 ]
 
@@ -2750,6 +2924,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Clear acrylic plate over fresh sockets with a white area of mucosa beneath it.",
         "diagnosis": "Surgical guide showing a pressure area.",
         "viva_pearl": "Relieve the denture or modify the bone and soft tissue (TPR p982-983)."
+    },
+    {
+        "id": "spot_ch18_flipper",
+        "title": "Pink Plate With Two Teeth",
+        "clue": "All-acrylic partial denture with bent wire clasps and no metal framework.",
+        "diagnosis": "Acrylic partial denture (flipper).",
+        "viva_pearl": "Entirely tissue supported; temporary use only, as it strips the gingiva (TPR p999-1000)."
+    },
+    {
+        "id": "spot_ch18_surveyor_cast",
+        "title": "Cast on a Tilting Table",
+        "clue": "A partially edentulous cast fixed on a table under a vertical arm.",
+        "diagnosis": "Diagnostic cast on a dental surveyor.",
+        "viva_pearl": "Path of insertion: guide planes, undercuts, interferences, aesthetics (TPR p1013)."
+    },
+    {
+        "id": "spot_ch18_refractory",
+        "title": "Wax Lattice on a Coloured Cast",
+        "clue": "A wax pattern of a denture framework on a cast that is not dental stone.",
+        "diagnosis": "Waxed framework on a refractory cast.",
+        "viva_pearl": "The cast is an investment material that withstands casting heat (TPR p1014)."
+    },
+    {
+        "id": "spot_ch18_agar",
+        "title": "Cast in Jelly",
+        "clue": "A master cast being copied in a thick gel inside a flask.",
+        "diagnosis": "Duplication of the master cast with agar.",
+        "viva_pearl": "Reversible hydrocolloid is the material of choice (TPR p1014)."
     }
 ]
 

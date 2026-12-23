@@ -4601,6 +4601,242 @@ def generate_svg_schematic(ch_id, title):
             </g>
             </svg>'''
 
+    elif "rpd_ch18_definitions_types" in ch_id:
+        return '''<svg viewBox="0 0 820 596" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="596" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">REMOVABLE PARTIAL DENTURES: TYPES (TPR p999-1007; TP2 p286-287)</text>
+            <g transform="translate(20, 46)">
+            <rect width="780" height="236" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">BY MATERIAL AND RETENTION</text>
+            <rect x="290" y="38" width="200" height="36" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="390.0" y="60.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Removable partial denture</text>
+            <path d="M390 74 V90 M160 90 H620 M160 90 V102 M620 90 V102" fill="none" stroke="#38bdf8" stroke-width="2" />
+            <rect x="70" y="102" width="180" height="44" rx="7" fill="#7c2d12" stroke="#fb923c" stroke-width="1.5"/><text x="160.0" y="121.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Acrylic</text><text x="160.0" y="137.0" fill="#f8fafc" font-size="12" text-anchor="middle">flipper, gum stripper</text>
+            <rect x="530" y="102" width="180" height="44" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="620.0" y="121.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Cast</text><text x="620.0" y="137.0" fill="#f8fafc" font-size="12" text-anchor="middle">lost wax metal framework</text>
+            <path d="M160 146 V160 M84 160 H236 M84 160 V170 M236 160 V170" fill="none" stroke="#fb923c" stroke-width="2" />
+            <path d="M620 146 V160 M528 160 H704 M528 160 V170 M704 160 V170" fill="none" stroke="#38bdf8" stroke-width="2" />
+            <rect x="14" y="170" width="140" height="44" rx="7" fill="#431407" stroke="#fb923c" stroke-width="1.5"/><text x="84.0" y="189.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">No clasps</text><text x="84.0" y="205.0" fill="#f8fafc" font-size="12" text-anchor="middle">tissue only</text>
+            <rect x="166" y="170" width="140" height="44" rx="7" fill="#431407" stroke="#fb923c" stroke-width="1.5"/><text x="236.0" y="189.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">With clasps</text><text x="236.0" y="205.0" fill="#f8fafc" font-size="12" text-anchor="middle">wrought wire</text>
+            <rect x="448" y="170" width="160" height="44" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="528.0" y="189.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Clasp retained</text><text x="528.0" y="205.0" fill="#f8fafc" font-size="12" text-anchor="middle">cast metal clasps</text>
+            <rect x="620" y="170" width="150" height="44" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="695.0" y="189.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Attachment</text><text x="695.0" y="205.0" fill="#f8fafc" font-size="12" text-anchor="middle">prefabricated</text>
+            <text x="377" y="196" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Temporary | Definitive</text>
+            </g>
+            <g transform="translate(20, 292)">
+            <rect width="252" height="178" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">TOOTH SUPPORTED</text>
+            <path d="M65.3 131.1 L69.0 110.9 L74.5 93.4 L80.9 78.7 L90.1 65.8 L103.0 56.6 L117.7 52.0 L134.3 52.0 L149.0 56.6 L161.9 65.8 L171.1 78.7 L177.5 93.4 L183.0 110.9 L186.7 131.1" fill="none" stroke="#7f1d3a" stroke-width="24.84" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M171.1 78.7 L177.5 93.4 L183.0 110.9" fill="none" stroke="#fecaca" stroke-width="15.64" stroke-linecap="round" stroke-linejoin="round" /><path d="M171.1 78.7 L177.5 93.4 L183.0 110.9" fill="none" stroke="#ef4444" stroke-width="13.34" stroke-linecap="round" stroke-linejoin="round" /><rect x="56.4" y="122.2" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="60.1" y="102.0" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="67.7" y="86.6" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="74.1" y="71.9" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="83.3" y="59.0" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="96.7" y="50.3" width="12.7" height="12.7" rx="4.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="110.5" y="44.8" width="14.4" height="14.4" rx="4.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="127.1" y="44.8" width="14.4" height="14.4" rx="4.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="142.7" y="50.3" width="12.7" height="12.7" rx="4.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="155.1" y="59.0" width="13.5" height="13.5" rx="4.4" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.2"/><rect x="177.8" y="122.2" width="17.8" height="17.8" rx="5.8" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.2"/>
+            <text x="126" y="160" fill="#fbbf24" font-size="12" text-anchor="middle" font-weight="700">Tooth at each end</text>
+            </g>
+            <g transform="translate(284, 292)">
+            <rect width="252" height="178" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">DISTAL EXTENSION</text>
+            <path d="M65.3 131.1 L69.0 110.9 L74.5 93.4 L80.9 78.7 L90.1 65.8 L103.0 56.6 L117.7 52.0 L134.3 52.0 L149.0 56.6 L161.9 65.8 L171.1 78.7 L177.5 93.4 L183.0 110.9 L186.7 131.1" fill="none" stroke="#7f1d3a" stroke-width="24.84" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M171.1 78.7 L177.5 93.4 L183.0 110.9 L186.7 131.1" fill="none" stroke="#fecaca" stroke-width="15.64" stroke-linecap="round" stroke-linejoin="round" /><path d="M171.1 78.7 L177.5 93.4 L183.0 110.9 L186.7 131.1" fill="none" stroke="#ef4444" stroke-width="13.34" stroke-linecap="round" stroke-linejoin="round" /><rect x="56.4" y="122.2" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="60.1" y="102.0" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="67.7" y="86.6" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="74.1" y="71.9" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="83.3" y="59.0" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="96.7" y="50.3" width="12.7" height="12.7" rx="4.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="110.5" y="44.8" width="14.4" height="14.4" rx="4.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="127.1" y="44.8" width="14.4" height="14.4" rx="4.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="142.7" y="50.3" width="12.7" height="12.7" rx="4.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="155.1" y="59.0" width="13.5" height="13.5" rx="4.4" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.2"/>
+            <text x="126" y="160" fill="#fbbf24" font-size="12" text-anchor="middle" font-weight="700">Tooth at one end, ridge at the other</text>
+            </g>
+            <g transform="translate(548, 292)">
+            <rect width="252" height="178" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">TEMPORARY RPD</text>
+            <text x="14" y="60" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Interim</text>
+            <text x="106" y="60" fill="#f8fafc" font-size="12" text-anchor="start">short time only</text>
+            <text x="14" y="90" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Transitional</text>
+            <text x="106" y="90" fill="#f8fafc" font-size="12" text-anchor="start">teeth are added</text>
+            <text x="14" y="120" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Treatment</text>
+            <text x="106" y="120" fill="#f8fafc" font-size="12" text-anchor="start">carries conditioner</text>
+            <text x="126" y="156" fill="#fca5a5" font-size="12" text-anchor="middle" font-weight="700">Never as permanent treatment</text>
+            </g>
+            <g transform="translate(20, 480)">
+            <rect width="780" height="104" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">THREE PROPERTIES</text>
+            <text x="136" y="52" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">RETENTION</text>
+            <text x="136" y="72" fill="#f8fafc" font-size="12" text-anchor="middle">resists lifting away</text>
+            <text x="136" y="90" fill="#cbd5e1" font-size="12" text-anchor="middle">gravity, sticky food</text>
+            <text x="390" y="52" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">SUPPORT</text>
+            <text x="390" y="72" fill="#f8fafc" font-size="12" text-anchor="middle">resists sinking in</text>
+            <text x="390" y="90" fill="#cbd5e1" font-size="12" text-anchor="middle">biting load</text>
+            <text x="644" y="52" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">STABILITY</text>
+            <text x="644" y="72" fill="#f8fafc" font-size="12" text-anchor="middle">resists sideways force</text>
+            <text x="644" y="90" fill="#cbd5e1" font-size="12" text-anchor="middle">horizontal, rotational</text>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch18_indications_contraindications" in ch_id:
+        return '''<svg viewBox="0 0 820 604" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="604" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">RPD: INDICATIONS AND CONTRAINDICATIONS (TPR p1008-1012; TP2 p287-290)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="268" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">EXTRAORAL FACTORS</text>
+            <text x="14" y="56" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Age</text>
+            <text x="86" y="56" fill="#f8fafc" font-size="12" text-anchor="start">under 17: large pulp, short crown</text>
+            <text x="14" y="84" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700"></text>
+            <text x="86" y="84" fill="#f8fafc" font-size="12" text-anchor="start">old: failing health</text>
+            <text x="14" y="112" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Sex</text>
+            <text x="86" y="112" fill="#f8fafc" font-size="12" text-anchor="start">value placed on appearance</text>
+            <text x="14" y="140" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Health</text>
+            <text x="86" y="140" fill="#f8fafc" font-size="12" text-anchor="start">short, easy visits</text>
+            <text x="14" y="168" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Work</text>
+            <text x="86" y="168" fill="#f8fafc" font-size="12" text-anchor="start">cost; contact sports</text>
+            <text x="14" y="196" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Desires</text>
+            <text x="86" y="196" fill="#f8fafc" font-size="12" text-anchor="start">no cutting of sound teeth</text>
+            <text x="14" y="224" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Time</text>
+            <text x="86" y="224" fill="#f8fafc" font-size="12" text-anchor="start">interim denture first</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="268" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">INTRAORAL FACTORS</text>
+            <text x="14" y="54" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Free end</text>
+            <text x="104" y="54" fill="#f8fafc" font-size="12" text-anchor="start">no posterior abutment</text>
+            <text x="14" y="81" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Long span</text>
+            <text x="104" y="81" fill="#f8fafc" font-size="12" text-anchor="start">ridge shares the load</text>
+            <text x="14" y="108" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Weak perio</text>
+            <text x="104" y="108" fill="#f8fafc" font-size="12" text-anchor="start">teeth splinted, load shared</text>
+            <text x="14" y="135" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Cross-arch</text>
+            <text x="104" y="135" fill="#f8fafc" font-size="12" text-anchor="start">lateral stabilization</text>
+            <text x="14" y="162" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Ridge loss</text>
+            <text x="104" y="162" fill="#f8fafc" font-size="12" text-anchor="start">flange restores contour</text>
+            <text x="14" y="189" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Extraction</text>
+            <text x="104" y="189" fill="#f8fafc" font-size="12" text-anchor="start">interim, can be relined</text>
+            <text x="14" y="216" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Defect</text>
+            <text x="104" y="216" fill="#f8fafc" font-size="12" text-anchor="start">obturation of cleft</text>
+            <text x="14" y="243" fill="#fbbf24" font-size="12" text-anchor="start" font-weight="700">Height</text>
+            <text x="104" y="243" fill="#f8fafc" font-size="12" text-anchor="start">raised in 2-3 increments</text>
+            </g>
+            <g transform="translate(20, 324)">
+            <rect width="384" height="160" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">ANTE'S LAW</text>
+            <rect x="40" y="46" width="40" height="26" rx="7" fill="#38bdf8" stroke="#64748b" stroke-width="1.3"/><path d="M44 74 L60.0 122 L76 74 Z" fill="#bae6fd" stroke="#64748b" stroke-width="1.3"/><rect x="90" y="46" width="40" height="26" rx="7" fill="none" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4 3"/><path d="M94 74 L110.0 122 L126 74 Z" fill="none" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4 3"/><rect x="140" y="46" width="40" height="26" rx="7" fill="#38bdf8" stroke="#64748b" stroke-width="1.3"/><path d="M144 74 L160.0 122 L176 74 Z" fill="#bae6fd" stroke="#64748b" stroke-width="1.3"/>
+            <text x="60" y="64" fill="#0b1329" font-size="13" text-anchor="middle" font-weight="700">3</text>
+            <text x="110" y="64" fill="#f8fafc" font-size="13" text-anchor="middle" font-weight="700">4</text>
+            <text x="160" y="64" fill="#0b1329" font-size="13" text-anchor="middle" font-weight="700">5</text>
+            <text x="110" y="142" fill="#fbbf24" font-size="12" text-anchor="middle" font-weight="700">Root area 3 + 5 is not less than 4</text>
+            <text x="212" y="66" fill="#f8fafc" font-size="12" text-anchor="start">If 3 and 4 are lost:</text>
+            <text x="212" y="86" fill="#f8fafc" font-size="12" text-anchor="start">use 2 and 5</text>
+            <text x="212" y="106" fill="#a7f3d0" font-size="12" text-anchor="start" font-weight="700">too little: add tooth 1</text>
+            </g>
+            <g transform="translate(416, 324)">
+            <rect width="384" height="160" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">DE VAN, 1952</text>
+            <text x="192" y="60" fill="#f8fafc" font-size="13" text-anchor="middle">Preservation of that which remains</text>
+            <text x="192" y="80" fill="#f8fafc" font-size="13" text-anchor="middle">is of utmost importance,</text>
+            <text x="192" y="100" fill="#f8fafc" font-size="13" text-anchor="middle">not the meticulous replacement</text>
+            <text x="192" y="120" fill="#f8fafc" font-size="13" text-anchor="middle">of that which has been lost.</text>
+            <text x="192" y="146" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">FPD is the first choice when all is favourable</text>
+            </g>
+            <g transform="translate(20, 494)">
+            <rect width="780" height="98" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">AVOID AN RPD IN</text>
+            <rect x="14" y="38" width="176" height="46" rx="7" fill="#450a0a" stroke="#ef4444" stroke-width="1.5"/><text x="102.0" y="58.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Poor dexterity</text><text x="102.0" y="74.0" fill="#f8fafc" font-size="12" text-anchor="middle">TPR</text>
+            <rect x="204" y="38" width="176" height="46" rx="7" fill="#450a0a" stroke="#ef4444" stroke-width="1.5"/><text x="292.0" y="58.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Epilepsy</text><text x="292.0" y="74.0" fill="#f8fafc" font-size="12" text-anchor="middle">may swallow it (TPR)</text>
+            <rect x="394" y="38" width="176" height="46" rx="7" fill="#450a0a" stroke="#ef4444" stroke-width="1.5"/><text x="482.0" y="58.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Poor hygiene</text><text x="482.0" y="74.0" fill="#f8fafc" font-size="12" text-anchor="middle">TPR and TP2</text>
+            <rect x="584" y="38" width="182" height="46" rx="7" fill="#450a0a" stroke="#ef4444" stroke-width="1.5"/><text x="675.0" y="58.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Large tongue</text><text x="675.0" y="74.0" fill="#f8fafc" font-size="12" text-anchor="middle">pushes it out (TP2)</text>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch18_fabrication_steps" in ch_id:
+        return '''<svg viewBox="0 0 820 664" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="664" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">FIFTEEN STEPS IN A CAST PARTIAL DENTURE (TPR p1013-1015)</text>
+            <g transform="translate(20, 46)">
+            <rect width="780" height="440" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">FOLLOW THE ARROWS</text>
+            <rect x="24" y="40" width="224" height="50" rx="7" fill="#14532d" stroke="#4ade80" stroke-width="1.5"/><text x="136.0" y="62.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">1 Examine</text><text x="136.0" y="78.0" fill="#f8fafc" font-size="12" text-anchor="middle">alginate impression</text>
+            <path d="M250 65 L276 65 M269.9 61.6 L276 65 L269.9 68.4" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="278" y="40" width="224" height="50" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="390.0" y="62.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">2 Survey, design</text><text x="390.0" y="78.0" fill="#f8fafc" font-size="12" text-anchor="middle">diagnostic cast</text>
+            <path d="M504 65 L530 65 M523.9 61.6 L530 65 L523.9 68.4" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="532" y="40" width="224" height="50" rx="7" fill="#14532d" stroke="#4ade80" stroke-width="1.5"/><text x="644.0" y="62.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">3 Prepare mouth</text><text x="644.0" y="78.0" fill="#f8fafc" font-size="12" text-anchor="middle">wait 6 weeks</text>
+            <path d="M644 92 L644 112 M647.4 105.9 L644 112 L640.6 105.9" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="532" y="114" width="224" height="50" rx="7" fill="#14532d" stroke="#4ade80" stroke-width="1.5"/><text x="644.0" y="136.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">4 Abutments</text><text x="644.0" y="152.0" fill="#f8fafc" font-size="12" text-anchor="middle">rests, guide planes</text>
+            <path d="M530 139 L504 139 M510.1 142.4 L504 139 L510.1 135.6" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="278" y="114" width="224" height="50" rx="7" fill="#14532d" stroke="#4ade80" stroke-width="1.5"/><text x="390.0" y="136.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">5 Final impression</text><text x="390.0" y="152.0" fill="#f8fafc" font-size="12" text-anchor="middle">pour master cast</text>
+            <path d="M276 139 L250 139 M256.1 142.4 L250 139 L256.1 135.6" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="24" y="114" width="224" height="50" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="136.0" y="136.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">6 Survey master</text><text x="136.0" y="152.0" fill="#f8fafc" font-size="12" text-anchor="middle">relief, blockout, bead</text>
+            <path d="M136 166 L136 186 M139.4 179.9 L136 186 L132.6 179.9" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="24" y="188" width="224" height="50" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="136.0" y="210.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">7 Duplicate</text><text x="136.0" y="226.0" fill="#f8fafc" font-size="12" text-anchor="middle">agar</text>
+            <path d="M250 213 L276 213 M269.9 209.6 L276 213 L269.9 216.4" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="278" y="188" width="224" height="50" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="390.0" y="210.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">8 Refractory cast</text><text x="390.0" y="226.0" fill="#f8fafc" font-size="12" text-anchor="middle">investment</text>
+            <path d="M504 213 L530 213 M523.9 209.6 L530 213 L523.9 216.4" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="532" y="188" width="224" height="50" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="644.0" y="210.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">9 Wax up</text><text x="644.0" y="226.0" fill="#f8fafc" font-size="12" text-anchor="middle">sprue and invest</text>
+            <path d="M644 240 L644 260 M647.4 253.9 L644 260 L640.6 253.9" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="532" y="262" width="224" height="50" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="644.0" y="284.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">10 Cast</text><text x="644.0" y="300.0" fill="#f8fafc" font-size="12" text-anchor="middle">induction casting</text>
+            <path d="M530 287 L504 287 M510.1 290.4 L504 287 L510.1 283.6" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="278" y="262" width="224" height="50" rx="7" fill="#14532d" stroke="#4ade80" stroke-width="1.5"/><text x="390.0" y="284.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">11 Framework try-in</text><text x="390.0" y="300.0" fill="#f8fafc" font-size="12" text-anchor="middle">fit, interference</text>
+            <path d="M276 287 L250 287 M256.1 290.4 L250 287 L256.1 283.6" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="24" y="262" width="224" height="50" rx="7" fill="#14532d" stroke="#4ade80" stroke-width="1.5"/><text x="136.0" y="284.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">12 Jaw relation</text><text x="136.0" y="300.0" fill="#f8fafc" font-size="12" text-anchor="middle">articulate casts</text>
+            <path d="M136 314 L136 334 M139.4 327.9 L136 334 L132.6 327.9" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="24" y="336" width="224" height="50" rx="7" fill="#14532d" stroke="#4ade80" stroke-width="1.5"/><text x="136.0" y="358.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">13 Trial denture</text><text x="136.0" y="374.0" fill="#f8fafc" font-size="12" text-anchor="middle">teeth arranged</text>
+            <path d="M250 361 L276 361 M269.9 357.6 L276 361 L269.9 364.4" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="278" y="336" width="224" height="50" rx="7" fill="#14532d" stroke="#4ade80" stroke-width="1.5"/><text x="390.0" y="358.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">14 Insert</text><text x="390.0" y="374.0" fill="#f8fafc" font-size="12" text-anchor="middle">after processing</text>
+            <path d="M504 361 L530 361 M523.9 357.6 L530 361 L523.9 364.4" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <rect x="532" y="336" width="224" height="50" rx="7" fill="#14532d" stroke="#4ade80" stroke-width="1.5"/><text x="644.0" y="358.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">15 Recall</text><text x="644.0" y="374.0" fill="#f8fafc" font-size="12" text-anchor="middle">maintenance</text>
+            <rect x="250" y="412" width="14" height="14" rx="3" fill="#14532d" stroke="#4ade80"/><text x="272" y="424" fill="#f8fafc" font-size="12" text-anchor="start">Clinical</text><rect x="420" y="412" width="14" height="14" rx="3" fill="#0c4a6e" stroke="#38bdf8"/><text x="442" y="424" fill="#f8fafc" font-size="12" text-anchor="start">Laboratory</text>
+            </g>
+            <g transform="translate(20, 496)">
+            <rect width="780" height="156" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">THREE CASTS</text>
+            <path d="M70 104 V74 Q84 54 104 60 Q130 44 156 60 Q176 54 190 74 V104 Z" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5" /><text x="130" y="92" fill="#0b1329" font-size="12.5" text-anchor="middle" font-weight="700">Plaster</text><text x="130" y="124" fill="#fbbf24" font-size="12" text-anchor="middle" font-weight="700">Diagnostic cast</text><text x="130" y="142" fill="#f8fafc" font-size="12" text-anchor="middle">survey and design (TP2)</text>
+            <path d="M210 84 L310 84 M303.9 80.6 L310 84 L303.9 87.4" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <path d="M330 104 V74 Q344 54 364 60 Q390 44 416 60 Q436 54 450 74 V104 Z" fill="#fde68a" stroke="#e2e8f0" stroke-width="1.5" /><text x="390" y="92" fill="#0b1329" font-size="12.5" text-anchor="middle" font-weight="700">Stone</text><text x="390" y="124" fill="#fbbf24" font-size="12" text-anchor="middle" font-weight="700">Master cast</text><text x="390" y="142" fill="#f8fafc" font-size="12" text-anchor="middle">block out, fit framework (TP2)</text>
+            <path d="M470 84 L570 84 M563.9 80.6 L570 84 L563.9 87.4" fill="none" stroke="#fbbf24" stroke-width="2.2" />
+            <text x="520" y="74" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">agar</text>
+            <path d="M590 104 V74 Q604 54 624 60 Q650 44 676 60 Q696 54 710 74 V104 Z" fill="#fda4af" stroke="#e2e8f0" stroke-width="1.5" /><text x="650" y="92" fill="#0b1329" font-size="12.5" text-anchor="middle" font-weight="700">Investment</text><text x="650" y="124" fill="#fbbf24" font-size="12" text-anchor="middle" font-weight="700">Refractory cast</text><text x="650" y="142" fill="#f8fafc" font-size="12" text-anchor="middle">wax and cast (TPR)</text>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch18_component_parts_overview" in ch_id:
+        return '''<svg viewBox="0 0 820 560" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="560" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">COMPONENT PARTS OF A CAST PARTIAL DENTURE (TPR p1029-1030; TP2 p310-311)</text>
+            <g transform="translate(20, 46)">
+            <rect width="780" height="318" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">UPPER ARCH, TOOTH-SIDE VIEW (free end on the right of the picture)</text>
+            <path d="M104.6 237.4 L112.2 195.6 L123.6 159.5 L136.9 129.1 L155.9 102.5 L182.5 83.5 L212.9 74.0 L247.1 74.0 L277.5 83.5 L304.1 102.5 L323.1 129.1 L336.4 159.5 L347.8 195.6 L355.4 237.4" fill="none" stroke="#7f1d3a" stroke-width="51.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M336.4 159.5 L347.8 195.6 L355.4 237.4" fill="none" stroke="#fecaca" stroke-width="32.3" stroke-linecap="round" stroke-linejoin="round" /><path d="M336.4 159.5 L347.8 195.6 L355.4 237.4" fill="none" stroke="#ef4444" stroke-width="27.549999999999997" stroke-linecap="round" stroke-linejoin="round" /><rect x="86.2" y="219.0" width="36.7" height="36.7" rx="12.0" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="93.8" y="177.2" width="36.7" height="36.7" rx="12.0" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="109.6" y="145.5" width="28.0" height="28.0" rx="9.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="122.9" y="115.1" width="28.0" height="28.0" rx="9.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="141.9" y="88.5" width="28.0" height="28.0" rx="9.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="169.4" y="70.4" width="26.2" height="26.2" rx="8.5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="198.0" y="59.1" width="29.7" height="29.7" rx="9.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="232.2" y="59.1" width="29.7" height="29.7" rx="9.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="264.4" y="70.4" width="26.2" height="26.2" rx="8.5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="290.1" y="88.5" width="28.0" height="28.0" rx="9.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="309.1" y="115.1" width="28.0" height="28.0" rx="9.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <path d="M142 204 Q150 176 178 166 Q230 150 282 160 L300 168 Q304 190 300 214 L306 200 L330 196 L346 252 L310 256 Q318 262 316 270 Q262 252 230 254 Q180 254 134 262 L124 246 Q140 236 142 204 Z M166 206 Q166 234 178 236 Q230 226 280 236 Q286 214 278 188 Q230 172 180 188 Q168 194 166 206 Z" fill="#94a3b8" stroke="#f1f5f9" stroke-width="1.5" fill-rule="evenodd"/>
+            <path d="M284 162 L308 142 L316 150 L298 174 Z" fill="#94a3b8" stroke="#f1f5f9" stroke-width="1.2" />
+            <ellipse cx="320" cy="140" rx="8" ry="6" fill="#fbbf24" stroke="#0b1329"/>
+            <path d="M330 146 Q344 134 336 116" fill="none" stroke="#4ade80" stroke-width="5" stroke-linecap="round" />
+            <path d="M308 142 Q300 128 308 114" fill="none" stroke="#c084fc" stroke-width="5" stroke-linecap="round" />
+            <path d="M126 246 L112 240 L108 252 L130 262 Z" fill="#94a3b8" stroke="#f1f5f9" stroke-width="1.2" />
+            <ellipse cx="108" cy="246" rx="8" ry="6" fill="#fbbf24" stroke="#0b1329"/>
+            <path d="M94 254 Q80 244 84 224" fill="none" stroke="#4ade80" stroke-width="5" stroke-linecap="round" />
+            <path d="M118 236 Q128 226 124 212" fill="none" stroke="#c084fc" stroke-width="5" stroke-linecap="round" />
+            <path d="M158 178 L146 128 Q152 118 162 126 L176 168 Z" fill="#fb923c" stroke="#fed7aa" stroke-width="1.2" />
+            <path d="M446 52 L340 122" fill="none" stroke="#e2e8f0" stroke-width="1.2" />
+            <text x="452" y="56" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Retentive arm</text>
+            <text x="452" y="72" fill="#f8fafc" font-size="12" text-anchor="start">resists dislodging force</text>
+            <path d="M446 96 L322 140" fill="none" stroke="#e2e8f0" stroke-width="1.2" />
+            <text x="452" y="100" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Rest</text>
+            <text x="452" y="116" fill="#f8fafc" font-size="12" text-anchor="start">load down the long axis</text>
+            <path d="M446 140 L304 122" fill="none" stroke="#e2e8f0" stroke-width="1.2" />
+            <text x="452" y="144" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Reciprocal arm</text>
+            <text x="452" y="160" fill="#f8fafc" font-size="12" text-anchor="start">third part of the clasp unit</text>
+            <path d="M446 184 L300 162" fill="none" stroke="#e2e8f0" stroke-width="1.2" />
+            <text x="452" y="188" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Minor connector</text>
+            <text x="452" y="204" fill="#f8fafc" font-size="12" text-anchor="start">links parts to the major connector</text>
+            <path d="M446 228 L340 206" fill="none" stroke="#e2e8f0" stroke-width="1.2" />
+            <text x="452" y="232" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Replacement teeth, denture base</text>
+            <text x="452" y="248" fill="#f8fafc" font-size="12" text-anchor="start">carry load over the ridge</text>
+            <path d="M446 272 L270 246" fill="none" stroke="#e2e8f0" stroke-width="1.2" />
+            <text x="452" y="276" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Major connector</text>
+            <text x="452" y="292" fill="#f8fafc" font-size="12" text-anchor="start">largest part; joins both sides</text>
+            <path d="M60 70 L150 132" fill="none" stroke="#e2e8f0" stroke-width="1.2" />
+            <text x="14" y="50" fill="#fdba74" font-size="12.5" text-anchor="start" font-weight="700">Indirect retainer</text>
+            <text x="14" y="66" fill="#f8fafc" font-size="12" text-anchor="start">stops rotation</text>
+            </g>
+            <g transform="translate(20, 374)">
+            <rect width="780" height="174" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">TREE OF PARTS (TPR FLOWCHART 18.1)</text>
+            <rect x="290" y="36" width="200" height="30" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="390.0" y="55.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Cast RPD</text>
+            <path d="M390 66 V76 M136 76 H664 M136 76 V86 M390 76 V86 M664 76 V86" fill="none" stroke="#38bdf8" stroke-width="2" />
+            <rect x="66" y="86" width="140" height="30" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="136.0" y="105.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Connectors</text>
+            <rect x="320" y="86" width="140" height="30" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="390.0" y="105.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Retainers</text>
+            <rect x="566" y="86" width="196" height="30" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="664.0" y="105.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Base and teeth</text>
+            <rect x="24" y="130" width="106" height="30" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="77.0" y="149.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Major</text>
+            <rect x="142" y="130" width="106" height="30" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="195.0" y="149.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Minor</text>
+            <rect x="272" y="130" width="330" height="30" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="437.0" y="149.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Direct: rest, retentive, reciprocal arm</text>
+            <rect x="616" y="130" width="146" height="30" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="689.0" y="149.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Indirect</text>
+            <path d="M136 116 V123 M77 123 H195 M77 123 V130 M195 123 V130 M390 116 V130 M430 116 V123 H689 V130" fill="none" stroke="#38bdf8" stroke-width="2" />
+            </g>
+            </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -4911,6 +5147,22 @@ LAYMAN_ANALOGIES = {
     "cd_ch17_interim_immediate_denture": {
         "title": "A Photocopy You Can Wear",
         "analogy": "The impression copies the old teeth, wax holds their shape, and resin takes the place of the wax. The patient wears a copy of their own teeth while the real design is prepared."
+    },
+    "rpd_ch18_definitions_types": {
+        "title": "A Rented Flat and a Built House",
+        "analogy": "An acrylic flipper is a rented flat: quick, cheap and meant for a short stay, and it damages the ground if you never leave. A cast partial denture is a house on proper pillars, the teeth. You choose the flat only while the ground is still settling."
+    },
+    "rpd_ch18_indications_contraindications": {
+        "title": "A Bridge or a Pontoon",
+        "analogy": "A bridge needs a solid pillar at each end. If one bank has no pillar, or the river is too wide, you use a pontoon that also floats on the water. A fixed partial denture is the bridge; the removable one also rests on the ridge."
+    },
+    "rpd_ch18_fabrication_steps": {
+        "title": "Blueprint Before Bricks",
+        "analogy": "A builder surveys the plot and draws the plan before digging. In the same way the cast is surveyed and the denture designed before any tooth is cut. Rests cut before the design are holes dug in the wrong place."
+    },
+    "rpd_ch18_component_parts_overview": {
+        "title": "Parts of a Backpack",
+        "analogy": "The frame joins both sides (major connector), small stitched links hold the straps to it (minor connectors), the shoulder straps stop it falling off (direct retainers), the waist belt stops it swinging (indirect retainer), and the padding spreads the load (denture base)."
     }
 }
 
@@ -5486,5 +5738,45 @@ FLASHCARDS = {
         {"q": "Tooth resin?", "a": "Heat-cure in TPR; self-cure sprinkle-on in TP2."},
         {"q": "New dentures after?", "a": "4-6 months."},
         {"q": "Avoid at extraction (TP2)?", "a": "Open methods, suturing, alveoloplasty."}
+    ],
+    "rpd_ch18_definitions_types": [
+        {"q": "Define RPD (GPT8).", "a": "Any prosthesis that replaces some teeth in a partially dentate arch and can be removed and replaced at will."},
+        {"q": "Two basic types?", "a": "Acrylic and cast partial dentures."},
+        {"q": "Gum stripper?", "a": "Acrylic partial denture: tissue supported, causes recession."},
+        {"q": "Three temporary RPDs?", "a": "Interim, transitional, treatment."},
+        {"q": "Denture to which teeth are added?", "a": "Transitional denture."},
+        {"q": "Appliance or prosthesis: space maintainer?", "a": "Appliance."},
+        {"q": "Cast versus model?", "a": "A cast is accurate; a model is for display."},
+        {"q": "Support means?", "a": "Resistance to displacement towards the basal tissue."}
+    ],
+    "rpd_ch18_indications_contraindications": [
+        {"q": "First choice when all factors are favourable?", "a": "Fixed partial denture."},
+        {"q": "De Van's statement: year?", "a": "1952."},
+        {"q": "Age limit for avoiding an FPD?", "a": "Under 17 years."},
+        {"q": "Ante's law?", "a": "Pericemental area of the abutments must equal or exceed that of the teeth replaced."},
+        {"q": "Vertical dimension is altered in?", "a": "Two or three increments."},
+        {"q": "Why avoid an RPD in epilepsy?", "a": "Danger of swallowing it."},
+        {"q": "Effect of a large tongue?", "a": "Pushes the denture away (TP2)."},
+        {"q": "FPD weakness in stabilization?", "a": "Limited lateral stabilization."}
+    ],
+    "rpd_ch18_fabrication_steps": [
+        {"q": "Number of steps in TPR?", "a": "15."},
+        {"q": "Wait after preprosthetic surgery?", "a": "At least 6 weeks."},
+        {"q": "Factors in the path of insertion?", "a": "Guide planes, undercuts, interferences, aesthetics."},
+        {"q": "Material to duplicate the master cast?", "a": "Reversible hydrocolloid (agar)."},
+        {"q": "Refractory cast material?", "a": "Investment material."},
+        {"q": "Beading is for which arch?", "a": "Maxillary."},
+        {"q": "Preferred casting method?", "a": "Induction casting."},
+        {"q": "Tray for a functional impression?", "a": "Custom tray."}
+    ],
+    "rpd_ch18_component_parts_overview": [
+        {"q": "Seven components?", "a": "Major and minor connector, rest, direct and indirect retainer, base, teeth."},
+        {"q": "How many are cast in metal?", "a": "The first five."},
+        {"q": "Largest component?", "a": "Major connector."},
+        {"q": "Most critical component?", "a": "Direct retainer."},
+        {"q": "Parts of a direct retainer (TPR)?", "a": "Rest, retentive arm, reciprocal arm."},
+        {"q": "Types of minor connector?", "a": "Four."},
+        {"q": "Indirect retainer is a must in?", "a": "Distal extension dentures."},
+        {"q": "Purpose of a rest?", "a": "Sends load along the long axis of the abutment."}
     ]
 }
