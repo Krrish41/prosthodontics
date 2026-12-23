@@ -64,12 +64,13 @@ from content.rpd_principles_design import CHAPTERS as c24
 from content.rpd_mouth_preparation import CHAPTERS as c25
 from content.rpd_impressions_master_cast import CHAPTERS as c26
 from content.rpd_fabrication import CHAPTERS as c27
+from content.rpd_denture_insertion import CHAPTERS as c28
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c0 + c1 + c1b + c2 + c3 + c4 + c5 + c6 + c7 + c8 + c9 + c10 + c11 + c12 + c13 + c14 + c15 + c16 + c17 + c18 + c19 + c20 + c21 + c22 + c23 + c24 + c25 + c26 + c27 + c_cheat
+ALL_CHAPTERS = c0 + c1 + c1b + c2 + c3 + c4 + c5 + c6 + c7 + c8 + c9 + c10 + c11 + c12 + c13 + c14 + c15 + c16 + c17 + c18 + c19 + c20 + c21 + c22 + c23 + c24 + c25 + c26 + c27 + c28 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

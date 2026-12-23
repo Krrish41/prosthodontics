@@ -3576,6 +3576,87 @@ CLASSIFICATION_PRESETS = {
                 "summary": "In eccentric relations."
             }
         ]
+    },
+    "rpd_ch28_insertion_fit_extension": {
+        "title": "Where the Flange Is Made Thin (TPR p1596)",
+        "types": [
+            {
+                "name": "Distolingual",
+                "badge": "Mandible I, II",
+                "hemodynamics": "Tongue Space",
+                "summary": "Thin extension."
+            },
+            {
+                "name": "Distobuccal",
+                "badge": "Maxilla I, II",
+                "hemodynamics": "Coronoid Process",
+                "summary": "Over the tuberosity."
+            },
+            {
+                "name": "Leading Edge",
+                "badge": "Both Arches",
+                "hemodynamics": "Posterior Flange",
+                "summary": "Front border of the flange."
+            }
+        ]
+    },
+    "rpd_ch28_occlusal_correction_clasp_adjustment": {
+        "title": "Which Denture to Adjust (TP2 p465)",
+        "types": [
+            {
+                "name": "Tooth vs Tissue",
+                "badge": "Tooth First",
+                "hemodynamics": "Then Intact",
+                "summary": "Tissue-supported one follows."
+            },
+            {
+                "name": "Both Tooth Borne",
+                "badge": "Most Natural Teeth",
+                "hemodynamics": "First",
+                "summary": "Becomes the intact arch."
+            },
+            {
+                "name": "Both Tissue Borne",
+                "badge": "Mandibular",
+                "hemodynamics": "Final",
+                "summary": "It is the moving member."
+            }
+        ]
+    },
+    "rpd_ch28_instructions_postinsertion_problems": {
+        "title": "Postinsertion Problems (TPR p1608-1613)",
+        "types": [
+            {
+                "name": "Pain",
+                "badge": "Most Varied",
+                "hemodynamics": "Tissue, Tooth, Cheek",
+                "summary": "Mark, trim, correct the bite."
+            },
+            {
+                "name": "Phonetics",
+                "badge": "Not Frequent",
+                "hemodynamics": "Anterior Palate",
+                "summary": "Wait 1 to 2 weeks."
+            },
+            {
+                "name": "Eating",
+                "badge": "Lost Skill",
+                "hemodynamics": "Food Packing",
+                "summary": "Reassure; add sluiceways."
+            },
+            {
+                "name": "Gagging",
+                "badge": "Connector",
+                "hemodynamics": "Vertical Dimension",
+                "summary": "Reline or remake."
+            },
+            {
+                "name": "Looseness",
+                "badge": "Poor Fit",
+                "hemodynamics": "Clasps, Occlusion",
+                "summary": "Repeat, adjust or correct."
+            }
+        ]
     }
 }
 
@@ -5131,6 +5212,70 @@ COMPARISON_PAIRS = [
                 "Natural and artificial teeth"
             ]
         ]
+    },
+    {
+        "id": "comp_ch28_bullseye_vs_solid",
+        "title": "Bull's Eye vs Solid Mark",
+        "table": [
+            [
+                "Bull's eye",
+                "Small ring",
+                "Interference"
+            ],
+            [
+                "Solid",
+                "Paper's colour",
+                "Normal contact"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch28_139_vs_200",
+        "title": "Plier No. 139 vs No. 200",
+        "table": [
+            [
+                "No. 139",
+                "Round and triangular beaks",
+                "Wrought and cast clasps"
+            ],
+            [
+                "No. 200",
+                "Three beaks",
+                "T finger | Rarely"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch28_cheek_vs_tongue",
+        "title": "Cheek Biting vs Tongue Biting",
+        "table": [
+            [
+                "Cheek",
+                "Teeth too facial",
+                "Round lower buccal cusps"
+            ],
+            [
+                "Tongue",
+                "Teeth too lingual",
+                "Recontour lingual surfaces"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch28_over_vs_under",
+        "title": "Overextended vs Underextended Flange",
+        "table": [
+            [
+                "Overextended",
+                "Ulcer | Gagging",
+                "Trim"
+            ],
+            [
+                "Underextended",
+                "Food packs",
+                "Add resin"
+            ]
+        ]
     }
 ]
 
@@ -5932,6 +6077,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Tooth-coloured tabs on a holder beside a natural incisor.",
         "diagnosis": "Shade guide.",
         "viva_pearl": "Moisten the tab, use daylight and decide quickly (TPR p1576)."
+    },
+    {
+        "id": "spot_ch28_paste",
+        "title": "White Paste With Bare Pink Patches",
+        "clue": "Tissue surface of a denture base coated white, with pink resin showing in one area.",
+        "diagnosis": "Interference shown by pressure indicating paste.",
+        "viva_pearl": "Relieve a little and repeat (TPR p1594)."
+    },
+    {
+        "id": "spot_ch28_mylar",
+        "title": "Clear Strip Between the Teeth",
+        "clue": "Thin transparent strip held between premolars beside a partial denture.",
+        "diagnosis": "Mylar strip test of natural tooth contact.",
+        "viva_pearl": "If it slips out, the artificial teeth are high (TPR p1596)."
+    },
+    {
+        "id": "spot_ch28_plier200",
+        "title": "Plier With Three Beaks",
+        "clue": "Orthodontic-type plier with two beaks on one side and one on the other.",
+        "diagnosis": "Plier No. 200.",
+        "viva_pearl": "For the retentive finger of a T-clasp, rarely needed (TPR p1603)."
+    },
+    {
+        "id": "spot_ch28_pencil",
+        "title": "Coloured Mark on the Vestibule",
+        "clue": "Pencil mark around a red area beside a denture border.",
+        "diagnosis": "Indelible pencil marking of a sore spot.",
+        "viva_pearl": "It transfers to the denture base (TPR p1608)."
     }
 ]
 
