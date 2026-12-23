@@ -2278,6 +2278,316 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Better appearance."
             }
         ]
+    },
+    "rpd_ch21_direct_retainers_clasp_assembly": {
+        "title": "Direct Retainers (TPR p1204-1205; TP2 p371)",
+        "types": [
+            {
+                "name": "Intracoronal",
+                "badge": "By Position",
+                "hemodynamics": "Friction",
+                "summary": "Matrix in the tooth, patrix on the denture."
+            },
+            {
+                "name": "Extracoronal Attachment",
+                "badge": "By Position",
+                "hemodynamics": "Prefabricated",
+                "summary": "Outside the tooth contour."
+            },
+            {
+                "name": "Circumferential Clasp",
+                "badge": "Clasp",
+                "hemodynamics": "Occlusal Approach",
+                "summary": "Cast, or combination with a wire arm."
+            },
+            {
+                "name": "Bar Clasp",
+                "badge": "Clasp",
+                "hemodynamics": "Gingival Approach",
+                "summary": "Roach, or vertical projection, clasp."
+            }
+        ]
+    },
+    "rpd_ch21_clasp_requirements_retention": {
+        "title": "Requirements of a Clasp (TPR p1221-1228)",
+        "types": [
+            {
+                "name": "Retention",
+                "badge": "Requirement 1",
+                "hemodynamics": "Retentive Arm",
+                "summary": "Undercut, flexibility and type of clasp."
+            },
+            {
+                "name": "Stability",
+                "badge": "Requirement 2",
+                "hemodynamics": "All but the Tip",
+                "summary": "Best in the cast circumferential clasp."
+            },
+            {
+                "name": "Support",
+                "badge": "Requirement 3",
+                "hemodynamics": "Rests",
+                "summary": "Resists tissueward movement."
+            },
+            {
+                "name": "Reciprocation",
+                "badge": "Requirement 4",
+                "hemodynamics": "Reciprocal Arm",
+                "summary": "Counters the retentive arm."
+            },
+            {
+                "name": "Encirclement",
+                "badge": "Requirement 5",
+                "hemodynamics": "Over 180 Degrees",
+                "summary": "Continuous or broken contact."
+            },
+            {
+                "name": "Passivity",
+                "badge": "Requirement 6",
+                "hemodynamics": "No Force at Rest",
+                "summary": "Acts only against dislodging forces."
+            }
+        ]
+    },
+    "rpd_ch21_cast_circumferential_clasps": {
+        "title": "Cast Circumferential Clasps (TPR p1231-1244; TP2 p379-383)",
+        "types": [
+            {
+                "name": "Simple Circlet",
+                "badge": "Class III",
+                "hemodynamics": "Undercut Away From Space",
+                "summary": "Most versatile."
+            },
+            {
+                "name": "Reverse Circlet",
+                "badge": "Distal Extension",
+                "hemodynamics": "Undercut Next to Space",
+                "summary": "When a bar clasp is not possible."
+            },
+            {
+                "name": "Multiple Circlet",
+                "badge": "Weak Abutment",
+                "hemodynamics": "Joined at Reciprocal Arms",
+                "summary": "Shares retention."
+            },
+            {
+                "name": "Embrasure",
+                "badge": "No Space",
+                "hemodynamics": "Joined at the Body",
+                "summary": "Cross-arch stabilization."
+            },
+            {
+                "name": "Ring",
+                "badge": "Tipped Molar",
+                "hemodynamics": "Encircles the Tooth",
+                "summary": "Needs a bracing arm."
+            },
+            {
+                "name": "Back Action",
+                "badge": "Not Justified",
+                "hemodynamics": "Connector on the Arm",
+                "summary": "Rest is unsupported."
+            },
+            {
+                "name": "Hairpin",
+                "badge": "Distobuccal Undercut",
+                "hemodynamics": "Loops Back",
+                "summary": "Traps food."
+            },
+            {
+                "name": "Onlay",
+                "badge": "Low Abutment",
+                "hemodynamics": "Restores Occlusal Plane",
+                "summary": "Gold; caries-free mouth."
+            },
+            {
+                "name": "Half and Half",
+                "badge": "Unilateral",
+                "hemodynamics": "Two Minor Connectors",
+                "summary": "Dual retention."
+            },
+            {
+                "name": "Grasso's (TP2)",
+                "badge": "High Survey Line",
+                "hemodynamics": "VRHR",
+                "summary": "Least tooth contact."
+            }
+        ]
+    },
+    "rpd_ch21_combination_bar_clasps": {
+        "title": "Combination and Bar Clasps (TPR p1244-1253)",
+        "types": [
+            {
+                "name": "Combination",
+                "badge": "Mesiobuccal Undercut",
+                "hemodynamics": "Wrought Retentive Arm",
+                "summary": "Flexes in all planes."
+            },
+            {
+                "name": "T Clasp",
+                "badge": "Distobuccal Undercut",
+                "hemodynamics": "Two Fingers",
+                "summary": "Only one finger enters the undercut."
+            },
+            {
+                "name": "Modified T",
+                "badge": "Canine, Premolar",
+                "hemodynamics": "Mesial Finger Removed",
+                "summary": "No 180-degree encirclement."
+            },
+            {
+                "name": "Y Clasp",
+                "badge": "Survey Line",
+                "hemodynamics": "High at Line Angles",
+                "summary": "Low at the centre."
+            },
+            {
+                "name": "I Clasp",
+                "badge": "Maxillary Canine",
+                "hemodynamics": "Tip Contact",
+                "summary": "2 to 3 mm (TP2)."
+            }
+        ]
+    },
+    "rpd_ch21_intracoronal_retainers_attachments": {
+        "title": "Attachments (TP2 p385-390)",
+        "types": [
+            {
+                "name": "Internal",
+                "badge": "Friction",
+                "hemodynamics": "Chayes 1906",
+                "summary": "Precision attachment."
+            },
+            {
+                "name": "External",
+                "badge": "Resilient",
+                "hemodynamics": "Dalbo, Ceka",
+                "summary": "Young patient with a large pulp."
+            },
+            {
+                "name": "Stud",
+                "badge": "Overdenture",
+                "hemodynamics": "Gerber, Dalla Bona",
+                "summary": "Stress director."
+            },
+            {
+                "name": "Bar",
+                "badge": "Splinting",
+                "hemodynamics": "Dolder, Hader",
+                "summary": "Bone loss around abutments."
+            },
+            {
+                "name": "Special",
+                "badge": "Locking or Not",
+                "hemodynamics": "Neurohr, Zest",
+                "summary": "Friction or undercut."
+            }
+        ]
+    },
+    "rpd_ch21_indirect_retainers": {
+        "title": "Types of Indirect Retainers (TPR p1265-1269; TP2 p394-396)",
+        "types": [
+            {
+                "name": "Auxiliary Occlusal Rest",
+                "badge": "Commonest",
+                "hemodynamics": "First Premolar",
+                "summary": "Class I both sides; Class II opposite side."
+            },
+            {
+                "name": "Canine Extension",
+                "badge": "Lug Seat",
+                "hemodynamics": "From Premolar Rest",
+                "summary": "First premolar is the primary abutment."
+            },
+            {
+                "name": "Canine Rest",
+                "badge": "Alternative",
+                "hemodynamics": "Further Forward",
+                "summary": "Premolar too close to the fulcrum line."
+            },
+            {
+                "name": "Bar Retainer and Linguoplate",
+                "badge": "Connector",
+                "hemodynamics": "End Rests Work",
+                "summary": "The connector itself does not."
+            },
+            {
+                "name": "Modification Area",
+                "badge": "Class II",
+                "hemodynamics": "Anterior Abutment Rest",
+                "summary": "Lies near the perpendicular."
+            },
+            {
+                "name": "Rugae Support",
+                "badge": "Tissue",
+                "hemodynamics": "Horseshoe Connector",
+                "summary": "Less effective than teeth."
+            },
+            {
+                "name": "Direct-Indirect",
+                "badge": "Palate",
+                "hemodynamics": "Six Anterior Teeth Left",
+                "summary": "Complete palatal coverage."
+            }
+        ]
+    },
+    "rpd_ch21_denture_base": {
+        "title": "Types of Denture Base (TPR p1271-1273)",
+        "types": [
+            {
+                "name": "Acrylic",
+                "badge": "Interim",
+                "hemodynamics": "Acrylic on Tissue",
+                "summary": "Temporary dentures."
+            },
+            {
+                "name": "Metal-Acrylic",
+                "badge": "Commonest",
+                "hemodynamics": "Acrylic on Framework",
+                "summary": "Distal extension; can be relined."
+            },
+            {
+                "name": "Metal",
+                "badge": "Tooth-Supported",
+                "hemodynamics": "Metal on Tissue",
+                "summary": "Permanent fit; hard to reline."
+            }
+        ]
+    },
+    "rpd_ch21_tooth_replacements": {
+        "title": "Tooth Replacements (TPR p1273-1281)",
+        "types": [
+            {
+                "name": "Denture Teeth",
+                "badge": "Commonest",
+                "hemodynamics": "Acrylic or Porcelain",
+                "summary": "Adequate space."
+            },
+            {
+                "name": "Facings",
+                "badge": "Deep Bite",
+                "hemodynamics": "Metal Backing",
+                "summary": "Single anterior tooth."
+            },
+            {
+                "name": "Tube Teeth",
+                "badge": "Premolar",
+                "hemodynamics": "Cast Post",
+                "summary": "Cemented on the framework."
+            },
+            {
+                "name": "RAP",
+                "badge": "Restricted Space",
+                "hemodynamics": "Metal Loop",
+                "summary": "Excellent strength and aesthetics."
+            },
+            {
+                "name": "Metal Pontic",
+                "badge": "Posterior",
+                "hemodynamics": "Little Space",
+                "summary": "Acrylic window for aesthetics."
+            }
+        ]
     }
 }
 
@@ -3145,6 +3455,134 @@ COMPARISON_PAIRS = [
                 "Mandibular canine | Tips the tooth"
             ]
         ]
+    },
+    {
+        "id": "comp_ch21_retentive_vs_reciprocal",
+        "title": "Retentive vs Reciprocal Arm",
+        "table": [
+            [
+                "Retentive arm",
+                "Tip below the height of contour",
+                "Flexible terminal | Tapered"
+            ],
+            [
+                "Reciprocal arm",
+                "Above the height of contour",
+                "Rigid | Touches first"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch21_cast_vs_wrought",
+        "title": "Cast vs Wrought Clasp",
+        "table": [
+            [
+                "Cast",
+                "Half round, one plane",
+                "0.010 chrome, 0.015 gold | Stable"
+            ],
+            [
+                "Wrought",
+                "Round, all planes",
+                "0.020 inch | Easy to adjust"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch21_circumferential_vs_bar",
+        "title": "Circumferential vs Bar Clasp",
+        "table": [
+            [
+                "Circumferential",
+                "Occlusal approach",
+                "Pull type | More stable"
+            ],
+            [
+                "Bar",
+                "Gingival approach",
+                "Push type | More aesthetic"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch21_simple_vs_reverse_circlet",
+        "title": "Simple vs Reverse Circlet",
+        "table": [
+            [
+                "Simple circlet",
+                "Undercut away from the space",
+                "Class III | Versatile"
+            ],
+            [
+                "Reverse circlet",
+                "Undercut next to the space",
+                "Distal extension | Needs extra rest"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch21_multiple_vs_embrasure",
+        "title": "Multiple Circlet vs Embrasure",
+        "table": [
+            [
+                "Multiple circlet",
+                "Joined at the reciprocal arms",
+                "Weak abutment | Shares retention"
+            ],
+            [
+                "Embrasure",
+                "Joined at the body",
+                "No space | Cross-arch support"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch21_direct_vs_indirect_retainer",
+        "title": "Direct vs Indirect Retainer",
+        "table": [
+            [
+                "Direct",
+                "Undercut or friction",
+                "Prevents displacement | Every denture"
+            ],
+            [
+                "Indirect",
+                "Lever action",
+                "Prevents rotation | Distal extension"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch21_acrylic_vs_metal_base",
+        "title": "Acrylic vs Metal Base",
+        "table": [
+            [
+                "Acrylic on framework",
+                "Can be relined",
+                "Distal extension | Needs bulk"
+            ],
+            [
+                "Metal",
+                "Hard to reline",
+                "Tooth-supported | Thin and permanent"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch21_tube_tooth_vs_facing",
+        "title": "Tube Tooth vs Facing",
+        "table": [
+            [
+                "Tube tooth",
+                "Channel on a cast post",
+                "Single premolar | Better aesthetics"
+            ],
+            [
+                "Facing",
+                "Cemented to a metal backing",
+                "Anterior deep bite | Strongest"
+            ]
+        ]
     }
 ]
 
@@ -3659,6 +4097,55 @@ SPOTTER_HOTSPOTS = [
         "clue": "Maxillary canine with a half-moon seat above the cingulum.",
         "diagnosis": "Lingual (cingulum) rest seat.",
         "viva_pearl": "Nearer the centre of rotation than an incisal rest (TPR p1193)."
+    },
+    {
+        "id": "spot_ch21p2_clasp_cone",
+        "title": "Two Cones Base to Base",
+        "clue": "Drawing of two cones sharing a base, with a clasp tip on the lower one.",
+        "diagnosis": "Prothero's cone theory of clasp retention.",
+        "viva_pearl": "Given in 1916; the common base is the height of contour (TPR p1210)."
+    },
+    {
+        "id": "spot_ch21p2_embrasure",
+        "title": "Clasp With No Space",
+        "clue": "Two adjacent molars with clasp arms crossing both marginal ridges.",
+        "diagnosis": "Embrasure (modified crib) clasp.",
+        "viva_pearl": "Breaks if the teeth are not prepared enough (TPR p1236)."
+    },
+    {
+        "id": "spot_ch21p2_ring",
+        "title": "Clasp Round a Tipped Molar",
+        "clue": "A single long arm encircles a tipped lower molar and ends mesiolingually.",
+        "diagnosis": "Ring clasp.",
+        "viva_pearl": "Needs an auxiliary bracing arm (TPR p1237)."
+    },
+    {
+        "id": "spot_ch21p2_combination",
+        "title": "Two Different Arms",
+        "clue": "One clasp arm is a round wire and the other is a flat casting.",
+        "diagnosis": "Combination clasp.",
+        "viva_pearl": "For a mesiobuccal undercut beside a distal extension (TPR p1245)."
+    },
+    {
+        "id": "spot_ch21p2_modified_t",
+        "title": "Bar Clasp With One Finger",
+        "clue": "Bar clasp on a premolar; the T has lost its mesial finger.",
+        "diagnosis": "Modified T clasp.",
+        "viva_pearl": "Aesthetic, but no 180-degree encirclement (TPR p1251)."
+    },
+    {
+        "id": "spot_ch21p2_indirect",
+        "title": "Rest Far From the Saddle",
+        "clue": "Rests on both first premolars in front of bilateral free-end saddles, away from the clasps.",
+        "diagnosis": "Indirect retainers in Class I.",
+        "viva_pearl": "They prevent rotation, not displacement (TPR p1262-1265)."
+    },
+    {
+        "id": "spot_ch21p2_tube_tooth",
+        "title": "Tooth With a Channel",
+        "clue": "Denture premolar with a vertical hole in its ridge surface, and a metal post on the framework.",
+        "diagnosis": "Tube tooth.",
+        "viva_pearl": "For a single premolar; cannot be relined (TPR p1277-1278)."
     }
 ]
 

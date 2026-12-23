@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests + Ch 21 Part 2 / TP2 Ch 18 Retainers, Denture Base and Artificial Teeth)
 """
 
 CHAPTERS = [
@@ -335,6 +335,21 @@ CHAPTERS = [
 * **Lattice** strongest; **bead** weakest, no reline. **Tissue stop** 2 mm square. **External finish line** under 90 degrees.
 * **Occlusal rest:** 1/3-1/2 mesiodistally, 1/2 intercuspal; **0.5 mm**, **1-1.5 mm** at the marginal ridge; under **90 degrees**.
 * **Lingual rest:** maxillary canine; 2.5-3 by 2 by 1.5 mm *(TP2)*. **Incisal rest:** 2.5 by 1.5 mm, 1.5-2 mm from the angle."""
+            },
+            {
+                "title": "24. Component Parts, Part 2: Retainers, Bases and Teeth (TPR Ch 21 p1204-1281 | TP2 Ch 18 p371-400)",
+                "content": """* **Clasp:** resistance of metal to deformation. **Prothero 1916** cones; **Kennedy** height of contour; **DeVan 1955** suprabulge and infrabulge.
+* **Assembly:** rest, retentive arm (terminal, shoulder, body), reciprocal arm, minor connector. **Only the terminal flexes.** Reciprocal arm touches first.
+* **Six requirements:** retention, stability, support, reciprocation, encirclement (over 180 degrees), passivity.
+* **Undercut:** chrome **0.010**, gold **0.015**, wrought wire **0.020 inch**. Flexure varies with the **cube** of length; tip **half** the origin.
+* **Circumferential = pull. Bar = push** (TPR Table 21.3 prints these the wrong way round).
+* **Beside a distal extension:** mesiobuccal, **combination**; distobuccal, **bar**; then **reverse circlet**; then **hairpin**.
+* **Class III** simple circlet. **Tipped molar** ring. **No space** embrasure. **Weak abutment** multiple circlet. **Low tooth** onlay.
+* **Bar clasps:** T, modified T, Y, I. **Never** over a tissue undercut, deep cervical undercut, tilted tooth or shallow vestibule.
+* **Precision attachment:** matrix and patrix, **Chayes 1906**; not for a large pulp, short teeth or distal extension.
+* **Indirect retainer:** stops **rotation**; far from the fulcrum line. **Class I** both first premolars; **Class II** opposite first premolar. Lifts on pressing the base: **reline**.
+* **Base:** metal-acrylic (commonest, distal extension, relinable); metal (tooth-supported, deep bite). Acrylic **1.5 mm** *(TP2)*.
+* **Teeth:** acrylic commonest; facing for deep bite; tube tooth for one premolar; RAP for restricted space; metal posterior only."""
             }
         ],
         "comparisons": [],
