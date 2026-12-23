@@ -4502,6 +4502,162 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Keyway in premolar."
             }
         ]
+    },
+    "fpd_ch34_mandibular_movements_contacts": {
+        "title": "Mandibular Movements (TPR p1882-1888)",
+        "types": [
+            {
+                "name": "Opening",
+                "badge": "Rotation First",
+                "hemodynamics": "12 mm",
+                "summary": "Then translation."
+            },
+            {
+                "name": "Protrusion",
+                "badge": "Anterior Contact",
+                "hemodynamics": "Edge to Edge",
+                "summary": "Posteriors separate."
+            },
+            {
+                "name": "Retrusion",
+                "badge": "Very Small",
+                "hemodynamics": "Ligaments",
+                "summary": "Little importance."
+            },
+            {
+                "name": "Lateral",
+                "badge": "Working Contact",
+                "hemodynamics": "Bennett Shift",
+                "summary": "No nonworking contact."
+            }
+        ]
+    },
+    "fpd_ch34_determinants_morphology": {
+        "title": "Occlusal Arrangement (TP2 p554)",
+        "types": [
+            {
+                "name": "Cusp-Fossa",
+                "badge": "One Tooth",
+                "hemodynamics": "Axial Force",
+                "summary": "Full mouth reconstruction."
+            },
+            {
+                "name": "Cusp-Marginal Ridge",
+                "badge": "Two Teeth",
+                "hemodynamics": "95% of Adults",
+                "summary": "Daily cast restorations."
+            }
+        ]
+    },
+    "fpd_ch34_concepts_of_occlusion": {
+        "title": "Concepts of Occlusion (TPR p1903-1905)",
+        "types": [
+            {
+                "name": "Bilateral Balanced",
+                "badge": "Complete Dentures",
+                "hemodynamics": "Both Sides",
+                "summary": "Fails in fixed work."
+            },
+            {
+                "name": "Unilateral Balanced",
+                "badge": "Group Function",
+                "hemodynamics": "Working Posteriors",
+                "summary": "Schuyler."
+            },
+            {
+                "name": "Mutually Protected",
+                "badge": "Organic",
+                "hemodynamics": "Anterior Guidance",
+                "summary": "Needs sound anteriors."
+            },
+            {
+                "name": "Canine Guided",
+                "badge": "Canine Only",
+                "hemodynamics": "Working Side",
+                "summary": "A form of mutual protection."
+            }
+        ]
+    },
+    "fpd_ch34_interferences_pathogenic": {
+        "title": "Types of Interference (TPR p1908-1912)",
+        "types": [
+            {
+                "name": "Centric",
+                "badge": "Upper Mesial",
+                "hemodynamics": "Lower Distal",
+                "summary": "Mandible is deflected."
+            },
+            {
+                "name": "Working",
+                "badge": "Lingual-Facing",
+                "hemodynamics": "Buccal-Facing",
+                "summary": "Anteriors separate."
+            },
+            {
+                "name": "Nonworking",
+                "badge": "Buccal-Facing",
+                "hemodynamics": "Lingual-Facing",
+                "summary": "Leverage; destructive."
+            },
+            {
+                "name": "Protrusive",
+                "badge": "Upper Distal",
+                "hemodynamics": "Lower Mesial",
+                "summary": "Cannot incise."
+            }
+        ]
+    },
+    "fpd_ch34_kinematic_pantograph_fmr": {
+        "title": "Instruments for Full Mouth Work (TP2 p554-560)",
+        "types": [
+            {
+                "name": "Kinematic Facebow",
+                "badge": "Hinge Axis",
+                "hemodynamics": "Clutches",
+                "summary": "Stylus spins on the axis."
+            },
+            {
+                "name": "Pantograph",
+                "badge": "Three Planes",
+                "hemodynamics": "Six Grids",
+                "summary": "Programmes the articulator."
+            },
+            {
+                "name": "Twin Gothic Arch",
+                "badge": "Lateral Centres",
+                "hemodynamics": "Needle Point",
+                "summary": "Used after the hinge axis."
+            }
+        ]
+    },
+    "fpd_ch34_remount_selective_grinding": {
+        "title": "Selective Grinding Sites (TP2 p565-566)",
+        "types": [
+            {
+                "name": "Centric",
+                "badge": "Fossa",
+                "hemodynamics": "Not the Cusp",
+                "summary": "Done first."
+            },
+            {
+                "name": "Working Side",
+                "badge": "BULL",
+                "hemodynamics": "Upper Buccal, Lower Lingual",
+                "summary": "Until the pin stays down."
+            },
+            {
+                "name": "Balancing Side",
+                "badge": "Lower Buccal",
+                "hemodynamics": "Inner Incline",
+                "summary": "Lingual slope."
+            },
+            {
+                "name": "Protrusive",
+                "badge": "Last",
+                "hemodynamics": "Same Manner",
+                "summary": "After lateral."
+            }
+        ]
     }
 }
 
@@ -6601,6 +6757,139 @@ COMPARISON_PAIRS = [
                 "Premolar with post"
             ]
         ]
+    },
+    {
+        "id": "comp_ch34_cr_co_mi",
+        "title": "CR vs CO vs Maximal Intercuspation",
+        "table": [
+            [
+                "Centric relation",
+                "Condyle position",
+                "No teeth needed"
+            ],
+            [
+                "Centric occlusion",
+                "Teeth meet in CR",
+                "May equal MI"
+            ],
+            [
+                "Maximal intercuspation",
+                "Best fit of teeth",
+                "Any condylar position"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch34_latero_vs_medio",
+        "title": "Laterotrusive vs Mediotrusive Contact",
+        "table": [
+            [
+                "Laterotrusive",
+                "Working side",
+                "Normal"
+            ],
+            [
+                "Mediotrusive",
+                "Nonworking side",
+                "Interference"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch34_bruxism_vs_clenching",
+        "title": "Bruxism vs Clenching",
+        "table": [
+            [
+                "Bruxism",
+                "Grinding",
+                "Extensive wear"
+            ],
+            [
+                "Clenching",
+                "Pressing",
+                "Abfraction | Muscle pain"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch34_ant_vs_post_determinants",
+        "title": "Anterior vs Posterior Determinants",
+        "table": [
+            [
+                "Anterior",
+                "Teeth",
+                "Dentist can change"
+            ],
+            [
+                "Posterior",
+                "TMJ",
+                "Cannot be controlled"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch34_fossa_vs_ridge",
+        "title": "Cusp-Fossa vs Cusp-Marginal Ridge",
+        "table": [
+            [
+                "Cusp-fossa",
+                "One tooth",
+                "Axial force"
+            ],
+            [
+                "Cusp-marginal ridge",
+                "Two teeth",
+                "Food impaction"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch34_group_vs_canine",
+        "title": "Group Function vs Canine Guidance",
+        "table": [
+            [
+                "Group function",
+                "Several posterior teeth",
+                "Load shared"
+            ],
+            [
+                "Canine guidance",
+                "Canine alone",
+                "Needs a sound canine"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch34_centric_vs_protrusive",
+        "title": "Centric vs Protrusive Interference",
+        "table": [
+            [
+                "Centric",
+                "Upper mesial",
+                "Lower distal"
+            ],
+            [
+                "Protrusive",
+                "Upper distal",
+                "Lower mesial"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch34_kinematic_vs_pantograph",
+        "title": "Kinematic Facebow vs Pantograph",
+        "table": [
+            [
+                "Kinematic facebow",
+                "Hinge axis",
+                "One grid each side"
+            ],
+            [
+                "Pantograph",
+                "Movement paths",
+                "Six grids"
+            ]
+        ]
     }
 ]
 
@@ -7612,6 +7901,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "Cemented coping on a prepared molar, shaped to be parallel to the premolar.",
         "diagnosis": "Coping of a telescopic crown.",
         "viva_pearl": "The FPD is cemented over it (TPR p1854)."
+    },
+    {
+        "id": "spot_ch34_canine",
+        "title": "Only the Canines Touch",
+        "clue": "Side photograph in lateral movement with all posterior teeth apart.",
+        "diagnosis": "Canine-guided occlusion.",
+        "viva_pearl": "A form of mutually protected occlusion (TPR p1905)."
+    },
+    {
+        "id": "spot_ch34_group",
+        "title": "All Side Teeth Touch",
+        "clue": "Lateral movement with a worn canine and premolars and molars in contact.",
+        "diagnosis": "Group function occlusion.",
+        "viva_pearl": "Usually seen in older people (TPR p1891)."
+    },
+    {
+        "id": "spot_ch34_wear",
+        "title": "Flat Front Teeth",
+        "clue": "Anterior teeth worn short, with tender jaw muscles and mobile molars.",
+        "diagnosis": "Bruxism.",
+        "viva_pearl": "Anterior teeth wear first (TPR p1897)."
+    },
+    {
+        "id": "spot_ch34_clutch",
+        "title": "Metal Tray With a Stem",
+        "clue": "Two-piece metal tray cemented over the teeth with a rod in front.",
+        "diagnosis": "Clutch of a kinematic facebow.",
+        "viva_pearl": "It replaces the bite fork (TP2 p555)."
+    },
+    {
+        "id": "spot_ch34_pantogram",
+        "title": "Fine Lines on a Coated Plate",
+        "clue": "Thin curved lines drawn by a stylus on a small grid near the condyle.",
+        "diagnosis": "Pantogram.",
+        "viva_pearl": "Programmes a fully adjustable articulator (TP2 p558)."
     }
 ]
 

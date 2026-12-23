@@ -3040,18 +3040,132 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
-    "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 37,
-    "readingTime": "37 min read",
+    "id": "fpd-occlusion-i-mandibular-movements-occlusal-contacts-in-natural-dentition",
+    "title": "FPD Occlusion I: Mandibular Movements & Occlusal Contacts in Natural Dentition",
+    "category": "Fixed Partial Dentures: Occlusion",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
     "portal": "prosthodontics",
     "portalName": "Prosthodontics Pro",
     "paper": "Year IV \u00b7 Prosthodontics",
     "chapter": 161,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/fpd-occlusion-i-mandibular-movements-occlusal-contacts-in-natural-dentition",
+    "order": 161,
+    "tags": [
+      "Fixed Partial Dentures: Occlusion",
+      "prosthodontics",
+      "fpd-occlusion-i-mandibular-movements-occlusal-contacts-in-natural-dentition"
+    ]
+  },
+  {
+    "id": "fpd-occlusion-ii-tmj-determinants-of-movement-occlusal-morphology",
+    "title": "FPD Occlusion II: TMJ, Determinants of Movement & Occlusal Morphology",
+    "category": "Fixed Partial Dentures: Occlusion",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 162,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/fpd-occlusion-ii-tmj-determinants-of-movement-occlusal-morphology",
+    "order": 162,
+    "tags": [
+      "Fixed Partial Dentures: Occlusion",
+      "prosthodontics",
+      "fpd-occlusion-ii-tmj-determinants-of-movement-occlusal-morphology"
+    ]
+  },
+  {
+    "id": "fpd-occlusion-iii-concepts-group-function-mutual-protection-canine-guidance-ideal-occlusion",
+    "title": "FPD Occlusion III: Concepts, Group Function, Mutual Protection, Canine Guidance & Ideal Occlusion",
+    "category": "Fixed Partial Dentures: Occlusion",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 163,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/fpd-occlusion-iii-concepts-group-function-mutual-protection-canine-guidance-ideal-occlusion",
+    "order": 163,
+    "tags": [
+      "Fixed Partial Dentures: Occlusion",
+      "prosthodontics",
+      "fpd-occlusion-iii-concepts-group-function-mutual-protection-canine-guidance-ideal-occlusion"
+    ]
+  },
+  {
+    "id": "fpd-occlusion-iv-occlusal-interferences-pathogenic-occlusion",
+    "title": "FPD Occlusion IV: Occlusal Interferences & Pathogenic Occlusion",
+    "category": "Fixed Partial Dentures: Occlusion",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 164,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/fpd-occlusion-iv-occlusal-interferences-pathogenic-occlusion",
+    "order": 164,
+    "tags": [
+      "Fixed Partial Dentures: Occlusion",
+      "prosthodontics",
+      "fpd-occlusion-iv-occlusal-interferences-pathogenic-occlusion"
+    ]
+  },
+  {
+    "id": "fpd-occlusion-v-kinematic-facebow-pantograph-full-mouth-rehabilitation",
+    "title": "FPD Occlusion V: Kinematic Facebow, Pantograph & Full Mouth Rehabilitation",
+    "category": "Fixed Partial Dentures: Occlusion",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 165,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/fpd-occlusion-v-kinematic-facebow-pantograph-full-mouth-rehabilitation",
+    "order": 165,
+    "tags": [
+      "Fixed Partial Dentures: Occlusion",
+      "prosthodontics",
+      "fpd-occlusion-v-kinematic-facebow-pantograph-full-mouth-rehabilitation"
+    ]
+  },
+  {
+    "id": "fpd-occlusion-vi-remounting-selective-grinding-of-a-denture-opposing-an-fpd",
+    "title": "FPD Occlusion VI: Remounting & Selective Grinding of a Denture Opposing an FPD",
+    "category": "Fixed Partial Dentures: Occlusion",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 166,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/fpd-occlusion-vi-remounting-selective-grinding-of-a-denture-opposing-an-fpd",
+    "order": 166,
+    "tags": [
+      "Fixed Partial Dentures: Occlusion",
+      "prosthodontics",
+      "fpd-occlusion-vi-remounting-selective-grinding-of-a-denture-opposing-an-fpd"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
+    "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 38,
+    "readingTime": "38 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 167,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/prosthodontics/#/topic/rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
-    "order": 161,
+    "order": 167,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "prosthodontics",
