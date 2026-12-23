@@ -2717,6 +2717,180 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Its own phase only in TPR."
             }
         ]
+    },
+    "rpd_ch23_surveyor_parts_uses": {
+        "title": "Types of Surveyor (TPR p1326; TP2 p327-330)",
+        "types": [
+            {
+                "name": "Ney",
+                "badge": "Most Used",
+                "hemodynamics": "Fixed Horizontal Arm",
+                "summary": "Passive surveying arm; circular marker."
+            },
+            {
+                "name": "Jelenko (Wills)",
+                "badge": "Swivel",
+                "hemodynamics": "Spring-Loaded Surveying Arm",
+                "summary": "Triangular marker; fan-shaped gauge."
+            },
+            {
+                "name": "Williams",
+                "badge": "Jointed",
+                "hemodynamics": "Split Horizontal Arm",
+                "summary": "Gimbal table; precision attachments."
+            }
+        ]
+    },
+    "rpd_ch23_surveying_tripoding": {
+        "title": "Methods of Tripoding (TPR p1366-1371)",
+        "types": [
+            {
+                "name": "Tissue Surface Indexing",
+                "badge": "Method 1",
+                "hemodynamics": "Three Marks",
+                "summary": "One horizontal plane; cross in a circle."
+            },
+            {
+                "name": "Art Portion Indexing",
+                "badge": "Method 2",
+                "hemodynamics": "Three Lines",
+                "summary": "One posterior, two lateral, on the base."
+            },
+            {
+                "name": "Anatomic Landmarks",
+                "badge": "Transfer",
+                "hemodynamics": "Diagnostic to Master Cast",
+                "summary": "Marginal ridge, lingual cusp tip, incisal edge."
+            }
+        ]
+    },
+    "rpd_ch23_path_of_insertion": {
+        "title": "Factors Affecting the Path (TPR p1345; TP2 p342)",
+        "types": [
+            {
+                "name": "Retentive Undercuts",
+                "badge": "Factor 1",
+                "hemodynamics": "Present at 0 Degrees",
+                "summary": "The most important rule."
+            },
+            {
+                "name": "Interferences",
+                "badge": "Factor 2",
+                "hemodynamics": "Teeth, Soft Tissue, Bone",
+                "summary": "Tilt, or rarely surgery."
+            },
+            {
+                "name": "Aesthetics",
+                "badge": "Factor 3",
+                "hemodynamics": "Hidden Clasp",
+                "summary": "Posterior tilt closes an anterior space."
+            },
+            {
+                "name": "Guiding Planes",
+                "badge": "Factor 4",
+                "hemodynamics": "Parallel to the Path",
+                "summary": "More planes, fewer paths."
+            },
+            {
+                "name": "Denture Base",
+                "badge": "TP2",
+                "hemodynamics": "Extends Anteriorly",
+                "summary": "Embraces the abutments."
+            },
+            {
+                "name": "Vertical Minor Connector",
+                "badge": "TP2",
+                "hemodynamics": "Auxiliary Rest",
+                "summary": "Lies parallel to a guide plane."
+            },
+            {
+                "name": "Approach Arm Origin",
+                "badge": "TP2",
+                "hemodynamics": "Bar Clasp",
+                "summary": "May catch on a tissue undercut."
+            }
+        ]
+    },
+    "rpd_ch23_guiding_planes": {
+        "title": "Types of Guiding Plane (TP2 p346)",
+        "types": [
+            {
+                "name": "Tooth-Supported",
+                "badge": "Type 1",
+                "hemodynamics": "Both Ends of the Space",
+                "summary": "Gives a single path."
+            },
+            {
+                "name": "Distal Extension",
+                "badge": "Type 2",
+                "hemodynamics": "One End Only",
+                "summary": "Needs extra planes."
+            },
+            {
+                "name": "Lingual Surface",
+                "badge": "Type 3",
+                "hemodynamics": "Auxiliary Rest",
+                "summary": "Touches the minor connector."
+            },
+            {
+                "name": "Anterior Abutment",
+                "badge": "Type 4",
+                "hemodynamics": "Canine or Incisor",
+                "summary": "Better aesthetics; no space."
+            }
+        ]
+    },
+    "rpd_ch23_survey_lines": {
+        "title": "Blatterfein's Survey Lines (TPR p1374-1376)",
+        "types": [
+            {
+                "name": "Medium",
+                "badge": "Best",
+                "hemodynamics": "Middle to Gingival Third",
+                "summary": "Circumferential or bar clasp."
+            },
+            {
+                "name": "Diagonal",
+                "badge": "Canine, Premolar",
+                "hemodynamics": "Occlusal to Gingival Third",
+                "summary": "Reverse circlet, hairpin, T."
+            },
+            {
+                "name": "High",
+                "badge": "Inclined Tooth",
+                "hemodynamics": "Occlusal Third in Both",
+                "summary": "Wrought wire or ring clasp."
+            },
+            {
+                "name": "Low",
+                "badge": "Opposite a High Line",
+                "hemodynamics": "Gingival Third in Both",
+                "summary": "Reciprocal arm; change the contour."
+            }
+        ]
+    },
+    "rpd_ch23_master_cast_blockout_relief": {
+        "title": "Types of Block Out (TPR p1379-1382)",
+        "types": [
+            {
+                "name": "Parallel",
+                "badge": "Type 1",
+                "hemodynamics": "0, 2 or 4 Degree Stylus",
+                "summary": "Under all rigid parts."
+            },
+            {
+                "name": "Arbitrary",
+                "badge": "Type 2",
+                "hemodynamics": "Not in the Design",
+                "summary": "Less distortion in duplication."
+            },
+            {
+                "name": "Shaped",
+                "badge": "Type 3",
+                "hemodynamics": "Ledges",
+                "summary": "Guides clasp patterns; not essential."
+            }
+        ]
     }
 }
 
@@ -3760,6 +3934,134 @@ COMPARISON_PAIRS = [
                 "Design of the RPD | Dental plaster"
             ]
         ]
+    },
+    {
+        "id": "comp_ch23_ney_vs_jelenko",
+        "title": "Ney vs Jelenko Surveyor",
+        "table": [
+            [
+                "Ney",
+                "Fixed horizontal arm",
+                "Passive surveying arm | Circular marker"
+            ],
+            [
+                "Jelenko (Wills)",
+                "Swivelling horizontal arm",
+                "Spring loaded | Triangular marker"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch23_rod_vs_carbon",
+        "title": "Analysing Rod vs Carbon Marker",
+        "table": [
+            [
+                "Analysing rod",
+                "First tool",
+                "Finds undercuts | Leaves no mark"
+            ],
+            [
+                "Carbon marker",
+                "Used after the tilt is fixed",
+                "Draws the survey line | May smudge"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch23_tissue_vs_art",
+        "title": "Tissue Surface vs Art Portion Indexing",
+        "table": [
+            [
+                "Tissue surface",
+                "Three marks in one plane",
+                "Undercut gauge | Outside the design"
+            ],
+            [
+                "Art portion",
+                "Three lines on the base",
+                "Analysing rod | Parallel to the blade"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch23_single_vs_multiple_paths",
+        "title": "Single vs Multiple Paths of Insertion",
+        "table": [
+            [
+                "Single",
+                "Guide planes at both ends",
+                "Class III, II with modification, usually IV"
+            ],
+            [
+                "Multiple",
+                "One end is open",
+                "Class I | Add lingual guide planes"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch23_guide_plane_vs_proximal_plate",
+        "title": "Guiding Plane vs Proximal Plate",
+        "table": [
+            [
+                "Guiding plane",
+                "On the tooth",
+                "Flat | 2-3 mm high"
+            ],
+            [
+                "Proximal plate",
+                "On the denture",
+                "Clasp body or minor connector"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch23_high_vs_low_line",
+        "title": "High vs Low Survey Line",
+        "table": [
+            [
+                "High",
+                "Occlusal third in both zones",
+                "Deep undercut | Wrought wire or ring clasp"
+            ],
+            [
+                "Low",
+                "Gingival third in both zones",
+                "Near the gingiva | Reciprocal arm"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch23_near_vs_far_zone",
+        "title": "Near Zone vs Far Zone",
+        "table": [
+            [
+                "Near zone",
+                "Next to the edentulous space",
+                "High in a diagonal line"
+            ],
+            [
+                "Far zone",
+                "Next to the adjacent tooth",
+                "Low in a diagonal line"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch23_blockout_vs_relief",
+        "title": "Block Out vs Relief",
+        "table": [
+            [
+                "Block out",
+                "Fills undesirable undercuts",
+                "Parallel, arbitrary, shaped"
+            ],
+            [
+                "Relief",
+                "Removes pressure or makes space",
+                "Under mesh, lingual bar, thin mucosa"
+            ]
+        ]
     }
 ]
 
@@ -4351,6 +4653,55 @@ SPOTTER_HOTSPOTS = [
         "clue": "Knife in a surveyor removes stone from the buccal side of the tuberosity.",
         "diagnosis": "Mock surgery.",
         "viva_pearl": "Shows how much surgical reduction is needed (TP2 p318)."
+    },
+    {
+        "id": "spot_ch23_surveyor",
+        "title": "Instrument With a Vertical Rod",
+        "clue": "Metal platform, tilting table and a jointed horizontal arm that carries a vertical rod.",
+        "diagnosis": "Dental surveyor (jointed arm: Williams).",
+        "viva_pearl": "The rod represents the path of insertion; first used by Fortunati (TPR p1324)."
+    },
+    {
+        "id": "spot_ch23_undercut_gauge",
+        "title": "Rod With a Small Disc",
+        "clue": "Thin metal rod with a circular plate at its tip, in three sizes.",
+        "diagnosis": "Undercut gauge.",
+        "viva_pearl": "0.010, 0.020 and 0.030 inch (TPR p1328)."
+    },
+    {
+        "id": "spot_ch23_tripod",
+        "title": "Crosses in Circles on a Cast",
+        "clue": "Three widely spaced crosses, each in a circle, on the tissue surface of a cast.",
+        "diagnosis": "Tripod marks (tissue surface indexing).",
+        "viva_pearl": "They lie in one horizontal plane, outside the design (TPR p1367)."
+    },
+    {
+        "id": "spot_ch23_anterior_gap",
+        "title": "Dark Space Beside a Front Tooth",
+        "clue": "Partial denture replaces incisors but a triangular gap shows beside the natural tooth.",
+        "diagnosis": "Proximal undercut left by a vertical path of insertion.",
+        "viva_pearl": "A posterior tilt closes it (TPR p1360)."
+    },
+    {
+        "id": "spot_ch23_diagonal_line",
+        "title": "Slanting Line on a Premolar",
+        "clue": "Survey line starts high beside the space and ends low at the far side.",
+        "diagnosis": "Diagonal survey line.",
+        "viva_pearl": "Reverse circlet, hairpin, T or modified T clasp (TPR p1375)."
+    },
+    {
+        "id": "spot_ch23_arbitrary_blockout",
+        "title": "Red Wax Round the Cast",
+        "clue": "Master cast with untrimmed wax in the gingival crevices and labial undercuts.",
+        "diagnosis": "Arbitrary block out.",
+        "viva_pearl": "Reduces distortion during duplication (TPR p1381)."
+    },
+    {
+        "id": "spot_ch23_internal_rest",
+        "title": "Box-Shaped Rest Seat",
+        "clue": "Crown with a rest seat that has vertical walls and a flat floor.",
+        "diagnosis": "Internal rest seat.",
+        "viva_pearl": "Contraindicated with a distal extension base (TPR p1336-1337)."
     }
 ]
 

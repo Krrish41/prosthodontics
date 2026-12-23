@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests + Ch 21 Part 2 / TP2 Ch 18 Retainers, Denture Base and Artificial Teeth + Ch 22 / TP2 Ch 17 Diagnosis and Treatment Planning)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests + Ch 21 Part 2 / TP2 Ch 18 Retainers, Denture Base and Artificial Teeth + Ch 22 / TP2 Ch 17 Diagnosis and Treatment Planning + Ch 23 / TP2 Ch 18 Surveying)
 """
 
 CHAPTERS = [
@@ -363,6 +363,20 @@ CHAPTERS = [
 * **Mock surgery** on the cast. Tilt no more than **10 degrees**.
 * **Few centric stops:** intercuspation in harmony with centric relation.
 * **Six phases:** insertion is V *(TPR)* or VI *(TP2)*. Primary impression **six weeks** after surgery."""
+            },
+            {
+                "title": "26. Surveying (TPR Ch 23 p1322-1385 | TP2 Ch 18 p327-347)",
+                "content": """* **Fortunati 1918** *(TP2)*; **Ney 1923**. **Ney** fixed arm; **Jelenko (Wills)** swivel, spring loaded; **Williams** jointed.
+* **Tools:** analysing rod (first), carbon marker, undercut gauge (**0.010, 0.020, 0.030 inch**), wax trimmer.
+* **0 degree tilt first;** view from behind; limit **10 degrees**. Anteroposterior tilt: guiding planes. Lateral tilt: undercuts.
+* **Tripoding:** three marks, one plane. Tissue surface or art portion indexing. Transfer: distal marginal ridge, lingual cusp tip, incisal edge of lateral incisor.
+* **Path:** Class I **multiple**; II mod 1, III and usually IV **single**.
+* **Factors:** undercuts, interferences, aesthetics, guiding planes; TP2 adds base, vertical minor connector, approach arm.
+* **Guiding plane:** **2-3 mm** high; two-thirds of the distance between cusp tips; never natural.
+* **Blatterfein:** near zone beside the space. **Medium** any clasp; **diagonal** reverse circlet, hairpin, T; **high** wrought wire, ring; **low** reciprocal arm.
+* **Medium line:** middle to gingival third *(TPR)*; occlusal to middle third *(TP2)*.
+* **Block out:** parallel (0 degree Class III; 2 or 4 degrees distal extension), arbitrary, shaped. **Relief:** mesh, lingual bar, thin mucosa.
+* **Internal rest:** box shape; not with a distal extension. **Glaze after** resurveying the crown."""
             }
         ],
         "comparisons": [],
