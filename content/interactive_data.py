@@ -2068,6 +2068,216 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Four or more sextants; vertical dimension changed."
             }
         ]
+    },
+    "rpd_ch21_major_connector_design": {
+        "title": "Classification of Major Connectors (TPR p1125-1126)",
+        "types": [
+            {
+                "name": "Maxillary",
+                "badge": "By Arch",
+                "hemodynamics": "6 mm Clearance",
+                "summary": "Beaded; no relief as a rule."
+            },
+            {
+                "name": "Mandibular",
+                "badge": "By Arch",
+                "hemodynamics": "3 mm Clearance",
+                "summary": "Relieved; never beaded."
+            },
+            {
+                "name": "Acrylic or Metal",
+                "badge": "By Material",
+                "hemodynamics": "Temporary or Definitive",
+                "summary": "Acrylic palate is used in interim dentures."
+            },
+            {
+                "name": "Rigid or Non-rigid",
+                "badge": "By Movement",
+                "hemodynamics": "Movement of the Base",
+                "summary": "Rigid is the requirement."
+            }
+        ]
+    },
+    "rpd_ch21_maxillary_major_connectors": {
+        "title": "Maxillary Major Connectors (TPR p1137-1149; TP2 p349-354)",
+        "types": [
+            {
+                "name": "Palatal Bar",
+                "badge": "Interim",
+                "hemodynamics": "Narrow Half Oval",
+                "summary": "Class III with one or two teeth a side."
+            },
+            {
+                "name": "Palatal Strap",
+                "badge": "8 mm",
+                "hemodynamics": "Three Planes",
+                "summary": "Most versatile; Class II and III."
+            },
+            {
+                "name": "Broad Plate",
+                "badge": "TP2",
+                "hemodynamics": "Thin and Broad",
+                "summary": "Class I with little resorption."
+            },
+            {
+                "name": "Double Palatal Bar",
+                "badge": "Torus",
+                "hemodynamics": "Open Ring",
+                "summary": "Needs sound abutments."
+            },
+            {
+                "name": "Horseshoe",
+                "badge": "Class IV",
+                "hemodynamics": "Open Behind",
+                "summary": "Flexes; no distal extension."
+            },
+            {
+                "name": "Closed Horseshoe",
+                "badge": "Class I, II, IV",
+                "hemodynamics": "Two Straps Joined",
+                "summary": "Many teeth lost with a torus."
+            },
+            {
+                "name": "Complete Palate",
+                "badge": "Class I",
+                "hemodynamics": "Whole Hard Palate",
+                "summary": "Best rigidity and support."
+            }
+        ]
+    },
+    "rpd_ch21_mandibular_major_connectors": {
+        "title": "Mandibular Major Connectors (TPR p1152-1166; TP2 p356-360)",
+        "types": [
+            {
+                "name": "Lingual Bar",
+                "badge": "Commonest",
+                "hemodynamics": "Half Pear",
+                "summary": "Needs 8 mm of height."
+            },
+            {
+                "name": "Sublingual Bar",
+                "badge": "Deeper",
+                "hemodynamics": "Kidney Shape",
+                "summary": "Little space for a lingual bar."
+            },
+            {
+                "name": "Lingual Plate",
+                "badge": "Most Rigid",
+                "hemodynamics": "Pear With a Plate",
+                "summary": "No space, weak teeth, tori."
+            },
+            {
+                "name": "Double Lingual Bar",
+                "badge": "Kennedy's Bar",
+                "hemodynamics": "Pear and Half Oval",
+                "summary": "Crowding and diastemas."
+            },
+            {
+                "name": "Cingulum Bar",
+                "badge": "TP2",
+                "hemodynamics": "On the Cingula",
+                "summary": "Alone or with a lingual bar."
+            },
+            {
+                "name": "Labial Bar",
+                "badge": "Last Choice",
+                "hemodynamics": "Half Pear, Labial",
+                "summary": "Lingually inclined teeth."
+            }
+        ]
+    },
+    "rpd_ch21_minor_connectors": {
+        "title": "Types of Minor Connector (TPR p1167-1179)",
+        "types": [
+            {
+                "name": "Clasp Assembly",
+                "badge": "Rigid",
+                "hemodynamics": "Proximal or Embrasure",
+                "summary": "Thickest at the lingual line angle."
+            },
+            {
+                "name": "Auxiliary Rest",
+                "badge": "Rigid",
+                "hemodynamics": "Embrasure",
+                "summary": "Right angle with a gentle curve."
+            },
+            {
+                "name": "Denture Base",
+                "badge": "Rigid",
+                "hemodynamics": "Lattice, Mesh or Bead",
+                "summary": "Holds the acrylic."
+            },
+            {
+                "name": "Approach Arm",
+                "badge": "Flexible",
+                "hemodynamics": "Bar Clasp",
+                "summary": "Smooth even taper."
+            }
+        ]
+    },
+    "rpd_ch21_rests_occlusal_rest": {
+        "title": "Classification of Rests (TPR p1181-1182; TP2 p366)",
+        "types": [
+            {
+                "name": "Primary",
+                "badge": "Support",
+                "hemodynamics": "On the Clasp Assembly",
+                "summary": "Prevents tissueward movement."
+            },
+            {
+                "name": "Secondary",
+                "badge": "Indirect Retention",
+                "hemodynamics": "Away From the Clasp",
+                "summary": "Also called auxiliary."
+            },
+            {
+                "name": "Occlusal",
+                "badge": "Triangular",
+                "hemodynamics": "Posterior Tooth",
+                "summary": "Preferred site."
+            },
+            {
+                "name": "Lingual",
+                "badge": "Inverted V",
+                "hemodynamics": "Maxillary Canine",
+                "summary": "Second choice."
+            },
+            {
+                "name": "Incisal",
+                "badge": "Notch",
+                "hemodynamics": "Mandibular Canine",
+                "summary": "Least desirable."
+            }
+        ]
+    },
+    "rpd_ch21_canine_lingual_incisal_rests": {
+        "title": "Canine Rests (TPR p1192-1203; TP2 p368-370)",
+        "types": [
+            {
+                "name": "Lingual, in Enamel",
+                "badge": "Preferred",
+                "hemodynamics": "Gradual Slope",
+                "summary": "Prominent cingulum, low caries."
+            },
+            {
+                "name": "Lingual, on a Casting",
+                "badge": "Very Successful",
+                "hemodynamics": "Cut in Wax",
+                "summary": "Accentuate the cingulum."
+            },
+            {
+                "name": "Incisal, Mesial Angle",
+                "badge": "Bar Clasp",
+                "hemodynamics": "2.5 by 1.5 mm",
+                "summary": "Notch 1.5 to 2 mm from the angle."
+            },
+            {
+                "name": "Incisal, Distal Angle",
+                "badge": "Circumferential or None",
+                "hemodynamics": "2.5 by 1.5 mm",
+                "summary": "Better appearance."
+            }
+        ]
     }
 }
 
@@ -2839,6 +3049,102 @@ COMPARISON_PAIRS = [
                 "Most used | Classifies the arch"
             ]
         ]
+    },
+    {
+        "id": "comp_strap_vs_palatal_bar",
+        "title": "Palatal Strap vs Palatal Bar",
+        "table": [
+            [
+                "Palatal strap",
+                "Wide and thin, 8 mm",
+                "Three planes | Class II and III"
+            ],
+            [
+                "Palatal bar",
+                "Narrow half oval",
+                "Bulky | Interim or short Class III"
+            ]
+        ]
+    },
+    {
+        "id": "comp_lingual_bar_vs_plate",
+        "title": "Lingual Bar vs Lingual Plate",
+        "table": [
+            [
+                "Lingual bar",
+                "Needs 8 mm of height",
+                "No tooth contact | Not with tori"
+            ],
+            [
+                "Lingual plate",
+                "Used when space is short",
+                "Most rigid | Decalcification"
+            ]
+        ]
+    },
+    {
+        "id": "comp_horseshoe_open_vs_closed",
+        "title": "Horseshoe vs Closed Horseshoe",
+        "table": [
+            [
+                "Horseshoe",
+                "Open behind",
+                "Class IV | Flexes"
+            ],
+            [
+                "Closed horseshoe",
+                "Posterior strap added",
+                "Class I and II with anterior loss | Rigid"
+            ]
+        ]
+    },
+    {
+        "id": "comp_lattice_vs_bead",
+        "title": "Latticework vs Bead Type",
+        "table": [
+            [
+                "Latticework",
+                "Relief, acrylic all round",
+                "Strongest | Easy to reline"
+            ],
+            [
+                "Bead, wire or nail head",
+                "Metal on the ridge",
+                "Weakest | Cannot be relined"
+            ]
+        ]
+    },
+    {
+        "id": "comp_internal_vs_external_finish",
+        "title": "Internal vs External Finish Line",
+        "table": [
+            [
+                "Internal",
+                "Tissue surface",
+                "From relief wax | Absent in bead type"
+            ],
+            [
+                "External",
+                "Polished surface",
+                "Less than 90 degrees | Always present"
+            ]
+        ]
+    },
+    {
+        "id": "comp_lingual_vs_incisal_rest",
+        "title": "Lingual vs Incisal Rest",
+        "table": [
+            [
+                "Lingual rest",
+                "Low on the tooth",
+                "Maxillary canine | Aesthetic"
+            ],
+            [
+                "Incisal rest",
+                "High on the tooth",
+                "Mandibular canine | Tips the tooth"
+            ]
+        ]
     }
 ]
 
@@ -3318,6 +3624,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "A long bounded space whose front abutment is a lateral incisor.",
         "diagnosis": "Applegate Class V.",
         "viva_pearl": "The anterior abutment is not suitable for support (TPR p1065-1066)."
+    },
+    {
+        "id": "spot_ch21_horseshoe",
+        "title": "Open-Backed Upper Framework",
+        "clue": "Upper framework covering the cingula and lateral palate, with the middle and back of the palate open.",
+        "diagnosis": "Horseshoe (U-shaped) major connector.",
+        "viva_pearl": "Flexes at the open end, so it is not used in a distal extension (TPR p1145)."
+    },
+    {
+        "id": "spot_ch21_kennedy_bar",
+        "title": "Two Lower Bars",
+        "clue": "Lower framework with one bar on the cingula and one in the lingual sulcus, joined near the first premolars.",
+        "diagnosis": "Double lingual bar (Kennedy's bar).",
+        "viva_pearl": "Upper bar 2 to 3 mm high and 1 mm thick (TPR p1159)."
+    },
+    {
+        "id": "spot_ch21_tissue_stop",
+        "title": "Small Square of Missing Wax",
+        "clue": "Master cast with relief wax on a free-end ridge and a small square removed at the back.",
+        "diagnosis": "Tissue stop.",
+        "viva_pearl": "Prevents distortion of the framework during acrylic packing (TPR p1173)."
+    },
+    {
+        "id": "spot_ch21_beading",
+        "title": "Groove Across the Palate",
+        "clue": "Shallow groove on the master cast along the posterior border of the planned connector.",
+        "diagnosis": "Beading.",
+        "viva_pearl": "0.5 to 1 mm, fading 6 mm from the gingival margin (TPR p1137)."
+    },
+    {
+        "id": "spot_ch21_cingulum_seat",
+        "title": "Inverted V on a Canine",
+        "clue": "Maxillary canine with a half-moon seat above the cingulum.",
+        "diagnosis": "Lingual (cingulum) rest seat.",
+        "viva_pearl": "Nearer the centre of rotation than an incisal rest (TPR p1193)."
     }
 ]
 

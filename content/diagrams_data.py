@@ -5347,6 +5347,625 @@ def generate_svg_schematic(ch_id, title):
             </g>
             </svg>'''
 
+    elif "rpd_ch21_major_connector_design" in ch_id:
+        return '''<svg viewBox="0 0 820 542" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="542" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">MAJOR CONNECTOR: DESIGN RULES (TPR p1126-1152; TP2 p347-356)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="236" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">UPPER: 6 mm CLEARANCE</text>
+            <path d="M38.9 176.7 L43.4 152.4 L50.0 131.3 L57.7 113.6 L68.8 98.1 L84.3 87.0 L102.0 81.5 L122.0 81.5 L139.7 87.0 L155.2 98.1 L166.3 113.6 L174.0 131.3 L180.6 152.4 L185.1 176.7 Z" fill="#7f1d3a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+            <path d="M27.0 176.7 L32.2 148.5 L39.9 124.0 L48.9 103.4 L61.7 85.3 L79.8 72.4 L100.4 66.0 L123.6 66.0 L144.2 72.4 L162.3 85.3 L175.1 103.4 L184.1 124.0 L191.8 148.5 L197.0 176.7" fill="none" stroke="#7f1d3a" stroke-width="36.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+            <path d="M44.0 177.3 L48.2 154.6 L54.3 135.0 L61.5 118.6 L71.8 104.1 L86.2 93.8 L102.7 88.7 L121.3 88.7 L137.8 93.8 L152.2 104.1 L162.5 118.6 L169.7 135.0 L175.8 154.6 L180.0 177.3" fill="none" stroke="#e2e8f0" stroke-width="23.5" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M44.0 177.3 L48.2 154.6 L54.3 135.0 L61.5 118.6 L71.8 104.1 L86.2 93.8 L102.7 88.7 L121.3 88.7 L137.8 93.8 L152.2 104.1 L162.5 118.6 L169.7 135.0 L175.8 154.6 L180.0 177.3" fill="none" stroke="#94a3b8" stroke-width="21.0" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M47.6 169.6 L112.0 166.8 L176.4 169.6" fill="none" stroke="#e2e8f0" stroke-width="20.7" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M47.6 169.6 L112.0 166.8 L176.4 169.6" fill="none" stroke="#94a3b8" stroke-width="18.2" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M27.0 176.7 L32.2 148.5" fill="none" stroke="#f472b6" stroke-width="21.0" stroke-linejoin="round" stroke-linecap="round" />
+            <rect x="30.4" y="114.5" width="18.9" height="18.9" rx="6.3" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="39.5" y="94.0" width="18.9" height="18.9" rx="6.3" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="52.2" y="75.8" width="18.9" height="18.9" rx="6.3" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="70.9" y="63.5" width="17.8" height="17.8" rx="5.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="90.3" y="55.9" width="20.2" height="20.2" rx="6.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="113.5" y="55.9" width="20.2" height="20.2" rx="6.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="135.3" y="63.5" width="17.8" height="17.8" rx="5.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="152.9" y="75.8" width="18.9" height="18.9" rx="6.3" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="165.7" y="94.0" width="18.9" height="18.9" rx="6.3" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="174.7" y="114.5" width="18.9" height="18.9" rx="6.3" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="179.4" y="136.1" width="24.9" height="24.9" rx="8.3" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="184.6" y="164.2" width="24.9" height="24.9" rx="8.3" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <path d="M163 131 L178 131" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="234" y="66" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">6 mm or more</text>
+            <text x="234" y="88" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">from the gum</text>
+            <text x="234" y="110" fill="#f8fafc" font-size="13" text-anchor="start">Straight across</text>
+            <text x="234" y="132" fill="#f8fafc" font-size="13" text-anchor="start">Symmetrical</text>
+            <text x="234" y="154" fill="#f8fafc" font-size="13" text-anchor="start">Front border: valley</text>
+            <text x="234" y="176" fill="#f8fafc" font-size="13" text-anchor="start">of the rugae</text>
+            <text x="234" y="198" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Beaded; no relief</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="236" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">LOWER: 3 mm + 5 mm = 8 mm</text>
+            <path d="M44 205 C48 150 54 118 66 100 Q84 92 101 100 C104 130 110 160 120 180 Q144 188 189 176 L189 210 L44 210 Z" fill="#be5a6e" stroke="#fda4af" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+            <path d="M80 42 Q84 38 88 43 C89 62 101 70 102 84 Q102 96 98 106 C96 140 90 170 83 186 C76 170 70 140 69 104 C66 84 74 60 80 42 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M108 126 C114.5 128.1 124.6 144.9 127 157.5 C127 170 118 171 114 168 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M146 100 V126 M141 100 H151 M141 126 H151" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M146 126 V168 M141 126 H151 M141 168 H151" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="156" y="118" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">3 mm</text>
+            <text x="156" y="152" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">5 mm</text>
+            <text x="154" y="200" fill="#f8fafc" font-size="12" text-anchor="middle">Floor</text>
+            <text x="222" y="66" fill="#f8fafc" font-size="13" text-anchor="start">Clearance 3 mm</text>
+            <text x="222" y="88" fill="#f8fafc" font-size="13" text-anchor="start">Bar 5 mm</text>
+            <text x="222" y="110" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Always relieved</text>
+            <text x="222" y="132" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">Never beaded</text>
+            <text x="222" y="154" fill="#f8fafc" font-size="13" text-anchor="start">More relief:</text>
+            <text x="222" y="176" fill="#f8fafc" font-size="13" text-anchor="start">distal extension;</text>
+            <text x="222" y="198" fill="#f8fafc" font-size="13" text-anchor="start">sloping tissue</text>
+            </g>
+            <g transform="translate(20, 292)">
+            <rect width="384" height="232" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CROSSING THE GINGIVAL MARGIN</text>
+            <path d="M24 118 H360 V206 H24 Z" fill="#be5a6e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+            <path d="M30 62 Q68 48 106 62 Q112 96 96 122 Q68 144 40 122 Q24 96 30 62 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M112 62 Q150 48 188 62 Q194 96 178 122 Q150 144 122 122 Q106 96 112 62 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M194 62 Q232 48 270 62 Q276 96 260 122 Q232 144 204 122 Q188 96 194 62 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M276 62 Q314 48 352 62 Q358 96 342 122 Q314 144 286 122 Q270 96 276 62 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M24 176 H360 V194 H24 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M102 176 V84 H118 V176 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M118 162 H132 V176" fill="none" stroke="#fbbf24" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="140" y="168" fill="#f8fafc" font-size="13" text-anchor="start" font-weight="700">90 degrees</text>
+            <text x="192" y="219" fill="#a7f3d0" font-size="12.5" text-anchor="middle" font-weight="700">Border parallel to the margin; cross it at a right angle</text>
+            </g>
+            <g transform="translate(416, 292)">
+            <rect width="384" height="232" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">BEADING (SECTION)</text>
+            <path d="M24 128 C110 112 180 112 232 122 L242 136 L252 124 C290 128 330 138 360 150 L360 190 L24 190 Z" fill="#be5a6e" stroke="#fda4af" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+            <path d="M24 128 C110 112 180 112 232 122 L242 136 L252 124 L252 112 C180 100 110 100 24 116 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="120" y="92" fill="#f8fafc" font-size="13" text-anchor="middle">Major connector</text>
+            <text x="318" y="178" fill="#f8fafc" font-size="12.5" text-anchor="middle">Soft palate</text>
+            <path d="M242 138 L242 164" stroke="#fbbf24" stroke-width="1.6" fill="none" />
+            <text x="242" y="180" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Bead</text>
+            <text x="192" y="56" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">0.5 to 1 mm wide and deep, posterior border</text>
+            <text x="192" y="210" fill="#a7f3d0" font-size="13" text-anchor="middle" font-weight="700">Fades out 6 mm from the gingival margin</text>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch21_maxillary_major_connectors" in ch_id:
+        return '''<svg viewBox="0 0 820 910" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="910" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">MAXILLARY MAJOR CONNECTORS (TPR p1138-1150; TP2 p349-354)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="204" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">PALATAL BAR</text>
+            <path d="M41.0 171.6 L45.3 147.9 L51.8 127.5 L59.3 110.3 L70.0 95.2 L85.1 84.4 L102.3 79.0 L121.7 79.0 L138.9 84.4 L154.0 95.2 L164.7 110.3 L172.2 127.5 L178.7 147.9 L183.0 171.6 Z" fill="#7f1d3a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+            <path d="M29.4 171.6 L34.5 144.1 L42.0 120.3 L50.7 100.3 L63.2 82.8 L80.7 70.3 L100.7 64.0 L123.3 64.0 L143.3 70.3 L160.8 82.8 L173.3 100.3 L182.0 120.3 L189.5 144.1 L194.6 171.6" fill="none" stroke="#7f1d3a" stroke-width="35.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+            <path d="M37.2 145.6 L78.0 138.8 L112.0 137.4 L146.0 138.8 L186.8 145.6" fill="none" stroke="#e2e8f0" stroke-width="9.9" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M37.2 145.6 L78.0 138.8 L112.0 137.4 L146.0 138.8 L186.8 145.6" fill="none" stroke="#94a3b8" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M32.9 134.6 L36.0 153.6" fill="none" stroke="#f472b6" stroke-width="20.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M191.1 134.6 L188.0 153.6" fill="none" stroke="#f472b6" stroke-width="20.4" stroke-linejoin="round" stroke-linecap="round" />
+            <rect x="17.3" y="159.5" width="24.2" height="24.2" rx="8.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="32.8" y="111.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="41.5" y="91.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="54.0" y="73.6" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="72.0" y="61.6" width="17.3" height="17.3" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="90.9" y="54.2" width="19.6" height="19.6" rx="6.5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="113.5" y="54.2" width="19.6" height="19.6" rx="6.5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="134.7" y="61.6" width="17.3" height="17.3" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="151.6" y="73.6" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="164.1" y="91.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="172.8" y="111.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="182.5" y="159.5" width="24.2" height="24.2" rx="8.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="222" y="66" fill="#f8fafc" font-size="13" text-anchor="start">Narrow half oval</text>
+            <text x="222" y="90" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Interim denture</text>
+            <text x="222" y="114" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Short Class III</text>
+            <text x="222" y="138" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">Bulky</text>
+            <text x="222" y="162" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">Little support</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="204" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">PALATAL STRAP</text>
+            <path d="M41.0 171.6 L45.3 147.9 L51.8 127.5 L59.3 110.3 L70.0 95.2 L85.1 84.4 L102.3 79.0 L121.7 79.0 L138.9 84.4 L154.0 95.2 L164.7 110.3 L172.2 127.5 L178.7 147.9 L183.0 171.6 Z" fill="#7f1d3a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+            <path d="M29.4 171.6 L34.5 144.1 L42.0 120.3 L50.7 100.3 L63.2 82.8 L80.7 70.3 L100.7 64.0 L123.3 64.0 L143.3 70.3 L160.8 82.8 L173.3 100.3 L182.0 120.3 L189.5 144.1 L194.6 171.6" fill="none" stroke="#7f1d3a" stroke-width="35.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+            <path d="M46.7 137.4 L78.0 132.0 L112.0 130.6 L146.0 132.0 L186.8 140.2" fill="none" stroke="#e2e8f0" stroke-width="25.6" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M46.7 137.4 L78.0 132.0 L112.0 130.6 L146.0 132.0 L186.8 140.2" fill="none" stroke="#94a3b8" stroke-width="23.1" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M189.5 144.1 L194.6 171.6" fill="none" stroke="#f472b6" stroke-width="20.4" stroke-linejoin="round" stroke-linecap="round" />
+            <rect x="17.3" y="159.5" width="24.2" height="24.2" rx="8.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="22.4" y="132.0" width="24.2" height="24.2" rx="8.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="32.8" y="111.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="41.5" y="91.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="54.0" y="73.6" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="72.0" y="61.6" width="17.3" height="17.3" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="90.9" y="54.2" width="19.6" height="19.6" rx="6.5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="113.5" y="54.2" width="19.6" height="19.6" rx="6.5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="134.7" y="61.6" width="17.3" height="17.3" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="151.6" y="73.6" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="164.1" y="91.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="172.8" y="111.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="222" y="66" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">8 mm or wider</text>
+            <text x="222" y="90" fill="#f8fafc" font-size="13" text-anchor="start">Three planes</text>
+            <text x="222" y="114" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Class II and III</text>
+            <text x="222" y="138" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Most versatile</text>
+            <text x="222" y="162" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">Not over a torus</text>
+            </g>
+            <g transform="translate(20, 260)">
+            <rect width="384" height="204" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">BROAD PLATE (TP2)</text>
+            <path d="M41.0 171.6 L45.3 147.9 L51.8 127.5 L59.3 110.3 L70.0 95.2 L85.1 84.4 L102.3 79.0 L121.7 79.0 L138.9 84.4 L154.0 95.2 L164.7 110.3 L172.2 127.5 L178.7 147.9 L183.0 171.6 Z" fill="#7f1d3a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+            <path d="M29.4 171.6 L34.5 144.1 L42.0 120.3 L50.7 100.3 L63.2 82.8 L80.7 70.3 L100.7 64.0 L123.3 64.0 L143.3 70.3 L160.8 82.8 L173.3 100.3 L182.0 120.3 L189.5 144.1 L194.6 171.6" fill="none" stroke="#7f1d3a" stroke-width="35.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+            <path d="M48.1 110.2 L71.2 102.1 L112.0 99.4 L152.8 102.1 L175.9 110.2 L185.4 167.4 L112.0 164.6 L38.6 167.4 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M29.4 171.6 L34.5 144.1" fill="none" stroke="#f472b6" stroke-width="20.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M189.5 144.1 L194.6 171.6" fill="none" stroke="#f472b6" stroke-width="20.4" stroke-linejoin="round" stroke-linecap="round" />
+            <rect x="32.8" y="111.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="41.5" y="91.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="54.0" y="73.6" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="72.0" y="61.6" width="17.3" height="17.3" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="90.9" y="54.2" width="19.6" height="19.6" rx="6.5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="113.5" y="54.2" width="19.6" height="19.6" rx="6.5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="134.7" y="61.6" width="17.3" height="17.3" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="151.6" y="73.6" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="164.1" y="91.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="172.8" y="111.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="222" y="66" fill="#f8fafc" font-size="13" text-anchor="start">Thin, broad</text>
+            <text x="222" y="90" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Class I, little</text>
+            <text x="222" y="114" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">resorption</text>
+            <text x="222" y="138" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Strong abutments</text>
+            <text x="222" y="162" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">Hyperplasia</text>
+            </g>
+            <g transform="translate(416, 260)">
+            <rect width="384" height="204" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">DOUBLE PALATAL BAR</text>
+            <path d="M41.0 171.6 L45.3 147.9 L51.8 127.5 L59.3 110.3 L70.0 95.2 L85.1 84.4 L102.3 79.0 L121.7 79.0 L138.9 84.4 L154.0 95.2 L164.7 110.3 L172.2 127.5 L178.7 147.9 L183.0 171.6 Z" fill="#7f1d3a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+            <path d="M29.4 171.6 L34.5 144.1 L42.0 120.3 L50.7 100.3 L63.2 82.8 L80.7 70.3 L100.7 64.0 L123.3 64.0 L143.3 70.3 L160.8 82.8 L173.3 100.3 L182.0 120.3 L189.5 144.1 L194.6 171.6" fill="none" stroke="#7f1d3a" stroke-width="35.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+            <path d="M44.0 159.2 L52.2 121.1 L65.8 104.8 L90.2 98.0 L133.8 98.0 L158.2 104.8 L171.8 121.1 L180.0 159.2" fill="none" stroke="#e2e8f0" stroke-width="12.0" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M44.0 159.2 L52.2 121.1 L65.8 104.8 L90.2 98.0 L133.8 98.0 L158.2 104.8 L171.8 121.1 L180.0 159.2" fill="none" stroke="#94a3b8" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M41.3 160.6 L112.0 156.5 L182.7 160.6" fill="none" stroke="#e2e8f0" stroke-width="9.2" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M41.3 160.6 L112.0 156.5 L182.7 160.6" fill="none" stroke="#94a3b8" stroke-width="6.8" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M34.5 144.1 L42.0 120.3" fill="none" stroke="#f472b6" stroke-width="20.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M182.0 120.3 L189.5 144.1" fill="none" stroke="#f472b6" stroke-width="20.4" stroke-linejoin="round" stroke-linecap="round" />
+            <rect x="17.3" y="159.5" width="24.2" height="24.2" rx="8.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="41.5" y="91.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="54.0" y="73.6" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="72.0" y="61.6" width="17.3" height="17.3" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="90.9" y="54.2" width="19.6" height="19.6" rx="6.5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="113.5" y="54.2" width="19.6" height="19.6" rx="6.5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="134.7" y="61.6" width="17.3" height="17.3" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="151.6" y="73.6" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="164.1" y="91.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="182.5" y="159.5" width="24.2" height="24.2" rx="8.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="222" y="66" fill="#f8fafc" font-size="13" text-anchor="start">Ring, open centre</text>
+            <text x="222" y="90" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Inoperable torus</text>
+            <text x="222" y="114" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Widely separated</text>
+            <text x="222" y="138" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">abutments</text>
+            <text x="222" y="162" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">Little support</text>
+            </g>
+            <g transform="translate(20, 474)">
+            <rect width="384" height="204" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">HORSESHOE</text>
+            <path d="M41.0 171.6 L45.3 147.9 L51.8 127.5 L59.3 110.3 L70.0 95.2 L85.1 84.4 L102.3 79.0 L121.7 79.0 L138.9 84.4 L154.0 95.2 L164.7 110.3 L172.2 127.5 L178.7 147.9 L183.0 171.6 Z" fill="#7f1d3a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+            <path d="M29.4 171.6 L34.5 144.1 L42.0 120.3 L50.7 100.3 L63.2 82.8 L80.7 70.3 L100.7 64.0 L123.3 64.0 L143.3 70.3 L160.8 82.8 L173.3 100.3 L182.0 120.3 L189.5 144.1 L194.6 171.6" fill="none" stroke="#7f1d3a" stroke-width="35.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+            <path d="M46.0 172.1 L50.0 150.1 L56.0 131.1 L62.9 115.1 L72.9 101.0 L87.0 91.0 L103.0 86.0 L121.0 86.0 L137.0 91.0 L151.1 101.0 L161.1 115.1 L168.0 131.1 L174.0 150.1 L178.0 172.1" fill="none" stroke="#e2e8f0" stroke-width="22.8" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M46.0 172.1 L50.0 150.1 L56.0 131.1 L62.9 115.1 L72.9 101.0 L87.0 91.0 L103.0 86.0 L121.0 86.0 L137.0 91.0 L151.1 101.0 L161.1 115.1 L168.0 131.1 L174.0 150.1 L178.0 172.1" fill="none" stroke="#94a3b8" stroke-width="20.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M80.7 70.3 L100.7 64.0 L123.3 64.0 L143.3 70.3" fill="none" stroke="#f472b6" stroke-width="20.4" stroke-linejoin="round" stroke-linecap="round" />
+            <rect x="17.3" y="159.5" width="24.2" height="24.2" rx="8.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="22.4" y="132.0" width="24.2" height="24.2" rx="8.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="32.8" y="111.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="41.5" y="91.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="54.0" y="73.6" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="151.6" y="73.6" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="164.1" y="91.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="172.8" y="111.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="177.4" y="132.0" width="24.2" height="24.2" rx="8.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="182.5" y="159.5" width="24.2" height="24.2" rx="8.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="222" y="66" fill="#f8fafc" font-size="13" text-anchor="start">6 to 8 mm on palate</text>
+            <text x="222" y="90" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Class IV</text>
+            <text x="222" y="114" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Torus, deep bite</text>
+            <text x="222" y="138" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">Open end flexes</text>
+            <text x="222" y="162" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">No distal extension</text>
+            </g>
+            <g transform="translate(416, 474)">
+            <rect width="384" height="204" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CLOSED HORSESHOE</text>
+            <path d="M41.0 171.6 L45.3 147.9 L51.8 127.5 L59.3 110.3 L70.0 95.2 L85.1 84.4 L102.3 79.0 L121.7 79.0 L138.9 84.4 L154.0 95.2 L164.7 110.3 L172.2 127.5 L178.7 147.9 L183.0 171.6 Z" fill="#7f1d3a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+            <path d="M29.4 171.6 L34.5 144.1 L42.0 120.3 L50.7 100.3 L63.2 82.8 L80.7 70.3 L100.7 64.0 L123.3 64.0 L143.3 70.3 L160.8 82.8 L173.3 100.3 L182.0 120.3 L189.5 144.1 L194.6 171.6" fill="none" stroke="#7f1d3a" stroke-width="35.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+            <path d="M46.0 172.1 L50.0 150.1 L56.0 131.1 L62.9 115.1 L72.9 101.0 L87.0 91.0 L103.0 86.0 L121.0 86.0 L137.0 91.0 L151.1 101.0 L161.1 115.1 L168.0 131.1 L174.0 150.1 L178.0 172.1" fill="none" stroke="#e2e8f0" stroke-width="22.8" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M46.0 172.1 L50.0 150.1 L56.0 131.1 L62.9 115.1 L72.9 101.0 L87.0 91.0 L103.0 86.0 L121.0 86.0 L137.0 91.0 L151.1 101.0 L161.1 115.1 L168.0 131.1 L174.0 150.1 L178.0 172.1" fill="none" stroke="#94a3b8" stroke-width="20.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M49.4 164.6 L112.0 161.9 L174.6 164.6" fill="none" stroke="#e2e8f0" stroke-width="20.1" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M49.4 164.6 L112.0 161.9 L174.6 164.6" fill="none" stroke="#94a3b8" stroke-width="17.7" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M29.4 171.6 L34.5 144.1" fill="none" stroke="#f472b6" stroke-width="20.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M80.7 70.3 L100.7 64.0 L123.3 64.0 L143.3 70.3" fill="none" stroke="#f472b6" stroke-width="20.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M189.5 144.1 L194.6 171.6" fill="none" stroke="#f472b6" stroke-width="20.4" stroke-linejoin="round" stroke-linecap="round" />
+            <rect x="32.8" y="111.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="41.5" y="91.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="54.0" y="73.6" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="151.6" y="73.6" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="164.1" y="91.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="172.8" y="111.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="222" y="66" fill="#f8fafc" font-size="13" text-anchor="start">Two straps joined</text>
+            <text x="222" y="90" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Many teeth lost</text>
+            <text x="222" y="114" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">with a torus</text>
+            <text x="222" y="138" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Class I, II, IV</text>
+            <text x="222" y="162" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">Phonetics</text>
+            </g>
+            <g transform="translate(20, 688)">
+            <rect width="384" height="204" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">COMPLETE PALATE</text>
+            <path d="M41.0 171.6 L45.3 147.9 L51.8 127.5 L59.3 110.3 L70.0 95.2 L85.1 84.4 L102.3 79.0 L121.7 79.0 L138.9 84.4 L154.0 95.2 L164.7 110.3 L172.2 127.5 L178.7 147.9 L183.0 171.6 Z" fill="#7f1d3a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+            <path d="M29.4 171.6 L34.5 144.1 L42.0 120.3 L50.7 100.3 L63.2 82.8 L80.7 70.3 L100.7 64.0 L123.3 64.0 L143.3 70.3 L160.8 82.8 L173.3 100.3 L182.0 120.3 L189.5 144.1 L194.6 171.6" fill="none" stroke="#7f1d3a" stroke-width="35.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+            <path d="M41.0 172.4 L45.3 148.2 L51.8 127.3 L59.3 109.7 L70.0 94.2 L85.1 83.2 L102.3 77.7 L121.7 77.7 L138.9 83.2 L154.0 94.2 L164.7 109.7 L172.2 127.3 L178.7 148.2 L183.0 172.4 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M29.4 171.6 L34.5 144.1 L42.0 120.3" fill="none" stroke="#f472b6" stroke-width="20.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M182.0 120.3 L189.5 144.1 L194.6 171.6" fill="none" stroke="#f472b6" stroke-width="20.4" stroke-linejoin="round" stroke-linecap="round" />
+            <rect x="41.5" y="91.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="54.0" y="73.6" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="72.0" y="61.6" width="17.3" height="17.3" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="90.9" y="54.2" width="19.6" height="19.6" rx="6.5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="113.5" y="54.2" width="19.6" height="19.6" rx="6.5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="134.7" y="61.6" width="17.3" height="17.3" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="151.6" y="73.6" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="164.1" y="91.1" width="18.4" height="18.4" rx="6.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="222" y="66" fill="#f8fafc" font-size="13" text-anchor="start">Whole hard palate</text>
+            <text x="222" y="90" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Best rigidity</text>
+            <text x="222" y="114" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Long Class I</text>
+            <text x="222" y="138" fill="#f8fafc" font-size="13" text-anchor="start">Bead, no post dam</text>
+            <text x="222" y="162" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">Tissue reaction</text>
+            </g>
+            <g transform="translate(416, 688)">
+            <rect width="384" height="204" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">BY KENNEDY CLASS (TPR)</text>
+            <text x="24" y="60" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Class I</text>
+            <text x="24" y="94" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Class II</text>
+            <text x="24" y="128" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Class III</text>
+            <text x="24" y="162" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Class IV</text>
+            <text x="112" y="60" fill="#f8fafc" font-size="13" text-anchor="start">Closed horseshoe, complete palate</text>
+            <text x="112" y="94" fill="#f8fafc" font-size="13" text-anchor="start">Palatal strap, closed horseshoe</text>
+            <text x="112" y="128" fill="#f8fafc" font-size="13" text-anchor="start">Palatal strap, palatal bar</text>
+            <text x="112" y="162" fill="#f8fafc" font-size="13" text-anchor="start">Horseshoe, closed horseshoe,</text>
+            <text x="112" y="180" fill="#f8fafc" font-size="13" text-anchor="start">complete palate</text>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch21_mandibular_major_connectors" in ch_id:
+        return '''<svg viewBox="0 0 820 746" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="746" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">MANDIBULAR MAJOR CONNECTORS IN SECTION (TPR p1152-1166; TP2 p356-360)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="220" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">LINGUAL BAR</text>
+            <path d="M44 205 C48 150 54 118 66 100 Q84 92 101 100 C104 130 110 160 120 180 Q144 188 189 176 L189 210 L44 210 Z" fill="#be5a6e" stroke="#fda4af" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+            <path d="M80 42 Q84 38 88 43 C89 62 101 70 102 84 Q102 96 98 106 C96 140 90 170 83 186 C76 170 70 140 69 104 C66 84 74 60 80 42 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M108 126 C114.5 128.1 124.6 144.9 127 157.5 C127 170 118 171 114 168 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="212" y="72" fill="#f8fafc" font-size="13" text-anchor="start">Half pear</text>
+            <text x="212" y="98" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">8 mm of space</text>
+            <text x="212" y="124" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Most common</text>
+            <text x="212" y="150" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">No tooth contact</text>
+            <text x="212" y="176" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">Not with tori</text>
+            <text x="30" y="60" fill="#7dd3fc" font-size="12.5" text-anchor="start">Lip</text>
+            <text x="134" y="60" fill="#7dd3fc" font-size="12.5" text-anchor="start">Tongue</text>
+            <path d="M148 100 V126 M143 100 H153 M143 126 H153" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="156" y="118" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">3</text>
+            <path d="M148 126 V168 M143 126 H153 M143 168 H153" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="156" y="152" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">5</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="220" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">SUBLINGUAL BAR</text>
+            <path d="M44 205 C48 150 54 118 66 100 Q84 92 101 100 C104 130 110 160 120 180 Q144 188 189 176 L189 210 L44 210 Z" fill="#be5a6e" stroke="#fda4af" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+            <path d="M80 42 Q84 38 88 43 C89 62 101 70 102 84 Q102 96 98 106 C96 140 90 170 83 186 C76 170 70 140 69 104 C66 84 74 60 80 42 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M115 158 C122 148 142 156 154 166 C162 176 152 184 140 180 C130 176 118 174 115 158 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="212" y="72" fill="#f8fafc" font-size="13" text-anchor="start">Kidney shape (TPR)</text>
+            <text x="212" y="98" fill="#f8fafc" font-size="13" text-anchor="start">Lies deeper</text>
+            <text x="212" y="124" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Little space</text>
+            <text x="212" y="150" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Lingual undercut</text>
+            <text x="212" y="176" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">Not with tori</text>
+            <text x="30" y="60" fill="#7dd3fc" font-size="12.5" text-anchor="start">Lip</text>
+            <text x="134" y="60" fill="#7dd3fc" font-size="12.5" text-anchor="start">Tongue</text>
+            </g>
+            <g transform="translate(20, 276)">
+            <rect width="384" height="220" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">LINGUAL PLATE</text>
+            <path d="M44 205 C48 150 54 118 66 100 Q84 92 101 100 C104 130 110 160 120 180 Q144 188 189 176 L189 210 L44 210 Z" fill="#be5a6e" stroke="#fda4af" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+            <path d="M80 42 Q84 38 88 43 C89 62 101 70 102 84 Q102 96 98 106 C96 140 90 170 83 186 C76 170 70 140 69 104 C66 84 74 60 80 42 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M94 64 C105 72 107 84 107 100 C109 116 118 130 126 150 C130 168 120 174 114 168 C108 140 103 120 102 100 L102 84 Q101 73 94 64 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="212" y="72" fill="#f8fafc" font-size="13" text-anchor="start">Pear + thin plate</text>
+            <text x="212" y="98" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Most rigid</text>
+            <text x="212" y="124" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Weak teeth</text>
+            <text x="212" y="150" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">High frenum, tori</text>
+            <text x="212" y="176" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">Decalcification</text>
+            <text x="30" y="60" fill="#7dd3fc" font-size="12.5" text-anchor="start">Lip</text>
+            <text x="134" y="60" fill="#7dd3fc" font-size="12.5" text-anchor="start">Tongue</text>
+            </g>
+            <g transform="translate(416, 276)">
+            <rect width="384" height="220" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">DOUBLE LINGUAL BAR</text>
+            <path d="M44 205 C48 150 54 118 66 100 Q84 92 101 100 C104 130 110 160 120 180 Q144 188 189 176 L189 210 L44 210 Z" fill="#be5a6e" stroke="#fda4af" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+            <path d="M80 42 Q84 38 88 43 C89 62 101 70 102 84 Q102 96 98 106 C96 140 90 170 83 186 C76 170 70 140 69 104 C66 84 74 60 80 42 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M108 126 C114.5 128.1 124.6 144.9 127 157.5 C127 170 118 171 114 168 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M95 66 Q107 66 106 76 Q105 82 102 82 Q100 73 95 66 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="212" y="72" fill="#f8fafc" font-size="13" text-anchor="start">Kennedy's bar</text>
+            <text x="212" y="98" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Upper: 2-3 mm x 1</text>
+            <text x="212" y="124" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Crowding</text>
+            <text x="212" y="150" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Diastema</text>
+            <text x="212" y="176" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">Annoys the tongue</text>
+            <text x="30" y="60" fill="#7dd3fc" font-size="12.5" text-anchor="start">Lip</text>
+            <text x="134" y="60" fill="#7dd3fc" font-size="12.5" text-anchor="start">Tongue</text>
+            </g>
+            <g transform="translate(20, 506)">
+            <rect width="384" height="220" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CINGULUM BAR (TP2)</text>
+            <path d="M44 205 C48 150 54 118 66 100 Q84 92 101 100 C104 130 110 160 120 180 Q144 188 189 176 L189 210 L44 210 Z" fill="#be5a6e" stroke="#fda4af" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+            <path d="M80 42 Q84 38 88 43 C89 62 101 70 102 84 Q102 96 98 106 C96 140 90 170 83 186 C76 170 70 140 69 104 C66 84 74 60 80 42 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M95 66 Q107 66 106 76 Q105 82 102 82 Q100 73 95 66 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="212" y="72" fill="#f8fafc" font-size="13" text-anchor="start">On the cingula</text>
+            <text x="212" y="98" fill="#f8fafc" font-size="13" text-anchor="start">Alone, or with a</text>
+            <text x="212" y="124" fill="#f8fafc" font-size="13" text-anchor="start">lingual bar</text>
+            <text x="212" y="150" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Large embrasures</text>
+            <text x="212" y="176" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Diastema</text>
+            <text x="30" y="60" fill="#7dd3fc" font-size="12.5" text-anchor="start">Lip</text>
+            <text x="134" y="60" fill="#7dd3fc" font-size="12.5" text-anchor="start">Tongue</text>
+            </g>
+            <g transform="translate(416, 506)">
+            <rect width="384" height="220" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">LABIAL BAR</text>
+            <path d="M44 205 C48 150 54 118 66 100 Q84 92 101 100 C104 130 110 160 120 180 Q144 188 189 176 L189 210 L44 210 Z" fill="#be5a6e" stroke="#fda4af" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+            <path d="M80 42 Q84 38 88 43 C89 62 101 70 102 84 Q102 96 98 106 C96 140 90 170 83 186 C76 170 70 140 69 104 C66 84 74 60 80 42 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M54 122 C46.5 124.5 36.6 144.5 35 159.5 C35 174 46 175 50 172 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="212" y="72" fill="#f8fafc" font-size="13" text-anchor="start">Longer and thicker</text>
+            <text x="212" y="98" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Lingual inclination</text>
+            <text x="212" y="124" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Undercut, big tori</text>
+            <text x="212" y="150" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">Distorts the lip</text>
+            <text x="212" y="176" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">Last choice</text>
+            <text x="30" y="60" fill="#7dd3fc" font-size="12.5" text-anchor="start">Lip</text>
+            <text x="134" y="60" fill="#7dd3fc" font-size="12.5" text-anchor="start">Tongue</text>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch21_minor_connectors" in ch_id:
+        return '''<svg viewBox="0 0 820 640" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="640" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">MINOR CONNECTORS, TISSUE STOP AND FINISH LINES (TPR p1167-1179; TP2 p360-365)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="230" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">LATTICEWORK (FROM ABOVE)</text>
+            <path d="M96 62 C150 48 320 50 344 92 C352 130 320 152 230 150 L96 146 Z" fill="#be5a6e" stroke="#fda4af" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+            <path d="M28 66 Q60 48 92 66 Q102 104 90 142 Q60 158 30 142 Q18 104 28 66 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="60" y="108" fill="#0b1329" font-size="12" text-anchor="middle" font-weight="700">Abutment</text>
+            <path d="M96 104 L340 104" stroke="#fda4af" stroke-width="1.4" fill="none" stroke-dasharray="5 5"/>
+            <path d="M94 76 H290 M94 132 H290" fill="none" stroke="#94a3b8" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M140 76 V132" fill="none" stroke="#94a3b8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M190 76 V132" fill="none" stroke="#94a3b8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M240 76 V132" fill="none" stroke="#94a3b8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M290 76 V132" fill="none" stroke="#94a3b8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+            <rect x="284" y="96" width="14" height="14" fill="#fbbf24" stroke="#0b1329"/>
+            <text x="192" y="176" fill="#f8fafc" font-size="12.5" text-anchor="middle">Two long struts off the crest; cross struts between teeth</text>
+            <text x="192" y="196" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Tissue stop: 2 mm square at the back end</text>
+            <text x="192" y="217" fill="#a7f3d0" font-size="13" text-anchor="middle" font-weight="700">Strongest hold, easiest to reline</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="230" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">MESH (FROM ABOVE)</text>
+            <path d="M96 62 C150 48 320 50 344 92 C352 130 320 152 230 150 L96 146 Z" fill="#be5a6e" stroke="#fda4af" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+            <path d="M28 66 Q60 48 92 66 Q102 104 90 142 Q60 158 30 142 Q18 104 28 66 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="60" y="108" fill="#0b1329" font-size="12" text-anchor="middle" font-weight="700">Abutment</text>
+            <path d="M94 70 H296 V138 H94 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+            <circle cx="108" cy="82" r="4.5" fill="#7f1d3a"/>
+            <circle cx="108" cy="104" r="4.5" fill="#7f1d3a"/>
+            <circle cx="108" cy="126" r="4.5" fill="#7f1d3a"/>
+            <circle cx="126" cy="82" r="4.5" fill="#7f1d3a"/>
+            <circle cx="126" cy="104" r="4.5" fill="#7f1d3a"/>
+            <circle cx="126" cy="126" r="4.5" fill="#7f1d3a"/>
+            <circle cx="144" cy="82" r="4.5" fill="#7f1d3a"/>
+            <circle cx="144" cy="104" r="4.5" fill="#7f1d3a"/>
+            <circle cx="144" cy="126" r="4.5" fill="#7f1d3a"/>
+            <circle cx="162" cy="82" r="4.5" fill="#7f1d3a"/>
+            <circle cx="162" cy="104" r="4.5" fill="#7f1d3a"/>
+            <circle cx="162" cy="126" r="4.5" fill="#7f1d3a"/>
+            <circle cx="180" cy="82" r="4.5" fill="#7f1d3a"/>
+            <circle cx="180" cy="104" r="4.5" fill="#7f1d3a"/>
+            <circle cx="180" cy="126" r="4.5" fill="#7f1d3a"/>
+            <circle cx="198" cy="82" r="4.5" fill="#7f1d3a"/>
+            <circle cx="198" cy="104" r="4.5" fill="#7f1d3a"/>
+            <circle cx="198" cy="126" r="4.5" fill="#7f1d3a"/>
+            <circle cx="216" cy="82" r="4.5" fill="#7f1d3a"/>
+            <circle cx="216" cy="104" r="4.5" fill="#7f1d3a"/>
+            <circle cx="216" cy="126" r="4.5" fill="#7f1d3a"/>
+            <circle cx="234" cy="82" r="4.5" fill="#7f1d3a"/>
+            <circle cx="234" cy="104" r="4.5" fill="#7f1d3a"/>
+            <circle cx="234" cy="126" r="4.5" fill="#7f1d3a"/>
+            <circle cx="252" cy="82" r="4.5" fill="#7f1d3a"/>
+            <circle cx="252" cy="104" r="4.5" fill="#7f1d3a"/>
+            <circle cx="252" cy="126" r="4.5" fill="#7f1d3a"/>
+            <circle cx="270" cy="82" r="4.5" fill="#7f1d3a"/>
+            <circle cx="270" cy="104" r="4.5" fill="#7f1d3a"/>
+            <circle cx="270" cy="126" r="4.5" fill="#7f1d3a"/>
+            <circle cx="288" cy="82" r="4.5" fill="#7f1d3a"/>
+            <circle cx="288" cy="104" r="4.5" fill="#7f1d3a"/>
+            <circle cx="288" cy="126" r="4.5" fill="#7f1d3a"/>
+            <rect x="286" y="103" width="14" height="14" fill="#fbbf24" stroke="#0b1329"/>
+            <text x="192" y="176" fill="#f8fafc" font-size="12.5" text-anchor="middle">Metal sheet with small holes; relief below</text>
+            <text x="192" y="196" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Also needs a tissue stop</text>
+            <text x="192" y="217" fill="#fca5a5" font-size="13" text-anchor="middle" font-weight="700">Weaker hold than latticework</text>
+            </g>
+            <g transform="translate(20, 286)">
+            <rect width="384" height="234" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">LATTICE BASE (SECTION)</text>
+            <path d="M120 152 C150 142 230 140 262 146 L330 158 C338 110 300 66 230 62 C170 60 124 80 120 142 Z" fill="#f472b6" stroke="#fbcfe8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M24 160 C100 150 130 130 190 128 C260 126 310 150 360 158 V186 H24 Z" fill="#be5a6e" stroke="#fda4af" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+            <path d="M24 160 C66 156 96 150 120 141 L126 104 L112 96 C96 124 60 140 24 146 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M140 116 h14" fill="none" stroke="#94a3b8" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M176 106 h14" fill="none" stroke="#94a3b8" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M212 104 h14" fill="none" stroke="#94a3b8" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M248 108 h14" fill="none" stroke="#94a3b8" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M284 122 h14" fill="none" stroke="#94a3b8" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M120 112 H138" fill="none" stroke="#94a3b8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M112 94 L84 66" stroke="#fbbf24" stroke-width="1.6" fill="none" />
+            <text x="16" y="60" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">External: under 90</text>
+            <path d="M120 144 L104 180" stroke="#fbbf24" stroke-width="1.6" fill="none" />
+            <text x="40" y="200" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Internal: edge of the relief wax</text>
+            <text x="228" y="84" fill="#0b1329" font-size="13" text-anchor="middle" font-weight="700">Acrylic</text>
+            <text x="50" y="151" fill="#0b1329" font-size="12.5" text-anchor="start" font-weight="700">Metal</text>
+            <text x="192" y="220" fill="#a7f3d0" font-size="13" text-anchor="middle" font-weight="700">Acrylic flows under the lattice: two finish lines</text>
+            </g>
+            <g transform="translate(416, 286)">
+            <rect width="384" height="234" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">BEAD, WIRE OR NAIL HEAD (SECTION)</text>
+            <path d="M112 124 C150 126 220 124 262 130 L334 148 C338 100 300 62 230 60 C170 58 122 72 112 118 Z" fill="#f472b6" stroke="#fbcfe8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M24 160 C100 150 130 130 190 128 C260 126 310 150 360 158 V186 H24 Z" fill="#be5a6e" stroke="#fda4af" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+            <path d="M24 160 C100 150 130 130 190 128 C260 126 310 150 344 156 L336 142 C300 132 250 114 190 114 C150 114 128 120 116 126 L110 100 C90 126 60 140 24 146 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+            <circle cx="140" cy="112" r="5" fill="#94a3b8" stroke="#e2e8f0"/>
+            <circle cx="164" cy="107" r="5" fill="#94a3b8" stroke="#e2e8f0"/>
+            <circle cx="190" cy="106" r="5" fill="#94a3b8" stroke="#e2e8f0"/>
+            <circle cx="216" cy="107" r="5" fill="#94a3b8" stroke="#e2e8f0"/>
+            <circle cx="242" cy="111" r="5" fill="#94a3b8" stroke="#e2e8f0"/>
+            <circle cx="268" cy="118" r="5" fill="#94a3b8" stroke="#e2e8f0"/>
+            <circle cx="294" cy="127" r="5" fill="#94a3b8" stroke="#e2e8f0"/>
+            <path d="M110 98 L84 66" stroke="#fbbf24" stroke-width="1.6" fill="none" />
+            <text x="16" y="60" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">External only</text>
+            <text x="228" y="86" fill="#0b1329" font-size="13" text-anchor="middle" font-weight="700">Acrylic</text>
+            <text x="192" y="200" fill="#f8fafc" font-size="12.5" text-anchor="middle">Metal touches the ridge: no relief, no internal line</text>
+            <text x="192" y="220" fill="#fca5a5" font-size="13" text-anchor="middle" font-weight="700">Weakest hold; cannot be relined</text>
+            </g>
+            <g transform="translate(20, 530)">
+            <rect width="780" height="92" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">FOUR TYPES OF MINOR CONNECTOR</text>
+            <text x="390" y="50" fill="#f8fafc" font-size="14" text-anchor="middle" font-weight="700">1 Clasp assembly   |   2 Auxiliary rest   |   3 Denture base   |   4 Approach arm</text>
+            <text x="390" y="74" fill="#a7f3d0" font-size="13" text-anchor="middle" font-weight="700">All rigid except the approach arm. Never on a convex lingual surface.</text>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch21_rests_occlusal_rest" in ch_id:
+        return '''<svg viewBox="0 0 820 578" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="578" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">OCCLUSAL REST AND REST SEAT (TPR p1180-1192; TP2 p365-368)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="252" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">OUTLINE (OCCLUSAL VIEW)</text>
+            <path d="M86 66 Q160 40 236 62 Q262 120 240 184 Q160 210 84 186 Q58 124 86 66 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M98 122 Q160 112 226 122 M160 76 Q152 122 162 176" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M246 92 Q256 122 247 156 Q212 146 186 128 Q180 122 186 116 Q212 98 246 92 Z" fill="#38bdf8" stroke="#0369a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+            <circle cx="204" cy="122" r="4.5" fill="#0b1329"/>
+            <path d="M184 216 H250 M184 211 V221 M250 211 V221" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="217" y="236" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">1/3 to 1/2</text>
+            <path d="M276 92 V156 M271 92 H281 M271 156 H281" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="286" y="120" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">1/2 of the</text>
+            <text x="286" y="138" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">cusp width</text>
+            <path d="M204 122 L120 150" stroke="#0b1329" stroke-width="1.4" fill="none" />
+            <text x="82" y="164" fill="#0b1329" font-size="12.5" text-anchor="start" font-weight="700">Deepest</text>
+            <text x="24" y="236" fill="#a7f3d0" font-size="12.5" text-anchor="start" font-weight="700">Base at the marginal ridge</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="252" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CORRECT (PROXIMAL SECTION)</text>
+            <path d="M92 236 C70 180 72 100 90 74 Q108 56 126 84 Q142 118 166 116 Q184 112 198 96 C212 140 206 190 196 236 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M126 84 Q142 118 166 116 Q184 112 198 96 Q206 110 207 128 L207 214 H220 V120 Q220 84 196 78 Q176 78 126 84 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M150 158 V216 M143 206 L150 218 L157 206" fill="none" stroke="#16a34a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M238 79 V98 M233 79 H243 M233 98 H243" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="248" y="86" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">1 to 1.5 mm</text>
+            <text x="248" y="104" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">at the ridge</text>
+            <text x="248" y="146" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Angle under 90</text>
+            <text x="248" y="168" fill="#f8fafc" font-size="13" text-anchor="start">Force goes down</text>
+            <text x="248" y="186" fill="#f8fafc" font-size="13" text-anchor="start">the long axis</text>
+            </g>
+            <g transform="translate(20, 308)">
+            <rect width="384" height="252" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">TYPES AND RESTORATIONS</text>
+            <text x="24" y="60" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Primary rest</text>
+            <text x="24" y="84" fill="#f8fafc" font-size="13" text-anchor="start">On the clasp assembly: support</text>
+            <text x="24" y="108" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Secondary (auxiliary) rest</text>
+            <text x="24" y="132" fill="#f8fafc" font-size="13" text-anchor="start">Away from the clasp: indirect retention</text>
+            <text x="24" y="156" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">By area</text>
+            <text x="24" y="180" fill="#f8fafc" font-size="13" text-anchor="start">Occlusal, lingual (cingulum), incisal</text>
+            <text x="24" y="204" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Restorations</text>
+            <text x="24" y="228" fill="#f8fafc" font-size="13" text-anchor="start">Cast: cut in wax. Amalgam: interim only</text>
+            </g>
+            <g transform="translate(416, 308)">
+            <rect width="384" height="252" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">WRONG (PROXIMAL SECTION)</text>
+            <path d="M92 236 C70 180 72 100 90 74 Q108 56 126 84 L150 92 L198 124 C212 140 206 190 196 236 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M126 84 L150 92 L198 124 L207 134 V214 H220 V116 Q214 92 180 84 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M160 66 L222 82 M212 72 L224 83 L209 88" fill="none" stroke="#fca5a5" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="248" y="86" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">Angle over 90</text>
+            <text x="248" y="110" fill="#f8fafc" font-size="13" text-anchor="start">Inclined plane:</text>
+            <text x="248" y="130" fill="#f8fafc" font-size="13" text-anchor="start">rest slips off,</text>
+            <text x="248" y="150" fill="#f8fafc" font-size="13" text-anchor="start">tooth is moved,</text>
+            <text x="248" y="170" fill="#f8fafc" font-size="13" text-anchor="start">pain, bone loss</text>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch21_canine_lingual_incisal_rests" in ch_id:
+        return '''<svg viewBox="0 0 820 578" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="578" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">CANINE RESTS: LINGUAL AND INCISAL (TPR p1192-1203; TP2 p368-370)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="252" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">LINGUAL REST: LINGUAL VIEW</text>
+            <path d="M112 40 C130 52 164 84 170 112 C172 146 152 172 148 196 L148 224 H76 L76 196 C72 172 52 146 54 112 C60 84 94 52 112 40 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M72 196 Q112 214 152 196 V224 H72 Z" fill="#be5a6e" stroke="#fda4af" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M74 188 Q84 156 112 146 Q140 156 150 188" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M70 160 Q88 128 112 122 Q136 128 154 160 Q136 150 112 142 Q88 150 70 160 Z" fill="#38bdf8" stroke="#0369a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M88 236 H136 M88 231 V241 M136 231 V241" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="146" y="240" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">2.5 to 3 mm</text>
+            <text x="190" y="70" fill="#f8fafc" font-size="13" text-anchor="start">Half-moon outline</text>
+            <text x="190" y="94" fill="#f8fafc" font-size="13" text-anchor="start">Broad inverted V</text>
+            <text x="190" y="118" fill="#f8fafc" font-size="13" text-anchor="start">Apex towards the edge</text>
+            <text x="190" y="142" fill="#f8fafc" font-size="13" text-anchor="start">Above the cingulum</text>
+            <text x="190" y="166" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Maxillary canine</text>
+            <text x="190" y="190" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Low caries, clean mouth</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="252" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">LINGUAL REST: SECTION</text>
+            <path d="M66 48 C54 90 46 140 54 190 L54 226 H140 V190 C146 170 136 150 120 142 L98 160 L92 104 C84 80 76 62 66 48 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M54 196 Q46 210 44 226 H54 Z M140 192 Q150 206 152 226 H140 Z" fill="#be5a6e" stroke="#fda4af" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M92 104 L98 160" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M98 160 L120 142" fill="none" stroke="#fbbf24" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M96 120 L176 84" stroke="#38bdf8" stroke-width="1.6" fill="none" />
+            <text x="182" y="78" fill="#7dd3fc" font-size="13" text-anchor="start" font-weight="700">Labial incline: parallel</text>
+            <text x="182" y="96" fill="#7dd3fc" font-size="13" text-anchor="start" font-weight="700">to the labial surface</text>
+            <path d="M110 150 L176 140" stroke="#fbbf24" stroke-width="1.6" fill="none" />
+            <text x="182" y="134" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Lingual incline: from the</text>
+            <text x="182" y="152" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">top of the cingulum</text>
+            <path d="M98 162 L176 186" stroke="#f8fafc" stroke-width="1.6" fill="none" />
+            <text x="182" y="190" fill="#f8fafc" font-size="13" text-anchor="start" font-weight="700">Apex: deepest point</text>
+            <text x="182" y="214" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">2 mm wide, 1.5 mm deep</text>
+            <text x="16" y="60" fill="#7dd3fc" font-size="12.5" text-anchor="start">Lip</text>
+            <text x="104" y="60" fill="#7dd3fc" font-size="12.5" text-anchor="start">Tongue</text>
+            </g>
+            <g transform="translate(20, 308)">
+            <rect width="384" height="252" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">INCISAL REST</text>
+            <g transform="translate(0, 12)">
+            <path d="M112 44 L124 52 Q128 82 138 84 Q148 84 152 70 L160 76 C170 92 172 104 170 118 C168 150 152 172 148 196 L148 224 H76 L76 196 C72 172 52 146 54 112 C60 84 94 52 112 44 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M72 196 Q112 214 152 196 V224 H72 Z" fill="#be5a6e" stroke="#fda4af" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M124 52 Q128 82 138 84 Q148 84 152 70 Z" fill="#38bdf8" stroke="#0369a1" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M124 38 H152 M124 33 V43 M152 33 V43" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="158" y="43" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">2.5 mm wide</text>
+            <path d="M140 74 L184 74" stroke="#fbbf24" stroke-width="1.6" fill="none" />
+            <text x="190" y="78" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">1.5 mm deep</text>
+            <path d="M161 86 L184 102" stroke="#fbbf24" stroke-width="1.6" fill="none" />
+            <text x="190" y="106" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">1.5 to 2 mm from the angle</text>
+            <text x="190" y="134" fill="#f8fafc" font-size="13" text-anchor="start">Mandibular canine</text>
+            <text x="190" y="158" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Bar clasp: mesioincisal</text>
+            <text x="190" y="182" fill="#a7f3d0" font-size="13" text-anchor="start" font-weight="700">Others: distoincisal</text>
+            <text x="190" y="206" fill="#fca5a5" font-size="13" text-anchor="start" font-weight="700">Never on a cast crown</text>
+            </g>
+            </g>
+            <g transform="translate(416, 308)">
+            <rect width="384" height="252" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">WHY LINGUAL IS PREFERRED</text>
+            <path d="M98 52 C120 70 128 100 122 128 L110 214 Q98 226 86 214 L74 128 C68 100 76 70 98 52 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+            <circle cx="98" cy="180" r="5" fill="#0b1329"/>
+            <path d="M164 58 L126 72 M136 61 L125 73 L140 76" fill="none" stroke="#fca5a5" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M58 72 V180 M53 72 H63 M53 180 H63" fill="none" stroke="#fca5a5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="98" y="242" fill="#fca5a5" font-size="13" text-anchor="middle" font-weight="700">Incisal: long lever, tips</text>
+            <path d="M280 52 C302 70 310 100 304 128 L292 214 Q280 226 268 214 L256 128 C250 100 258 70 280 52 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+            <circle cx="280" cy="180" r="5" fill="#0b1329"/>
+            <path d="M346 104 L308 118 M318 107 L307 119 L322 122" fill="none" stroke="#a7f3d0" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M240 118 V180 M235 118 H245 M235 180 H245" fill="none" stroke="#a7f3d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+            <text x="280" y="242" fill="#a7f3d0" font-size="13" text-anchor="middle" font-weight="700">Lingual: short lever</text>
+            <text x="188" y="178" fill="#f8fafc" font-size="12" text-anchor="middle">Centre of</text>
+            <text x="188" y="193" fill="#f8fafc" font-size="12" text-anchor="middle">rotation</text>
+            <path d="M110 180 L150 180" stroke="#64748b" stroke-width="1.6" fill="none" />
+            </g>
+            </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -5701,6 +6320,30 @@ LAYMAN_ANALOGIES = {
     "rpd_ch20_acp_classification": {
         "title": "Grading a Mountain Trail",
         "analogy": "One map shows where the path is broken; a grade tells you how hard the climb is. Kennedy is the map. ACP is the grade, from an easy walk to a climb that needs a guide."
+    },
+    "rpd_ch21_major_connector_design": {
+        "title": "The Chassis of a Car",
+        "analogy": "Wheels, doors and engine are useless if the chassis bends. The major connector is the chassis: it joins the two sides, must not flex, and must not rub on anything soft along its way."
+    },
+    "rpd_ch21_maxillary_major_connectors": {
+        "title": "Bridges Across a Valley",
+        "analogy": "A narrow beam must be thick to be stiff. A wide curved sheet is stiff even when thin, because it bends in several directions, like a corrugated roof. That is why the palatal strap beats the palatal bar."
+    },
+    "rpd_ch21_mandibular_major_connectors": {
+        "title": "A Shelf Below a Window",
+        "analogy": "If the wall below the window has room, fix a simple rail there. If not, extend the board up the glass. If the window has gaps, use two thin rails. If the inside wall is blocked, fix it outside. These are the lingual bar, plate, double bar and labial bar."
+    },
+    "rpd_ch21_minor_connectors": {
+        "title": "Steel Rods in Concrete",
+        "analogy": "Concrete holds best when it flows all round the rods. Latticework is the rods with space around them. Beads are like stones stuck on a flat plate: the grip is only on one side."
+    },
+    "rpd_ch21_rests_occlusal_rest": {
+        "title": "A Saddle on a Fence Post",
+        "analogy": "A saddle scooped into the top of the post sits still under load and presses straight down. On a sloping top it slides off and pushes the post over. The rest seat is the scoop, and its angle must be under 90 degrees."
+    },
+    "rpd_ch21_canine_lingual_incisal_rests": {
+        "title": "Pushing a Pole",
+        "analogy": "Push a planted pole near the ground and it hardly moves. Push it at the top and it tips. A lingual rest pushes low; an incisal rest pushes high."
     }
 }
 
@@ -6386,5 +7029,69 @@ FLASHCARDS = {
         {"q": "Class with a change in vertical dimension?", "a": "Class IV."},
         {"q": "Maxilla in Class IV?", "a": "Type D."},
         {"q": "Maxillofacial defects?", "a": "Class IV."}
+    ],
+    "rpd_ch21_major_connector_design": [
+        {"q": "First requirement of a major connector?", "a": "Rigidity."},
+        {"q": "Clearance in the maxilla?", "a": "At least 6 mm."},
+        {"q": "Clearance in the mandible?", "a": "At least 3 mm."},
+        {"q": "Angle for crossing the gingival margin?", "a": "90 degrees."},
+        {"q": "Beading size?", "a": "0.5 to 1 mm wide and deep."},
+        {"q": "Where does beading fade out?", "a": "6 mm from the gingival margin."},
+        {"q": "Is beading used in the mandible?", "a": "No, because relief is always given."},
+        {"q": "Who gave five design steps, and when?", "a": "Blatterfein, 1953."},
+        {"q": "How is the floor of the mouth raised for measuring?", "a": "Tongue touches the vermilion border of the upper lip."}
+    ],
+    "rpd_ch21_maxillary_major_connectors": [
+        {"q": "Most versatile connector?", "a": "Palatal strap."},
+        {"q": "Minimum strap width?", "a": "8 mm."},
+        {"q": "Use of a palatal bar?", "a": "Interim denture or short Class III."},
+        {"q": "Connector that flexes at its open end?", "a": "Horseshoe."},
+        {"q": "Best rigidity and support?", "a": "Complete palate."},
+        {"q": "Double bar is avoided when?", "a": "Weak periodontal support; high narrow vault."},
+        {"q": "Horseshoe extension onto the palate?", "a": "6 to 8 mm."},
+        {"q": "Many teeth lost with a torus?", "a": "Closed horseshoe."},
+        {"q": "Posterior palatal seal in a complete palate connector?", "a": "Not used; bead instead."}
+    ],
+    "rpd_ch21_mandibular_major_connectors": [
+        {"q": "Commonest mandibular connector?", "a": "Lingual bar."},
+        {"q": "Space for a lingual bar?", "a": "8 mm: 5 mm bar and 3 mm clearance."},
+        {"q": "Most rigid mandibular connector?", "a": "Lingual plate."},
+        {"q": "Another name for the double lingual bar?", "a": "Kennedy's bar."},
+        {"q": "Upper bar size?", "a": "2 to 3 mm high, 1 mm thick."},
+        {"q": "Rest limit for a lingual plate?", "a": "Mesial fossa of the first premolar."},
+        {"q": "Purpose of the step-back?", "a": "Hides metal at a diastema or recession."},
+        {"q": "Last choice of connector?", "a": "Labial bar."},
+        {"q": "Swing-lock is a modified what?", "a": "Labial bar."}
+    ],
+    "rpd_ch21_minor_connectors": [
+        {"q": "Four types?", "a": "Clasp assembly, auxiliary rest, denture base, approach arm."},
+        {"q": "Only one that is not rigid?", "a": "Approach arm of a bar clasp."},
+        {"q": "Thickest part next to a space?", "a": "Lingual line angle."},
+        {"q": "Length on a mandibular free-end ridge?", "a": "Two-thirds."},
+        {"q": "Strongest attachment?", "a": "Latticework."},
+        {"q": "Attachment that cannot be relined?", "a": "Bead, wire or nail head."},
+        {"q": "Tissue stop size?", "a": "2 mm square (TPR)."},
+        {"q": "Angle of the external finish line?", "a": "Less than 90 degrees."},
+        {"q": "What forms the internal finish line?", "a": "Margin of the relief wax."}
+    ],
+    "rpd_ch21_rests_occlusal_rest": [
+        {"q": "Primary function of a rest?", "a": "Support."},
+        {"q": "Secondary rest gives?", "a": "Indirect retention."},
+        {"q": "Outline of an occlusal seat?", "a": "Rounded triangle, base at the marginal ridge."},
+        {"q": "Mesiodistal size?", "a": "One-third to one-half of the tooth."},
+        {"q": "Buccolingual size?", "a": "One-half of the intercuspal width."},
+        {"q": "Thickness at the marginal ridge?", "a": "1 to 1.5 mm."},
+        {"q": "Angle with the minor connector?", "a": "Less than 90 degrees."},
+        {"q": "Rest seat in amalgam?", "a": "Interim denture only."}
+    ],
+    "rpd_ch21_canine_lingual_incisal_rests": [
+        {"q": "Order of preference of rests?", "a": "Occlusal, lingual, incisal."},
+        {"q": "Usual tooth for a lingual rest?", "a": "Maxillary canine."},
+        {"q": "Lingual seat size?", "a": "2.5 to 3 mm by 2 mm, 1.5 mm deep."},
+        {"q": "Incisal seat size?", "a": "2.5 mm wide, 1.5 mm deep."},
+        {"q": "Distance from the incisal angle?", "a": "1.5 to 2 mm."},
+        {"q": "Incisal rest with a bar clasp?", "a": "Mesioincisal angle."},
+        {"q": "Incisal rest without a clasp?", "a": "Distoincisal angle."},
+        {"q": "Rests on incisors?", "a": "Several, never one."}
     ]
 }
