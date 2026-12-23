@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches)
 """
 
 CHAPTERS = [
@@ -309,6 +309,18 @@ CHAPTERS = [
 * **Grind 5-10 degrees** (moderate); **15 or more** (severe), orthodontics best.
 * **Supraeruption:** I none, II **enameloplasty**, III **cast restoration**, IV extract; **IV(E)** endodontics and overdenture; **IV(O)** surgical orthodontics.
 * **Combination syndrome:** Kelly **1972**."""
+            },
+            {
+                "title": "22. Classification of Partially Edentulous Arches (TPR Ch 20 p1044-1121 | TP2 Ch 16 p290-307)",
+                "content": """* **Kennedy 1923:** I bilateral free end, II unilateral free end, III bounded, IV anterior across the midline. **I most, IV least** common.
+* **Demerits:** no abutment, tissue, tooth position or occlusal assessment.
+* **Applegate (8 rules):** extract first; third and second molars only if used or replaced; **most posterior decides**; count spaces, not size; **no Class IV mod**.
+* **Applegate 1960:** V weak anterior abutment; VI fully tooth borne, young adult. **Swenson 1955:** I one, II two free ends.
+* **Cummer 1920** (first): diagonal, diametric, unilateral, multilateral.
+* **Bailyn 1928:** A or P; I up to **3** teeth, II free end, III over 3. **Neurohr 1939:** limit **4** teeth.
+* **Mauk 1942:** six classes. **Godfrey 1951:** A to D. **Friedman 1953:** A, B, C. **Beckett 1953:** four factors, seven groups.
+* **Skinner 1957 (TPR) or 1959 (TP2):** **131,072**; Class III **72%**. **Austin and Lidge 1957:** 65,000 (TP2).
+* **ACP 2002:** heights **21, 16-20, 11-15, 10 mm**; sextants 0, 1-2, 3, 4 or more; maxilla A, A or B, C, D; **OVD changes only in IV**; missing canine is II; defects are IV."""
             }
         ],
         "comparisons": [],

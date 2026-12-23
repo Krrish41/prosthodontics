@@ -4972,6 +4972,381 @@ def generate_svg_schematic(ch_id, title):
             </g>
             </svg>'''
 
+    elif "rpd_ch20_need_kennedy" in ch_id:
+        return '''<svg viewBox="0 0 820 616" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="616" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">KENNEDY'S CLASSIFICATION, 1923 (TPR p1050-1053; TP2 p291-293)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="196" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CLASS I</text>
+            <path d="M131.3 133.1 L135.0 112.9 L140.5 95.4 L146.9 80.7 L156.1 67.8 L169.0 58.6 L183.7 54.0 L200.3 54.0 L215.0 58.6 L227.9 67.8 L237.1 80.7 L243.5 95.4 L249.0 112.9 L252.7 133.1" fill="none" stroke="#7f1d3a" stroke-width="24.84" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M131.3 133.1 L135.0 112.9 L140.5 95.4" fill="none" stroke="#fecaca" stroke-width="15.64" stroke-linecap="round" stroke-linejoin="round" /><path d="M131.3 133.1 L135.0 112.9 L140.5 95.4" fill="none" stroke="#ef4444" stroke-width="13.34" stroke-linecap="round" stroke-linejoin="round" /><path d="M243.5 95.4 L249.0 112.9 L252.7 133.1" fill="none" stroke="#fecaca" stroke-width="15.64" stroke-linecap="round" stroke-linejoin="round" /><path d="M243.5 95.4 L249.0 112.9 L252.7 133.1" fill="none" stroke="#ef4444" stroke-width="13.34" stroke-linecap="round" stroke-linejoin="round" /><rect x="140.1" y="73.9" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="149.3" y="61.0" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="162.7" y="52.3" width="12.7" height="12.7" rx="4.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="176.5" y="46.8" width="14.4" height="14.4" rx="4.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="193.1" y="46.8" width="14.4" height="14.4" rx="4.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="208.7" y="52.3" width="12.7" height="12.7" rx="4.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="221.1" y="61.0" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="230.3" y="73.9" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="192.0" y="164" fill="#f8fafc" font-size="12" text-anchor="middle">Bilateral, posterior to the teeth</text>
+            <text x="192.0" y="182" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Most common; tooth-tissue support</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="196" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CLASS II</text>
+            <path d="M131.3 133.1 L135.0 112.9 L140.5 95.4 L146.9 80.7 L156.1 67.8 L169.0 58.6 L183.7 54.0 L200.3 54.0 L215.0 58.6 L227.9 67.8 L237.1 80.7 L243.5 95.4 L249.0 112.9 L252.7 133.1" fill="none" stroke="#7f1d3a" stroke-width="24.84" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M243.5 95.4 L249.0 112.9 L252.7 133.1" fill="none" stroke="#fecaca" stroke-width="15.64" stroke-linecap="round" stroke-linejoin="round" /><path d="M243.5 95.4 L249.0 112.9 L252.7 133.1" fill="none" stroke="#ef4444" stroke-width="13.34" stroke-linecap="round" stroke-linejoin="round" /><rect x="122.4" y="124.2" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="126.1" y="104.0" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="133.7" y="88.6" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="140.1" y="73.9" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="149.3" y="61.0" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="162.7" y="52.3" width="12.7" height="12.7" rx="4.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="176.5" y="46.8" width="14.4" height="14.4" rx="4.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="193.1" y="46.8" width="14.4" height="14.4" rx="4.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="208.7" y="52.3" width="12.7" height="12.7" rx="4.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="221.1" y="61.0" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="230.3" y="73.9" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="192.0" y="164" fill="#f8fafc" font-size="12" text-anchor="middle">Unilateral, posterior to the teeth</text>
+            <text x="192.0" y="182" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Tooth-tissue support</text>
+            </g>
+            <g transform="translate(20, 252)">
+            <rect width="384" height="196" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CLASS III</text>
+            <path d="M131.3 133.1 L135.0 112.9 L140.5 95.4 L146.9 80.7 L156.1 67.8 L169.0 58.6 L183.7 54.0 L200.3 54.0 L215.0 58.6 L227.9 67.8 L237.1 80.7 L243.5 95.4 L249.0 112.9 L252.7 133.1" fill="none" stroke="#7f1d3a" stroke-width="24.84" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M243.5 95.4 L249.0 112.9" fill="none" stroke="#fecaca" stroke-width="15.64" stroke-linecap="round" stroke-linejoin="round" /><path d="M243.5 95.4 L249.0 112.9" fill="none" stroke="#ef4444" stroke-width="13.34" stroke-linecap="round" stroke-linejoin="round" /><rect x="122.4" y="124.2" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="126.1" y="104.0" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="133.7" y="88.6" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="140.1" y="73.9" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="149.3" y="61.0" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="162.7" y="52.3" width="12.7" height="12.7" rx="4.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="176.5" y="46.8" width="14.4" height="14.4" rx="4.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="193.1" y="46.8" width="14.4" height="14.4" rx="4.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="208.7" y="52.3" width="12.7" height="12.7" rx="4.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="221.1" y="61.0" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="230.3" y="73.9" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="243.8" y="124.2" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="192.0" y="164" fill="#f8fafc" font-size="12" text-anchor="middle">Unilateral, teeth in front and behind</text>
+            <text x="192.0" y="182" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Tooth support (long span: tooth-tissue, TP2)</text>
+            </g>
+            <g transform="translate(416, 252)">
+            <rect width="384" height="196" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CLASS IV</text>
+            <path d="M131.3 133.1 L135.0 112.9 L140.5 95.4 L146.9 80.7 L156.1 67.8 L169.0 58.6 L183.7 54.0 L200.3 54.0 L215.0 58.6 L227.9 67.8 L237.1 80.7 L243.5 95.4 L249.0 112.9 L252.7 133.1" fill="none" stroke="#7f1d3a" stroke-width="24.84" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M169.0 58.6 L183.7 54.0 L200.3 54.0 L215.0 58.6" fill="none" stroke="#fecaca" stroke-width="15.64" stroke-linecap="round" stroke-linejoin="round" /><path d="M169.0 58.6 L183.7 54.0 L200.3 54.0 L215.0 58.6" fill="none" stroke="#ef4444" stroke-width="13.34" stroke-linecap="round" stroke-linejoin="round" /><rect x="122.4" y="124.2" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="126.1" y="104.0" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="133.7" y="88.6" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="140.1" y="73.9" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="149.3" y="61.0" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="221.1" y="61.0" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="230.3" y="73.9" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="236.7" y="88.6" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="240.2" y="104.0" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="243.8" y="124.2" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="192.0" y="164" fill="#f8fafc" font-size="12" text-anchor="middle">Single, anterior, crosses the midline</text>
+            <text x="192.0" y="182" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Least common; no modification</text>
+            </g>
+            <g transform="translate(20, 458)">
+            <rect width="252" height="146" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">NEED</text>
+            <text x="14" y="50" fill="#f8fafc" font-size="12" text-anchor="start">Communicate the condition</text>
+            <text x="14" y="72" fill="#f8fafc" font-size="12" text-anchor="start">Bring order</text>
+            <text x="14" y="94" fill="#f8fafc" font-size="12" text-anchor="start">Learn design, foresee problems</text>
+            <text x="14" y="116" fill="#f8fafc" font-size="12" text-anchor="start">Design for the expected load</text>
+            <text x="14" y="138" fill="#f8fafc" font-size="12" text-anchor="start">Plan the treatment</text>
+            </g>
+            <g transform="translate(284, 458)">
+            <rect width="252" height="146" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MERITS</text>
+            <text x="14" y="50" fill="#f8fafc" font-size="12" text-anchor="start">Simple, accepted by all</text>
+            <text x="14" y="72" fill="#f8fafc" font-size="12" text-anchor="start">Clear picture of the arch</text>
+            <text x="14" y="94" fill="#f8fafc" font-size="12" text-anchor="start">Support is easily known</text>
+            <text x="14" y="116" fill="#f8fafc" font-size="12" text-anchor="start">Shows number of spaces</text>
+            <text x="14" y="138" fill="#f8fafc" font-size="12" text-anchor="start">Design for each class</text>
+            </g>
+            <g transform="translate(548, 458)">
+            <rect width="252" height="146" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">DEMERITS: DOES NOT SHOW</text>
+            <text x="14" y="50" fill="#f8fafc" font-size="12" text-anchor="start">Condition of abutments</text>
+            <text x="14" y="72" fill="#f8fafc" font-size="12" text-anchor="start">Hard and soft tissues</text>
+            <text x="14" y="94" fill="#f8fafc" font-size="12" text-anchor="start">Position of each tooth</text>
+            <text x="14" y="116" fill="#f8fafc" font-size="12" text-anchor="start">Occlusion</text>
+            <text x="14" y="138" fill="#f8fafc" font-size="12" text-anchor="start">Number of missing teeth</text>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch20_applegate_rules" in ch_id:
+        return '''<svg viewBox="0 0 820 640" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="640" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">APPLEGATE'S RULES AND CLASSES V, VI (TPR p1053-1067; TP2 p292-293)</text>
+            <g transform="translate(20, 46)">
+            <rect width="252" height="188" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CLASS I MOD 1</text>
+            <path d="M65.3 133.1 L69.0 112.9 L74.5 95.4 L80.9 80.7 L90.1 67.8 L103.0 58.6 L117.7 54.0 L134.3 54.0 L149.0 58.6 L161.9 67.8 L171.1 80.7 L177.5 95.4 L183.0 112.9 L186.7 133.1" fill="none" stroke="#7f1d3a" stroke-width="24.84" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M65.3 133.1 L69.0 112.9" fill="none" stroke="#fecaca" stroke-width="15.64" stroke-linecap="round" stroke-linejoin="round" /><path d="M65.3 133.1 L69.0 112.9" fill="none" stroke="#ef4444" stroke-width="13.34" stroke-linecap="round" stroke-linejoin="round" /><path d="M183.0 112.9 L186.7 133.1" fill="none" stroke="#fecaca" stroke-width="15.64" stroke-linecap="round" stroke-linejoin="round" /><path d="M183.0 112.9 L186.7 133.1" fill="none" stroke="#ef4444" stroke-width="13.34" stroke-linecap="round" stroke-linejoin="round" /><path d="M103.0 58.6 L117.7 54.0 L134.3 54.0 L149.0 58.6" fill="none" stroke="#fecaca" stroke-width="15.64" stroke-linecap="round" stroke-linejoin="round" /><path d="M103.0 58.6 L117.7 54.0 L134.3 54.0 L149.0 58.6" fill="none" stroke="#ef4444" stroke-width="13.34" stroke-linecap="round" stroke-linejoin="round" /><rect x="67.7" y="88.6" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="74.1" y="73.9" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="83.3" y="61.0" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="155.1" y="61.0" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="164.3" y="73.9" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="170.7" y="88.6" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="126.0" y="170" fill="#f8fafc" font-size="12" text-anchor="middle">Both ends free, one extra space</text>
+            
+            </g>
+            <g transform="translate(284, 46)">
+            <rect width="252" height="188" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CLASS II MOD 1</text>
+            <path d="M65.3 133.1 L69.0 112.9 L74.5 95.4 L80.9 80.7 L90.1 67.8 L103.0 58.6 L117.7 54.0 L134.3 54.0 L149.0 58.6 L161.9 67.8 L171.1 80.7 L177.5 95.4 L183.0 112.9 L186.7 133.1" fill="none" stroke="#7f1d3a" stroke-width="24.84" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M183.0 112.9 L186.7 133.1" fill="none" stroke="#fecaca" stroke-width="15.64" stroke-linecap="round" stroke-linejoin="round" /><path d="M183.0 112.9 L186.7 133.1" fill="none" stroke="#ef4444" stroke-width="13.34" stroke-linecap="round" stroke-linejoin="round" /><path d="M74.5 95.4 L80.9 80.7" fill="none" stroke="#fecaca" stroke-width="15.64" stroke-linecap="round" stroke-linejoin="round" /><path d="M74.5 95.4 L80.9 80.7" fill="none" stroke="#ef4444" stroke-width="13.34" stroke-linecap="round" stroke-linejoin="round" /><rect x="56.4" y="124.2" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="60.1" y="104.0" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="83.3" y="61.0" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="96.7" y="52.3" width="12.7" height="12.7" rx="4.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="110.5" y="46.8" width="14.4" height="14.4" rx="4.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="127.1" y="46.8" width="14.4" height="14.4" rx="4.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="142.7" y="52.3" width="12.7" height="12.7" rx="4.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="155.1" y="61.0" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="164.3" y="73.9" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="170.7" y="88.6" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="126.0" y="170" fill="#f8fafc" font-size="12" text-anchor="middle">One end free, one extra space</text>
+            
+            </g>
+            <g transform="translate(548, 46)">
+            <rect width="252" height="188" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CLASS III MOD 2</text>
+            <path d="M65.3 133.1 L69.0 112.9 L74.5 95.4 L80.9 80.7 L90.1 67.8 L103.0 58.6 L117.7 54.0 L134.3 54.0 L149.0 58.6 L161.9 67.8 L171.1 80.7 L177.5 95.4 L183.0 112.9 L186.7 133.1" fill="none" stroke="#7f1d3a" stroke-width="24.84" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M177.5 95.4 L183.0 112.9" fill="none" stroke="#fecaca" stroke-width="15.64" stroke-linecap="round" stroke-linejoin="round" /><path d="M177.5 95.4 L183.0 112.9" fill="none" stroke="#ef4444" stroke-width="13.34" stroke-linecap="round" stroke-linejoin="round" /><circle cx="74.5" cy="95.4" r="7.4" fill="#ef4444" stroke="#fecaca" stroke-width="1"/><circle cx="103.0" cy="58.6" r="7.4" fill="#ef4444" stroke="#fecaca" stroke-width="1"/><rect x="56.4" y="124.2" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="60.1" y="104.0" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="74.1" y="73.9" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="83.3" y="61.0" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="110.5" y="46.8" width="14.4" height="14.4" rx="4.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="127.1" y="46.8" width="14.4" height="14.4" rx="4.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="142.7" y="52.3" width="12.7" height="12.7" rx="4.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="155.1" y="61.0" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="164.3" y="73.9" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="177.8" y="124.2" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="126.0" y="170" fill="#f8fafc" font-size="12" text-anchor="middle">Bounded, two extra spaces</text>
+            
+            </g>
+            <g transform="translate(20, 244)">
+            <rect width="252" height="200" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CLASS V</text>
+            <path d="M65.3 133.1 L69.0 112.9 L74.5 95.4 L80.9 80.7 L90.1 67.8 L103.0 58.6 L117.7 54.0 L134.3 54.0 L149.0 58.6 L161.9 67.8 L171.1 80.7 L177.5 95.4 L183.0 112.9 L186.7 133.1" fill="none" stroke="#7f1d3a" stroke-width="24.84" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M161.9 67.8 L171.1 80.7 L177.5 95.4 L183.0 112.9" fill="none" stroke="#fecaca" stroke-width="15.64" stroke-linecap="round" stroke-linejoin="round" /><path d="M161.9 67.8 L171.1 80.7 L177.5 95.4 L183.0 112.9" fill="none" stroke="#ef4444" stroke-width="13.34" stroke-linecap="round" stroke-linejoin="round" /><rect x="56.4" y="124.2" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="60.1" y="104.0" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="67.7" y="88.6" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="74.1" y="73.9" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="83.3" y="61.0" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="96.7" y="52.3" width="12.7" height="12.7" rx="4.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="110.5" y="46.8" width="14.4" height="14.4" rx="4.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="127.1" y="46.8" width="14.4" height="14.4" rx="4.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="142.7" y="52.3" width="12.7" height="12.7" rx="4.1" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/><rect x="177.8" y="124.2" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="126.0" y="168" fill="#f8fafc" font-size="12" text-anchor="middle">Long space, weak front abutment</text>
+            <text x="126.0" y="186" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Yellow tooth gives no support</text>
+            </g>
+            <g transform="translate(284, 244)">
+            <rect width="252" height="200" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CLASS VI</text>
+            <path d="M65.3 133.1 L69.0 112.9 L74.5 95.4 L80.9 80.7 L90.1 67.8 L103.0 58.6 L117.7 54.0 L134.3 54.0 L149.0 58.6 L161.9 67.8 L171.1 80.7 L177.5 95.4 L183.0 112.9 L186.7 133.1" fill="none" stroke="#7f1d3a" stroke-width="24.84" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><circle cx="177.5" cy="95.4" r="7.4" fill="#ef4444" stroke="#fecaca" stroke-width="1"/><rect x="56.4" y="124.2" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="60.1" y="104.0" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="67.7" y="88.6" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="74.1" y="73.9" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="83.3" y="61.0" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="96.7" y="52.3" width="12.7" height="12.7" rx="4.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="110.5" y="46.8" width="14.4" height="14.4" rx="4.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="127.1" y="46.8" width="14.4" height="14.4" rx="4.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="142.7" y="52.3" width="12.7" height="12.7" rx="4.1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="155.1" y="61.0" width="13.5" height="13.5" rx="4.4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="164.3" y="73.9" width="13.5" height="13.5" rx="4.4" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.2"/><rect x="174.2" y="104.0" width="17.8" height="17.8" rx="5.8" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.2"/><rect x="177.8" y="124.2" width="17.8" height="17.8" rx="5.8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="126.0" y="168" fill="#f8fafc" font-size="12" text-anchor="middle">Strong abutments on both sides</text>
+            <text x="126.0" y="186" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Fully tooth borne; young adult</text>
+            </g>
+            <g transform="translate(548, 244)">
+            <rect width="252" height="200" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">SWENSON, 1955</text>
+            <text x="14" y="54" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">I</text>
+            <text x="44" y="54" fill="#f8fafc" font-size="12" text-anchor="start">One free end</text>
+            <text x="14" y="80" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">II</text>
+            <text x="44" y="80" fill="#f8fafc" font-size="12" text-anchor="start">Two free ends</text>
+            <text x="14" y="106" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">III</text>
+            <text x="44" y="106" fill="#f8fafc" font-size="12" text-anchor="start">Bounded posterior space</text>
+            <text x="14" y="132" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">IV</text>
+            <text x="44" y="132" fill="#f8fafc" font-size="12" text-anchor="start">Five or more anteriors lost</text>
+            <text x="14" y="160" fill="#a7f3d0" font-size="12" text-anchor="start" font-weight="700">Extra spaces: A, P or AP</text>
+            <text x="14" y="180" fill="#fca5a5" font-size="12" text-anchor="start" font-weight="700">I and II are reverse of Kennedy</text>
+            </g>
+            <g transform="translate(20, 454)">
+            <rect width="780" height="174" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">EIGHT RULES</text>
+            <circle cx="34" cy="54" r="11" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="34" y="58" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">1</text>
+            <text x="54" y="58" fill="#f8fafc" font-size="12.5" text-anchor="start">Classify after extractions</text>
+            <circle cx="34" cy="84" r="11" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="34" y="88" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">2</text>
+            <text x="54" y="88" fill="#f8fafc" font-size="12.5" text-anchor="start">Third molar missing, not replaced: ignore</text>
+            <circle cx="34" cy="114" r="11" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="34" y="118" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">3</text>
+            <text x="54" y="118" fill="#f8fafc" font-size="12.5" text-anchor="start">Third molar as abutment: count it</text>
+            <circle cx="34" cy="144" r="11" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="34" y="148" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">4</text>
+            <text x="54" y="148" fill="#f8fafc" font-size="12.5" text-anchor="start">Second molar not replaced: ignore</text>
+            <circle cx="424" cy="54" r="11" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="424" y="58" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">5</text>
+            <text x="444" y="58" fill="#f8fafc" font-size="12.5" text-anchor="start">Most posterior space decides the class</text>
+            <circle cx="424" cy="84" r="11" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="424" y="88" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">6</text>
+            <text x="444" y="88" fill="#f8fafc" font-size="12.5" text-anchor="start">Other spaces are modifications</text>
+            <circle cx="424" cy="114" r="11" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="424" y="118" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">7</text>
+            <text x="444" y="118" fill="#f8fafc" font-size="12.5" text-anchor="start">Count spaces, not missing teeth</text>
+            <circle cx="424" cy="144" r="11" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="424" y="148" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">8</text>
+            <text x="444" y="148" fill="#f8fafc" font-size="12.5" text-anchor="start">Class IV has no modification</text>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch20_support_based_systems" in ch_id:
+        return '''<svg viewBox="0 0 820 692" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="692" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">SYSTEMS BASED ON SUPPORT (TPR p1071-1104; TP2 p293-307)</text>
+            <g transform="translate(20, 46)">
+            <rect width="188" height="184" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="94.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">BAILYN P I</text>
+            <path d="M39.9 124.5 L43.2 106.5 L48.1 90.9 L53.8 77.8 L62.0 66.3 L73.5 58.1 L86.6 54.0 L101.4 54.0 L114.5 58.1 L126.0 66.3 L134.2 77.8 L139.9 90.9 L144.8 106.5 L148.1 124.5" fill="none" stroke="#7f1d3a" stroke-width="22.139999999999997" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M139.9 90.9 L144.8 106.5" fill="none" stroke="#fecaca" stroke-width="13.94" stroke-linecap="round" stroke-linejoin="round" /><path d="M139.9 90.9 L144.8 106.5" fill="none" stroke="#ef4444" stroke-width="11.889999999999999" stroke-linecap="round" stroke-linejoin="round" /><rect x="32.0" y="116.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="35.2" y="98.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="42.0" y="84.9" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="47.8" y="71.7" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="56.0" y="60.3" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="67.8" y="52.4" width="11.3" height="11.3" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="80.2" y="47.6" width="12.8" height="12.8" rx="4.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="95.0" y="47.6" width="12.8" height="12.8" rx="4.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="108.8" y="52.4" width="11.3" height="11.3" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="119.9" y="60.3" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="128.1" y="71.7" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="140.2" y="116.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="94.0" y="152" fill="#f8fafc" font-size="12" text-anchor="middle">Bounded, up to 3</text>
+            <text x="94.0" y="170" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Tooth</text>
+            </g>
+            <g transform="translate(217, 46)">
+            <rect width="188" height="184" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="94.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">BAILYN P II</text>
+            <path d="M39.9 124.5 L43.2 106.5 L48.1 90.9 L53.8 77.8 L62.0 66.3 L73.5 58.1 L86.6 54.0 L101.4 54.0 L114.5 58.1 L126.0 66.3 L134.2 77.8 L139.9 90.9 L144.8 106.5 L148.1 124.5" fill="none" stroke="#7f1d3a" stroke-width="22.139999999999997" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M139.9 90.9 L144.8 106.5 L148.1 124.5" fill="none" stroke="#fecaca" stroke-width="13.94" stroke-linecap="round" stroke-linejoin="round" /><path d="M139.9 90.9 L144.8 106.5 L148.1 124.5" fill="none" stroke="#ef4444" stroke-width="11.889999999999999" stroke-linecap="round" stroke-linejoin="round" /><rect x="32.0" y="116.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="35.2" y="98.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="42.0" y="84.9" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="47.8" y="71.7" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="56.0" y="60.3" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="67.8" y="52.4" width="11.3" height="11.3" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="80.2" y="47.6" width="12.8" height="12.8" rx="4.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="95.0" y="47.6" width="12.8" height="12.8" rx="4.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="108.8" y="52.4" width="11.3" height="11.3" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="119.9" y="60.3" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="128.1" y="71.7" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="94.0" y="152" fill="#f8fafc" font-size="12" text-anchor="middle">Free end</text>
+            <text x="94.0" y="170" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Tooth-tissue</text>
+            </g>
+            <g transform="translate(414, 46)">
+            <rect width="188" height="184" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="94.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">BAILYN P III</text>
+            <path d="M39.9 124.5 L43.2 106.5 L48.1 90.9 L53.8 77.8 L62.0 66.3 L73.5 58.1 L86.6 54.0 L101.4 54.0 L114.5 58.1 L126.0 66.3 L134.2 77.8 L139.9 90.9 L144.8 106.5 L148.1 124.5" fill="none" stroke="#7f1d3a" stroke-width="22.139999999999997" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M126.0 66.3 L134.2 77.8 L139.9 90.9 L144.8 106.5" fill="none" stroke="#fecaca" stroke-width="13.94" stroke-linecap="round" stroke-linejoin="round" /><path d="M126.0 66.3 L134.2 77.8 L139.9 90.9 L144.8 106.5" fill="none" stroke="#ef4444" stroke-width="11.889999999999999" stroke-linecap="round" stroke-linejoin="round" /><rect x="32.0" y="116.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="35.2" y="98.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="42.0" y="84.9" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="47.8" y="71.7" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="56.0" y="60.3" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="67.8" y="52.4" width="11.3" height="11.3" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="80.2" y="47.6" width="12.8" height="12.8" rx="4.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="95.0" y="47.6" width="12.8" height="12.8" rx="4.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="108.8" y="52.4" width="11.3" height="11.3" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="140.2" y="116.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="94.0" y="152" fill="#f8fafc" font-size="12" text-anchor="middle">Bounded, over 3</text>
+            <text x="94.0" y="170" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Tooth-tissue</text>
+            </g>
+            <g transform="translate(611, 46)">
+            <rect width="189" height="184" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="94.5" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">BAILYN A I, P II</text>
+            <path d="M40.4 124.5 L43.7 106.5 L48.6 90.9 L54.3 77.8 L62.5 66.3 L74.0 58.1 L87.1 54.0 L101.9 54.0 L115.0 58.1 L126.5 66.3 L134.7 77.8 L140.4 90.9 L145.3 106.5 L148.6 124.5" fill="none" stroke="#7f1d3a" stroke-width="22.139999999999997" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M87.1 54.0 L101.9 54.0" fill="none" stroke="#fecaca" stroke-width="13.94" stroke-linecap="round" stroke-linejoin="round" /><path d="M87.1 54.0 L101.9 54.0" fill="none" stroke="#ef4444" stroke-width="11.889999999999999" stroke-linecap="round" stroke-linejoin="round" /><path d="M140.4 90.9 L145.3 106.5 L148.6 124.5" fill="none" stroke="#fecaca" stroke-width="13.94" stroke-linecap="round" stroke-linejoin="round" /><path d="M140.4 90.9 L145.3 106.5 L148.6 124.5" fill="none" stroke="#ef4444" stroke-width="11.889999999999999" stroke-linecap="round" stroke-linejoin="round" /><rect x="32.5" y="116.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="35.7" y="98.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="42.5" y="84.9" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="48.3" y="71.7" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="56.5" y="60.3" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="68.3" y="52.4" width="11.3" height="11.3" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="109.3" y="52.4" width="11.3" height="11.3" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="120.4" y="60.3" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="128.6" y="71.7" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="94.5" y="152" fill="#f8fafc" font-size="12" text-anchor="middle">A anterior, P posterior</text>
+            <text x="94.5" y="170" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Written together</text>
+            </g>
+            <g transform="translate(20, 240)">
+            <rect width="780" height="306" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">WHAT CLASS I, II, III MEAN</text>
+            <text x="265" y="48" fill="#7dd3fc" font-size="12.5" text-anchor="middle" font-weight="700">Class I</text>
+            <text x="465" y="48" fill="#7dd3fc" font-size="12.5" text-anchor="middle" font-weight="700">Class II</text>
+            <text x="665" y="48" fill="#7dd3fc" font-size="12.5" text-anchor="middle" font-weight="700">Class III</text>
+            <text x="14" y="72" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Bailyn</text>
+            <text x="14" y="88" fill="#cbd5e1" font-size="12" text-anchor="start">1928</text>
+            <rect x="170" y="58" width="190" height="36" rx="7" fill="#0c4a6e" stroke="#94a3b8" stroke-width="1.5"/><text x="265.0" y="80.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Tooth</text>
+            <rect x="370" y="58" width="190" height="36" rx="7" fill="#5b21b6" stroke="#94a3b8" stroke-width="1.5"/><text x="465.0" y="80.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Free end: both</text>
+            <rect x="570" y="58" width="190" height="36" rx="7" fill="#5b21b6" stroke="#94a3b8" stroke-width="1.5"/><text x="665.0" y="80.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Long space: both</text>
+            <text x="14" y="120" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Neurohr</text>
+            <text x="14" y="136" fill="#cbd5e1" font-size="12" text-anchor="start">1939</text>
+            <rect x="170" y="106" width="190" height="36" rx="7" fill="#0c4a6e" stroke="#94a3b8" stroke-width="1.5"/><text x="265.0" y="128.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Tooth</text>
+            <rect x="370" y="106" width="190" height="36" rx="7" fill="#5b21b6" stroke="#94a3b8" stroke-width="1.5"/><text x="465.0" y="128.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Tooth and tissue</text>
+            <rect x="570" y="106" width="190" height="36" rx="7" fill="#7f1d1d" stroke="#94a3b8" stroke-width="1.5"/><text x="665.0" y="128.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Tissue</text>
+            <text x="14" y="168" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Beckett</text>
+            <text x="14" y="184" fill="#cbd5e1" font-size="12" text-anchor="start">1953 (TPR)</text>
+            <rect x="170" y="154" width="190" height="36" rx="7" fill="#0c4a6e" stroke="#94a3b8" stroke-width="1.5"/><text x="265.0" y="176.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Tooth</text>
+            <rect x="370" y="154" width="190" height="36" rx="7" fill="#7f1d1d" stroke="#94a3b8" stroke-width="1.5"/><text x="465.0" y="176.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Mucosa</text>
+            <rect x="570" y="154" width="190" height="36" rx="7" fill="#5b21b6" stroke="#94a3b8" stroke-width="1.5"/><text x="665.0" y="176.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Weak abutments</text>
+            <text x="14" y="216" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Craddock</text>
+            <text x="14" y="232" fill="#cbd5e1" font-size="12" text-anchor="start">1954 (TP2)</text>
+            <rect x="170" y="202" width="190" height="36" rx="7" fill="#0c4a6e" stroke="#94a3b8" stroke-width="1.5"/><text x="265.0" y="224.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Tooth, both ends</text>
+            <rect x="370" y="202" width="190" height="36" rx="7" fill="#7f1d1d" stroke="#94a3b8" stroke-width="1.5"/><text x="465.0" y="224.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Soft tissue</text>
+            <rect x="570" y="202" width="190" height="36" rx="7" fill="#5b21b6" stroke="#94a3b8" stroke-width="1.5"/><text x="665.0" y="224.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Tooth at one end</text>
+            <text x="14" y="264" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Osborne, Lammie</text>
+            <text x="14" y="280" fill="#cbd5e1" font-size="12" text-anchor="start">1974 (TP2)</text>
+            <rect x="170" y="250" width="190" height="36" rx="7" fill="#7f1d1d" stroke="#94a3b8" stroke-width="1.5"/><text x="265.0" y="272.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Mucosa</text>
+            <rect x="370" y="250" width="190" height="36" rx="7" fill="#0c4a6e" stroke="#94a3b8" stroke-width="1.5"/><text x="465.0" y="272.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Tooth</text>
+            <rect x="570" y="250" width="190" height="36" rx="7" fill="#5b21b6" stroke="#94a3b8" stroke-width="1.5"/><text x="665.0" y="272.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Combination</text>
+            </g>
+            <g transform="translate(20, 556)">
+            <rect width="780" height="124" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">GODFREY, 1951: NO MODIFICATIONS</text>
+            <rect x="14" y="38" width="180" height="46" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="104.0" y="58.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">A: anterior</text><text x="104.0" y="74.0" fill="#f8fafc" font-size="12" text-anchor="middle">tooth-borne, 4-5 teeth</text>
+            <rect x="204" y="38" width="180" height="46" rx="7" fill="#7f1d1d" stroke="#38bdf8" stroke-width="1.5"/><text x="294.0" y="58.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">B: anterior</text><text x="294.0" y="74.0" fill="#f8fafc" font-size="12" text-anchor="middle">mucosa-borne, 5-6 teeth</text>
+            <rect x="394" y="38" width="180" height="46" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/><text x="484.0" y="58.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">C: posterior</text><text x="484.0" y="74.0" fill="#f8fafc" font-size="12" text-anchor="middle">tooth-borne, 2-3 teeth</text>
+            <rect x="584" y="38" width="182" height="46" rx="7" fill="#7f1d1d" stroke="#38bdf8" stroke-width="1.5"/><text x="675.0" y="58.0" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">D: posterior</text><text x="675.0" y="74.0" fill="#f8fafc" font-size="12" text-anchor="middle">mucosa-borne, 1-4 teeth</text>
+            <text x="390" y="108" fill="#cbd5e1" font-size="12" text-anchor="middle">Blue: tooth support. Red: tissue support. Purple: both.</text>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch20_position_based_systems" in ch_id:
+        return '''<svg viewBox="0 0 820 696" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="696" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">SYSTEMS BASED ON POSITION (TPR p1067-1110; TP2 p290-307)</text>
+            <g transform="translate(20, 46)">
+            <rect width="188" height="196" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="94.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CUMMER: DIAGONAL</text>
+            <path d="M39.9 124.5 L43.2 106.5 L48.1 90.9 L53.8 77.8 L62.0 66.3 L73.5 58.1 L86.6 54.0 L101.4 54.0 L114.5 58.1 L126.0 66.3 L134.2 77.8 L139.9 90.9 L144.8 106.5 L148.1 124.5" fill="none" stroke="#7f1d3a" stroke-width="22.139999999999997" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M134.2 77.8 L139.9 90.9 L144.8 106.5 L148.1 124.5" fill="none" stroke="#fecaca" stroke-width="13.94" stroke-linecap="round" stroke-linejoin="round" /><path d="M134.2 77.8 L139.9 90.9 L144.8 106.5 L148.1 124.5" fill="none" stroke="#ef4444" stroke-width="11.889999999999999" stroke-linecap="round" stroke-linejoin="round" /><rect x="32.0" y="116.6" width="15.8" height="15.8" rx="5.2" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.2"/><rect x="35.2" y="98.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="42.0" y="84.9" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="47.8" y="71.7" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="56.0" y="60.3" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="67.8" y="52.4" width="11.3" height="11.3" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="80.2" y="47.6" width="12.8" height="12.8" rx="4.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="95.0" y="47.6" width="12.8" height="12.8" rx="4.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="108.8" y="52.4" width="11.3" height="11.3" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="119.9" y="60.3" width="12.1" height="12.1" rx="3.9" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.2"/><path d="M39.9 124.5 L126.0 66.3" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-dasharray="6 4" />
+            <text x="94.0" y="164" fill="#f8fafc" font-size="12" text-anchor="middle">Two retainers,</text>
+            <text x="94.0" y="182" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">diagonally opposite</text>
+            </g>
+            <g transform="translate(217, 46)">
+            <rect width="188" height="196" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="94.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">DIAMETRIC</text>
+            <path d="M39.9 124.5 L43.2 106.5 L48.1 90.9 L53.8 77.8 L62.0 66.3 L73.5 58.1 L86.6 54.0 L101.4 54.0 L114.5 58.1 L126.0 66.3 L134.2 77.8 L139.9 90.9 L144.8 106.5 L148.1 124.5" fill="none" stroke="#7f1d3a" stroke-width="22.139999999999997" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M62.0 66.3 L73.5 58.1 L86.6 54.0 L101.4 54.0 L114.5 58.1 L126.0 66.3" fill="none" stroke="#fecaca" stroke-width="13.94" stroke-linecap="round" stroke-linejoin="round" /><path d="M62.0 66.3 L73.5 58.1 L86.6 54.0 L101.4 54.0 L114.5 58.1 L126.0 66.3" fill="none" stroke="#ef4444" stroke-width="11.889999999999999" stroke-linecap="round" stroke-linejoin="round" /><rect x="32.0" y="116.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="35.2" y="98.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="42.0" y="84.9" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="47.8" y="71.7" width="12.1" height="12.1" rx="3.9" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.2"/><rect x="128.1" y="71.7" width="12.1" height="12.1" rx="3.9" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.2"/><rect x="133.9" y="84.9" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="136.9" y="98.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="140.2" y="116.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><path d="M53.8 77.8 L134.2 77.8" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-dasharray="6 4" />
+            <text x="94.0" y="164" fill="#f8fafc" font-size="12" text-anchor="middle">Two retainers,</text>
+            <text x="94.0" y="182" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">straight across</text>
+            </g>
+            <g transform="translate(414, 46)">
+            <rect width="188" height="196" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="94.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">UNILATERAL</text>
+            <path d="M39.9 124.5 L43.2 106.5 L48.1 90.9 L53.8 77.8 L62.0 66.3 L73.5 58.1 L86.6 54.0 L101.4 54.0 L114.5 58.1 L126.0 66.3 L134.2 77.8 L139.9 90.9 L144.8 106.5 L148.1 124.5" fill="none" stroke="#7f1d3a" stroke-width="22.139999999999997" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M139.9 90.9 L144.8 106.5" fill="none" stroke="#fecaca" stroke-width="13.94" stroke-linecap="round" stroke-linejoin="round" /><path d="M139.9 90.9 L144.8 106.5" fill="none" stroke="#ef4444" stroke-width="11.889999999999999" stroke-linecap="round" stroke-linejoin="round" /><rect x="32.0" y="116.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="35.2" y="98.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="42.0" y="84.9" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="47.8" y="71.7" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="56.0" y="60.3" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="67.8" y="52.4" width="11.3" height="11.3" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="80.2" y="47.6" width="12.8" height="12.8" rx="4.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="95.0" y="47.6" width="12.8" height="12.8" rx="4.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="108.8" y="52.4" width="11.3" height="11.3" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="119.9" y="60.3" width="12.1" height="12.1" rx="3.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="128.1" y="71.7" width="12.1" height="12.1" rx="3.9" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.2"/><rect x="140.2" y="116.6" width="15.8" height="15.8" rx="5.2" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.2"/><path d="M134.2 77.8 L148.1 124.5" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-dasharray="6 4" />
+            <text x="94.0" y="164" fill="#f8fafc" font-size="12" text-anchor="middle">Same side;</text>
+            <text x="94.0" y="182" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">most designs</text>
+            </g>
+            <g transform="translate(611, 46)">
+            <rect width="189" height="196" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="94.5" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MULTILATERAL</text>
+            <path d="M40.4 124.5 L43.7 106.5 L48.6 90.9 L54.3 77.8 L62.5 66.3 L74.0 58.1 L87.1 54.0 L101.9 54.0 L115.0 58.1 L126.5 66.3 L134.7 77.8 L140.4 90.9 L145.3 106.5 L148.6 124.5" fill="none" stroke="#7f1d3a" stroke-width="22.139999999999997" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M54.3 77.8 L62.5 66.3 L74.0 58.1" fill="none" stroke="#fecaca" stroke-width="13.94" stroke-linecap="round" stroke-linejoin="round" /><path d="M54.3 77.8 L62.5 66.3 L74.0 58.1" fill="none" stroke="#ef4444" stroke-width="11.889999999999999" stroke-linecap="round" stroke-linejoin="round" /><path d="M115.0 58.1 L126.5 66.3 L134.7 77.8" fill="none" stroke="#fecaca" stroke-width="13.94" stroke-linecap="round" stroke-linejoin="round" /><path d="M115.0 58.1 L126.5 66.3 L134.7 77.8" fill="none" stroke="#ef4444" stroke-width="11.889999999999999" stroke-linecap="round" stroke-linejoin="round" /><rect x="32.5" y="116.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="35.7" y="98.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="42.5" y="84.9" width="12.1" height="12.1" rx="3.9" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.2"/><rect x="80.7" y="47.6" width="12.8" height="12.8" rx="4.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="95.5" y="47.6" width="12.8" height="12.8" rx="4.2" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.2"/><rect x="134.4" y="84.9" width="12.1" height="12.1" rx="3.9" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.2"/><rect x="137.4" y="98.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="140.7" y="116.6" width="15.8" height="15.8" rx="5.2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><path d="M48.6 90.9 L140.4 90.9 L101.9 54.0 L48.6 90.9" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-dasharray="6 4" />
+            <text x="94.5" y="164" fill="#f8fafc" font-size="12" text-anchor="middle">Three or more:</text>
+            <text x="94.5" y="182" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">triangle or square</text>
+            </g>
+            <g transform="translate(20, 252)">
+            <rect width="780" height="206" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">SKINNER: 131,072 COMBINATIONS</text>
+            <text x="80" y="48" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Class I</text>
+            <path d="M28.5 135.1 L31.6 117.9 L36.3 103.1 L41.8 90.6 L49.6 79.7 L60.5 71.9 L73.0 68.0 L87.0 68.0 L99.5 71.9 L110.4 79.7 L118.2 90.6 L123.7 103.1 L128.4 117.9 L131.5 135.1" fill="none" stroke="#7f1d3a" stroke-width="21.060000000000002" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M118.2 90.6 L123.7 103.1" fill="none" stroke="#fecaca" stroke-width="13.26" stroke-linecap="round" stroke-linejoin="round" /><path d="M118.2 90.6 L123.7 103.1" fill="none" stroke="#ef4444" stroke-width="11.31" stroke-linecap="round" stroke-linejoin="round" /><rect x="21.0" y="127.5" width="15.1" height="15.1" rx="4.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="24.1" y="110.4" width="15.1" height="15.1" rx="4.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="30.6" y="97.4" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="36.0" y="84.9" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="43.8" y="74.0" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="55.1" y="66.5" width="10.8" height="10.8" rx="3.5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="66.9" y="61.9" width="12.2" height="12.2" rx="4.0" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="80.9" y="61.9" width="12.2" height="12.2" rx="4.0" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="94.1" y="66.5" width="10.8" height="10.8" rx="3.5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="104.7" y="74.0" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="120.8" y="110.4" width="15.1" height="15.1" rx="4.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="123.9" y="127.5" width="15.1" height="15.1" rx="4.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="80" y="176" fill="#a7f3d0" font-size="13" text-anchor="middle" font-weight="700">14%</text>
+            <text x="80" y="194" fill="#f8fafc" font-size="12" text-anchor="middle">teeth both sides</text>
+            <text x="235" y="48" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Class II</text>
+            <path d="M183.5 135.1 L186.6 117.9 L191.3 103.1 L196.8 90.6 L204.6 79.7 L215.5 71.9 L228.0 68.0 L242.0 68.0 L254.5 71.9 L265.4 79.7 L273.2 90.6 L278.7 103.1 L283.4 117.9 L286.5 135.1" fill="none" stroke="#7f1d3a" stroke-width="21.060000000000002" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M204.6 79.7 L215.5 71.9 L228.0 68.0 L242.0 68.0 L254.5 71.9 L265.4 79.7" fill="none" stroke="#fecaca" stroke-width="13.26" stroke-linecap="round" stroke-linejoin="round" /><path d="M204.6 79.7 L215.5 71.9 L228.0 68.0 L242.0 68.0 L254.5 71.9 L265.4 79.7" fill="none" stroke="#ef4444" stroke-width="11.31" stroke-linecap="round" stroke-linejoin="round" /><rect x="176.0" y="127.5" width="15.1" height="15.1" rx="4.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="179.1" y="110.4" width="15.1" height="15.1" rx="4.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="185.6" y="97.4" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="191.0" y="84.9" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="267.5" y="84.9" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="272.9" y="97.4" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="275.8" y="110.4" width="15.1" height="15.1" rx="4.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="278.9" y="127.5" width="15.1" height="15.1" rx="4.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="235" y="176" fill="#a7f3d0" font-size="13" text-anchor="middle" font-weight="700">8.5%</text>
+            <text x="235" y="194" fill="#f8fafc" font-size="12" text-anchor="middle">teeth behind</text>
+            <text x="390" y="48" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Class III</text>
+            <path d="M338.5 135.1 L341.6 117.9 L346.3 103.1 L351.8 90.6 L359.6 79.7 L370.5 71.9 L383.0 68.0 L397.0 68.0 L409.5 71.9 L420.4 79.7 L428.2 90.6 L433.7 103.1 L438.4 117.9 L441.5 135.1" fill="none" stroke="#7f1d3a" stroke-width="21.060000000000002" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M338.5 135.1 L341.6 117.9 L346.3 103.1" fill="none" stroke="#fecaca" stroke-width="13.26" stroke-linecap="round" stroke-linejoin="round" /><path d="M338.5 135.1 L341.6 117.9 L346.3 103.1" fill="none" stroke="#ef4444" stroke-width="11.31" stroke-linecap="round" stroke-linejoin="round" /><path d="M433.7 103.1 L438.4 117.9 L441.5 135.1" fill="none" stroke="#fecaca" stroke-width="13.26" stroke-linecap="round" stroke-linejoin="round" /><path d="M433.7 103.1 L438.4 117.9 L441.5 135.1" fill="none" stroke="#ef4444" stroke-width="11.31" stroke-linecap="round" stroke-linejoin="round" /><rect x="346.0" y="84.9" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="353.8" y="74.0" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="365.1" y="66.5" width="10.8" height="10.8" rx="3.5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="376.9" y="61.9" width="12.2" height="12.2" rx="4.0" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="390.9" y="61.9" width="12.2" height="12.2" rx="4.0" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="404.1" y="66.5" width="10.8" height="10.8" rx="3.5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="414.7" y="74.0" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="422.5" y="84.9" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="390" y="176" fill="#a7f3d0" font-size="13" text-anchor="middle" font-weight="700">72%</text>
+            <text x="390" y="194" fill="#f8fafc" font-size="12" text-anchor="middle">teeth in front</text>
+            <text x="545" y="48" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Class IV</text>
+            <path d="M493.5 135.1 L496.6 117.9 L501.3 103.1 L506.8 90.6 L514.6 79.7 L525.5 71.9 L538.0 68.0 L552.0 68.0 L564.5 71.9 L575.4 79.7 L583.2 90.6 L588.7 103.1 L593.4 117.9 L596.5 135.1" fill="none" stroke="#7f1d3a" stroke-width="21.060000000000002" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M493.5 135.1 L496.6 117.9" fill="none" stroke="#fecaca" stroke-width="13.26" stroke-linecap="round" stroke-linejoin="round" /><path d="M493.5 135.1 L496.6 117.9" fill="none" stroke="#ef4444" stroke-width="11.31" stroke-linecap="round" stroke-linejoin="round" /><path d="M593.4 117.9 L596.5 135.1" fill="none" stroke="#fecaca" stroke-width="13.26" stroke-linecap="round" stroke-linejoin="round" /><path d="M593.4 117.9 L596.5 135.1" fill="none" stroke="#ef4444" stroke-width="11.31" stroke-linecap="round" stroke-linejoin="round" /><path d="M525.5 71.9 L538.0 68.0 L552.0 68.0 L564.5 71.9" fill="none" stroke="#fecaca" stroke-width="13.26" stroke-linecap="round" stroke-linejoin="round" /><path d="M525.5 71.9 L538.0 68.0 L552.0 68.0 L564.5 71.9" fill="none" stroke="#ef4444" stroke-width="11.31" stroke-linecap="round" stroke-linejoin="round" /><rect x="495.6" y="97.4" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="501.0" y="84.9" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="508.8" y="74.0" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="569.7" y="74.0" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="577.5" y="84.9" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="582.9" y="97.4" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="545" y="176" fill="#a7f3d0" font-size="13" text-anchor="middle" font-weight="700">3%</text>
+            <text x="545" y="194" fill="#f8fafc" font-size="12" text-anchor="middle">base both ends</text>
+            <text x="700" y="48" fill="#fbbf24" font-size="12.5" text-anchor="middle" font-weight="700">Class V</text>
+            <path d="M648.5 135.1 L651.6 117.9 L656.3 103.1 L661.8 90.6 L669.6 79.7 L680.5 71.9 L693.0 68.0 L707.0 68.0 L719.5 71.9 L730.4 79.7 L738.2 90.6 L743.7 103.1 L748.4 117.9 L751.5 135.1" fill="none" stroke="#7f1d3a" stroke-width="21.060000000000002" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" /><path d="M707.0 68.0 L719.5 71.9 L730.4 79.7 L738.2 90.6 L743.7 103.1 L748.4 117.9 L751.5 135.1" fill="none" stroke="#fecaca" stroke-width="13.26" stroke-linecap="round" stroke-linejoin="round" /><path d="M707.0 68.0 L719.5 71.9 L730.4 79.7 L738.2 90.6 L743.7 103.1 L748.4 117.9 L751.5 135.1" fill="none" stroke="#ef4444" stroke-width="11.31" stroke-linecap="round" stroke-linejoin="round" /><rect x="641.0" y="127.5" width="15.1" height="15.1" rx="4.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="644.1" y="110.4" width="15.1" height="15.1" rx="4.9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="650.6" y="97.4" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="656.0" y="84.9" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="663.8" y="74.0" width="11.5" height="11.5" rx="3.7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="675.1" y="66.5" width="10.8" height="10.8" rx="3.5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/><rect x="686.9" y="61.9" width="12.2" height="12.2" rx="4.0" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <text x="700" y="176" fill="#a7f3d0" font-size="13" text-anchor="middle" font-weight="700">2.5%</text>
+            <text x="700" y="194" fill="#f8fafc" font-size="12" text-anchor="middle">teeth on one side</text>
+            </g>
+            <g transform="translate(20, 468)">
+            <rect width="384" height="216" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MAUK, 1942</text>
+            <text x="20" y="54" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">I</text>
+            <text x="60" y="54" fill="#f8fafc" font-size="12" text-anchor="start">Both sides, no teeth behind</text>
+            <text x="20" y="81" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">II</text>
+            <text x="60" y="81" fill="#f8fafc" font-size="12" text-anchor="start">Both sides, tooth behind one</text>
+            <text x="20" y="108" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">III</text>
+            <text x="60" y="108" fill="#f8fafc" font-size="12" text-anchor="start">Both sides, teeth behind both</text>
+            <text x="20" y="135" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">IV</text>
+            <text x="60" y="135" fill="#f8fafc" font-size="12" text-anchor="start">One side only</text>
+            <text x="20" y="162" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">V</text>
+            <text x="60" y="162" fill="#f8fafc" font-size="12" text-anchor="start">Anterior only</text>
+            <text x="20" y="189" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">VI</text>
+            <text x="60" y="189" fill="#f8fafc" font-size="12" text-anchor="start">Irregular spaces</text>
+            </g>
+            <g transform="translate(416, 468)">
+            <rect width="384" height="216" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">THREE MORE</text>
+            <text x="16" y="54" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Friedman, 1953</text>
+            <text x="16" y="73" fill="#f8fafc" font-size="12" text-anchor="start">Anterior, Bounded, Cantilever (free end)</text>
+            <text x="16" y="104" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Austin and Lidge, 1957</text>
+            <text x="16" y="123" fill="#f8fafc" font-size="12" text-anchor="start">A, P, AP; B1 is bilateral construction</text>
+            <text x="16" y="142" fill="#a7f3d0" font-size="12" text-anchor="start" font-weight="700">65,000 combinations (TP2)</text>
+            <text x="16" y="173" fill="#fbbf24" font-size="12.5" text-anchor="start" font-weight="700">Wild (TP2)</text>
+            <text x="16" y="192" fill="#f8fafc" font-size="12" text-anchor="start">Interruption, shortening, both</text>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch20_acp_classification" in ch_id:
+        return '''<svg viewBox="0 0 820 586" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="586" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">ACP CLASSIFICATION OF PARTIAL EDENTULISM, 2002 (TPR p1113-1121)</text>
+            <g transform="translate(20, 46)">
+            <rect width="780" height="436" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">FROM EASIEST TO HARDEST: HEIGHT OF THE MANDIBLE FALLS</text>
+            <text x="104" y="50" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">Class I</text>
+            <text x="104" y="68" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Minimal</text>
+            <path d="M46 218 V108 Q104 92 162 108 V218 Z" fill="#fde68a" stroke="#fb7185" stroke-width="2.5" />
+            <path d="M36 218 V104 M31 218 H41 M31 104 H41" fill="none" stroke="#7dd3fc" stroke-width="1.6" />
+            <text x="104" y="167.0" fill="#0b1329" font-size="13" text-anchor="middle" font-weight="700">21 mm</text>
+            <text x="104" y="246" fill="#7dd3fc" font-size="12" text-anchor="middle" font-weight="700">Space</text>
+            <text x="104" y="263" fill="#f8fafc" font-size="12" text-anchor="middle">one arch, small</text>
+            <text x="104" y="296" fill="#7dd3fc" font-size="12" text-anchor="middle" font-weight="700">Abutments</text>
+            <text x="104" y="313" fill="#f8fafc" font-size="12" text-anchor="middle">sound</text>
+            <text x="104" y="346" fill="#7dd3fc" font-size="12" text-anchor="middle" font-weight="700">Occlusion</text>
+            <text x="104" y="363" fill="#f8fafc" font-size="12" text-anchor="middle">no therapy</text>
+            <text x="104" y="396" fill="#7dd3fc" font-size="12" text-anchor="middle" font-weight="700">Maxilla</text>
+            <text x="104" y="413" fill="#f8fafc" font-size="12" text-anchor="middle">type A</text>
+            <path d="M200 44 V420" fill="none" stroke="#1e3a5f" stroke-width="1.5" />
+            <text x="293" y="50" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">Class II</text>
+            <text x="293" y="68" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Moderate</text>
+            <path d="M235 218 V132 Q293 116 351 132 V218 Z" fill="#fde68a" stroke="#fb7185" stroke-width="2.5" />
+            <path d="M225 218 V128 M220 218 H230 M220 128 H230" fill="none" stroke="#7dd3fc" stroke-width="1.6" />
+            <text x="293" y="179.0" fill="#0b1329" font-size="13" text-anchor="middle" font-weight="700">16-20 mm</text>
+            <text x="293" y="246" fill="#7dd3fc" font-size="12" text-anchor="middle" font-weight="700">Space</text>
+            <text x="293" y="263" fill="#f8fafc" font-size="12" text-anchor="middle">or a missing canine</text>
+            <text x="293" y="296" fill="#7dd3fc" font-size="12" text-anchor="middle" font-weight="700">Abutments</text>
+            <text x="293" y="313" fill="#f8fafc" font-size="12" text-anchor="middle">1-2 sextants</text>
+            <text x="293" y="346" fill="#7dd3fc" font-size="12" text-anchor="middle" font-weight="700">Occlusion</text>
+            <text x="293" y="363" fill="#f8fafc" font-size="12" text-anchor="middle">localized therapy</text>
+            <text x="293" y="396" fill="#7dd3fc" font-size="12" text-anchor="middle" font-weight="700">Maxilla</text>
+            <text x="293" y="413" fill="#f8fafc" font-size="12" text-anchor="middle">type A or B</text>
+            <path d="M389 44 V420" fill="none" stroke="#1e3a5f" stroke-width="1.5" />
+            <text x="482" y="50" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">Class III</text>
+            <text x="482" y="68" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Substantial</text>
+            <path d="M424 218 V158 Q482 142 540 158 V218 Z" fill="#fde68a" stroke="#fb7185" stroke-width="2.5" />
+            <path d="M414 218 V154 M409 218 H419 M409 154 H419" fill="none" stroke="#7dd3fc" stroke-width="1.6" />
+            <text x="482" y="192.0" fill="#0b1329" font-size="13" text-anchor="middle" font-weight="700">11-15 mm</text>
+            <text x="482" y="246" fill="#7dd3fc" font-size="12" text-anchor="middle" font-weight="700">Space</text>
+            <text x="482" y="263" fill="#f8fafc" font-size="12" text-anchor="middle">over 3 teeth, 2 molars</text>
+            <text x="482" y="296" fill="#7dd3fc" font-size="12" text-anchor="middle" font-weight="700">Abutments</text>
+            <text x="482" y="313" fill="#f8fafc" font-size="12" text-anchor="middle">3 sextants, fair</text>
+            <text x="482" y="346" fill="#7dd3fc" font-size="12" text-anchor="middle" font-weight="700">Occlusion</text>
+            <text x="482" y="363" fill="#f8fafc" font-size="12" text-anchor="middle">rebuilt, same height</text>
+            <text x="482" y="396" fill="#7dd3fc" font-size="12" text-anchor="middle" font-weight="700">Maxilla</text>
+            <text x="482" y="413" fill="#f8fafc" font-size="12" text-anchor="middle">type C</text>
+            <path d="M578 44 V420" fill="none" stroke="#1e3a5f" stroke-width="1.5" />
+            <text x="671" y="50" fill="#fbbf24" font-size="14" text-anchor="middle" font-weight="700">Class IV</text>
+            <text x="671" y="68" fill="#a7f3d0" font-size="12" text-anchor="middle" font-weight="700">Severe</text>
+            <path d="M613 218 V182 Q671 166 729 182 V218 Z" fill="#fde68a" stroke="#fb7185" stroke-width="2.5" />
+            <path d="M603 218 V178 M598 218 H608 M598 178 H608" fill="none" stroke="#7dd3fc" stroke-width="1.6" />
+            <text x="671" y="204.0" fill="#0b1329" font-size="13" text-anchor="middle" font-weight="700">10 mm</text>
+            <text x="671" y="246" fill="#7dd3fc" font-size="12" text-anchor="middle" font-weight="700">Space</text>
+            <text x="671" y="263" fill="#f8fafc" font-size="12" text-anchor="middle">extensive; defects</text>
+            <text x="671" y="296" fill="#7dd3fc" font-size="12" text-anchor="middle" font-weight="700">Abutments</text>
+            <text x="671" y="313" fill="#f8fafc" font-size="12" text-anchor="middle">4 or more, guarded</text>
+            <text x="671" y="346" fill="#7dd3fc" font-size="12" text-anchor="middle" font-weight="700">Occlusion</text>
+            <text x="671" y="363" fill="#f8fafc" font-size="12" text-anchor="middle">rebuilt, new height</text>
+            <text x="671" y="396" fill="#7dd3fc" font-size="12" text-anchor="middle" font-weight="700">Maxilla</text>
+            <text x="671" y="413" fill="#f8fafc" font-size="12" text-anchor="middle">type D</text>
+            </g>
+            <g transform="translate(20, 492)">
+            <rect width="780" height="82" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="24" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">DO NOT CONFUSE</text>
+            <text x="390" y="48" fill="#f8fafc" font-size="12.5" text-anchor="middle">Kennedy Class I is a bilateral free end. ACP Class I is the simplest patient.</text>
+            <text x="390" y="68" fill="#a7f3d0" font-size="12.5" text-anchor="middle" font-weight="700">Kennedy shows where the spaces are. ACP shows how difficult the case is.</text>
+            </g>
+            </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -5306,6 +5681,26 @@ LAYMAN_ANALOGIES = {
     "rpd_ch19_tipped_supraerupted_teeth": {
         "title": "A Nail Standing Proud",
         "analogy": "A nail that is level needs nothing. One slightly high is filed, one higher is cut and capped, and one that stands far out is pulled out, cut down to a stump, or hammered back. These are Classes I to IV."
+    },
+    "rpd_ch20_need_kennedy": {
+        "title": "Addresses for Gaps",
+        "analogy": "Postal codes turn thousands of streets into a few numbers that every postman understands. Kennedy does the same for gaps in the arch: one number on the phone, and the other dentist can picture the mouth."
+    },
+    "rpd_ch20_applegate_rules": {
+        "title": "The Last Coach Names the Train",
+        "analogy": "Think of the arch as a train named after its last coach. The rear space gives the class; any other empty coaches are only counted, whatever their size. If the only empty coach is at the front, the train is Class IV, and nothing is left to count."
+    },
+    "rpd_ch20_support_based_systems": {
+        "title": "Who Holds Up the Shelf?",
+        "analogy": "A short shelf between two brackets needs only the brackets. A shelf fixed at one end leans on the wall below. A very long shelf sags in the middle even with two brackets. These are Bailyn's Classes I, II and III."
+    },
+    "rpd_ch20_position_based_systems": {
+        "title": "Tent Pegs",
+        "analogy": "Two pegs at opposite corners, two pegs straight across, two on one side, or three in a triangle: the same tent, held in four ways. Cummer named partial dentures by where the pegs, the direct retainers, are placed."
+    },
+    "rpd_ch20_acp_classification": {
+        "title": "Grading a Mountain Trail",
+        "analogy": "One map shows where the path is broken; a grade tells you how hard the climb is. Kennedy is the map. ACP is the grade, from an easy walk to a climb that needs a guide."
     }
 }
 
@@ -5941,5 +6336,55 @@ FLASHCARDS = {
         {"q": "Usual tilt of molars?", "a": "Mesial."},
         {"q": "Upper versus lower molar tilt?", "a": "Upper buccal, lower lingual."},
         {"q": "Grinding for a moderate tilt?", "a": "5-10 degrees."}
+    ],
+    "rpd_ch20_need_kennedy": [
+        {"q": "Kennedy: year?", "a": "1923."},
+        {"q": "Class I?", "a": "Bilateral edentulous areas posterior to the remaining teeth."},
+        {"q": "Class II?", "a": "Unilateral edentulous area posterior to the remaining teeth."},
+        {"q": "Class III?", "a": "Unilateral, with teeth anterior and posterior."},
+        {"q": "Class IV?", "a": "Single, bilateral, anterior to the remaining teeth."},
+        {"q": "Most and least common?", "a": "Class I; Class IV."},
+        {"q": "Four requirements?", "a": "Visualize, differentiate support, guide design, simple and accepted."},
+        {"q": "Main demerit?", "a": "No assessment of the abutments."}
+    ],
+    "rpd_ch20_applegate_rules": [
+        {"q": "Number of rules?", "a": "Eight."},
+        {"q": "Rule 1?", "a": "Classify after extractions."},
+        {"q": "Rule 5?", "a": "The most posterior area determines the class."},
+        {"q": "Rule 7?", "a": "Count the spaces, not their extent."},
+        {"q": "Rule 8?", "a": "No modifications in Class IV."},
+        {"q": "Class V?", "a": "Anterior abutment unsuitable for support."},
+        {"q": "Class VI?", "a": "Adjacent teeth give total support."},
+        {"q": "Swenson Class I?", "a": "One free end, the reverse of Kennedy."}
+    ],
+    "rpd_ch20_support_based_systems": [
+        {"q": "Bailyn: year and letters?", "a": "1928; A anterior, P posterior."},
+        {"q": "Bailyn Class II?", "a": "Free-end saddle."},
+        {"q": "Tooth limit: Bailyn and Neurohr?", "a": "Three; four."},
+        {"q": "Neurohr Class III?", "a": "Complete dentures, tissue bearing."},
+        {"q": "Godfrey Class B?", "a": "Anterior, mucosa-borne."},
+        {"q": "Beckett: number of factors and groups?", "a": "Four factors, seven groups."},
+        {"q": "Craddock Class II?", "a": "Force borne by soft tissue."},
+        {"q": "Osborne and Lammie Class I?", "a": "Mucosa-borne."}
+    ],
+    "rpd_ch20_position_based_systems": [
+        {"q": "First recognised system?", "a": "Cummer, 1920."},
+        {"q": "Cummer's classes?", "a": "Diagonal, diametric, unilateral, multilateral."},
+        {"q": "Mauk Class VI?", "a": "Irregular spaces."},
+        {"q": "Friedman's C?", "a": "Cantilever, the free end."},
+        {"q": "Skinner's number?", "a": "131,072."},
+        {"q": "Skinner's commonest class?", "a": "Class III, about 72%."},
+        {"q": "Austin and Lidge's number?", "a": "65,000."},
+        {"q": "Wild Class II?", "a": "Shortening of the arch."}
+    ],
+    "rpd_ch20_acp_classification": [
+        {"q": "Year?", "a": "2002."},
+        {"q": "Four criteria?", "a": "Location and extent, abutments, occlusion, ridge."},
+        {"q": "Bone heights?", "a": "21; 16-20; 11-15; 10 mm."},
+        {"q": "Missing canine?", "a": "Class II."},
+        {"q": "Sextants in Class III?", "a": "Three."},
+        {"q": "Class with a change in vertical dimension?", "a": "Class IV."},
+        {"q": "Maxilla in Class IV?", "a": "Type D."},
+        {"q": "Maxillofacial defects?", "a": "Class IV."}
     ]
 }

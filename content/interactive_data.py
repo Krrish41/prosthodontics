@@ -1899,6 +1899,175 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Endodontic abutment, or repositioning."
             }
         ]
+    },
+    "rpd_ch20_need_kennedy": {
+        "title": "Kennedy's Classification, 1923 (TPR p1050)",
+        "types": [
+            {
+                "name": "Class I",
+                "badge": "Most Common",
+                "hemodynamics": "Bilateral Free End",
+                "summary": "Posterior to the remaining teeth on both sides."
+            },
+            {
+                "name": "Class II",
+                "badge": "Free End",
+                "hemodynamics": "Unilateral Free End",
+                "summary": "Posterior to the remaining teeth on one side."
+            },
+            {
+                "name": "Class III",
+                "badge": "Bounded",
+                "hemodynamics": "Teeth Front and Back",
+                "summary": "Unilateral; tooth supported."
+            },
+            {
+                "name": "Class IV",
+                "badge": "Least Common",
+                "hemodynamics": "Anterior, Crosses Midline",
+                "summary": "Single space; no modification."
+            }
+        ]
+    },
+    "rpd_ch20_applegate_rules": {
+        "title": "Applegate-Kennedy Additions and Swenson (TPR p1065-1066, p1110)",
+        "types": [
+            {
+                "name": "Class V",
+                "badge": "Applegate 1960",
+                "hemodynamics": "Weak Anterior Abutment",
+                "summary": "Bounded, but the front tooth cannot support."
+            },
+            {
+                "name": "Class VI",
+                "badge": "Applegate 1960",
+                "hemodynamics": "Total Tooth Support",
+                "summary": "Often a young adult with large pulps."
+            },
+            {
+                "name": "Swenson I",
+                "badge": "1955",
+                "hemodynamics": "One Free End",
+                "summary": "Same as Kennedy Class II."
+            },
+            {
+                "name": "Swenson II",
+                "badge": "1955",
+                "hemodynamics": "Two Free Ends",
+                "summary": "Same as Kennedy Class I."
+            },
+            {
+                "name": "Swenson III",
+                "badge": "1955",
+                "hemodynamics": "Bounded Posterior Space",
+                "summary": "On one or both sides."
+            },
+            {
+                "name": "Swenson IV",
+                "badge": "1955",
+                "hemodynamics": "Anterior",
+                "summary": "Five or more anterior teeth missing."
+            }
+        ]
+    },
+    "rpd_ch20_support_based_systems": {
+        "title": "Bailyn, 1928, and Godfrey, 1951 (TPR p1071-1072, p1097-1098)",
+        "types": [
+            {
+                "name": "Bailyn I",
+                "badge": "Bounded",
+                "hemodynamics": "Up to Three Teeth",
+                "summary": "Tooth supported."
+            },
+            {
+                "name": "Bailyn II",
+                "badge": "Free End",
+                "hemodynamics": "No Posterior Abutment",
+                "summary": "Tooth-tissue supported."
+            },
+            {
+                "name": "Bailyn III",
+                "badge": "Bounded",
+                "hemodynamics": "More Than Three Teeth",
+                "summary": "Tooth-tissue supported."
+            },
+            {
+                "name": "Godfrey A and B",
+                "badge": "Anterior",
+                "hemodynamics": "Tooth-borne; Mucosa-borne",
+                "summary": "No modifications."
+            },
+            {
+                "name": "Godfrey C and D",
+                "badge": "Posterior",
+                "hemodynamics": "Tooth-borne; Mucosa-borne",
+                "summary": "No modifications."
+            }
+        ]
+    },
+    "rpd_ch20_position_based_systems": {
+        "title": "Skinner's Classification (TPR p1105-1106)",
+        "types": [
+            {
+                "name": "Class I",
+                "badge": "14%",
+                "hemodynamics": "Teeth in Front and Behind",
+                "summary": "Bounded space."
+            },
+            {
+                "name": "Class II",
+                "badge": "8.5%",
+                "hemodynamics": "Teeth Behind the Base",
+                "summary": "Anterior space."
+            },
+            {
+                "name": "Class III",
+                "badge": "72%",
+                "hemodynamics": "Teeth in Front of the Base",
+                "summary": "Free end; the commonest."
+            },
+            {
+                "name": "Class IV",
+                "badge": "3%",
+                "hemodynamics": "Base in Front and Behind",
+                "summary": "Teeth in the middle."
+            },
+            {
+                "name": "Class V",
+                "badge": "2.5%",
+                "hemodynamics": "Teeth on One Side",
+                "summary": "Unilateral abutments."
+            }
+        ]
+    },
+    "rpd_ch20_acp_classification": {
+        "title": "ACP Classification, 2002 (TPR p1113-1120)",
+        "types": [
+            {
+                "name": "Class I",
+                "badge": "21 mm",
+                "hemodynamics": "Minimal Compromise",
+                "summary": "One arch; type A maxilla."
+            },
+            {
+                "name": "Class II",
+                "badge": "16-20 mm",
+                "hemodynamics": "Moderate",
+                "summary": "Missing canine; 1-2 sextants; type A or B."
+            },
+            {
+                "name": "Class III",
+                "badge": "11-15 mm",
+                "hemodynamics": "Substantial",
+                "summary": "Three sextants; occlusion rebuilt at the same height."
+            },
+            {
+                "name": "Class IV",
+                "badge": "10 mm",
+                "hemodynamics": "Severe",
+                "summary": "Four or more sextants; vertical dimension changed."
+            }
+        ]
     }
 }
 
@@ -2606,6 +2775,70 @@ COMPARISON_PAIRS = [
                 "Molars matter most | Occlusal plane defect"
             ]
         ]
+    },
+    {
+        "id": "comp_kennedy1_vs_2",
+        "title": "Kennedy Class I vs Class II",
+        "table": [
+            [
+                "Class I",
+                "Free end on both sides",
+                "Most common | Swenson Class II"
+            ],
+            [
+                "Class II",
+                "Free end on one side",
+                "Tooth-tissue support | Swenson Class I"
+            ]
+        ]
+    },
+    {
+        "id": "comp_applegate5_vs_6",
+        "title": "Applegate Class V vs Class VI",
+        "table": [
+            [
+                "Class V",
+                "Anterior abutment unsuitable",
+                "Bilateral design | Long space"
+            ],
+            [
+                "Class VI",
+                "Both abutments strong",
+                "Fully tooth borne | Young adult"
+            ]
+        ]
+    },
+    {
+        "id": "comp_kennedy_vs_acp",
+        "title": "Kennedy vs ACP Classification",
+        "table": [
+            [
+                "Kennedy",
+                "Location of spaces, 1923",
+                "Simple | Abutments not assessed"
+            ],
+            [
+                "ACP",
+                "Diagnostic findings, 2002",
+                "Abutments, ridge, occlusion | Shows complexity"
+            ]
+        ]
+    },
+    {
+        "id": "comp_cummer_vs_kennedy",
+        "title": "Cummer vs Kennedy",
+        "table": [
+            [
+                "Cummer",
+                "Position of direct retainers, 1920",
+                "First system | Classifies the denture"
+            ],
+            [
+                "Kennedy",
+                "Position of spaces, 1923",
+                "Most used | Classifies the arch"
+            ]
+        ]
     }
 ]
 
@@ -3057,6 +3290,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Profile photograph before and after an upper anterior partial denture.",
         "diagnosis": "Loss of lip support from anterior tooth loss.",
         "viva_pearl": "Anterior teeth give the acute nasolabial angle (TPR p1034-1036)."
+    },
+    {
+        "id": "spot_ch20_class1",
+        "title": "Both Ends Empty",
+        "clue": "Lower cast with only the front teeth and premolars, and wax on both posterior ridges.",
+        "diagnosis": "Kennedy Class I.",
+        "viva_pearl": "Bilateral, posterior to the remaining teeth; most common (TPR p1050-1053)."
+    },
+    {
+        "id": "spot_ch20_class3mod",
+        "title": "Front Gap and a Molar Gap",
+        "clue": "Upper cast with missing incisors and one missing first molar; the second molar is present.",
+        "diagnosis": "Kennedy Class III modification 1.",
+        "viva_pearl": "The posterior space decides; Class IV takes no modification (TPR p1054, p1064)."
+    },
+    {
+        "id": "spot_ch20_class4",
+        "title": "Wax Across the Midline",
+        "clue": "Upper cast with a single anterior space that crosses the midline.",
+        "diagnosis": "Kennedy Class IV.",
+        "viva_pearl": "Single, bilateral, anterior to the remaining teeth (TPR p1050-1053)."
+    },
+    {
+        "id": "spot_ch20_class5",
+        "title": "Long Gap Behind a Lateral Incisor",
+        "clue": "A long bounded space whose front abutment is a lateral incisor.",
+        "diagnosis": "Applegate Class V.",
+        "viva_pearl": "The anterior abutment is not suitable for support (TPR p1065-1066)."
     }
 ]
 
