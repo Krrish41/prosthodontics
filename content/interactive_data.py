@@ -4299,6 +4299,209 @@ CLASSIFICATION_PRESETS = {
                 "summary": "0.7 mm pin (TP2)."
             }
         ]
+    },
+    "fpd_ch33_history_examination_casts": {
+        "title": "Medical History and the FPD (TPR p1786)",
+        "types": [
+            {
+                "name": "Heart Disease",
+                "badge": "Pacemaker",
+                "hemodynamics": "No Electrosurgery",
+                "summary": "Short appointments."
+            },
+            {
+                "name": "Hypertension",
+                "badge": "No Adrenaline",
+                "hemodynamics": "Injection and Cord",
+                "summary": "Also in retraction."
+            },
+            {
+                "name": "Diabetes",
+                "badge": "Periodontium",
+                "hemodynamics": "Control First",
+                "summary": "Raises abutment failure."
+            },
+            {
+                "name": "Xerostomia",
+                "badge": "Caries",
+                "hemodynamics": "Margins at Risk",
+                "summary": "Drugs and radiation."
+            },
+            {
+                "name": "Allergy",
+                "badge": "Nickel",
+                "hemodynamics": "Impression Materials",
+                "summary": "Changes the plan."
+            }
+        ]
+    },
+    "fpd_ch33_facebow_records_mounting": {
+        "title": "Interocclusal Records (TPR p1804-1812)",
+        "types": [
+            {
+                "name": "Centric Relation",
+                "badge": "Diagnosis",
+                "hemodynamics": "Condyle Guided",
+                "summary": "No stops or new vertical dimension."
+            },
+            {
+                "name": "Maximum Intercuspation",
+                "badge": "Small Restorations",
+                "hemodynamics": "Tooth Guided",
+                "summary": "Three contacts by hand."
+            },
+            {
+                "name": "Eccentric",
+                "badge": "Check Bites",
+                "hemodynamics": "Protrusive, Lateral",
+                "summary": "Sets the condylar guides."
+            }
+        ]
+    },
+    "fpd_ch33_treatment_planning": {
+        "title": "Choice of Prosthesis (TPR p1834-1835; TP2 p513-514)",
+        "types": [
+            {
+                "name": "Conventional FPD",
+                "badge": "Sound Teeth",
+                "hemodynamics": "Short Span",
+                "summary": "Straight span, good saliva."
+            },
+            {
+                "name": "Resin-Bonded",
+                "badge": "One Tooth",
+                "hemodynamics": "Under 15 Degrees",
+                "summary": "No deep overlap."
+            },
+            {
+                "name": "Implant FPD",
+                "badge": "Weak Abutments",
+                "hemodynamics": "Distal Extension",
+                "summary": "Also single tooth and dry mouth."
+            },
+            {
+                "name": "No Treatment",
+                "badge": "Stable Space",
+                "hemodynamics": "No Complaint",
+                "summary": "No drifting."
+            }
+        ]
+    },
+    "fpd_ch33_abutment_selection": {
+        "title": "Miller Mobility and Abutment Choice (TPR p1844)",
+        "types": [
+            {
+                "name": "Mobility 1",
+                "badge": "Acceptable",
+                "hemodynamics": "Use",
+                "summary": "Generally acceptable."
+            },
+            {
+                "name": "Mobility 2",
+                "badge": "Find the Cause",
+                "hemodynamics": "Correct or Splint",
+                "summary": "Short span only if periodontal."
+            },
+            {
+                "name": "Mobility 3",
+                "badge": "Unsuitable",
+                "hemodynamics": "Do Not Use",
+                "summary": "Choose another tooth."
+            }
+        ]
+    },
+    "fpd_ch33_biomechanics_double_abutments": {
+        "title": "Biomechanical Factors (TPR p1858-1862)",
+        "types": [
+            {
+                "name": "Span Length",
+                "badge": "Cube Law",
+                "hemodynamics": "1, 8, 27",
+                "summary": "Taller pontic, rigid alloy."
+            },
+            {
+                "name": "Arch Form",
+                "badge": "Lever Arm",
+                "hemodynamics": "Tapered Is Worse",
+                "summary": "Add double abutments."
+            },
+            {
+                "name": "Dislodging Force",
+                "badge": "Mesiodistal",
+                "hemodynamics": "Buccal, Lingual Grooves",
+                "summary": "Opposite of a crown."
+            },
+            {
+                "name": "Occlusal Force",
+                "badge": "26, 54, 150",
+                "hemodynamics": "Pounds",
+                "summary": "Removable, fixed, natural."
+            }
+        ]
+    },
+    "fpd_ch33_pier_cantilever": {
+        "title": "Cantilever FPD: Accepted Cases (TPR p1868)",
+        "types": [
+            {
+                "name": "Lateral Incisor",
+                "badge": "Canine",
+                "hemodynamics": "No Contact",
+                "summary": "Rest on the central incisor."
+            },
+            {
+                "name": "First Premolar",
+                "badge": "Second Premolar",
+                "hemodynamics": "And First Molar",
+                "summary": "Two abutments."
+            },
+            {
+                "name": "First Molar",
+                "badge": "Both Premolars",
+                "hemodynamics": "Light Contact",
+                "summary": "Premolar-sized pontic."
+            },
+            {
+                "name": "Pier Situation",
+                "badge": "Premolar Pontic",
+                "hemodynamics": "Good Support",
+                "summary": "Alternative to nonrigid."
+            }
+        ]
+    },
+    "fpd_ch33_tilted_damaged_abutments": {
+        "title": "Tilted Molar: Which Treatment? (TPR p1851-1857)",
+        "types": [
+            {
+                "name": "Uprighting",
+                "badge": "First Choice",
+                "hemodynamics": "Orthodontics",
+                "summary": "Heals the mesial defect."
+            },
+            {
+                "name": "Proximal Stripping",
+                "badge": "Slight",
+                "hemodynamics": "Third Molar",
+                "summary": "Add grooves."
+            },
+            {
+                "name": "Proximal Half Crown",
+                "badge": "To 30 Degrees",
+                "hemodynamics": "Level Ridges",
+                "summary": "Least cutting."
+            },
+            {
+                "name": "Telescopic Crown",
+                "badge": "To 30 Degrees",
+                "hemodynamics": "Large Fillings",
+                "summary": "Coping changes the path."
+            },
+            {
+                "name": "Nonrigid Connector",
+                "badge": "Severe Tilt",
+                "hemodynamics": "Post in Premolar",
+                "summary": "Keyway in premolar."
+            }
+        ]
     }
 }
 
@@ -6270,6 +6473,134 @@ COMPARISON_PAIRS = [
                 "Pier, tilted, weak abutments"
             ]
         ]
+    },
+    {
+        "id": "comp_ch33_cr_vs_mip_record",
+        "title": "Centric Relation vs Maximum Intercuspation Record",
+        "table": [
+            [
+                "Centric relation",
+                "Condyle guided",
+                "Diagnosis | No stops"
+            ],
+            [
+                "Maximum intercuspation",
+                "Tooth guided",
+                "Single crown | Small FPD"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch33_custom_vs_mechanical_guidance",
+        "title": "Custom vs Mechanical Anterior Guidance",
+        "table": [
+            [
+                "Custom",
+                "Acrylic resin",
+                "Exact path copied"
+            ],
+            [
+                "Mechanical",
+                "Adjustable table",
+                "Angle set by wings"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch33_augmentation_vs_onlay",
+        "title": "Ridge Augmentation vs Onlay Graft",
+        "table": [
+            [
+                "Augmentation",
+                "Class I, width",
+                "Graft under a flap"
+            ],
+            [
+                "Onlay graft",
+                "Class II, height",
+                "Graft on bleeding surface"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch33_tylman_vs_ante",
+        "title": "Tylman vs Ante",
+        "table": [
+            [
+                "Tylman",
+                "Counts teeth",
+                "Two abutments, two pontics"
+            ],
+            [
+                "Ante",
+                "Measures root area",
+                "Equal or greater"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch33_primary_vs_secondary",
+        "title": "Primary vs Secondary Abutment",
+        "table": [
+            [
+                "Primary",
+                "Next to the space",
+                "Main support"
+            ],
+            [
+                "Secondary",
+                "Next to the primary",
+                "Must be as strong"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch33_crown_vs_fpd_grooves",
+        "title": "Grooves: Single Crown vs FPD",
+        "table": [
+            [
+                "Single crown",
+                "Buccolingual force",
+                "Proximal grooves"
+            ],
+            [
+                "FPD",
+                "Mesiodistal force",
+                "Buccal and lingual grooves"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch33_rigid_vs_nonrigid_pier",
+        "title": "Pier Abutment: Rigid vs Nonrigid",
+        "table": [
+            [
+                "Rigid",
+                "Pier is a fulcrum",
+                "Only if pier is mobile"
+            ],
+            [
+                "Nonrigid",
+                "Stress broken",
+                "Keyway distal of pier"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch33_telescopic_vs_nonrigid",
+        "title": "Telescopic Crown vs Nonrigid Connector",
+        "table": [
+            [
+                "Telescopic crown",
+                "Coping corrects path",
+                "Molar with large filling"
+            ],
+            [
+                "Nonrigid connector",
+                "Keyway in premolar",
+                "Premolar with post"
+            ]
+        ]
     }
 ]
 
@@ -7239,6 +7570,48 @@ SPOTTER_HOTSPOTS = [
         "clue": "Porcelain facing with a tubular horizontal slot in the lingual surface.",
         "diagnosis": "Trupontic.",
         "viva_pearl": "Slot and proximal bevels give retention (TP2 p533)."
+    },
+    {
+        "id": "spot_ch33_jig",
+        "title": "Resin Cap on Two Upper Incisors",
+        "clue": "Small acrylic cap on the central incisors with a thin gap between the back teeth.",
+        "diagnosis": "Anterior deprogramming jig.",
+        "viva_pearl": "Leaves 1 mm between the posterior teeth (TPR p1808)."
+    },
+    {
+        "id": "spot_ch33_spring_bow",
+        "title": "Bow With Two Earpieces",
+        "clue": "U-shaped spring steel frame with ear plugs, a bite fork and a pointer.",
+        "diagnosis": "Hanau spring-bow, an arbitrary facebow.",
+        "viva_pearl": "The pointer goes to the infraorbital notch (TPR p1793)."
+    },
+    {
+        "id": "spot_ch33_peg_lateral",
+        "title": "Small Cone-Shaped Upper Tooth",
+        "clue": "Maxillary lateral incisor that tapers to a point.",
+        "diagnosis": "Peg lateral: poor abutment form.",
+        "viva_pearl": "The taper compromises retention (TPR p1836-1838)."
+    },
+    {
+        "id": "spot_ch33_pier",
+        "title": "One Tooth Between Two Gaps",
+        "clue": "Second premolar standing alone with a space on each side.",
+        "diagnosis": "Pier (intermediate) abutment.",
+        "viva_pearl": "Needs a nonrigid connector on its distal side (TPR p1864)."
+    },
+    {
+        "id": "spot_ch33_tilted",
+        "title": "Lower Molar Leaning Forward",
+        "clue": "Second molar tipped into the first molar space with bone loss on its mesial side.",
+        "diagnosis": "Tilted molar abutment.",
+        "viva_pearl": "Orthodontic uprighting is the treatment of choice (TPR p1852)."
+    },
+    {
+        "id": "spot_ch33_telescopic",
+        "title": "Metal Thimble on a Tilted Molar",
+        "clue": "Cemented coping on a prepared molar, shaped to be parallel to the premolar.",
+        "diagnosis": "Coping of a telescopic crown.",
+        "viva_pearl": "The FPD is cemented over it (TPR p1854)."
     }
 ]
 
