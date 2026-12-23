@@ -3210,6 +3210,175 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Resurvey after veneering."
             }
         ]
+    },
+    "rpd_ch26_anatomic_functional_impressions": {
+        "title": "Impression by Support (TPR p1491-1497)",
+        "types": [
+            {
+                "name": "Class III",
+                "badge": "Tooth Supported",
+                "hemodynamics": "Anatomic",
+                "summary": "Single pressure-free impression."
+            },
+            {
+                "name": "Class IV, Short",
+                "badge": "Tooth Supported",
+                "hemodynamics": "Anatomic",
+                "summary": "Most class IV cases."
+            },
+            {
+                "name": "Class IV, Long Span",
+                "badge": "Tooth and Tissue",
+                "hemodynamics": "Functional",
+                "summary": "Long anterior ridge."
+            },
+            {
+                "name": "Lower Class I and II",
+                "badge": "Tooth and Tissue",
+                "hemodynamics": "Dual Impression",
+                "summary": "Teeth anatomic, ridge functional."
+            },
+            {
+                "name": "Upper Class I and II",
+                "badge": "Firm Mucosa",
+                "hemodynamics": "Books Differ",
+                "summary": "TPR often anatomic; TP2 always dual."
+            }
+        ]
+    },
+    "rpd_ch26_support_distal_extension": {
+        "title": "Stress-Bearing Areas (TPR p1499-1510; TP2 p431)",
+        "types": [
+            {
+                "name": "Upper Crest",
+                "badge": "Primary",
+                "hemodynamics": "Maximum Support",
+                "summary": "Main area of the maxilla."
+            },
+            {
+                "name": "Hard Palate",
+                "badge": "Secondary",
+                "hemodynamics": "Some Vertical Resistance",
+                "summary": "Named secondary in TP2."
+            },
+            {
+                "name": "Buccal Shelf",
+                "badge": "Primary",
+                "hemodynamics": "Dense Cortical Bone",
+                "summary": "At right angles to the load."
+            },
+            {
+                "name": "Ridge Slopes",
+                "badge": "Secondary",
+                "hemodynamics": "Horizontal Force",
+                "summary": "In both arches."
+            },
+            {
+                "name": "Lower Crest",
+                "badge": "Relief",
+                "hemodynamics": "Cancellous Bone",
+                "summary": "Not stress bearing."
+            }
+        ]
+    },
+    "rpd_ch26_pickup_mclean_hindels": {
+        "title": "Functional Impressions (TPR p1500-1501)",
+        "types": [
+            {
+                "name": "McLean",
+                "badge": "Pick-up",
+                "hemodynamics": "Biting Force",
+                "summary": "Then alginate overimpression."
+            },
+            {
+                "name": "Hindels",
+                "badge": "Pick-up",
+                "hemodynamics": "Finger Through Holes",
+                "summary": "First impression at rest."
+            },
+            {
+                "name": "Functional Reline",
+                "badge": "Physiologic",
+                "hemodynamics": "Compound and Wash",
+                "summary": "New layer on the base."
+            },
+            {
+                "name": "Fluid Wax",
+                "badge": "Physiologic",
+                "hemodynamics": "Ridge Correction",
+                "summary": "Iowa or Korrecta wax."
+            },
+            {
+                "name": "Selective Pressure",
+                "badge": "Second Group",
+                "hemodynamics": "Crest Relieved",
+                "summary": "Loads the buccal shelf."
+            }
+        ]
+    },
+    "rpd_ch26_functional_reline_fluid_wax": {
+        "title": "Reading a Fluid Wax Impression (TPR p1510)",
+        "types": [
+            {
+                "name": "Glossy",
+                "badge": "Correct",
+                "hemodynamics": "Good Contact",
+                "summary": "No change needed."
+            },
+            {
+                "name": "Dull",
+                "badge": "Add Wax",
+                "hemodynamics": "Poor Contact",
+                "summary": "Paint more and reseat."
+            },
+            {
+                "name": "Wrinkled",
+                "badge": "Wait",
+                "hemodynamics": "Too Little Time",
+                "summary": "Wax has not flowed."
+            },
+            {
+                "name": "Tray Exposed",
+                "badge": "Relieve",
+                "hemodynamics": "Pressure",
+                "summary": "Grind the tray."
+            }
+        ]
+    },
+    "rpd_ch26_selective_pressure_altered_cast": {
+        "title": "How the Master Cast Is Made (TPR p1514)",
+        "types": [
+            {
+                "name": "Anatomic",
+                "badge": "Usual Pour",
+                "hemodynamics": "One Cast",
+                "summary": "Two-pour technique."
+            },
+            {
+                "name": "Pick-up",
+                "badge": "Usual Pour",
+                "hemodynamics": "Bead and Box",
+                "summary": "McLean and Hindels."
+            },
+            {
+                "name": "Functional Reline",
+                "badge": "Altered Cast",
+                "hemodynamics": "Ridge Replaced",
+                "summary": "Framework carries the impression."
+            },
+            {
+                "name": "Fluid Wax",
+                "badge": "Altered Cast",
+                "hemodynamics": "Ridge Replaced",
+                "summary": "Special tray on the framework."
+            },
+            {
+                "name": "Selective Pressure",
+                "badge": "Altered Cast",
+                "hemodynamics": "Ridge Replaced",
+                "summary": "Tray without spacer."
+            }
+        ]
     }
 }
 
@@ -4589,6 +4758,86 @@ COMPARISON_PAIRS = [
                 "Enamel only"
             ]
         ]
+    },
+    {
+        "id": "comp_ch26_anatomic_vs_functional",
+        "title": "Anatomic vs Functional Impression",
+        "table": [
+            [
+                "Anatomic",
+                "Ridge at rest",
+                "Class III, most class IV"
+            ],
+            [
+                "Functional",
+                "Ridge compressed",
+                "Lower class I and II | Long-span class IV"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch26_mclean_vs_hindels",
+        "title": "McLean vs Hindels Technique",
+        "table": [
+            [
+                "McLean",
+                "First impression functional",
+                "Finger force through alginate"
+            ],
+            [
+                "Hindels",
+                "First impression anatomic",
+                "Direct force through holes"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch26_reline_vs_fluid_wax",
+        "title": "Functional Reline vs Fluid Wax",
+        "table": [
+            [
+                "Functional reline",
+                "Framework used directly",
+                "Green stick and wash"
+            ],
+            [
+                "Fluid wax",
+                "Framework made into a tray",
+                "Iowa or Korrecta wax"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch26_physiologic_vs_selective",
+        "title": "Physiologic vs Selective Pressure",
+        "table": [
+            [
+                "Physiologic",
+                "Generalized compression",
+                "Crest also loaded"
+            ],
+            [
+                "Selective pressure",
+                "Buccal shelf loaded",
+                "Crest relieved 1 mm"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch26_pickup_vs_altered_cast",
+        "title": "Pick-up vs Altered Cast",
+        "table": [
+            [
+                "Pick-up",
+                "Impressions joined in the mouth",
+                "Framework made later"
+            ],
+            [
+                "Altered cast",
+                "Joined on the cut master cast",
+                "Framework made first"
+            ]
+        ]
     }
 ]
 
@@ -5313,6 +5562,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "Rounded notch on the incisal edge, 2 to 3 mm from the corner.",
         "diagnosis": "Incisal rest seat.",
         "viva_pearl": "Prepared only on enamel (TPR p1480)."
+    },
+    {
+        "id": "spot_ch26_hindels_tray",
+        "title": "Stock Tray With Two Holes",
+        "clue": "Perforated lower stock tray with one large opening on each side at the back.",
+        "diagnosis": "Hindels' stock tray.",
+        "viva_pearl": "Fingers press directly on the first impression (TPR p1505)."
+    },
+    {
+        "id": "spot_ch26_bite_rim",
+        "title": "Small Tray With a Wax Rim",
+        "clue": "Lower tray covers only the distal extension ridge, with a rim touching the upper teeth.",
+        "diagnosis": "McLean's functional impression.",
+        "viva_pearl": "The patient supplies the biting force (TPR p1501)."
+    },
+    {
+        "id": "spot_ch26_framework_tray",
+        "title": "Framework With Acrylic Trays",
+        "clue": "Metal framework carrying pink acrylic trays on both distal extensions.",
+        "diagnosis": "Special tray for the altered cast technique.",
+        "viva_pearl": "Used for fluid wax or selective pressure impressions (TPR p1509)."
+    },
+    {
+        "id": "spot_ch26_cut_cast",
+        "title": "Cast With the Ridges Cut Off",
+        "clue": "Lower master cast without distal ridges and with grooves on its cut sides.",
+        "diagnosis": "Master cast prepared for the altered cast technique.",
+        "viva_pearl": "Grooves hold the new stone (TPR p1515)."
+    },
+    {
+        "id": "spot_ch26_two_colour_cast",
+        "title": "Two-Coloured Lower Cast",
+        "clue": "Tooth part in one stone and both distal ridges in another colour.",
+        "diagnosis": "Altered cast.",
+        "viva_pearl": "Ridge is in functional form and teeth are in anatomic form (TPR p1519)."
     }
 ]
 

@@ -2166,18 +2166,113 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
-    "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 29,
-    "readingTime": "29 min read",
+    "id": "secondary-impressions-i-anatomic-functional-impressions",
+    "title": "Secondary Impressions I: Anatomic & Functional Impressions",
+    "category": "Removable Partial Dentures: Secondary Impressions & Master Cast",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
     "portal": "prosthodontics",
     "portalName": "Prosthodontics Pro",
     "paper": "Year IV \u00b7 Prosthodontics",
     "chapter": 115,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/secondary-impressions-i-anatomic-functional-impressions",
+    "order": 115,
+    "tags": [
+      "Removable Partial Dentures: Secondary Impressions & Master Cast",
+      "prosthodontics",
+      "secondary-impressions-i-anatomic-functional-impressions"
+    ]
+  },
+  {
+    "id": "secondary-impressions-ii-support-of-the-distal-extension-base",
+    "title": "Secondary Impressions II: Support of the Distal Extension Base",
+    "category": "Removable Partial Dentures: Secondary Impressions & Master Cast",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 116,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/secondary-impressions-ii-support-of-the-distal-extension-base",
+    "order": 116,
+    "tags": [
+      "Removable Partial Dentures: Secondary Impressions & Master Cast",
+      "prosthodontics",
+      "secondary-impressions-ii-support-of-the-distal-extension-base"
+    ]
+  },
+  {
+    "id": "secondary-impressions-iii-classification-pick-up-impressions",
+    "title": "Secondary Impressions III: Classification & Pick-up Impressions",
+    "category": "Removable Partial Dentures: Secondary Impressions & Master Cast",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 117,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/secondary-impressions-iii-classification-pick-up-impressions",
+    "order": 117,
+    "tags": [
+      "Removable Partial Dentures: Secondary Impressions & Master Cast",
+      "prosthodontics",
+      "secondary-impressions-iii-classification-pick-up-impressions"
+    ]
+  },
+  {
+    "id": "secondary-impressions-iv-functional-relining-fluid-wax",
+    "title": "Secondary Impressions IV: Functional Relining & Fluid Wax",
+    "category": "Removable Partial Dentures: Secondary Impressions & Master Cast",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 118,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/secondary-impressions-iv-functional-relining-fluid-wax",
+    "order": 118,
+    "tags": [
+      "Removable Partial Dentures: Secondary Impressions & Master Cast",
+      "prosthodontics",
+      "secondary-impressions-iv-functional-relining-fluid-wax"
+    ]
+  },
+  {
+    "id": "secondary-impressions-v-selective-pressure-altered-cast-master-cast",
+    "title": "Secondary Impressions V: Selective Pressure, Altered Cast & Master Cast",
+    "category": "Removable Partial Dentures: Secondary Impressions & Master Cast",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 119,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/secondary-impressions-v-selective-pressure-altered-cast-master-cast",
+    "order": 119,
+    "tags": [
+      "Removable Partial Dentures: Secondary Impressions & Master Cast",
+      "prosthodontics",
+      "secondary-impressions-v-selective-pressure-altered-cast-master-cast"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
+    "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 30,
+    "readingTime": "30 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 120,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/prosthodontics/#/topic/rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
-    "order": 115,
+    "order": 120,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "prosthodontics",
