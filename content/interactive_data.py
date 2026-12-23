@@ -3047,6 +3047,169 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Keep labial bone; broad palatal connector."
             }
         ]
+    },
+    "rpd_ch25_general_nonprosthodontic": {
+        "title": "Mouth Preparation (TPR p1449-1450)",
+        "types": [
+            {
+                "name": "Nonprosthodontic",
+                "badge": "Mouth",
+                "hemodynamics": "No Prosthetic Procedure",
+                "summary": "Pain, surgery, tissue, periodontal, endodontic, orthodontic."
+            },
+            {
+                "name": "Prosthodontic",
+                "badge": "Mouth",
+                "hemodynamics": "May Include Crowns",
+                "summary": "Occlusal plane, malalignment, weak teeth."
+            },
+            {
+                "name": "Minor Modification",
+                "badge": "Abutment",
+                "hemodynamics": "Enameloplasty",
+                "summary": "Planes, contour, undercut, rest seat."
+            },
+            {
+                "name": "Cast Restoration",
+                "badge": "Abutment",
+                "hemodynamics": "Wax Pattern on Surveyor",
+                "summary": "Inlay, onlay, crown."
+            }
+        ]
+    },
+    "rpd_ch25_occlusal_plane_malalignment": {
+        "title": "Correcting the Occlusal Plane (TPR p1456-1459)",
+        "types": [
+            {
+                "name": "Enameloplasty",
+                "badge": "Simplest",
+                "hemodynamics": "Enamel Only",
+                "summary": "Polish and fluoride."
+            },
+            {
+                "name": "Onlay",
+                "badge": "Conservative",
+                "hemodynamics": "Occlusal Surface Only",
+                "summary": "Less retention, metal display."
+            },
+            {
+                "name": "Crown",
+                "badge": "Contour Too",
+                "hemodynamics": "All Surfaces",
+                "summary": "Changes undercut and guiding plane."
+            },
+            {
+                "name": "Endodontics and Coping",
+                "badge": "Strategic Tooth",
+                "hemodynamics": "2 to 3 mm Stump",
+                "summary": "Avoids a distal extension."
+            },
+            {
+                "name": "Extraction",
+                "badge": "Last Resort",
+                "hemodynamics": "Severe Malposition",
+                "summary": "Or blocks the major connector."
+            },
+            {
+                "name": "Surgery",
+                "badge": "Complex",
+                "hemodynamics": "Jaw Repositioning",
+                "summary": "Osteotomies."
+            }
+        ]
+    },
+    "rpd_ch25_guiding_planes_undercuts": {
+        "title": "Methods of Making an Undercut (TP2 p420-422)",
+        "types": [
+            {
+                "name": "Crown",
+                "badge": "Method 1",
+                "hemodynamics": "Wax Pattern Surveyed",
+                "summary": "For abraded, attrited, submerged teeth."
+            },
+            {
+                "name": "Cast Restoration",
+                "badge": "Method 2",
+                "hemodynamics": "Onlay",
+                "summary": "Tip on sound enamel."
+            },
+            {
+                "name": "Dimpling",
+                "badge": "Method 3",
+                "hemodynamics": "0.010 Inch",
+                "summary": "4 mm by 2 mm gentle depression."
+            },
+            {
+                "name": "Tilting the Cast",
+                "badge": "Method 4",
+                "hemodynamics": "10 Degrees at Most",
+                "summary": "Least advisable."
+            }
+        ]
+    },
+    "rpd_ch25_occlusal_rest_seats": {
+        "title": "Rest Seat by Surface (TPR p1470-1477)",
+        "types": [
+            {
+                "name": "Enamel",
+                "badge": "Standard",
+                "hemodynamics": "Small Round Diamond",
+                "summary": "Polish and fluoride."
+            },
+            {
+                "name": "New Crown",
+                "badge": "Preferred Stage: Wax",
+                "hemodynamics": "No. 4 Round Steel",
+                "summary": "Extra depression in the tooth."
+            },
+            {
+                "name": "Existing Crown",
+                "badge": "Economy",
+                "hemodynamics": "As for Enamel",
+                "summary": "Warn about perforation."
+            },
+            {
+                "name": "Amalgam",
+                "badge": "Least Preferred",
+                "hemodynamics": "No. 4 Round Bur",
+                "summary": "Flows; may fracture."
+            },
+            {
+                "name": "Embrasure Clasp",
+                "badge": "Two Teeth",
+                "hemodynamics": "1.5 to 2 mm Wide",
+                "summary": "Keep the contact."
+            }
+        ]
+    },
+    "rpd_ch25_cingulum_incisal_cast_restorations": {
+        "title": "Anterior Rest Seats and Castings (TPR p1478-1487)",
+        "types": [
+            {
+                "name": "Cingulum Seat",
+                "badge": "Half Moon",
+                "hemodynamics": "Flat-Ended Cylinder",
+                "summary": "Best on a cast restoration."
+            },
+            {
+                "name": "Incisal Seat",
+                "badge": "Notch",
+                "hemodynamics": "1.5 to 2 mm Deep",
+                "summary": "Enamel only; 2 to 3 mm from the angle."
+            },
+            {
+                "name": "Inlay",
+                "badge": "Casting",
+                "hemodynamics": "1 to 1.5 mm of Metal",
+                "summary": "Margins beyond the line angles."
+            },
+            {
+                "name": "Crown",
+                "badge": "Ideal",
+                "hemodynamics": "Complete Coverage",
+                "summary": "Resurvey after veneering."
+            }
+        ]
     }
 }
 
@@ -4330,6 +4493,102 @@ COMPARISON_PAIRS = [
                 "Bulky | Most widely used"
             ]
         ]
+    },
+    {
+        "id": "comp_ch25_preprosthetic_vs_prosthetic",
+        "title": "Preprosthetic vs Prosthetic Mouth Preparation",
+        "table": [
+            [
+                "Preprosthetic",
+                "Phase II",
+                "Removes hindrances | Tori, freni"
+            ],
+            [
+                "Prosthetic",
+                "Phase V",
+                "Rest seats, guiding planes"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch25_onlay_vs_crown",
+        "title": "Onlay vs Crown for the Occlusal Plane",
+        "table": [
+            [
+                "Onlay",
+                "Occlusal surface only",
+                "Conservative | Less retentive"
+            ],
+            [
+                "Crown",
+                "All surfaces",
+                "Changes contour and undercut"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch25_plane_ts_vs_de",
+        "title": "Guiding Plane: Tooth-Supported vs Distal Extension",
+        "table": [
+            [
+                "Tooth supported",
+                "2 to 4 mm",
+                "Resists rotation"
+            ],
+            [
+                "Distal extension",
+                "1.5 to 2 mm",
+                "Allows slight rotation"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch25_dimple_vs_pit",
+        "title": "Dimple vs Pit",
+        "table": [
+            [
+                "Dimple",
+                "Gentle, 4 x 2 mm",
+                "0.010 inch | Correct"
+            ],
+            [
+                "Pit",
+                "Steep hole",
+                "Wrong"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch25_enamel_vs_amalgam_seat",
+        "title": "Rest Seat: Enamel vs Amalgam",
+        "table": [
+            [
+                "Enamel",
+                "Small round diamond",
+                "Polish and fluoride"
+            ],
+            [
+                "Amalgam",
+                "No. 4 round bur",
+                "Flows under pressure | Least preferred"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch25_cingulum_vs_incisal_seat",
+        "title": "Cingulum vs Incisal Seat Preparation",
+        "table": [
+            [
+                "Cingulum",
+                "Half moon",
+                "Enamel or casting"
+            ],
+            [
+                "Incisal",
+                "Notch, 1.5 to 2 mm deep",
+                "Enamel only"
+            ]
+        ]
     }
 ]
 
@@ -5012,6 +5271,48 @@ SPOTTER_HOTSPOTS = [
         "clue": "Reverse circlet clasp on a premolar, with an extra rest on the next tooth.",
         "diagnosis": "Extra rest to prevent wedging.",
         "viva_pearl": "Used with a distobuccal undercut (TPR p1409)."
+    },
+    {
+        "id": "spot_ch25_conditioner",
+        "title": "Red, Sore Ridge Under an Old Denture",
+        "clue": "Inflamed mucosa with distorted rugae in a wearer of an ill-fitting partial denture.",
+        "diagnosis": "Abused tissue that needs conditioning.",
+        "viva_pearl": "Rest the tissue or use a tissue conditioner before any impression (TPR p1454)."
+    },
+    {
+        "id": "spot_ch25_supraerupted",
+        "title": "Long Upper Molar",
+        "clue": "Upper molar hangs into the lower edentulous space.",
+        "diagnosis": "Supraerupted tooth with an uneven occlusal plane.",
+        "viva_pearl": "Start with the simplest method: enameloplasty (TPR p1456)."
+    },
+    {
+        "id": "spot_ch25_coping",
+        "title": "Low Metal Dome on a Root",
+        "clue": "Short metal cap 2 to 3 mm above the gingiva, distal to an edentulous space.",
+        "diagnosis": "Overdenture abutment with a coping.",
+        "viva_pearl": "It avoids a distal extension (TPR p1460; TP2 p324)."
+    },
+    {
+        "id": "spot_ch25_dimple",
+        "title": "Shallow Hollow Near the Gingiva",
+        "clue": "Smooth oval hollow at the line angle of a premolar with vertical sides.",
+        "diagnosis": "Dimple.",
+        "viva_pearl": "0.010 inch deep, 4 by 2 mm (TPR p1469)."
+    },
+    {
+        "id": "spot_ch25_embrasure_seat",
+        "title": "Groove Across Two Molars",
+        "clue": "Channel over the embrasure of two adjacent molars, with the contact intact.",
+        "diagnosis": "Rest seat for an embrasure clasp.",
+        "viva_pearl": "1.5 to 2 mm wide, 1 to 1.5 mm deep (TPR p1476)."
+    },
+    {
+        "id": "spot_ch25_incisal_notch",
+        "title": "Notch on a Canine Edge",
+        "clue": "Rounded notch on the incisal edge, 2 to 3 mm from the corner.",
+        "diagnosis": "Incisal rest seat.",
+        "viva_pearl": "Prepared only on enamel (TPR p1480)."
     }
 ]
 

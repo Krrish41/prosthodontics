@@ -6634,6 +6634,137 @@ def generate_svg_schematic(ch_id, title):
             </g>
             </svg>'''
 
+    elif "rpd_ch25_general_nonprosthodontic" in ch_id:
+        return '''<svg viewBox="0 0 820 462" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="462" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">CLASSIFICATION AND SEQUENCE (TPR p1449-1450; TP2 p320)</text>
+<rect x="290" y="48" width="240" height="40" fill="#101a33" stroke="#38bdf8" stroke-width="1.6" rx="8"/><text x="410.0" y="72" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">MOUTH PREPARATION</text><rect x="90" y="122" width="300" height="40" fill="#101a33" stroke="#38bdf8" stroke-width="1.6" rx="8"/><text x="240.0" y="146" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">PREPARATION OF MOUTH</text><rect x="450" y="122" width="330" height="40" fill="#101a33" stroke="#38bdf8" stroke-width="1.6" rx="8"/><text x="615.0" y="146" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">PREPARATION OF ABUTMENT TEETH</text><path d="M410.0 88.0 L245.9 118.9" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M240.0 120.0 L248.8 113.5 L250.6 122.9 Z" fill="#38bdf8" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M410.0 88.0 L609.1 119.1" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M615.0 120.0 L604.5 123.2 L606.0 113.7 Z" fill="#38bdf8" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M240.0 162.0 L125.8 190.5" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M120.0 192.0 L128.4 185.0 L130.8 194.2 Z" fill="#38bdf8" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M240.0 162.0 L314.4 189.9" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M320.0 192.0 L309.0 193.0 L312.4 184.0 Z" fill="#38bdf8" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M615.0 162.0 L525.7 190.2" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M520.0 192.0 L528.0 184.5 L530.9 193.6 Z" fill="#38bdf8" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M615.0 162.0 L706.3 190.2" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M712.0 192.0 L701.1 193.6 L704.0 184.5 Z" fill="#38bdf8" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><rect x="20" y="194" width="196" height="196" fill="#101a33" stroke="#4ade80" stroke-width="1.6" rx="8"/><text x="118.0" y="218" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">NONPROSTHODONTIC</text><text x="118.0" y="240" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Pain and infection</text><text x="118.0" y="260" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Oral surgery</text><text x="118.0" y="280" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Tissue conditioning</text><text x="118.0" y="300" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Periodontal</text><text x="118.0" y="320" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Endodontic, restorative</text><text x="118.0" y="340" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Orthodontic</text><rect x="228" y="194" width="184" height="196" fill="#101a33" stroke="#4ade80" stroke-width="1.6" rx="8"/><text x="320.0" y="218" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">PROSTHODONTIC</text><text x="320.0" y="240" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Occlusal plane</text><text x="320.0" y="260" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Malalignment</text><text x="320.0" y="280" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Support for</text><text x="320.0" y="300" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">weak teeth</text><rect x="424" y="194" width="184" height="196" fill="#101a33" stroke="#fbbf24" stroke-width="1.6" rx="8"/><text x="516.0" y="218" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">MINOR CHANGES</text><text x="516.0" y="240" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">1. Guiding planes</text><text x="516.0" y="260" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">2. Height of contour</text><text x="516.0" y="280" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">3. Undercuts</text><text x="516.0" y="300" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">4. Rest seats</text><rect x="620" y="194" width="180" height="196" fill="#101a33" stroke="#fbbf24" stroke-width="1.6" rx="8"/><text x="710.0" y="218" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CAST RESTORATIONS</text><text x="710.0" y="240" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Inlay</text><text x="710.0" y="260" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Onlay</text><text x="710.0" y="280" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Crown</text><rect x="20" y="404" width="780" height="44" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="8"/><text x="130" y="431" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Surgery, periodontal</text><path d="M214.0 426.0 L244.0 426.0" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M250.0 426.0 L240.1 430.8 L240.1 421.2 Z" fill="#fbbf24" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><text x="338" y="431" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">Heal 6 wk to 3 mo</text><path d="M424.0 426.0 L454.0 426.0" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M460.0 426.0 L450.1 430.8 L450.1 421.2 Z" fill="#fbbf24" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><text x="536" y="431" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Abutments</text><path d="M588.0 426.0 L618.0 426.0" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M624.0 426.0 L614.1 430.8 L614.1 421.2 Z" fill="#fbbf24" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><text x="708" y="431" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Master impression</text>
+            </svg>'''
+
+    elif "rpd_ch25_occlusal_plane_malalignment" in ch_id:
+        return '''<svg viewBox="0 0 820 540" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="540" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">CORRECTING THE OCCLUSAL PLANE (TPR p1456-1459; TP2 p322-324)</text>
+            <g transform="translate(20, 46)">
+            <rect width="252" height="236" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="126" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">PROBLEM</text>
+            <path d="M14 40 H238 V92 H14 Z" fill="#be5a6e" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M20 70 L22 122 Q30 135 40 128 Q50 135 58 122 L60 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M66 70 L68 122 Q76 135 86 128 Q96 135 104 122 L106 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M158 70 L160 122 Q168 135 178 128 Q188 135 196 122 L198 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M112 70 L114 154 Q122 167 132 160 Q142 167 150 154 L152 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M14.0 134.0 L238.0 134.0" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/><text x="126" y="198" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Supraerupted molar</text><text x="126" y="218" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="500">below the occlusal plane</text>
+            </g>
+            <g transform="translate(284, 46)">
+            <rect width="252" height="236" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">ENAMELOPLASTY</text>
+            <path d="M14 40 H238 V92 H14 Z" fill="#be5a6e" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M20 70 L22 122 Q30 135 40 128 Q50 135 58 122 L60 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M66 70 L68 122 Q76 135 86 128 Q96 135 104 122 L106 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M158 70 L160 122 Q168 135 178 128 Q188 135 196 122 L198 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M112 70 L114 154 Q122 167 132 160 Q142 167 150 154 L152 70 Z" fill="#475569" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M112 70 L114 128 Q122 141 132 134 Q142 141 150 128 L152 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M132.0 186.0 L132.0 156.0" fill="none" stroke="#ef4444" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M132.0 150.0 L136.8 159.9 L127.2 159.9 Z" fill="#ef4444" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M14.0 134.0 L238.0 134.0" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/><text x="126" y="218" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Small change, in enamel</text>
+            </g>
+            <g transform="translate(548, 46)">
+            <rect width="252" height="236" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">ONLAY</text>
+            <path d="M14 40 H238 V92 H14 Z" fill="#be5a6e" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M20 70 L22 122 Q30 135 40 128 Q50 135 58 122 L60 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M66 70 L68 122 Q76 135 86 128 Q96 135 104 122 L106 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M158 70 L160 122 Q168 135 178 128 Q188 135 196 122 L198 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M112 70 L114 116 Q122 129 132 122 Q142 129 150 116 L152 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M113 122 Q122 134 132 126 Q142 134 151 122 L150 116 Q142 126 132 118 Q122 126 114 116 Z" fill="#fbbf24" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M14.0 134.0 L238.0 134.0" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/><text x="126" y="198" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Occlusal surface only</text><text x="126" y="218" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="500">Less retention, shows metal</text>
+            </g>
+            <g transform="translate(20, 294)">
+            <rect width="252" height="232" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CROWN</text>
+            <path d="M14 40 H238 V92 H14 Z" fill="#be5a6e" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M20 70 L22 122 Q30 135 40 128 Q50 135 58 122 L60 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M66 70 L68 122 Q76 135 86 128 Q96 135 104 122 L106 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M158 70 L160 122 Q168 135 178 128 Q188 135 196 122 L198 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M112 78 L114 122 Q122 136 132 128 Q142 136 150 122 L152 78 Z" fill="#fbbf24" stroke="#92400e" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M14.0 134.0 L238.0 134.0" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/><text x="126" y="192" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Also changes contour,</text><text x="126" y="212" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">undercut, guiding plane</text>
+            </g>
+            <g transform="translate(284, 294)">
+            <rect width="252" height="232" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">ENDODONTICS AND COPING</text>
+            <path d="M14 40 H238 V92 H14 Z" fill="#be5a6e" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M20 70 L22 122 Q30 135 40 128 Q50 135 58 122 L60 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M66 70 L68 122 Q76 135 86 128 Q96 135 104 122 L106 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M158 70 L160 122 Q168 135 178 128 Q188 135 196 122 L198 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M114 84 V98 Q132 108 150 98 V84 Z" fill="#fbbf24" stroke="#92400e" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><rect x="108" y="108" width="48" height="24" fill="#334155" stroke="#94a3b8" stroke-width="1.4" rx="3"/><path d="M14.0 134.0 L238.0 134.0" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/><text x="126" y="170" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Crown cut to 2-3 mm</text><text x="126" y="190" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">above the gingiva (TP2)</text><text x="126" y="212" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">Overdenture abutment</text>
+            </g>
+            <g transform="translate(548, 294)">
+            <rect width="252" height="232" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="126" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">KEEP THE LAST MOLAR</text>
+            <path d="M20 96 H232 V140 H20 Z" fill="#be5a6e" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M30 118 L32 76 Q39 64 46 72 Q54 64 60 76 L62 118 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M66 118 L68 76 Q75 64 82 72 Q90 64 96 76 L98 118 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M194 118 L196 76 Q203 64 210 72 Q218 64 224 76 L226 118 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><rect x="102" y="70" width="88" height="28" fill="#334155" stroke="#94a3b8" stroke-width="1.4" rx="3"/><text x="126" y="166" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">Tooth supported: Class III</text><text x="126" y="190" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="500">Lost: distal extension,</text><text x="126" y="210" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="500">Class I or II</text>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch25_guiding_planes_undercuts" in ch_id:
+        return '''<svg viewBox="0 0 820 566" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="566" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">GUIDING PLANES AND DIMPLING (TPR p1462-1470; TP2 p421-423)</text>
+            <g transform="translate(20, 46)">
+            <rect width="384" height="248" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">TOOTH-SUPPORTED SPACE</text>
+            <path d="M20 190 Q50 180 70 188 V236 H20 Z" fill="#be5a6e" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M146 190 Q250 178 364 184 V236 H146 Z" fill="#be5a6e" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M66.0 79.0 Q84.0 64.0 105.0 77.5 Q126.0 64.0 144.0 79.0 Q159.0 109.0 138.0 148.0 L126.0 209.4 Q117.0 216.8 112.5 205.7 L105.0 166.6 L97.5 205.7 Q93.0 216.8 84.0 209.4 L72.0 148.0 Q51.0 109.0 66.0 79.0 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><rect x="153" y="88" width="8" height="52" fill="#4ade80" stroke="none" stroke-width="0" rx="2"/><path d="M174.0 88.0 L192.0 88.0" fill="none" stroke="#4ade80" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M174.0 140.0 L192.0 140.0" fill="none" stroke="#4ade80" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M183.0 90.0 L183.0 132.0" fill="none" stroke="#4ade80" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M183.0 138.0 L178.2 128.1 L187.8 128.1 Z" fill="#4ade80" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M183.0 90.0 L187.8 99.9 L178.2 99.9 Z" fill="#4ade80" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><text x="282" y="110" fill="#4ade80" font-size="15" text-anchor="middle" font-weight="700">2 to 4 mm</text><text x="282" y="134" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Resists rotation</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect width="384" height="248" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">DISTAL EXTENSION</text>
+            <path d="M20 190 Q50 180 70 188 V236 H20 Z" fill="#be5a6e" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M146 190 Q250 178 364 184 V236 H146 Z" fill="#be5a6e" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M66.0 79.0 Q84.0 64.0 105.0 77.5 Q126.0 64.0 144.0 79.0 Q159.0 109.0 138.0 148.0 L126.0 209.4 Q117.0 216.8 112.5 205.7 L105.0 166.6 L97.5 205.7 Q93.0 216.8 84.0 209.4 L72.0 148.0 Q51.0 109.0 66.0 79.0 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><rect x="153" y="88" width="8" height="34" fill="#4ade80" stroke="none" stroke-width="0" rx="2"/><path d="M174.0 88.0 L192.0 88.0" fill="none" stroke="#4ade80" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M174.0 122.0 L192.0 122.0" fill="none" stroke="#4ade80" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M183.0 90.0 L183.0 114.0" fill="none" stroke="#4ade80" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M183.0 120.0 L178.2 110.1 L187.8 110.1 Z" fill="#4ade80" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M183.0 90.0 L187.8 99.9 L178.2 99.9 Z" fill="#4ade80" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><text x="282" y="100" fill="#4ade80" font-size="15" text-anchor="middle" font-weight="700">1.5 to 2 mm</text><path d="M206 152 H350 V186 Q270 180 206 192 Z" fill="#334155" stroke="#94a3b8" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="282" y="124" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Base may rotate a little</text><text x="278" y="174" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Distal base</text>
+            </g>
+            <g transform="translate(20, 306)">
+            <rect width="384" height="248" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">DIMPLE: BUCCAL VIEW</text>
+            <path d="M40 60 Q60 46 92 58 Q124 46 144 60 Q162 110 148 168 Q92 190 36 168 Q22 110 40 60 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M24 166 Q92 196 160 166 V214 H24 Z" fill="#be5a6e" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M92 146 Q92 134 114 134 Q136 134 136 146 Q136 158 114 158 Q92 158 92 146 Z" fill="#94a3b8" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><text x="180" y="96" fill="#4ade80" font-size="14" text-anchor="start" font-weight="500">4 mm mesiodistal</text><text x="180" y="120" fill="#4ade80" font-size="14" text-anchor="start" font-weight="500">2 mm occlusogingival</text><text x="180" y="144" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Near the line angle</text><text x="180" y="168" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Parallel to the gingiva</text><path d="M138.0 146.0 L176.0 140.0" fill="none" stroke="#7dd3fc" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><text x="192" y="238" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Round-ended tapered diamond</text>
+            </g>
+            <g transform="translate(416, 306)">
+            <rect width="384" height="248" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">IN SECTION</text>
+            <path d="M40 56 H96 V118 Q80 142 96 166 V206 H40 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M97.0 48.0 L97.0 212.0" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/><text x="108" y="140" fill="#4ade80" font-size="14" text-anchor="start" font-weight="700">0.010 in</text><text x="80" y="232" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">Dimple: gentle</text><path d="M226 56 H282 V134 H248 V150 H282 V206 H226 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M283.0 48.0 L283.0 212.0" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/><text x="266" y="232" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="500">Pit: wrong</text><path d="M300.0 128.0 L322.0 156.0" fill="none" stroke="#ef4444" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M322.0 128.0 L300.0 156.0" fill="none" stroke="#ef4444" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch25_occlusal_rest_seats" in ch_id:
+        return '''<svg viewBox="0 0 820 536" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="536" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">OCCLUSAL REST SEATS (TPR p1470-1477; TP2 p424-425)</text>
+            <g transform="translate(20, 46)">
+            <rect width="252" height="232" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="126" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">1. OUTLINE AND ISLAND</text>
+            <g transform="translate(34,2)"><path d="M26 60 Q40 40 72 44 Q100 36 130 46 Q158 52 160 96 Q162 140 136 154 Q104 166 74 158 Q34 156 26 124 Q18 92 26 60 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M92 100 L60 78 M92 100 L64 132 M92 100 L112 100" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M160 74 L112 98 Q108 102 112 106 L160 128 Q163 100 160 74 Z" fill="#475569" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M154 86 L126 100 L154 115 Z" fill="#f1f5f9" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/></g><text x="126" y="190" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Small round diamond</text><text x="126" y="212" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="500">Triangle, base at the ridge</text>
+            </g>
+            <g transform="translate(284, 46)">
+            <rect width="252" height="232" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">2. ISLAND REMOVED</text>
+            <g transform="translate(34,2)"><path d="M26 60 Q40 40 72 44 Q100 36 130 46 Q158 52 160 96 Q162 140 136 154 Q104 166 74 158 Q34 156 26 124 Q18 92 26 60 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M92 100 L60 78 M92 100 L64 132 M92 100 L112 100" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M160 74 L112 98 Q108 102 112 106 L160 128 Q163 100 160 74 Z" fill="#94a3b8" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/></g><text x="126" y="190" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Round angles: No. 4 steel</text><text x="126" y="212" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="500">Polish, fluoride</text>
+            </g>
+            <g transform="translate(548, 46)">
+            <rect width="252" height="232" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">3. SECTION</text>
+            <path d="M30 74 Q56 58 84 78 Q110 96 128 108 Q148 118 172 104 Q186 94 198 88 Q210 96 208 130 L200 176 H38 Q24 120 30 74 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M128 107 Q148 118 172 104 Q186 94 200 87" fill="none" stroke="#ef4444" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M146.0 66.0 L146.0 100.0" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M146.0 106.0 L141.2 96.1 L150.8 96.1 Z" fill="#fbbf24" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><text x="146" y="58" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="500">Deepest</text><text x="206" y="76" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="500">Ridge</text><text x="126" y="202" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="500">Spoon or saucer floor</text>
+            </g>
+            <g transform="translate(20, 290)">
+            <rect width="384" height="232" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">EMBRASURE CLASP SEAT</text>
+            <g transform="translate(6,0)"><g transform="translate(14,0)"><path d="M20 60 Q50 42 90 46 Q136 40 156 58 Q170 100 156 146 Q130 164 90 160 Q46 164 20 146 Q6 100 20 60 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></g><g transform="translate(184,0)"><path d="M20 60 Q50 42 90 46 Q136 40 156 58 Q170 100 156 146 Q130 164 90 160 Q46 164 20 146 Q6 100 20 60 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></g><path d="M176 34 Q168 70 128 96 Q122 103 128 110 Q168 134 176 172 H194 Q202 134 240 110 Q246 103 240 96 Q202 70 194 34 Z" fill="#94a3b8" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><text x="185" y="194" fill="#4ade80" font-size="14" text-anchor="middle" font-weight="700">1.5-2 mm wide, 1-1.5 mm deep</text><text x="185" y="216" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Contact point is not broken</text></g>
+            </g>
+            <g transform="translate(416, 290)">
+            <rect width="384" height="232" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CHECKS</text>
+            <text x="24" y="64" fill="#cbd5e1" font-size="14" text-anchor="start" font-weight="500">Seat: sight, touch, wax bite, check cast</text><text x="24" y="92" fill="#cbd5e1" font-size="14" text-anchor="start" font-weight="500">Embrasure: two 18-gauge wires</text><text x="24" y="120" fill="#cbd5e1" font-size="14" text-anchor="start" font-weight="500">fit between the closed teeth</text><path d="M24 166 H190" fill="none" stroke="#94a3b8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M24 178 H190" fill="none" stroke="#94a3b8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><text x="206" y="176" fill="#7dd3fc" font-size="14" text-anchor="start" font-weight="500">18 gauge x 2</text><text x="24" y="216" fill="#ef4444" font-size="14" text-anchor="start" font-weight="500">Never grind the rest after casting (TP2)</text>
+            </g>
+            </svg>'''
+
+    elif "rpd_ch25_cingulum_incisal_cast_restorations" in ch_id:
+        return '''<svg viewBox="0 0 820 554" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect width="820" height="554" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">CINGULUM, INCISAL AND CAST SEATS (TPR p1478-1487; TP2 p426-427)</text>
+            <g transform="translate(20, 46)">
+            <rect width="252" height="276" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="126" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CINGULUM: LINGUAL VIEW</text>
+            <path d="M70 78 L104 46 L140 78 Q152 118 138 160 L122 236 Q106 250 90 236 L72 160 Q58 118 70 78 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M66 138 Q104 92 146 138 Q142 150 138 146 Q104 112 74 146 Q68 150 66 138 Z" fill="#94a3b8" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><text x="192" y="72" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">Half moon</text><text x="192" y="92" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">over the</text><text x="192" y="112" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">cingulum</text>
+            </g>
+            <g transform="translate(284, 46)">
+            <rect width="252" height="276" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CINGULUM: SECTION</text>
+            <path d="M96 46 Q72 90 74 150 L98 236 Q112 246 122 230 L150 158 Q152 144 142 138 L124 150 L122 126 Q112 90 104 48 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M142 138 L124 150 L122 126" fill="none" stroke="#ef4444" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text x="190" y="120" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="500">Seat</text><text x="190" y="140" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">slopes to</text><text x="190" y="160" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">the tooth</text><text x="60" y="76" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="500">Labial</text>
+            </g>
+            <g transform="translate(548, 46)">
+            <rect width="252" height="276" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="126" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">INCISAL REST SEAT</text>
+            <path d="M58 70 Q58 62 66 62 L82 62 Q84 88 92 88 Q100 88 102 62 L152 62 Q162 62 162 72 Q170 120 146 168 L128 240 Q110 252 94 240 L74 168 Q50 120 58 70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M82 62 Q84 88 92 88 Q100 88 102 62" fill="none" stroke="#ef4444" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/><text x="196" y="62" fill="#4ade80" font-size="14" text-anchor="middle" font-weight="700">1.5-2 mm</text><text x="200" y="80" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">deep</text><text x="70" y="48" fill="#4ade80" font-size="14" text-anchor="middle" font-weight="700">2-3 mm in</text><text x="126" y="268" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Extend labially and lingually</text>
+            </g>
+            <g transform="translate(20, 334)">
+            <rect width="384" height="206" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">INLAY</text>
+            <path d="M60 78 Q90 58 124 72 Q160 56 192 70 Q222 62 246 78 Q260 124 236 172 H70 Q48 124 60 78 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M154 70 Q176 60 192 70 Q222 62 246 78 Q254 104 250 138 H214 V104 H154 Z" fill="#fbbf24" stroke="#92400e" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M190 70 Q204 94 224 86 Q238 80 248 80" fill="none" stroke="#ef4444" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M156.0 56.0 L182.0 56.0" fill="none" stroke="#4ade80" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M188.0 56.0 L178.1 60.8 L178.1 51.2 Z" fill="#4ade80" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M156.0 56.0 L165.9 51.2 L165.9 60.8 Z" fill="#4ade80" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><text x="172" y="48" fill="#4ade80" font-size="14" text-anchor="middle" font-weight="700">1-1.5 mm</text><text x="270" y="90" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="500">Red: rest seat</text><text x="270" y="112" fill="#fbbf24" font-size="13.5" text-anchor="start" font-weight="500">Gold: inlay</text><text x="270" y="134" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Rest carved</text><text x="270" y="152" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">in the wax</text>
+            </g>
+            <g transform="translate(416, 334)">
+            <rect width="384" height="206" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CROWNS ON ABUTMENTS</text>
+            <text x="24" y="62" fill="#4ade80" font-size="14.5" text-anchor="start" font-weight="700">Ideal: complete coverage crown</text><text x="24" y="92" fill="#cbd5e1" font-size="14" text-anchor="start" font-weight="500">Depression in the tooth under the rest</text><text x="24" y="118" fill="#cbd5e1" font-size="14" text-anchor="start" font-weight="500">Shape the wax pattern on the surveyor</text><text x="24" y="144" fill="#cbd5e1" font-size="14" text-anchor="start" font-weight="500">Survey again after veneering</text><text x="24" y="170" fill="#ef4444" font-size="14" text-anchor="start" font-weight="500">Resin veneer: clasp tip on metal</text>
+            </g>
+            </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -7104,6 +7235,26 @@ LAYMAN_ANALOGIES = {
     "rpd_ch24_essentials_design_procedure": {
         "title": "An Electrician's Colour Code",
         "analogy": "Wires are coloured so that the next person knows what each one does. The pencil colours on the cast tell the technician what is metal, what is acrylic and what needs preparation."
+    },
+    "rpd_ch25_general_nonprosthodontic": {
+        "title": "Preparing Land Before Building",
+        "analogy": "A builder clears rubbish, drains the soil and lets it settle before laying a foundation. Surgery, healthy gums and healing time do the same for a denture."
+    },
+    "rpd_ch25_occlusal_plane_malalignment": {
+        "title": "One Brick Standing Proud",
+        "analogy": "A brick that sticks out of a wall can be filed down, capped, or taken out and replaced. A supraerupted tooth gives you the same choices, from simple to complex."
+    },
+    "rpd_ch25_guiding_planes_undercuts": {
+        "title": "The Drawer and Its Rails",
+        "analogy": "A drawer glides because its rails are straight and parallel, and a small catch keeps it shut. Guiding planes are the rails and the dimple is the catch."
+    },
+    "rpd_ch25_occlusal_rest_seats": {
+        "title": "A Spoon in a Saucer",
+        "analogy": "A ball settles at the lowest point of a saucer and does not roll off. The rest settles in a spoon-shaped seat that is deepest towards the centre of the tooth."
+    },
+    "rpd_ch25_cingulum_incisal_cast_restorations": {
+        "title": "A Shelf or a Hook",
+        "analogy": "You can rest a ladder on a low shelf or hook it over the top of the wall. The cingulum seat is the shelf, and the incisal seat is the hook."
     }
 }
 
@@ -8120,5 +8271,65 @@ FLASHCARDS = {
         {"q": "Retentive tip mark?", "a": "2 mm red line."},
         {"q": "Class IV problem?", "a": "Tilting leverage."},
         {"q": "Impression in Class I and II?", "a": "Selective pressure."}
+    ],
+    "rpd_ch25_general_nonprosthodontic": [
+        {"q": "Two parts of mouth preparation?", "a": "Mouth, and abutment teeth."},
+        {"q": "Preprosthetic preparation is phase?", "a": "II (TP2)."},
+        {"q": "Prosthetic preparation is phase?", "a": "V (TP2)."},
+        {"q": "Healing time?", "a": "6 weeks, preferably 3 months."},
+        {"q": "Radiograph for hidden pathology?", "a": "Panoramic."},
+        {"q": "Freni that interfere most?", "a": "Maxillary labial, mandibular lingual."},
+        {"q": "Graft material for a ridge?", "a": "Hydroxyapatite, autogenous bone."},
+        {"q": "Saline rinses?", "a": "Three times a day."},
+        {"q": "Recall in moderate to severe periodontitis?", "a": "3 to 4 months."},
+        {"q": "What limits orthodontics?", "a": "Anchorage."}
+    ],
+    "rpd_ch25_occlusal_plane_malalignment": [
+        {"q": "Simplest correction?", "a": "Enameloplasty."},
+        {"q": "Enameloplasty stays in?", "a": "Enamel."},
+        {"q": "Onlay drawbacks?", "a": "Less retention, metal display."},
+        {"q": "Protects the tooth opposing chrome?", "a": "Acrylic resin on the onlay."},
+        {"q": "Crown or onlay to change contour?", "a": "Crown."},
+        {"q": "Crown height for a coping?", "a": "2 to 3 mm (TP2)."},
+        {"q": "Treatment of choice in malalignment?", "a": "Orthodontics."},
+        {"q": "Considered first in malalignment?", "a": "Enameloplasty."},
+        {"q": "Bone loss for an overdenture abutment?", "a": "More than 50 percent."},
+        {"q": "Keeping the last molar prevents?", "a": "Distal extension."}
+    ],
+    "rpd_ch25_guiding_planes_undercuts": [
+        {"q": "First step on an abutment?", "a": "Guiding planes."},
+        {"q": "Last step?", "a": "Rest seats."},
+        {"q": "Plane height, tooth supported?", "a": "2 to 4 mm."},
+        {"q": "Plane height, distal extension?", "a": "1.5 to 2 mm."},
+        {"q": "Lingual plane position?", "a": "Middle third."},
+        {"q": "Bur for guiding planes?", "a": "Cylindrical diamond."},
+        {"q": "Dimple depth?", "a": "0.010 inch."},
+        {"q": "Dimple size?", "a": "4 mm by 2 mm."},
+        {"q": "Dimpling needs which surfaces?", "a": "Nearly vertical."},
+        {"q": "Least advisable undercut method?", "a": "Tilting the cast."}
+    ],
+    "rpd_ch25_occlusal_rest_seats": [
+        {"q": "Outline?", "a": "Triangular."},
+        {"q": "Base of the triangle?", "a": "Marginal ridge."},
+        {"q": "Deepest part?", "a": "Towards the centre."},
+        {"q": "Bur in enamel?", "a": "Small round diamond."},
+        {"q": "Bur to round angles?", "a": "No. 4 round steel."},
+        {"q": "Seat in a new crown is cut in?", "a": "Wax pattern."},
+        {"q": "Least preferred surface?", "a": "Amalgam."},
+        {"q": "Why?", "a": "It flows under pressure."},
+        {"q": "Embrasure seat depth?", "a": "1 to 1.5 mm."},
+        {"q": "Clearance test?", "a": "Two 18-gauge wires."}
+    ],
+    "rpd_ch25_cingulum_incisal_cast_restorations": [
+        {"q": "Cingulum seat outline?", "a": "Half moon."},
+        {"q": "Bur?", "a": "Flat-ended diamond cylinder."},
+        {"q": "Better on enamel or casting?", "a": "Casting."},
+        {"q": "Incisal notch depth?", "a": "1.5 to 2 mm."},
+        {"q": "Distance from the angle?", "a": "2 to 3 mm."},
+        {"q": "Labial extension prevents?", "a": "Facial tipping."},
+        {"q": "Incisal seat for an Akers clasp?", "a": "Distoincisal (TP2)."},
+        {"q": "Metal beside a rest in an inlay?", "a": "1 to 1.5 mm."},
+        {"q": "Ideal abutment restoration?", "a": "Complete coverage crown."},
+        {"q": "After veneering?", "a": "Survey again."}
     ]
 }

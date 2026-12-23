@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests + Ch 21 Part 2 / TP2 Ch 18 Retainers, Denture Base and Artificial Teeth + Ch 22 / TP2 Ch 17 Diagnosis and Treatment Planning + Ch 23 / TP2 Ch 18 Surveying + Ch 24 / TP2 Ch 18 Principles and Design)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests + Ch 21 Part 2 / TP2 Ch 18 Retainers, Denture Base and Artificial Teeth + Ch 22 / TP2 Ch 17 Diagnosis and Treatment Planning + Ch 23 / TP2 Ch 18 Surveying + Ch 24 / TP2 Ch 18 Principles and Design + Ch 25 / TP2 Ch 17 and Ch 19 Mouth Preparation)
 """
 
 CHAPTERS = [
@@ -392,6 +392,22 @@ CHAPTERS = [
 * **Stress breaker:** Dalbo, Crismani, ASC 52; split connector. Ridge resorption.
 * **Colours:** red action, black survey, blue acrylic, brown metal. **T, F, M, RAP, WW**.
 * **Gauges** *(TP2)*: chrome 0.010, gold 0.015, wrought wire 0.020 inch."""
+            },
+            {
+                "title": "28. Mouth Preparation (TPR Ch 25 p1446-1488 | TP2 Ch 17 p320-325, Ch 19 p420-427)",
+                "content": """* **Parts:** mouth (nonprosthodontic, prosthodontic); abutments (minor changes, cast restorations). TP2: preprosthetic phase II, prosthetic phase V.
+* **Heal:** 6 weeks, preferably **3 months**. **Recall** 3 to 4 months.
+* **Occlusal plane:** enameloplasty, onlay, crown, endodontics with coping, extraction, surgery.
+* **Coping:** 2 to 3 mm above gingiva *(TP2)*. **Over 50 percent bone loss:** overdenture abutment.
+* **Malalignment:** orthodontics is the treatment of choice; enameloplasty is considered first.
+* **Abutment order:** guiding plane, height of contour, undercut, rest seat.
+* **Guiding plane:** 2-4 mm; distal extension **1.5-2 mm**; lingual in the middle third.
+* **Dimple:** 0.010 inch deep, 4 mm by 2 mm, nearly vertical surfaces.
+* **Occlusal seat:** triangle, spoon floor, deepest at the centre; No. 8 size to cut, No. 4 to round.
+* **Embrasure seat:** 1.5-2 mm wide, 1-1.5 mm deep; two **18-gauge** wires.
+* **Amalgam:** least preferred; No. 4 round bur.
+* **Incisal seat:** 1.5-2 mm deep, 2-3 mm from the angle. **Cingulum:** half moon.
+* **Inlay:** 1-1.5 mm of metal beside the rest. **Ideal:** complete coverage crown."""
             }
         ],
         "comparisons": [],
