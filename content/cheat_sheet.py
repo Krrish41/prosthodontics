@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests + Ch 21 Part 2 / TP2 Ch 18 Retainers, Denture Base and Artificial Teeth + Ch 22 / TP2 Ch 17 Diagnosis and Treatment Planning + Ch 23 / TP2 Ch 18 Surveying)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests + Ch 21 Part 2 / TP2 Ch 18 Retainers, Denture Base and Artificial Teeth + Ch 22 / TP2 Ch 17 Diagnosis and Treatment Planning + Ch 23 / TP2 Ch 18 Surveying + Ch 24 / TP2 Ch 18 Principles and Design)
 """
 
 CHAPTERS = [
@@ -377,6 +377,21 @@ CHAPTERS = [
 * **Medium line:** middle to gingival third *(TPR)*; occlusal to middle third *(TP2)*.
 * **Block out:** parallel (0 degree Class III; 2 or 4 degrees distal extension), arbitrary, shaped. **Relief:** mesh, lingual bar, thin mucosa.
 * **Internal rest:** box shape; not with a distal extension. **Glaze after** resurveying the crown."""
+            },
+            {
+                "title": "27. Principles & Design (TPR Ch 24 p1386-1445 | TP2 Ch 18 p400-418)",
+                "content": """* **Machines:** lever and inclined plane. **Class I** distal extension; **Class II** indirect retention; **Class III** never.
+* **Fulcrum lines:** horizontal (greatest), sagittal (rocking), vertical (flat circular).
+* **Ridge:** flat gives good support, poor stability. **Mucosa** 1 mm.
+* **Clasp:** double length, **five times** the flexibility *(TP2)*. Flexible saves the tooth, loads the ridge.
+* **Load** on second premolar and first molar. **300 vs 30 pounds** *(TP2)*.
+* **Clasps:** III quadrilateral, II tripod, I bilateral. **DB** undercut: reverse circlet or bar. **MB**: combination.
+* **Indirect retainer:** I far anterior; III none; IV far posterior.
+* **Rigid connector** *(TP2)*: L-beam, circular, strut. Middle half (parabolic) flexes.
+* **Schmidt 1956:** five principles. **Philosophies:** stress equalization, physiologic basing, **broad stress distribution** (most used); TP2 adds rigid design.
+* **Stress breaker:** Dalbo, Crismani, ASC 52; split connector. Ridge resorption.
+* **Colours:** red action, black survey, blue acrylic, brown metal. **T, F, M, RAP, WW**.
+* **Gauges** *(TP2)*: chrome 0.010, gold 0.015, wrought wire 0.020 inch."""
             }
         ],
         "comparisons": [],

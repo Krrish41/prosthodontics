@@ -2891,6 +2891,162 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Guides clasp patterns; not essential."
             }
         ]
+    },
+    "rpd_ch24_biomechanics_fulcrum_lines": {
+        "title": "Fulcrum Lines (TPR p1392-1396; TP2 p403)",
+        "types": [
+            {
+                "name": "Horizontal",
+                "badge": "Greatest",
+                "hemodynamics": "x-axis",
+                "summary": "Through both main rests; base moves up and down."
+            },
+            {
+                "name": "Sagittal",
+                "badge": "Two in Class I",
+                "hemodynamics": "z-axis",
+                "summary": "Along the ridge crest; rocking."
+            },
+            {
+                "name": "Vertical",
+                "badge": "Midline",
+                "hemodynamics": "y-axis",
+                "summary": "Lingual to anterior teeth; flat circular movement."
+            }
+        ]
+    },
+    "rpd_ch24_stress_factors": {
+        "title": "Ridge Forms and Their Support (TPR p1398)",
+        "types": [
+            {
+                "name": "Large, Well Formed",
+                "badge": "Best",
+                "hemodynamics": "Good Support",
+                "summary": "Good stability."
+            },
+            {
+                "name": "Flat",
+                "badge": "Mixed",
+                "hemodynamics": "Good Support",
+                "summary": "Poor stability."
+            },
+            {
+                "name": "Sharp, Spiny",
+                "badge": "Poor",
+                "hemodynamics": "Poor Support",
+                "summary": "Poor to fair stability."
+            },
+            {
+                "name": "Flabby",
+                "badge": "Worst",
+                "hemodynamics": "Poor Support",
+                "summary": "Poor stability."
+            }
+        ]
+    },
+    "rpd_ch24_stress_control_clasps": {
+        "title": "Clasp Configurations (TPR p1404-1408)",
+        "types": [
+            {
+                "name": "Quadrilateral",
+                "badge": "Class III",
+                "hemodynamics": "Four Clasps",
+                "summary": "Leverage best neutralized."
+            },
+            {
+                "name": "Tripod",
+                "badge": "Class II",
+                "hemodynamics": "Three Clasps",
+                "summary": "Best available for Class II."
+            },
+            {
+                "name": "Bilateral",
+                "badge": "Class I",
+                "hemodynamics": "Two Clasps",
+                "summary": "Little control; use other means."
+            }
+        ]
+    },
+    "rpd_ch24_stress_control_components": {
+        "title": "Principles of a Rigid Connector (TP2 p410-412)",
+        "types": [
+            {
+                "name": "L-Beam",
+                "badge": "Principle 1",
+                "hemodynamics": "Parabolic and Quartic Parts",
+                "summary": "Bend the bar to shorten the flexing part."
+            },
+            {
+                "name": "Circular",
+                "badge": "Principle 2",
+                "hemodynamics": "No End",
+                "summary": "Closed horseshoe, double palatal bar."
+            },
+            {
+                "name": "Strut",
+                "badge": "Principle 3",
+                "hemodynamics": "Bent Near the Supports",
+                "summary": "Rugae slope in the anterior plate."
+            }
+        ]
+    },
+    "rpd_ch24_philosophies_stress_breakers": {
+        "title": "Philosophies of Design (TPR p1422-1429; TP2 p412-415)",
+        "types": [
+            {
+                "name": "Conventional Rigid",
+                "badge": "TP2 Only",
+                "hemodynamics": "Raft Foundation",
+                "summary": "Only the retentive tip is flexible."
+            },
+            {
+                "name": "Stress Equalization",
+                "badge": "Few Advocates",
+                "hemodynamics": "Joint or Flexible Connector",
+                "summary": "Saves the tooth, loads the ridge."
+            },
+            {
+                "name": "Physiologic Basing",
+                "badge": "Functional Form",
+                "hemodynamics": "Compressed Ridge Tissue",
+                "summary": "Premature contact at rest."
+            },
+            {
+                "name": "Broad Stress Distribution",
+                "badge": "Most Used",
+                "hemodynamics": "More Teeth, More Tissue",
+                "summary": "Bulky; watch for caries."
+            }
+        ]
+    },
+    "rpd_ch24_essentials_design_procedure": {
+        "title": "Design by Kennedy Class (TPR p1429-1433)",
+        "types": [
+            {
+                "name": "Class I",
+                "badge": "Two Clasps",
+                "hemodynamics": "Two Indirect Retainers",
+                "summary": "Selective pressure impression."
+            },
+            {
+                "name": "Class II",
+                "badge": "Three Clasps",
+                "hemodynamics": "Tripod",
+                "summary": "Embrasure clasps if no modification."
+            },
+            {
+                "name": "Class III",
+                "badge": "Four Clasps",
+                "hemodynamics": "No Indirect Retainer",
+                "summary": "Undercut position not critical."
+            },
+            {
+                "name": "Class IV",
+                "badge": "Four Clasps",
+                "hemodynamics": "Tilting Leverage",
+                "summary": "Keep labial bone; broad palatal connector."
+            }
+        ]
     }
 }
 
@@ -4062,6 +4218,118 @@ COMPARISON_PAIRS = [
                 "Under mesh, lingual bar, thin mucosa"
             ]
         ]
+    },
+    {
+        "id": "comp_ch24_class1_vs_class2_lever",
+        "title": "Class I vs Class II Lever",
+        "table": [
+            [
+                "Class I",
+                "Fulcrum in the middle",
+                "Distal extension denture"
+            ],
+            [
+                "Class II",
+                "Resistance in the middle",
+                "Indirect retention"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch24_horizontal_vs_sagittal",
+        "title": "Horizontal vs Sagittal Fulcrum Line",
+        "table": [
+            [
+                "Horizontal",
+                "Joins the two main rests",
+                "Greatest movement | Hard to control"
+            ],
+            [
+                "Sagittal",
+                "Along one ridge crest",
+                "Rocking | Easier to control"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch24_flexible_vs_rigid_clasp",
+        "title": "Flexible vs Rigid Clasp",
+        "table": [
+            [
+                "Flexible",
+                "Spares the abutment",
+                "Loads the ridge | Poor horizontal stability"
+            ],
+            [
+                "Rigid",
+                "Stresses the abutment",
+                "For sound teeth"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch24_quadrilateral_vs_bilateral",
+        "title": "Quadrilateral vs Bilateral Clasping",
+        "table": [
+            [
+                "Quadrilateral",
+                "Class III, four clasps",
+                "Leverage neutralized"
+            ],
+            [
+                "Bilateral",
+                "Class I, two clasps",
+                "Little control"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch24_direct_vs_indirect_retention",
+        "title": "Direct vs Indirect Retention",
+        "table": [
+            [
+                "Direct",
+                "Clasp in an undercut",
+                "Resists displacement"
+            ],
+            [
+                "Indirect",
+                "Rest beyond the fulcrum line",
+                "Resists rotation | Assists the direct retainer"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch24_fixed_vs_removable_splint",
+        "title": "Fixed vs Removable Splinting",
+        "table": [
+            [
+                "Fixed",
+                "Joined crowns",
+                "Better prognosis"
+            ],
+            [
+                "Removable",
+                "Many clasps and rests",
+                "Compromise | Cross-arch stabilization"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch24_equalization_vs_broad",
+        "title": "Stress Equalization vs Broad Stress Distribution",
+        "table": [
+            [
+                "Stress equalization",
+                "Movable joint",
+                "Ridge resorption | Few advocates"
+            ],
+            [
+                "Broad stress",
+                "More rests and coverage",
+                "Bulky | Most widely used"
+            ]
+        ]
     }
 ]
 
@@ -4702,6 +4970,48 @@ SPOTTER_HOTSPOTS = [
         "clue": "Crown with a rest seat that has vertical walls and a flat floor.",
         "diagnosis": "Internal rest seat.",
         "viva_pearl": "Contraindicated with a distal extension base (TPR p1336-1337)."
+    },
+    {
+        "id": "spot_ch24_split_connector",
+        "title": "Major Connector With a Horizontal Slit",
+        "clue": "Lingual connector cut along its length into an upper and a lower part.",
+        "diagnosis": "Split major connector (type II stress breaker).",
+        "viva_pearl": "Upper unit carries rests and retainers; lower unit carries the base (TP2 p414)."
+    },
+    {
+        "id": "spot_ch24_hinge",
+        "title": "Hinge Beside the Last Abutment",
+        "clue": "Metal joint between the clasp unit and the distal extension base.",
+        "diagnosis": "Type I stress breaker.",
+        "viva_pearl": "Dalbo, Crismani or ASC 52 (TPR p1423)."
+    },
+    {
+        "id": "spot_ch24_coloured_cast",
+        "title": "Cast With Coloured Lines",
+        "clue": "Diagnostic cast marked in red, black, blue and brown.",
+        "diagnosis": "Designed diagnostic cast.",
+        "viva_pearl": "Blue is acrylic, brown is metal, red needs preparation (TPR p1433-1434)."
+    },
+    {
+        "id": "spot_ch24_lone_canine",
+        "title": "Canine Standing Alone",
+        "clue": "Lateral incisor and all posterior teeth are missing beside a canine.",
+        "diagnosis": "Lone-standing terminal abutment.",
+        "viva_pearl": "Fixed partial denture to the central incisor (TPR p1413)."
+    },
+    {
+        "id": "spot_ch24_high_denture",
+        "title": "Base Above the Occlusal Plane",
+        "clue": "Distal extension base sits high at rest and drops when the patient bites.",
+        "diagnosis": "Denture made by physiologic basing.",
+        "viva_pearl": "Premature contact is the usual complaint (TPR p1428)."
+    },
+    {
+        "id": "spot_ch24_wedging",
+        "title": "Reverse Circlet With Two Rests",
+        "clue": "Reverse circlet clasp on a premolar, with an extra rest on the next tooth.",
+        "diagnosis": "Extra rest to prevent wedging.",
+        "viva_pearl": "Used with a distobuccal undercut (TPR p1409)."
     }
 ]
 
