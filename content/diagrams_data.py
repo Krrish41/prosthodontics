@@ -8831,6 +8831,116 @@ def generate_svg_schematic(ch_id, title):
             </g>
             </svg>'''
 
+    elif "fpd_ch42_classification_caries_pulp_perio" in ch_id:
+        return '''<svg viewBox="0 0 820 562" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="562" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">FPD FAILURES (TPR p2490-2505)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="780" height="218" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CLASSIFICATION</text>
+            <rect x="290" y="42" width="200" height="34" fill="#13233f" stroke="#cbd5e1" stroke-width="1.4" rx="6"/><text x="390.0" y="62" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="700">FPD FAILURE</text><path d="M390 76 L171.0 95.2" fill="none" stroke="#4ade80" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M162.0 96 L170.6 90.8 L171.4 99.6 Z" fill="#4ade80"/><rect x="12" y="98" width="300" height="108" fill="#13233f" stroke="#4ade80" stroke-width="1.4" rx="6"/><text x="162.0" y="118" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="700">BIOLOGIC</text><text x="162.0" y="139" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Caries, pulp, endodontic,</text><text x="162.0" y="158" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">periodontal, perforation,</text><text x="162.0" y="177" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">subpontic, occlusal,</text><text x="162.0" y="196" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">general pathosis, maintenance</text><path d="M390 76 L401.2 89.1" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M407.0 96 L397.8 92.0 L404.5 86.3 Z" fill="#fbbf24"/><rect x="322" y="98" width="170" height="108" fill="#13233f" stroke="#fbbf24" stroke-width="1.4" rx="6"/><text x="407.0" y="118" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">MECHANICAL</text><text x="407.0" y="139" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Retention, connector,</text><text x="407.0" y="158" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">occlusal wear,</text><text x="407.0" y="177" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">tooth fracture,</text><text x="407.0" y="196" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">porcelain fracture</text><path d="M390 76 L553.1 95.0" fill="none" stroke="#c4b5fd" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M562.0 96 L552.6 99.3 L553.6 90.6 Z" fill="#c4b5fd"/><rect x="502" y="98" width="120" height="108" fill="#13233f" stroke="#c4b5fd" stroke-width="1.4" rx="6"/><text x="562.0" y="118" fill="#c4b5fd" font-size="13" text-anchor="middle" font-weight="700">AESTHETIC</text><text x="562.0" y="139" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Immediate</text><text x="562.0" y="158" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Delayed</text><path d="M390 76 L691.0 95.4" fill="none" stroke="#fb923c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M700.0 96 L690.7 99.8 L691.3 91.0 Z" fill="#fb923c"/><rect x="632" y="98" width="136" height="108" fill="#13233f" stroke="#fb923c" stroke-width="1.4" rx="6"/><text x="700.0" y="118" fill="#fb923c" font-size="13" text-anchor="middle" font-weight="700">PSYCHOGENIC</text><text x="700.0" y="139" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Lack of</text><text x="700.0" y="158" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">counselling</text>
+            </g>
+            <g transform="translate(20, 276)">
+            <rect x="0" y="0" width="384" height="272" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">WHERE AN ABUTMENT FAILS</text>
+            <path d="M150 106 Q144 196 172 242 Q186 196 195 168 Q204 196 218 242 Q246 196 240 112 L230 112 L226 80 L164 80 L160 112 L150 112 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M184 112 Q195 102 206 112 L202 144 Q216 176 218 236 M184 112 L188 144 Q174 176 172 236" fill="none" stroke="#dc2626" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M144 110 Q134 60 156 50 Q195 62 234 50 Q256 60 246 110 L234 112 L230 76 L160 76 L156 112 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M96 150 Q130 146 146 158 M246 158 Q262 146 300 150" fill="none" stroke="#f9a8d4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M108 92 L146 110" fill="none" stroke="#ef4444" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="146" cy="110" r="2.6" fill="#ef4444" stroke="none" stroke-width="0"/><text x="103" y="96" fill="#ef4444" font-size="13" text-anchor="end" font-weight="500">Margin caries</text><path d="M108 186 L150 176" fill="none" stroke="#ef4444" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="150" cy="176" r="2.6" fill="#ef4444" stroke="none" stroke-width="0"/><text x="103" y="190" fill="#ef4444" font-size="13" text-anchor="end" font-weight="500">Root caries</text><path d="M290 82 L200 112" fill="none" stroke="#fb923c" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="200" cy="112" r="2.6" fill="#fb923c" stroke="none" stroke-width="0"/><text x="295" y="86" fill="#fb923c" font-size="13" text-anchor="start" font-weight="500">Pulp</text><path d="M290 206 L222 238" fill="none" stroke="#c4b5fd" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="222" cy="238" r="2.6" fill="#c4b5fd" stroke="none" stroke-width="0"/><text x="295" y="210" fill="#c4b5fd" font-size="13" text-anchor="start" font-weight="500">Periapex</text><path d="M296 132 L262 152" fill="none" stroke="#4ade80" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="262" cy="152" r="2.6" fill="#4ade80" stroke="none" stroke-width="0"/><text x="301" y="136" fill="#4ade80" font-size="13" text-anchor="start" font-weight="500">Bone, gingiva</text>
+            </g>
+            <g transform="translate(416, 276)">
+            <rect x="0" y="0" width="384" height="272" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CAUSE AND ACTION</text>
+            <text x="20" y="58" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="500">Margin caries: leakage</text><text x="20" y="86" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="500">Adjacent caries: open contact</text><text x="20" y="114" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="500">Root caries: Actinomyces viscosus</text><text x="20" y="142" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">Pulp: treat through the retainer</text><text x="20" y="170" fill="#c4b5fd" font-size="13.5" text-anchor="start" font-weight="500">Endodontic: retreat, apicoectomy</text><text x="20" y="198" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="500">Periodontal: recontour or remake</text><text x="20" y="226" fill="#7dd3fc" font-size="13.5" text-anchor="start" font-weight="500">Karlsson: 10% of 641 at 10 years</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch42_perforation_pontic_occlusion" in ch_id:
+        return '''<svg viewBox="0 0 820 490" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="490" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">PERFORATION, PONTIC, OCCLUSION (TPR p2505-2513)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="384" height="274" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">LEVEL OF PERFORATION</text>
+            <path d="M90 60 Q130 48 170 60 L176 110 Q172 190 134 250 Q92 190 84 110 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M126 64 L134 236" fill="none" stroke="#dc2626" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M20 138 H86 M174 138 H226" fill="none" stroke="#cbd5e1" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/><text x="30" y="130" fill="#cbd5e1" font-size="13" text-anchor="start" font-weight="500">Crest</text><circle cx="174" cy="104" r="6" fill="#0f172a" stroke="#4ade80" stroke-width="2"/><path d="M236 104 L182 104" fill="none" stroke="#4ade80" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="182" cy="104" r="2.6" fill="#4ade80" stroke="none" stroke-width="0"/><text x="242" y="100" fill="#4ade80" font-size="13" text-anchor="start" font-weight="700">Above the crest</text><text x="242" y="118" fill="#cbd5e1" font-size="12.5" text-anchor="start" font-weight="500">Extend to cover it</text><circle cx="164" cy="170" r="6" fill="#0f172a" stroke="#fbbf24" stroke-width="2"/><path d="M236 170 L172 170" fill="none" stroke="#fbbf24" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="172" cy="170" r="2.6" fill="#fbbf24" stroke="none" stroke-width="0"/><text x="242" y="166" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="700">Below, accessible</text><text x="242" y="184" fill="#cbd5e1" font-size="12.5" text-anchor="start" font-weight="500">Seal by surgery</text><circle cx="148" cy="222" r="6" fill="#0f172a" stroke="#ef4444" stroke-width="2"/><path d="M236 222 L156 222" fill="none" stroke="#ef4444" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="156" cy="222" r="2.6" fill="#ef4444" stroke="none" stroke-width="0"/><text x="242" y="218" fill="#ef4444" font-size="13" text-anchor="start" font-weight="700">Inaccessible</text><text x="242" y="236" fill="#cbd5e1" font-size="12.5" text-anchor="start" font-weight="500">Extract</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect x="0" y="0" width="384" height="274" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">TISSUE UNDER THE PONTIC</text>
+            <path d="M24 168 H184 V232 H24 Z M200 168 H360 V232 H200 Z" fill="#f9a8d4" stroke="#be185d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M64 60 H140 L134 130 Q102 172 70 130 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M36 158 Q80 172 102 176 T172 156" fill="none" stroke="#7dd3fc" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M236 60 H322 V160 Q280 184 236 160 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M230 168 Q236 190 280 194 Q324 190 330 168 Q304 180 280 180 Q256 180 230 168 Z" fill="#ef4444" stroke="#7f1d1d" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/><text x="104" y="212" fill="#4a044e" font-size="13" text-anchor="middle" font-weight="700">Superfloss passes</text><text x="280" y="214" fill="#4a044e" font-size="13" text-anchor="middle" font-weight="700">Inflamed</text><text x="104" y="254" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">Small contact</text><text x="280" y="254" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="500">Large contact, pressure</text>
+            </g>
+            <g transform="translate(20, 332)">
+            <rect x="0" y="0" width="780" height="146" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">OCCLUSAL AND MAINTENANCE FAILURE</text>
+            <rect x="12" y="42" width="184" height="92" fill="#13233f" stroke="#4ade80" stroke-width="1.4" rx="6"/><text x="104.0" y="62" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="700">INTERFERENCE, EARLY</text><text x="104.0" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Mobility reversible</text><text x="104.0" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Adjust contacts</text><rect x="204" y="42" width="184" height="92" fill="#13233f" stroke="#ef4444" stroke-width="1.4" rx="6"/><text x="296.0" y="62" fill="#ef4444" font-size="13" text-anchor="middle" font-weight="700">INTERFERENCE, LATE</text><text x="296.0" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Remove FPD, splint;</text><text x="296.0" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">extract if severe</text><rect x="396" y="42" width="176" height="92" fill="#13233f" stroke="#fbbf24" stroke-width="1.4" rx="6"/><text x="484.0" y="62" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">VERTICAL HEIGHT</text><text x="484.0" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Altered: TMD risk</text><text x="484.0" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Planning error</text><rect x="580" y="42" width="188" height="92" fill="#13233f" stroke="#7dd3fc" stroke-width="1.4" rx="6"/><text x="674.0" y="62" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">MAINTENANCE</text><text x="674.0" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Programme, recall,</text><text x="674.0" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">motivation</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch42_retention_connector_fracture" in ch_id:
+        return '''<svg viewBox="0 0 820 570" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="570" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">LOSS OF RETENTION AND RETROFIT (TPR p2513-2526)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="384" height="236" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">BUBBLE TEST: LIFT</text>
+            <path d="M42 82 L80 82 L84 120 L78 172 H44 L38 120 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M166 82 L204 82 L208 120 L202 172 H168 L162 120 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M32 116 Q28 64 56 64 L190 54 Q218 54 214 106 L207 106 L203 68 L167 68 L162 102 Q124 126 86 112 L80 78 L43 78 L39 116 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M250 150 Q210 150 186 118" fill="none" stroke="#7dd3fc" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M262 134 L262.0 95.0" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M262 86 L266.4 95.0 L257.6 95.0 Z" fill="#fbbf24"/><text x="276" y="106" fill="#cbd5e1" font-size="13" text-anchor="start" font-weight="500">1 Lift with a</text><text x="276" y="124" fill="#cbd5e1" font-size="13" text-anchor="start" font-weight="500">curved explorer</text><text x="192" y="214" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="500">Fluid is drawn under the loose retainer</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect x="0" y="0" width="384" height="236" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">BUBBLE TEST: PRESS</text>
+            <path d="M42 82 L80 82 L84 120 L78 172 H44 L38 120 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M166 82 L204 82 L208 120 L202 172 H168 L162 120 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M32 116 Q28 64 56 64 L190 64 Q218 64 214 116 L207 116 L203 78 L167 78 L162 112 Q124 126 86 112 L80 78 L43 78 L39 116 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M184 38 L184.0 51.0" fill="none" stroke="#fbbf24" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M184 60 L179.6 51.0 L188.4 51.0 Z" fill="#fbbf24"/><circle cx="222" cy="118" r="6" fill="#bae6fd" stroke="#0369a1" stroke-width="1"/><circle cx="232" cy="108" r="4" fill="#bae6fd" stroke="#0369a1" stroke-width="1"/><circle cx="226" cy="130" r="4" fill="#bae6fd" stroke="#0369a1" stroke-width="1"/><circle cx="154" cy="122" r="5" fill="#bae6fd" stroke="#0369a1" stroke-width="1"/><text x="250" y="60" fill="#cbd5e1" font-size="13" text-anchor="start" font-weight="500">2 Press down</text><text x="250" y="118" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="700">Bubbles:</text><text x="250" y="136" fill="#ef4444" font-size="13" text-anchor="start" font-weight="500">retainer loose</text><text x="192" y="214" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">Recement only if the cement was at fault</text>
+            </g>
+            <g transform="translate(20, 294)">
+            <rect x="0" y="0" width="780" height="264" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">RETROFIT POST AND CORE</text>
+            <path d="M62 104 H110 Q108 170 86 208 Q64 170 62 104 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M258 104 H306 Q304 170 282 208 Q260 170 258 104 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M454 104 H502 Q500 170 478 208 Q456 170 454 104 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M650 104 H698 Q696 170 674 208 Q652 170 650 104 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M80 104 L84 176 L88 176 L92 104 Z" fill="#0f172a" stroke="#ef4444" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M272 102 L276 176 H288 L292 102 Q296 66 282 64 Q268 66 272 102 Z" fill="#5eead4" stroke="#0f766e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M254 100 Q248 54 282 50 Q316 54 310 100 L303 100 Q306 60 282 58 Q258 60 261 100 Z" fill="#e9d5ff" stroke="#6d28d9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M468 102 L472 176 H484 L488 102 Q492 66 478 64 Q464 66 468 102 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M664 102 L668 176 H680 L684 102 Q688 66 674 64 Q660 66 664 102 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M646 100 Q640 54 674 50 Q708 54 702 100 L695 100 Q698 60 674 58 Q650 60 653 100 Z" fill="#e9d5ff" stroke="#6d28d9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><text x="86" y="230" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">1 Post space</text><text x="86" y="249" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Finish line intact</text><text x="282" y="230" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">2 Resin core</text><text x="282" y="249" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Moulded in old crown</text><text x="478" y="230" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">3 Cast and cement</text><text x="478" y="249" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Post and core</text><text x="674" y="230" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">4 Old crown</text><text x="674" y="249" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Cemented on core</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch42_porcelain_fracture_repair" in ch_id:
+        return '''<svg viewBox="0 0 820 572" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="572" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">PORCELAIN FRACTURE (TPR p2526-2538)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="384" height="270" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">METAL-CERAMIC JUNCTION</text>
+            <path d="M60 60 Q94 52 126 60 L122 130 Q112 176 86 186 Q68 160 62 110 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M60 64 L76 64 Q78 130 100 142 L114 146 Q104 184 80 192 Q56 160 52 110 Z" fill="#e9d5ff" stroke="#6d28d9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M110 146 L134 232 H164 Q152 176 118 140 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="114" cy="146" r="6" fill="#ef4444" stroke="#0b1329" stroke-width="1.4"/><text x="114" y="254" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="500">Contact on junction</text><path d="M236 60 Q270 52 302 60 L298 130 Q288 176 262 186 Q244 160 238 110 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M236 64 L250 64 Q250 140 262 164 L278 170 Q270 192 254 194 Q230 160 228 110 Z" fill="#e9d5ff" stroke="#6d28d9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M296 124 L318 232 H350 Q338 160 304 118 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="299" cy="122" r="6" fill="#4ade80" stroke="#0b1329" stroke-width="1.4"/><text x="290" y="254" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">Contact on metal</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect x="0" y="0" width="384" height="270" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CAUSES</text>
+            <text x="20" y="58" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="500">Angle under 90 degrees, sharp coping</text><text x="20" y="86" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="500">Perforated or thin metal</text><text x="20" y="114" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">Feather-edge: metal binds</text><text x="20" y="142" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">Mallet and stick; ultrasonic scaler</text><text x="20" y="170" fill="#fbbf24" font-size="13.5" text-anchor="start" font-weight="500">Excess oxide, contamination</text><text x="20" y="198" fill="#fbbf24" font-size="13.5" text-anchor="start" font-weight="500">Bruxism, interferences</text><text x="20" y="226" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="500">Best treatment: new prosthesis</text>
+            </g>
+            <g transform="translate(20, 328)">
+            <rect x="0" y="0" width="384" height="232" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">ALL-CERAMIC FRACTURES</text>
+            <path d="M24 160 Q10 100 30 54 Q64 44 98 54 Q118 100 104 160 Q64 144 24 160 Z" fill="#e9d5ff" stroke="#6d28d9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M66 48 L58 80 L70 112 L62 150" fill="none" stroke="#ef4444" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M150 160 Q136 100 156 54 Q190 44 224 54 Q244 100 230 160 Q190 144 150 160 Z" fill="#e9d5ff" stroke="#6d28d9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M148 134 Q190 96 232 134" fill="none" stroke="#ef4444" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M298 160 L290 116 Q288 70 312 50 Q340 60 346 120 L344 160 Z" fill="#e9d5ff" stroke="#6d28d9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M322 56 Q318 100 344 128" fill="none" stroke="#ef4444" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><text x="66" y="184" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Vertical</text><text x="66" y="203" fill="#cbd5e1" font-size="12.5" text-anchor="middle" font-weight="500">Sharp, feather-edge</text><text x="192" y="184" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Facial-cervical</text><text x="192" y="203" fill="#cbd5e1" font-size="12.5" text-anchor="middle" font-weight="500">Short tooth</text><text x="318" y="184" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Lingual</text><text x="318" y="203" fill="#cbd5e1" font-size="12.5" text-anchor="middle" font-weight="500">Thin lingual</text>
+            </g>
+            <g transform="translate(416, 328)">
+            <rect x="0" y="0" width="384" height="232" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">REPAIR</text>
+            <text x="20" y="56" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">Hydrofluoric acid 30 s; roughen metal</text><text x="20" y="82" fill="#fbbf24" font-size="13.5" text-anchor="start" font-weight="500">Silane 1 min, not cured</text><text x="20" y="108" fill="#7dd3fc" font-size="13.5" text-anchor="start" font-weight="500">Bond 10 s</text><text x="20" y="134" fill="#c4b5fd" font-size="13.5" text-anchor="start" font-weight="500">Opaque 20 s, composite 20 s</text><text x="20" y="160" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="500">Facing repair: 4-5 pinholes, new</text><text x="20" y="186" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="500">thin metal-ceramic face</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch42_aesthetic_psychogenic_removal" in ch_id:
+        return '''<svg viewBox="0 0 820 480" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="480" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">REMOVAL AND AESTHETIC FAILURE (TPR p2538-2545)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="384" height="264" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">BACK ACTION REMOVER</text>
+            <path d="M60 100 H300" fill="none" stroke="#94a3b8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><rect x="170" y="78" width="54" height="44" fill="#fbbf24" stroke="#92400e" stroke-width="1.5" rx="5"/><path d="M60 100 Q40 100 40 128 L40 146 L56 146" fill="none" stroke="#94a3b8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M58 142 Q54 176 62 190 H110 Q120 170 114 142 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M66 190 V232 H106 V190 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><rect x="296" y="88" width="10" height="24" fill="#94a3b8" stroke="#475569" stroke-width="1" rx="2"/><path d="M232 64 L281.0 64.0" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M290 64 L281.0 68.4 L281.0 59.6 Z" fill="#fbbf24"/><text x="262" y="54" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="500">Weight slides back</text><text x="250" y="160" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Tip under the margin</text><text x="250" y="180" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">pulls occlusally</text><text x="250" y="214" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="500">Spring: sudden. Air: controlled</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect x="0" y="0" width="384" height="264" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CUTTING THE RETAINER</text>
+            <path d="M50 74 Q120 52 190 74 L184 168 Q120 150 56 168 Z" fill="#e9d5ff" stroke="#6d28d9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 78 L56 168 L64 165 L60 84 Q120 66 180 84 L176 165 L184 168 L190 78 Q120 58 50 78 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M58 172 H182 L176 234 H64 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M114 60 L112 156 L128 156 L126 60 Z" fill="#0f172a" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M120 128 L250 62" fill="none" stroke="#94a3b8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><text x="300" y="50" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="500">Twist halves apart</text><text x="214" y="116" fill="#c4b5fd" font-size="13" text-anchor="start" font-weight="500">Diamond: ceramic</text><text x="214" y="140" fill="#cbd5e1" font-size="13" text-anchor="start" font-weight="500">Carbide: metal</text><text x="214" y="164" fill="#4ade80" font-size="13" text-anchor="start" font-weight="500">Front: lingual slot</text><text x="214" y="188" fill="#4ade80" font-size="13" text-anchor="start" font-weight="500">Molars: facial slot</text>
+            </g>
+            <g transform="translate(20, 322)">
+            <rect x="0" y="0" width="780" height="146" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">AESTHETIC FAILURE</text>
+            <rect x="12" y="42" width="374" height="92" fill="#13233f" stroke="#fbbf24" stroke-width="1.4" rx="6"/><text x="199.0" y="62" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">IMMEDIATE</text><text x="199.0" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Shade, contour, margin, visible metal,</text><text x="199.0" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">unrealistic expectations</text><rect x="394" y="42" width="374" height="92" fill="#13233f" stroke="#fb923c" stroke-width="1.4" rx="6"/><text x="581.0" y="62" fill="#fb923c" font-size="13" text-anchor="middle" font-weight="700">DELAYED</text><text x="581.0" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Recession, tissue shrinkage,</text><text x="581.0" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">surgery without healing, poor glaze</text>
+            </g>
+            </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -9705,6 +9815,26 @@ LAYMAN_ANALOGIES = {
     "fpd_ch41_cementation_procedure": {
         "title": "Putting a Lid on a Full Jar",
         "analogy": "Press straight down and the lid floats on what is inside. Rock it and the extra escapes, so the lid goes home."
+    },
+    "fpd_ch42_classification_caries_pulp_perio": {
+        "title": "A Bridge Over a River",
+        "analogy": "Most bridges are lost because the banks give way, not because the road breaks. Look after the abutments."
+    },
+    "fpd_ch42_perforation_pontic_occlusion": {
+        "title": "A Hole in the Hull",
+        "analogy": "Above the waterline, patch it. Just below, dive and seal it. Out of reach, the boat is lost."
+    },
+    "fpd_ch42_retention_connector_fracture": {
+        "title": "A Loose Floor Tile",
+        "analogy": "Step on it after rain and water squirts out at the edge. A loose retainer gives itself away in the same manner."
+    },
+    "fpd_ch42_porcelain_fracture_repair": {
+        "title": "Paint on a Bent Tin",
+        "analogy": "Bend the tin and the paint flakes. Porcelain is the paint: it stays only if the metal below is stiff and smooth."
+    },
+    "fpd_ch42_aesthetic_psychogenic_removal": {
+        "title": "A Ring Stuck on a Finger",
+        "analogy": "Try gently to slide it off first. If it will not come, cut the ring and save the finger."
     }
 }
 
@@ -12132,5 +12262,76 @@ FLASHCARDS = {
         {"q": "No hard food for?", "a": "24 h."},
         {"q": "Floss after?", "a": "A couple of days."},
         {"q": "Oxalate?", "a": "Reduces dentine sensitivity."}
+    ],
+    "fpd_ch42_classification_caries_pulp_perio": [
+        {"q": "Four classes of failure?", "a": "Biologic, mechanical, aesthetic, psychogenic."},
+        {"q": "Commonest biologic failure?", "a": "Caries."},
+        {"q": "Facial caries repair order?", "a": "Gold foil, amalgam, composite, GIC."},
+        {"q": "Adjacent caries due to?", "a": "Open contact."},
+        {"q": "Root caries organism?", "a": "Actinomyces viscosus."},
+        {"q": "It lives in?", "a": "Filiform papillae of the tongue."},
+        {"q": "Pain on lying down?", "a": "Pulp."},
+        {"q": "Pain on biting?", "a": "Endodontic failure."},
+        {"q": "Pulp treatment route?", "a": "Through the retainer."},
+        {"q": "Karlsson, bridge abutments?", "a": "10% of 641."},
+        {"q": "Karlsson, root filled?", "a": "19.8% of 303."},
+        {"q": "TP2 number of types?", "a": "Six."},
+        {"q": "TP2 ideal taper?", "a": "5-6 degrees."}
+    ],
+    "fpd_ch42_perforation_pontic_occlusion": [
+        {"q": "Perforation above crest?", "a": "Extend the preparation."},
+        {"q": "Below, accessible?", "a": "Seal by surgery."},
+        {"q": "Inaccessible?", "a": "Extract."},
+        {"q": "Trace a sinus with?", "a": "Gutta-percha point."},
+        {"q": "Clean under a pontic with?", "a": "Superfloss."},
+        {"q": "Lateral as cantilever for central?", "a": "Faulty design."},
+        {"q": "Early mobility?", "a": "Reversible by adjustment."},
+        {"q": "Late mobility?", "a": "Remove FPD, splint."},
+        {"q": "Altered vertical dimension?", "a": "Occlusal problems, TMD."},
+        {"q": "Missed carcinoma is?", "a": "General pathosis failure."},
+        {"q": "Maintenance needs?", "a": "Programme, recall, motivation."}
+    ],
+    "fpd_ch42_retention_connector_fracture": [
+        {"q": "Loose retainer sign?", "a": "Bubbles."},
+        {"q": "Explorer goes under?", "a": "The connector."},
+        {"q": "Recement when?", "a": "Cement fault, prosthesis intact."},
+        {"q": "Span too long?", "a": "Removable partial denture."},
+        {"q": "Posterior connector fails for?", "a": "Lack of occlusocervical height."},
+        {"q": "Anterior connector fails for?", "a": "Lack of buccolingual width."},
+        {"q": "Supraerupted tooth?", "a": "Contour; endodontics if severe."},
+        {"q": "Bruxism?", "a": "Night guard."},
+        {"q": "Wear expected?", "a": "Metal occlusal surface."},
+        {"q": "Retrofit?", "a": "Core made for the old crown."},
+        {"q": "Retrofit needs?", "a": "Intact finish line."},
+        {"q": "Root fracture?", "a": "Extract."}
+    ],
+    "fpd_ch42_porcelain_fracture_repair": [
+        {"q": "Minimum veneer angle?", "a": "90 degrees."},
+        {"q": "Contact on junction?", "a": "Porcelain fractures."},
+        {"q": "Ceramic should end at?", "a": "Rounded butt joint."},
+        {"q": "Ultrasonic cleaning?", "a": "Cracks porcelain."},
+        {"q": "HF acid time?", "a": "30 s."},
+        {"q": "Silane time?", "a": "1 min, no light."},
+        {"q": "Bond cure?", "a": "10 s."},
+        {"q": "Opaque and composite cure?", "a": "20 s each."},
+        {"q": "Facing repair pinholes?", "a": "4 to 5."},
+        {"q": "Feather-edge all-ceramic?", "a": "Vertical fracture."},
+        {"q": "Short tooth?", "a": "Facial-cervical fracture."},
+        {"q": "Poor lingual reduction?", "a": "Lingual fracture."},
+        {"q": "Best treatment?", "a": "New prosthesis."}
+    ],
+    "fpd_ch42_aesthetic_psychogenic_removal": [
+        {"q": "Two aesthetic failures?", "a": "Immediate and delayed."},
+        {"q": "Black specks?", "a": "Poor glaze."},
+        {"q": "Gap under pontic?", "a": "Tissue shrank after extraction."},
+        {"q": "Psychogenic treatment?", "a": "Counselling."},
+        {"q": "Three crown removers?", "a": "Back action, spring, pneumatic."},
+        {"q": "Back action uses?", "a": "A weight."},
+        {"q": "Controlled force?", "a": "Pneumatic."},
+        {"q": "Safest for the abutment?", "a": "Cutting the retainer."},
+        {"q": "Slot in front teeth?", "a": "Lingual."},
+        {"q": "Slot on molars?", "a": "Facial."},
+        {"q": "Cut ceramic with?", "a": "Diamond."},
+        {"q": "Cut metal with?", "a": "Carbide."}
     ]
 }

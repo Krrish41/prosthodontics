@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests + Ch 21 Part 2 / TP2 Ch 18 Retainers, Denture Base and Artificial Teeth + Ch 22 / TP2 Ch 17 Diagnosis and Treatment Planning + Ch 23 / TP2 Ch 18 Surveying + Ch 24 / TP2 Ch 18 Principles and Design + Ch 25 / TP2 Ch 17 and Ch 19 Mouth Preparation + Ch 26 / TP2 Ch 20 Secondary Impressions and Master Cast + Ch 27 / TP2 Ch 21 Fabrication of Removable Partial Denture + Ch 28 / TP2 Ch 21 Denture Insertion + Ch 29 / TP2 Ch 23 Refitting and Repair + Ch 30 / TP2 Ch 22 Forms of Removable Partial Dentures + Fixed Partial Dentures Ch 31 / TP2 Ch 24 and Ch 30 Introduction + Ch 32 / TP2 Ch 25 Component Parts + Ch 33 / TP2 Ch 24, Ch 26 and Ch 28 Diagnosis and Treatment Planning + Ch 34 / TP2 Ch 27 Occlusion + Ch 35 / TP2 Ch 29 Tooth Preparation + Ch 36 / TP2 Ch 31 Fluid Control and Gingival Displacement + Ch 37 / TP2 Ch 31 Impression Making for FPD + Ch 38 / TP2 Ch 32 Provisional Restorations + Ch 39 Shade Selection and Lab Communication + Ch 40 / TP2 Ch 33 Lab Procedures + Ch 41 / TP2 Ch 34 Try-in and Cementation)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests + Ch 21 Part 2 / TP2 Ch 18 Retainers, Denture Base and Artificial Teeth + Ch 22 / TP2 Ch 17 Diagnosis and Treatment Planning + Ch 23 / TP2 Ch 18 Surveying + Ch 24 / TP2 Ch 18 Principles and Design + Ch 25 / TP2 Ch 17 and Ch 19 Mouth Preparation + Ch 26 / TP2 Ch 20 Secondary Impressions and Master Cast + Ch 27 / TP2 Ch 21 Fabrication of Removable Partial Denture + Ch 28 / TP2 Ch 21 Denture Insertion + Ch 29 / TP2 Ch 23 Refitting and Repair + Ch 30 / TP2 Ch 22 Forms of Removable Partial Dentures + Fixed Partial Dentures Ch 31 / TP2 Ch 24 and Ch 30 Introduction + Ch 32 / TP2 Ch 25 Component Parts + Ch 33 / TP2 Ch 24, Ch 26 and Ch 28 Diagnosis and Treatment Planning + Ch 34 / TP2 Ch 27 Occlusion + Ch 35 / TP2 Ch 29 Tooth Preparation + Ch 36 / TP2 Ch 31 Fluid Control and Gingival Displacement + Ch 37 / TP2 Ch 31 Impression Making for FPD + Ch 38 / TP2 Ch 32 Provisional Restorations + Ch 39 Shade Selection and Lab Communication + Ch 40 / TP2 Ch 33 Lab Procedures + Ch 41 / TP2 Ch 34 Try-in and Cementation + Ch 42 / TP2 Ch 34 Failures in Fixed Partial Dentures)
 """
 
 CHAPTERS = [
@@ -650,6 +650,21 @@ CHAPTERS = [
 * **Resin:** bis-GMA; veneers, all-ceramic, resin-bonded; light at least 40 s.
 * **Cementation:** varnish only with nonadhesive cement; 50 micron alumina; rocking force; hold 1 min.
 * **After:** chew after 1 h (TP2: no load for 24 h), no hard food for 24 h, floss after a couple of days."""
+            },
+            {
+                "title": "45. Failures in Fixed Partial Dentures (TPR Ch 42 p2487-2545 | TP2 Ch 34 p699-700)",
+                "content": """* **Classes:** biologic (9), mechanical (5), aesthetic (immediate, delayed), psychogenic. **TP2:** six types.
+* **Caries** is commonest. Facial repair: gold foil, amalgam, composite, GIC. **Root caries:** Actinomyces viscosus, tongue.
+* **Pulp:** cooling, old caries, cement, occlusion; treat through the retainer. **Karlsson 1986:** 10% of 641; 19.8% of 303.
+* **Perforation:** above the crest cover, below seal, inaccessible extract; gutta-percha point finds it.
+* **Pontic:** pressure, large contact, wrong design; superfloss.
+* **Loose retainer:** bubbles. Recement only if the cement failed.
+* **Connector:** supraeruption, porosity. **Wear:** thin metal, bruxism, rough porcelain.
+* **Retrofit:** post and core made for the old crown; finish line intact. **Root fracture:** extract.
+* **Porcelain:** angle at least 90 degrees; no contact on the junction; no mallet; no ultrasonic.
+* **Resin repair:** HF 30 s, silane 1 min, bond 10 s, opaque 20 s, composite 20 s. **Facing repair:** 4-5 pinholes.
+* **All-ceramic fracture:** vertical, facial-cervical, lingual.
+* **Removal:** chisel, crown remover (weight, spring, air), cutting (lingual in front, facial on molars)."""
             }
         ],
         "comparisons": [],

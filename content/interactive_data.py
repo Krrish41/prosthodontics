@@ -5790,6 +5790,145 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Five types in TPR."
             }
         ]
+    },
+    "fpd_ch42_classification_caries_pulp_perio": {
+        "title": "FPD Failures (TPR p2490)",
+        "types": [
+            {
+                "name": "Biologic",
+                "badge": "Nine Kinds",
+                "hemodynamics": "Caries is commonest",
+                "summary": "Tooth and tissue."
+            },
+            {
+                "name": "Mechanical",
+                "badge": "Five Kinds",
+                "hemodynamics": "Loose or broken",
+                "summary": "Metal, tooth, porcelain."
+            },
+            {
+                "name": "Aesthetic",
+                "badge": "Two Kinds",
+                "hemodynamics": "Immediate, delayed",
+                "summary": "Looks wrong."
+            },
+            {
+                "name": "Psychogenic",
+                "badge": "Rare",
+                "hemodynamics": "Patient uncomfortable",
+                "summary": "Counsel."
+            }
+        ]
+    },
+    "fpd_ch42_perforation_pontic_occlusion": {
+        "title": "Perforation by Level (TPR p2506)",
+        "types": [
+            {
+                "name": "Into pulp chamber",
+                "badge": "Pin",
+                "hemodynamics": "Pulp exposed",
+                "summary": "Endodontics."
+            },
+            {
+                "name": "Above the crest",
+                "badge": "Reachable",
+                "hemodynamics": "Supracrestal",
+                "summary": "Extend preparation."
+            },
+            {
+                "name": "Below, accessible",
+                "badge": "Surgery",
+                "hemodynamics": "Infracrestal",
+                "summary": "Seal."
+            },
+            {
+                "name": "Inaccessible",
+                "badge": "Lost",
+                "hemodynamics": "Deep",
+                "summary": "Extract."
+            }
+        ]
+    },
+    "fpd_ch42_retention_connector_fracture": {
+        "title": "Fracture of the Abutment Crown (TPR p2518-2519)",
+        "types": [
+            {
+                "name": "Small",
+                "badge": "Coronal",
+                "hemodynamics": "Round inlay or partial veneer",
+                "summary": "Restore."
+            },
+            {
+                "name": "Large",
+                "badge": "Coronal",
+                "hemodynamics": "Pulp not exposed",
+                "summary": "Build-up, full crown."
+            },
+            {
+                "name": "Pulp exposed",
+                "badge": "Coronal",
+                "hemodynamics": "Partial veneer crown",
+                "summary": "Endodontics, post, core."
+            },
+            {
+                "name": "At the finish line",
+                "badge": "Horizontal",
+                "hemodynamics": "Full crown",
+                "summary": "Endodontics, core, new prosthesis."
+            },
+            {
+                "name": "Finish line intact",
+                "badge": "Horizontal",
+                "hemodynamics": "Crown intact",
+                "summary": "Retrofit."
+            }
+        ]
+    },
+    "fpd_ch42_porcelain_fracture_repair": {
+        "title": "All-Ceramic Fractures (TPR p2537-2538)",
+        "types": [
+            {
+                "name": "Vertical",
+                "badge": "Lengthwise",
+                "hemodynamics": "Sharp, feather-edge, round",
+                "summary": "Better preparation."
+            },
+            {
+                "name": "Facial-cervical",
+                "badge": "Half-Moon (extra)",
+                "hemodynamics": "Short tooth",
+                "summary": "Keep height."
+            },
+            {
+                "name": "Lingual",
+                "badge": "Behind",
+                "hemodynamics": "Thin ceramic",
+                "summary": "Reduce more."
+            }
+        ]
+    },
+    "fpd_ch42_aesthetic_psychogenic_removal": {
+        "title": "Crown Removers (TPR p2541)",
+        "types": [
+            {
+                "name": "Back action",
+                "badge": "Weight",
+                "hemodynamics": "Backward force",
+                "summary": "Tip pulls occlusally."
+            },
+            {
+                "name": "Spring loaded",
+                "badge": "Spring",
+                "hemodynamics": "Sudden force",
+                "summary": "Hand held."
+            },
+            {
+                "name": "Pneumatic",
+                "badge": "Air",
+                "hemodynamics": "Controlled force",
+                "summary": "Compressed air."
+            }
+        ]
     }
 }
 
@@ -8822,6 +8961,102 @@ COMPARISON_PAIRS = [
                 "Incomplete seating"
             ]
         ]
+    },
+    {
+        "id": "comp_ch42_biologic_vs_mechanical",
+        "title": "Biologic vs Mechanical Failure",
+        "table": [
+            [
+                "Biologic",
+                "Tooth, pulp, gum, bone | Caries first",
+                "Nine kinds"
+            ],
+            [
+                "Mechanical",
+                "Retention, metal, porcelain",
+                "Five kinds"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch42_pulp_vs_endo",
+        "title": "Pulpal vs Endodontic Failure",
+        "table": [
+            [
+                "Pulpal",
+                "Vital abutment | Thermal pain",
+                "Treat through retainer"
+            ],
+            [
+                "Endodontic",
+                "Root filled | Pain on biting",
+                "Retreat, apicoectomy"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch42_crown_vs_root",
+        "title": "Crown vs Root Fracture",
+        "table": [
+            [
+                "Crown",
+                "Overprepared, no post",
+                "Post and core"
+            ],
+            [
+                "Root",
+                "Poor post, trauma",
+                "Extract"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch42_resin_vs_facing",
+        "title": "Resin vs Facing Repair",
+        "table": [
+            [
+                "Resin",
+                "Direct composite",
+                "Interim"
+            ],
+            [
+                "Facing",
+                "Pinholes, laboratory",
+                "More definitive"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch42_immediate_vs_delayed",
+        "title": "Immediate vs Delayed Aesthetic Failure",
+        "table": [
+            [
+                "Immediate",
+                "At cementation",
+                "Shade, contour, metal"
+            ],
+            [
+                "Delayed",
+                "Over time",
+                "Recession, shrinkage, glaze"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch42_remover_vs_cutting",
+        "title": "Crown Remover vs Cutting",
+        "table": [
+            [
+                "Remover",
+                "Prosthesis may survive",
+                "Abutment at risk"
+            ],
+            [
+                "Cutting",
+                "Prosthesis destroyed",
+                "Abutment safe"
+            ]
+        ]
     }
 ]
 
@@ -10183,6 +10418,48 @@ SPOTTER_HOTSPOTS = [
         "clue": "Small capsule held in the arm of a mechanical mixer.",
         "diagnosis": "Encapsulated glass ionomer.",
         "viva_pearl": "Mixed 10 s; constant powder to liquid ratio (TPR p2478)."
+    },
+    {
+        "id": "spot_ch42_bubbles",
+        "title": "Froth at a Crown Margin",
+        "clue": "Small bubbles appear when a retainer is pressed down.",
+        "diagnosis": "Loose retainer.",
+        "viva_pearl": "Air and fluid leave together; caries may lie below (TPR p2514)."
+    },
+    {
+        "id": "spot_ch42_gp_sinus",
+        "title": "Point in a Sinus",
+        "clue": "Radiograph with an opaque point running from the gum to the root of an abutment.",
+        "diagnosis": "Gutta-percha tracing of a perforation.",
+        "viva_pearl": "Find the level first; it decides the treatment (TPR p2506)."
+    },
+    {
+        "id": "spot_ch42_hyperplasia",
+        "title": "Red Cushion Under a Pontic",
+        "clue": "Swollen red tissue seen when the bridge is removed.",
+        "diagnosis": "Subpontic inflammation.",
+        "viva_pearl": "Large contact, wrong design or poor cleaning (TPR p2509-2511)."
+    },
+    {
+        "id": "spot_ch42_retrofit",
+        "title": "Resin Core in an Old Crown",
+        "clue": "Tooth-coloured core pattern on a post that matches an existing crown.",
+        "diagnosis": "Retrofit post and core.",
+        "viva_pearl": "Possible only with an intact finish line (TPR p2519)."
+    },
+    {
+        "id": "spot_ch42_backaction",
+        "title": "Rod With a Sliding Weight",
+        "clue": "Long metal rod with a hook tip and a heavy sliding cylinder.",
+        "diagnosis": "Back action crown remover.",
+        "viva_pearl": "The weight pulls backward, the tip lifts occlusally (TPR p2541-2542)."
+    },
+    {
+        "id": "spot_ch42_slot",
+        "title": "Groove Down a Crown",
+        "clue": "Metal-ceramic crown with a slot through both layers.",
+        "diagnosis": "Removal by cutting the retainer.",
+        "viva_pearl": "Safest for the abutment (TPR p2542-2543)."
     }
 ]
 

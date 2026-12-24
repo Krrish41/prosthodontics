@@ -3990,18 +3990,113 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
-    "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 44,
-    "readingTime": "44 min read",
+    "id": "fpd-failures-i-classification-caries-pulpal-endodontic-periodontal-failure",
+    "title": "FPD Failures I: Classification; Caries, Pulpal, Endodontic & Periodontal Failure",
+    "category": "Fixed Partial Dentures: Failures in Fixed Partial Dentures",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
     "portal": "prosthodontics",
     "portalName": "Prosthodontics Pro",
     "paper": "Year IV \u00b7 Prosthodontics",
     "chapter": 211,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/fpd-failures-i-classification-caries-pulpal-endodontic-periodontal-failure",
+    "order": 211,
+    "tags": [
+      "Fixed Partial Dentures: Failures in Fixed Partial Dentures",
+      "prosthodontics",
+      "fpd-failures-i-classification-caries-pulpal-endodontic-periodontal-failure"
+    ]
+  },
+  {
+    "id": "fpd-failures-ii-perforation-subpontic-inflammation-occlusal-general-maintenance-failure",
+    "title": "FPD Failures II: Perforation, Subpontic Inflammation, Occlusal, General & Maintenance Failure",
+    "category": "Fixed Partial Dentures: Failures in Fixed Partial Dentures",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 212,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/fpd-failures-ii-perforation-subpontic-inflammation-occlusal-general-maintenance-failure",
+    "order": 212,
+    "tags": [
+      "Fixed Partial Dentures: Failures in Fixed Partial Dentures",
+      "prosthodontics",
+      "fpd-failures-ii-perforation-subpontic-inflammation-occlusal-general-maintenance-failure"
+    ]
+  },
+  {
+    "id": "fpd-failures-iii-loss-of-retention-connector-failure-occlusal-wear-tooth-fracture-retrofit",
+    "title": "FPD Failures III: Loss of Retention, Connector Failure, Occlusal Wear, Tooth Fracture & Retrofit",
+    "category": "Fixed Partial Dentures: Failures in Fixed Partial Dentures",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 213,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/fpd-failures-iii-loss-of-retention-connector-failure-occlusal-wear-tooth-fracture-retrofit",
+    "order": 213,
+    "tags": [
+      "Fixed Partial Dentures: Failures in Fixed Partial Dentures",
+      "prosthodontics",
+      "fpd-failures-iii-loss-of-retention-connector-failure-occlusal-wear-tooth-fracture-retrofit"
+    ]
+  },
+  {
+    "id": "fpd-failures-iv-porcelain-fracture-in-metal-ceramic-all-ceramic-restorations-and-its-repair",
+    "title": "FPD Failures IV: Porcelain Fracture in Metal-Ceramic & All-Ceramic Restorations and Its Repair",
+    "category": "Fixed Partial Dentures: Failures in Fixed Partial Dentures",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 214,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/fpd-failures-iv-porcelain-fracture-in-metal-ceramic-all-ceramic-restorations-and-its-repair",
+    "order": 214,
+    "tags": [
+      "Fixed Partial Dentures: Failures in Fixed Partial Dentures",
+      "prosthodontics",
+      "fpd-failures-iv-porcelain-fracture-in-metal-ceramic-all-ceramic-restorations-and-its-repair"
+    ]
+  },
+  {
+    "id": "fpd-failures-v-aesthetic-psychogenic-failure-crown-removers-removal-of-a-failed-fpd",
+    "title": "FPD Failures V: Aesthetic & Psychogenic Failure; Crown Removers & Removal of a Failed FPD",
+    "category": "Fixed Partial Dentures: Failures in Fixed Partial Dentures",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 215,
+    "type": "essay",
+    "url": "https://krrish41.github.io/prosthodontics/#/topic/fpd-failures-v-aesthetic-psychogenic-failure-crown-removers-removal-of-a-failed-fpd",
+    "order": 215,
+    "tags": [
+      "Fixed Partial Dentures: Failures in Fixed Partial Dentures",
+      "prosthodontics",
+      "fpd-failures-v-aesthetic-psychogenic-failure-crown-removers-removal-of-a-failed-fpd"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
+    "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 45,
+    "readingTime": "45 min read",
+    "portal": "prosthodontics",
+    "portalName": "Prosthodontics Pro",
+    "paper": "Year IV \u00b7 Prosthodontics",
+    "chapter": 216,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/prosthodontics/#/topic/rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
-    "order": 211,
+    "order": 216,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "prosthodontics",
