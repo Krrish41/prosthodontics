@@ -6312,6 +6312,110 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Most popular (TP2)."
             }
         ]
+    },
+    "misc_ch46_intro_indications": {
+        "title": "Case Selection (TPR p2702-2703)",
+        "types": [
+            {
+                "name": "Colour",
+                "badge": "Indicated",
+                "hemodynamics": "Tetracycline, fluorosis",
+                "summary": "When bleaching will not work."
+            },
+            {
+                "name": "Form",
+                "badge": "Indicated",
+                "hemodynamics": "Peg lateral, diastema",
+                "summary": "Also rotation."
+            },
+            {
+                "name": "Defect",
+                "badge": "Indicated",
+                "hemodynamics": "Hypoplasia, incisal third fracture",
+                "summary": "Also small cracks."
+            },
+            {
+                "name": "Weak tooth",
+                "badge": "Avoid",
+                "hemodynamics": "Over one-third lost, root-treated",
+                "summary": "Crown instead."
+            },
+            {
+                "name": "Heavy load",
+                "badge": "Avoid",
+                "hemodynamics": "Bruxism",
+                "summary": "Also crowding."
+            }
+        ]
+    },
+    "misc_ch46_tooth_preparation": {
+        "title": "Types of Preparation (TPR p2706-2707)",
+        "types": [
+            {
+                "name": "Type I",
+                "badge": "Contact lens",
+                "hemodynamics": "Edge not covered",
+                "summary": "Conservative."
+            },
+            {
+                "name": "Type II",
+                "badge": "Classic",
+                "hemodynamics": "Ends lingually",
+                "summary": "Most commonly used."
+            },
+            {
+                "name": "Type III",
+                "badge": "Wrap-around",
+                "hemodynamics": "Almost full coverage",
+                "summary": "Extensive change."
+            }
+        ]
+    },
+    "misc_ch46_impression_tryin": {
+        "title": "Provisional Methods (TPR p2723-2727)",
+        "types": [
+            {
+                "name": "Composite",
+                "badge": "Direct",
+                "hemodynamics": "Spot etch",
+                "summary": "Easily removed."
+            },
+            {
+                "name": "Acrylic",
+                "badge": "Direct",
+                "hemodynamics": "Putty index",
+                "summary": "Remove at initial set."
+            },
+            {
+                "name": "Acrylic on a cast",
+                "badge": "Indirect",
+                "hemodynamics": "Putty index",
+                "summary": "Trimmed on the cast."
+            }
+        ]
+    },
+    "misc_ch46_bonding_failures": {
+        "title": "Failures of Veneers (TPR p2747)",
+        "types": [
+            {
+                "name": "Mechanical",
+                "badge": "Fracture, debonding",
+                "hemodynamics": "Margin, cement",
+                "summary": "Incisal position matters."
+            },
+            {
+                "name": "Biological",
+                "badge": "Sensitivity, leakage",
+                "hemodynamics": "Curing, fit",
+                "summary": "Seal fails."
+            },
+            {
+                "name": "Aesthetic",
+                "badge": "Shade, margin, recession",
+                "hemodynamics": "Selection, contour",
+                "summary": "Overcontour harms gingiva."
+            }
+        ]
     }
 }
 
@@ -9696,6 +9800,86 @@ COMPARISON_PAIRS = [
                 "Good with metal posts"
             ]
         ]
+    },
+    {
+        "id": "comp_ch46_type1_vs_type2",
+        "title": "Type I vs Type II Veneer",
+        "table": [
+            [
+                "Type I",
+                "Contact lens",
+                "Edge not covered"
+            ],
+            [
+                "Type II",
+                "Classic",
+                "Covers edge, ends lingually"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch46_veneer_vs_tooth",
+        "title": "Veneer Side vs Tooth Side",
+        "table": [
+            [
+                "Veneer",
+                "HF 10-15%, silane",
+                "Bond uncured"
+            ],
+            [
+                "Tooth",
+                "Phosphoric acid 35%, 15 s",
+                "Bond uncured"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch46_colour_shares",
+        "title": "Minor vs Major Colour Change",
+        "table": [
+            [
+                "Minor",
+                "Ceramic 80%",
+                "Cement 10% | Tooth 10%"
+            ],
+            [
+                "Major",
+                "Ceramic 70%",
+                "Cement 10% | Tooth 20%"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch46_supra_vs_sub",
+        "title": "Supragingival vs Subgingival Margin",
+        "table": [
+            [
+                "Supragingival",
+                "Routine",
+                "More enamel, easy to finish"
+            ],
+            [
+                "Subgingival",
+                "Dark teeth",
+                "Needs a cord"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch46_veneer_vs_crown",
+        "title": "Veneer vs Full Crown",
+        "table": [
+            [
+                "Veneer",
+                "Up to one-third lost",
+                "Adhesion only"
+            ],
+            [
+                "Crown",
+                "Large loss, root-treated",
+                "Full coverage"
+            ]
+        ]
     }
 ]
 
@@ -11211,6 +11395,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "Groove cut in the thickest wall of a prepared root canal.",
         "diagnosis": "Key-way.",
         "viva_pearl": "Stops rotation of a cast post; 4 mm long (TPR p2642)."
+    },
+    {
+        "id": "spot_ch46_depth_cutter",
+        "title": "Bur With Three Wheels",
+        "clue": "Diamond with three wheels on a smooth thin shaft.",
+        "diagnosis": "Veneer depth cutter.",
+        "viva_pearl": "2 mm wheels cut 0.5 mm; 1.6 mm wheels cut 0.3 mm (TPR p2708)."
+    },
+    {
+        "id": "spot_ch46_type3",
+        "title": "Preparation Wrapping the Palatal Surface",
+        "clue": "Labial surface, incisal edge and much of the palatal surface prepared.",
+        "diagnosis": "Type III, wrap-around veneer preparation.",
+        "viva_pearl": "For extensive colour and contour change (TPR p2707)."
+    },
+    {
+        "id": "spot_ch46_spot_etch",
+        "title": "Three Frosty Dots",
+        "clue": "Prepared incisor etched only in small spots.",
+        "diagnosis": "Spot etching for a provisional.",
+        "viva_pearl": "Lets the provisional come off easily (TPR p2723)."
+    },
+    {
+        "id": "spot_ch46_hf",
+        "title": "Gel Inside a Thin Shell",
+        "clue": "Coloured gel filling the fitting surface of a veneer.",
+        "diagnosis": "Hydrofluoric acid etching.",
+        "viva_pearl": "10-15%, 30 s to 1 min; then silane (TPR p2736)."
+    },
+    {
+        "id": "spot_ch46_mylar",
+        "title": "Clear Strips Between Teeth",
+        "clue": "Strips or soft metal bands around a prepared tooth.",
+        "diagnosis": "Isolation before etching.",
+        "viva_pearl": "Protects the neighbouring teeth (TPR p2738; reason extra)."
     }
 ]
 
