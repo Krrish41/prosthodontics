@@ -5929,6 +5929,134 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Compressed air."
             }
         ]
+    },
+    "fpd_ch43_history_classification": {
+        "title": "Ceramics by Glass Content (TPR p2562-2563)",
+        "types": [
+            {
+                "name": "Predominantly glass",
+                "badge": "Feldspathic",
+                "hemodynamics": "Veneer",
+                "summary": "Best light."
+            },
+            {
+                "name": "Glass ceramic, high glass",
+                "badge": "Leucite",
+                "hemodynamics": "150 MPa",
+                "summary": "Etch and bond."
+            },
+            {
+                "name": "Glass ceramic, low glass",
+                "badge": "Disilicate, In-Ceram",
+                "hemodynamics": "350-500 MPa",
+                "summary": "Stronger."
+            },
+            {
+                "name": "Polycrystalline",
+                "badge": "Alumina, Zirconia",
+                "hemodynamics": "600-1200 MPa",
+                "summary": "Core only."
+            }
+        ]
+    },
+    "fpd_ch43_strengthening_materials": {
+        "title": "Reinforcing Materials (TPR p2554-2557)",
+        "types": [
+            {
+                "name": "Leucite",
+                "badge": "150 MPa",
+                "hemodynamics": "Highly translucent",
+                "summary": "Inlay, veneer, anterior crown."
+            },
+            {
+                "name": "Lithium disilicate",
+                "badge": "400 MPa",
+                "hemodynamics": "Good translucency",
+                "summary": "Also posterior crown, anterior FPD."
+            },
+            {
+                "name": "Spinel",
+                "badge": "350 MPa",
+                "hemodynamics": "Core",
+                "summary": "Anterior crown."
+            },
+            {
+                "name": "Alumina",
+                "badge": "To 600 MPa",
+                "hemodynamics": "Core",
+                "summary": "Crowns, anterior FPD."
+            },
+            {
+                "name": "Zirconia",
+                "badge": "To 1200 MPa",
+                "hemodynamics": "Core",
+                "summary": "Crowns, any FPD."
+            }
+        ]
+    },
+    "fpd_ch43_fabrication_cadcam": {
+        "title": "Methods of Fabrication (TPR p2564-2583)",
+        "types": [
+            {
+                "name": "Powder slurry",
+                "badge": "Not Used",
+                "hemodynamics": "Hi-Ceram",
+                "summary": "Fired core."
+            },
+            {
+                "name": "Castable",
+                "badge": "Obsolete",
+                "hemodynamics": "Dicor",
+                "summary": "Cast glass, cerammed."
+            },
+            {
+                "name": "Slip-cast",
+                "badge": "Infiltrated",
+                "hemodynamics": "In-Ceram",
+                "summary": "Two firings."
+            },
+            {
+                "name": "Heat-pressed",
+                "badge": "Pressable",
+                "hemodynamics": "Empress, e.max",
+                "summary": "Lost wax."
+            },
+            {
+                "name": "CAD-CAM",
+                "badge": "Digital",
+                "hemodynamics": "Procera, Lava",
+                "summary": "Pressed or milled."
+            }
+        ]
+    },
+    "fpd_ch43_fpd_adhesive_cementation": {
+        "title": "Ceramic and Its Cement (TPR p2586)",
+        "types": [
+            {
+                "name": "Leucite",
+                "badge": "Etch",
+                "hemodynamics": "HF, silane",
+                "summary": "Resin is critical."
+            },
+            {
+                "name": "Lithium disilicate",
+                "badge": "Etch",
+                "hemodynamics": "HF, silane",
+                "summary": "Resin is critical."
+            },
+            {
+                "name": "Alumina",
+                "badge": "Sandblast",
+                "hemodynamics": "Not etched",
+                "summary": "Resin optional."
+            },
+            {
+                "name": "Zirconia",
+                "badge": "Sandblast, Silicoat",
+                "hemodynamics": "Not etched",
+                "summary": "Resin optional."
+            }
+        ]
     }
 }
 
@@ -9057,6 +9185,86 @@ COMPARISON_PAIRS = [
                 "Abutment safe"
             ]
         ]
+    },
+    {
+        "id": "comp_ch43_mc_vs_ac",
+        "title": "Metal-Ceramic vs All-Ceramic",
+        "table": [
+            [
+                "Metal-ceramic",
+                "Strong, opaque | Long record",
+                "Connector 2.5 mm"
+            ],
+            [
+                "All-ceramic",
+                "Translucent | No allergy",
+                "Zirconia connector 3 mm"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch43_leucite_vs_disilicate",
+        "title": "Leucite vs Lithium Disilicate",
+        "table": [
+            [
+                "Leucite",
+                "150 MPa",
+                "Anterior crown, veneer"
+            ],
+            [
+                "Lithium disilicate",
+                "400 MPa",
+                "Posterior crown, anterior FPD"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch43_alumina_vs_zirconia",
+        "title": "Alumina vs Zirconia",
+        "table": [
+            [
+                "Alumina",
+                "Up to 600 MPa",
+                "Anterior FPD"
+            ],
+            [
+                "Zirconia",
+                "900-1200 MPa | Toughens",
+                "Posterior FPD"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch43_direct_vs_indirect",
+        "title": "Direct vs Indirect CAD-CAM",
+        "table": [
+            [
+                "Direct",
+                "Scan in the mouth",
+                "No impression"
+            ],
+            [
+                "Indirect",
+                "Scan of a model",
+                "Conventional impression"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch43_etch_vs_blast",
+        "title": "Etchable vs Nonetchable",
+        "table": [
+            [
+                "Leucite, disilicate",
+                "HF and silane",
+                "Must bond"
+            ],
+            [
+                "Alumina, zirconia",
+                "Sandblast",
+                "Bond optional"
+            ]
+        ]
     }
 ]
 
@@ -10460,6 +10668,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "Metal-ceramic crown with a slot through both layers.",
         "diagnosis": "Removal by cutting the retainer.",
         "viva_pearl": "Safest for the abutment (TPR p2542-2543)."
+    },
+    {
+        "id": "spot_ch43_transformation",
+        "title": "Two Crystal Cells",
+        "clue": "Upright cell becomes a tilted cell under stress; 3% volume increase.",
+        "diagnosis": "Transformation toughening of zirconia.",
+        "viva_pearl": "Tetragonal to monoclinic; closes the crack (TPR p2553-2554)."
+    },
+    {
+        "id": "spot_ch43_slip",
+        "title": "White Paste Brushed on Dies",
+        "clue": "Technician paints a white slurry on brown dies.",
+        "diagnosis": "Slip-casting of an In-Ceram core.",
+        "viva_pearl": "Next steps: sinter, then glass infiltration (TPR p2568-2572)."
+    },
+    {
+        "id": "spot_ch43_ingot",
+        "title": "Cylinder With a Plunger",
+        "clue": "White investment cylinder with an ingot and a plunger on top.",
+        "diagnosis": "Heat-pressed ceramic.",
+        "viva_pearl": "For leucite and lithium disilicate (TPR p2572-2577)."
+    },
+    {
+        "id": "spot_ch43_blocks",
+        "title": "Blocks on Metal Stubs",
+        "clue": "Row of ceramic blocks, each on a holder.",
+        "diagnosis": "Blanks for CAD-CAM milling.",
+        "viva_pearl": "Pressed powder and binder, then sintered (TPR p2580-2581)."
+    },
+    {
+        "id": "spot_ch43_hf",
+        "title": "Yellow Tip in a Crown",
+        "clue": "Coloured gel brushed inside an all-ceramic crown.",
+        "diagnosis": "Hydrofluoric acid etching.",
+        "viva_pearl": "15-30%; not for alumina or zirconia (TPR p2586)."
     }
 ]
 
