@@ -6713,6 +6713,332 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Reseats within 3 mm."
             }
         ]
+    },
+    "misc_ch50_intro_classification": {
+        "title": "Defects and Prostheses (TPR p3023-3024)",
+        "types": [
+            {
+                "name": "Intraoral",
+                "badge": "Congenital, acquired",
+                "hemodynamics": "Cleft; trauma, tumour",
+                "summary": "Maxilla, mandible, tongue."
+            },
+            {
+                "name": "Extraoral",
+                "badge": "Congenital, acquired",
+                "hemodynamics": "Ear, eye, orbit, nose",
+                "summary": "Mainly aesthetic."
+            },
+            {
+                "name": "Tooth retained",
+                "badge": "Prosthesis",
+                "hemodynamics": "Obturator, resection device",
+                "summary": "Uses remaining teeth."
+            },
+            {
+                "name": "Implant retained",
+                "badge": "Prosthesis",
+                "hemodynamics": "Orbital, facial, auricular",
+                "summary": "Also obturators."
+            }
+        ]
+    },
+    "misc_ch50_cleft_lip_palate": {
+        "title": "Veau's Classification (TPR p3030)",
+        "types": [
+            {
+                "name": "Class I",
+                "badge": "Soft palate",
+                "hemodynamics": "May be submucous (TP2)",
+                "summary": "Posterior cleft."
+            },
+            {
+                "name": "Class II",
+                "badge": "Hard and soft",
+                "hemodynamics": "Posterior palate",
+                "summary": "Lip intact."
+            },
+            {
+                "name": "Class III",
+                "badge": "Unilateral",
+                "hemodynamics": "Lip and palate",
+                "summary": "One suture (TP2)."
+            },
+            {
+                "name": "Class IV",
+                "badge": "Bilateral",
+                "hemodynamics": "Lip and palate",
+                "summary": "Both sutures (TP2)."
+            }
+        ]
+    },
+    "misc_ch50_acquired_maxillary_aramany": {
+        "title": "Aramany's Classification (TPR p3038-3042)",
+        "types": [
+            {
+                "name": "Class I",
+                "badge": "Midline",
+                "hemodynamics": "Half the arch",
+                "summary": "Most frequent."
+            },
+            {
+                "name": "Class II",
+                "badge": "Unilateral",
+                "hemodynamics": "Anterior teeth kept",
+                "summary": "Like Kennedy II."
+            },
+            {
+                "name": "Class III",
+                "badge": "Central",
+                "hemodynamics": "All teeth present",
+                "summary": "Simple design."
+            },
+            {
+                "name": "Class IV",
+                "badge": "Crosses midline",
+                "hemodynamics": "Teeth in a line",
+                "summary": "Linear design."
+            },
+            {
+                "name": "Class V",
+                "badge": "Posterior",
+                "hemodynamics": "Front teeth remain",
+                "summary": "Swing-lock."
+            },
+            {
+                "name": "Class VI",
+                "badge": "Anterior",
+                "hemodynamics": "Back teeth remain",
+                "summary": "Rare."
+            }
+        ]
+    },
+    "misc_ch50_velopharyngeal": {
+        "title": "Velopharyngeal Defects (TP2 p713-714)",
+        "types": [
+            {
+                "name": "Incompetence",
+                "badge": "Structure normal",
+                "hemodynamics": "No movement",
+                "summary": "Palatal lift."
+            },
+            {
+                "name": "Insufficiency",
+                "badge": "Movement normal",
+                "hemodynamics": "Short palate",
+                "summary": "Obturator or bulb."
+            },
+            {
+                "name": "Extensive soft palate loss",
+                "badge": "Defect",
+                "hemodynamics": "Meatal obturator",
+                "summary": "No muscle control of air."
+            }
+        ]
+    },
+    "misc_ch50_obturators": {
+        "title": "Types of Obturator (TPR p3045-3068; TP2 p726)",
+        "types": [
+            {
+                "name": "Surgical",
+                "badge": "Immediate, delayed",
+                "hemodynamics": "2 mm, no teeth",
+                "summary": "Holds the pack."
+            },
+            {
+                "name": "Interim",
+                "badge": "3-4 weeks",
+                "hemodynamics": "Front teeth, bulb",
+                "summary": "No posterior occlusion."
+            },
+            {
+                "name": "Definitive",
+                "badge": "After healing",
+                "hemodynamics": "Cast metal",
+                "summary": "With or without bulb."
+            },
+            {
+                "name": "Hollow bulb",
+                "badge": "Open, closed",
+                "hemodynamics": "One or two piece",
+                "summary": "Closed is better."
+            }
+        ]
+    },
+    "misc_ch50_obturator_design": {
+        "title": "Design by Aramany Class (TPR p3053-3059)",
+        "types": [
+            {
+                "name": "Class I",
+                "badge": "I-bar",
+                "hemodynamics": "Indirect retainer on canine",
+                "summary": "Fulcrum line."
+            },
+            {
+                "name": "Class II and V",
+                "badge": "Tripodal",
+                "hemodynamics": "V: swing-lock",
+                "summary": "Broad palate."
+            },
+            {
+                "name": "Class III and VI",
+                "badge": "Quadrilateral",
+                "hemodynamics": "Four corners",
+                "summary": "Tooth support."
+            },
+            {
+                "name": "Class IV",
+                "badge": "Linear",
+                "hemodynamics": "Buccal and palatal",
+                "summary": "Retention difficult."
+            }
+        ]
+    },
+    "misc_ch50_mandibular_defects": {
+        "title": "Cantor and Curtis: TPR (TP2) (TPR p3074; TP2 p711)",
+        "types": [
+            {
+                "name": "Class I",
+                "badge": "Alveolar (marginal)",
+                "hemodynamics": "Continuity kept",
+                "summary": "No deviation."
+            },
+            {
+                "name": "Class II",
+                "badge": "Distal to canine (free end)",
+                "hemodynamics": "Not past the midline",
+                "summary": "TP2: a, b, c."
+            },
+            {
+                "name": "Class III",
+                "badge": "To the midline (or across)",
+                "hemodynamics": "Continuity lost",
+                "summary": "Large loss."
+            },
+            {
+                "name": "Class IV",
+                "badge": "Lateral, augmented",
+                "hemodynamics": "TP2: III plus TMJ",
+                "summary": "Books differ."
+            },
+            {
+                "name": "Class V",
+                "badge": "Midline, augmented",
+                "hemodynamics": "TP2: anterior bounded",
+                "summary": "Books differ."
+            },
+            {
+                "name": "Class VI",
+                "badge": "V without augmentation",
+                "hemodynamics": "TPR only",
+                "summary": "Not in TP2."
+            }
+        ]
+    },
+    "misc_ch50_retention": {
+        "title": "Methods of Retention (TPR p3080)",
+        "types": [
+            {
+                "name": "Anatomic",
+                "badge": "Both",
+                "hemodynamics": "Undercuts",
+                "summary": "Depends on size and site."
+            },
+            {
+                "name": "Tooth",
+                "badge": "Intraoral",
+                "hemodynamics": "Clasps, attachments",
+                "summary": "Most used."
+            },
+            {
+                "name": "Mechanical",
+                "badge": "Extraoral",
+                "hemodynamics": "Glass frames, hair band",
+                "summary": "Large defects."
+            },
+            {
+                "name": "Adhesive",
+                "badge": "Extraoral",
+                "hemodynamics": "Paste, tape",
+                "summary": "Daily removal."
+            },
+            {
+                "name": "Implant",
+                "badge": "Both",
+                "hemodynamics": "3-5 mm outside the mouth",
+                "summary": "Best margins."
+            }
+        ]
+    },
+    "misc_ch50_extraoral_radiation": {
+        "title": "Radiation Appliances (TP2 p730-732)",
+        "types": [
+            {
+                "name": "Positioning stent",
+                "badge": "Moves tissue",
+                "hemodynamics": "Tongue down",
+                "summary": "Spares glands."
+            },
+            {
+                "name": "Cone positioner",
+                "badge": "Aims beam",
+                "hemodynamics": "Acrylic cylinder",
+                "summary": "Small superficial lesion."
+            },
+            {
+                "name": "Shield",
+                "badge": "Blocks",
+                "hemodynamics": "Cerrobend, 1 cm",
+                "summary": "95% of 18 MeV."
+            },
+            {
+                "name": "Carrier",
+                "badge": "Holds source",
+                "hemodynamics": "Pre- or afterloaded",
+                "summary": "Brachytherapy."
+            },
+            {
+                "name": "Bolus",
+                "badge": "Evens dose",
+                "hemodynamics": "Saline, wax, acrylic",
+                "summary": "No hot spots."
+            }
+        ]
+    },
+    "misc_ch50_materials": {
+        "title": "Facial Materials (TPR p3099-3106)",
+        "types": [
+            {
+                "name": "Acrylic",
+                "badge": "Rigid",
+                "hemodynamics": "2 years",
+                "summary": "Eye."
+            },
+            {
+                "name": "Vinyl",
+                "badge": "Flexible",
+                "hemodynamics": "1-6 months",
+                "summary": "Edges harden."
+            },
+            {
+                "name": "Polyurethane",
+                "badge": "Elastic",
+                "hemodynamics": "Epithane 3",
+                "summary": "Moisture sensitive."
+            },
+            {
+                "name": "HTV silicone",
+                "badge": "Heat",
+                "hemodynamics": "Metal mould",
+                "summary": "Strong, opaque."
+            },
+            {
+                "name": "RTV silicone",
+                "badge": "Room temperature",
+                "hemodynamics": "Stone mould",
+                "summary": "Weak edge."
+            }
+        ]
     }
 }
 
@@ -10385,6 +10711,134 @@ COMPARISON_PAIRS = [
                 "Resilient"
             ]
         ]
+    },
+    {
+        "id": "comp_ch50_traumatic_vs_neoplastic",
+        "title": "Traumatic vs Neoplastic Defect",
+        "table": [
+            [
+                "Traumatic",
+                "Site unpredictable",
+                "Better response, higher aesthetic demand"
+            ],
+            [
+                "Neoplastic",
+                "Site predictable",
+                "Systemic problems often present"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch50_cleft_lip_vs_palate",
+        "title": "Cleft Lip vs Cleft Palate Repair",
+        "table": [
+            [
+                "Cleft lip",
+                "Maxillary + medial nasal process",
+                "3-4 months"
+            ],
+            [
+                "Cleft palate",
+                "Palatal processes",
+                "9-12 months"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch50_aramany1_vs_2",
+        "title": "Aramany Class I vs II",
+        "table": [
+            [
+                "Class I",
+                "To the midline",
+                "Most frequent"
+            ],
+            [
+                "Class II",
+                "Behind the canine",
+                "Anterior teeth kept"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch50_lift_vs_bulb",
+        "title": "Palatal Lift vs Speech Bulb",
+        "table": [
+            [
+                "Palatal lift",
+                "Incompetence",
+                "Lifts the palate"
+            ],
+            [
+                "Speech bulb",
+                "Insufficiency",
+                "Fills the gap"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch50_surgical_vs_interim",
+        "title": "Surgical vs Interim Obturator",
+        "table": [
+            [
+                "Surgical",
+                "2 mm, no teeth",
+                "Holds the pack"
+            ],
+            [
+                "Interim",
+                "3-4 weeks",
+                "Front teeth, relined bulb"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch50_continuity_vs_discontinuity",
+        "title": "Continuity vs Discontinuity Defect",
+        "table": [
+            [
+                "Continuity",
+                "Lower border intact",
+                "No deviation"
+            ],
+            [
+                "Discontinuity",
+                "Segment lost",
+                "Deviates to the defect"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch50_ocular_vs_orbital",
+        "title": "Ocular vs Orbital Prosthesis",
+        "table": [
+            [
+                "Ocular",
+                "Eyeball only",
+                "Enucleation, evisceration"
+            ],
+            [
+                "Orbital",
+                "Eyeball + eyelids",
+                "Exenteration"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch50_htv_vs_rtv",
+        "title": "HTV vs RTV Silicone",
+        "table": [
+            [
+                "HTV",
+                "Heat | metal mould",
+                "Strong, opaque"
+            ],
+            [
+                "RTV",
+                "Room temperature | stone",
+                "Easy, weak edge"
+            ]
+        ]
     }
 ]
 
@@ -12040,6 +12494,55 @@ SPOTTER_HOTSPOTS = [
         "clue": "Flat metal surface with a post, facing a smooth-ended cylinder in the denture.",
         "diagnosis": "Keeper of a magnetic attachment.",
         "viva_pearl": "Magnet reseats the denture within 3 mm (TPR p2840)."
+    },
+    {
+        "id": "spot_ch50_feeding_plate",
+        "title": "Infant with a Small Acrylic Plate",
+        "clue": "Clear or pink plate that covers a palatal cleft in a newborn.",
+        "diagnosis": "Feeding plate.",
+        "viva_pearl": "Prosthesis of the neonatal phase (TPR p3034)."
+    },
+    {
+        "id": "spot_ch50_surgical_obturator",
+        "title": "Clear Plate without Teeth",
+        "clue": "2 mm acrylic plate with retentive tags on one side.",
+        "diagnosis": "Surgical obturator.",
+        "viva_pearl": "Holds the pack; no nasogastric tube is needed (TPR p3046-3049)."
+    },
+    {
+        "id": "spot_ch50_hollow_bulb",
+        "title": "Denture with a Light Closed Bulb",
+        "clue": "Hollow projection on the tissue side that fits a maxillary defect.",
+        "diagnosis": "Closed hollow bulb obturator.",
+        "viva_pearl": "Light, hygienic, improves resonance (TPR p3067-3068)."
+    },
+    {
+        "id": "spot_ch50_palatal_lift",
+        "title": "Upper Plate with a Posterior Extension",
+        "clue": "Extension reaches beneath an intact but immobile soft palate.",
+        "diagnosis": "Palatal lift prosthesis.",
+        "viva_pearl": "For incompetence, such as myasthenia gravis (TPR p3043; TP2 p727)."
+    },
+    {
+        "id": "spot_ch50_guidance_flange",
+        "title": "Lower Partial Denture with a Buccal Wing",
+        "clue": "Metal flange that rises beside the upper teeth on the sound side.",
+        "diagnosis": "Mandibular guidance flange.",
+        "viva_pearl": "7-10 mm; stops deviation to the resected side (TP2 p730)."
+    },
+    {
+        "id": "spot_ch50_aramany_iii",
+        "title": "Hole in the Centre of the Palate, All Teeth Present",
+        "clue": "Central palatal defect with a complete dental arch.",
+        "diagnosis": "Aramany class III defect.",
+        "viva_pearl": "Quadrilateral design, no indirect retainer (TPR p3056-3057)."
+    },
+    {
+        "id": "spot_ch50_nasal_stent",
+        "title": "Infant with a Moulded Nostril Support",
+        "clue": "Small device that lifts the nostril in a unilateral cleft.",
+        "diagnosis": "Nasal stent.",
+        "viva_pearl": "Improves nasal symmetry (TPR p3095)."
     }
 ]
 
