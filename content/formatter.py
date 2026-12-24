@@ -44,8 +44,6 @@ ICONS = {
 }
 
 # Precision Sky (#38bdf8) SVG Favicon Data URL
-FAVICON_SVG = """data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%230369a1'/%3E%3Cstop offset='100%25' stop-color='%230f172a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23bg)' stroke='rgba(255,255,255,0.22)' stroke-width='16'/%3E%3Cg fill='none' stroke='%23f8fafc' stroke-linecap='round' stroke-linejoin='round' stroke-width='22'%3E%3Cpath d='M136 330 C136 165 188 110 256 110 C324 110 376 165 376 330'/%3E%3Cpath d='M174 322 C174 195 210 148 256 148 C302 148 338 195 338 322' stroke='%237dd3fc' stroke-width='14'/%3E%3Cline x1='112' y1='246' x2='400' y2='246' stroke='%2338bdf8' stroke-width='14'/%3E%3Ccircle cx='256' cy='110' r='14' fill='%2338bdf8' stroke='none'/%3E%3C/g%3E%3C/svg%3E"""
-
 
 def clean_latex(text: str) -> str:
     """Converts any LaTeX math symbols and backslashes into clean readable Unicode."""
