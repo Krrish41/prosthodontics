@@ -4970,6 +4970,110 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Groove replaces a pinhole."
             }
         ]
+    },
+    "fpd_ch36_fluid_control": {
+        "title": "Methods of Fluid Control (TP2 p642)",
+        "types": [
+            {
+                "name": "Mechanical",
+                "badge": "Dam and Suction",
+                "hemodynamics": "Physical removal",
+                "summary": "Barnum; Svedopter."
+            },
+            {
+                "name": "Chemical",
+                "badge": "Drugs",
+                "hemodynamics": "1 hour before",
+                "summary": "Antisialogogues; local anaesthetic."
+            },
+            {
+                "name": "Other",
+                "badge": "Absorbents",
+                "hemodynamics": "Cotton rolls",
+                "summary": "Also cellulose wafers and throat shields."
+            }
+        ]
+    },
+    "fpd_ch36_displacement_principles_methods": {
+        "title": "Gingival Displacement (TPR p2115-2147)",
+        "types": [
+            {
+                "name": "Mechanical",
+                "badge": "Push Only",
+                "hemodynamics": "Little haemostasis",
+                "summary": "Copper band, dam, thread, foam."
+            },
+            {
+                "name": "Mechanical-Chemical",
+                "badge": "Push and Shrink",
+                "hemodynamics": "8-10 min",
+                "summary": "Medicated cord."
+            },
+            {
+                "name": "Chemical",
+                "badge": "Paste",
+                "hemodynamics": "3-4 min",
+                "summary": "Expasyl."
+            },
+            {
+                "name": "Surgical",
+                "badge": "Remove Tissue",
+                "hemodynamics": "Trough",
+                "summary": "Gingettage, electrosurgery, laser."
+            }
+        ]
+    },
+    "fpd_ch36_retraction_cords": {
+        "title": "Types of Cord (TPR p2120-2123)",
+        "types": [
+            {
+                "name": "Knitted",
+                "badge": "Preferred",
+                "hemodynamics": "Most chemical",
+                "summary": "Compressible interlocking chains."
+            },
+            {
+                "name": "Braided",
+                "badge": "Preferred",
+                "hemodynamics": "Does not unravel",
+                "summary": "Stays together on insertion."
+            },
+            {
+                "name": "Twisted",
+                "badge": "Third type",
+                "hemodynamics": "Not preferred",
+                "summary": "Twisted strands."
+            }
+        ]
+    },
+    "fpd_ch36_surgical_methods": {
+        "title": "Electrosurgical Currents (TP2 p648-649)",
+        "types": [
+            {
+                "name": "Unrectified, Damped",
+                "badge": "Avoid",
+                "hemodynamics": "Rapidly falling peaks",
+                "summary": "Necrosis; slow, painful healing."
+            },
+            {
+                "name": "Partially Rectified, Damped",
+                "badge": "Half-Wave",
+                "hemodynamics": "Intermittent",
+                "summary": "Good coagulation; tissue destruction."
+            },
+            {
+                "name": "Fully Rectified",
+                "badge": "Full-Wave",
+                "hemodynamics": "Continuous",
+                "summary": "Good cutting and haemostasis."
+            },
+            {
+                "name": "Fully Rectified, Filtered",
+                "badge": "Preferred",
+                "hemodynamics": "No dip",
+                "summary": "Excellent cutting."
+            }
+        ]
     }
 }
 
@@ -7378,6 +7482,86 @@ COMPARISON_PAIRS = [
                 "Groove replaces a pinhole"
             ]
         ]
+    },
+    {
+        "id": "comp_ch36_vacuum_vs_ejector",
+        "title": "High Vacuum vs Saliva Ejector",
+        "table": [
+            [
+                "High vacuum",
+                "Tooth preparation",
+                "Assistant needed"
+            ],
+            [
+                "Saliva ejector",
+                "Impression, cementation",
+                "No assistant"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch36_anticholinergic_vs_clonidine",
+        "title": "Anticholinergic vs Clonidine",
+        "table": [
+            [
+                "Anticholinergic",
+                "Glaucoma, asthma",
+                "Contraindicated"
+            ],
+            [
+                "Clonidine",
+                "Antihypertensive",
+                "Drowsiness"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch36_foam_vs_expasyl",
+        "title": "Magic Foam vs Expasyl",
+        "table": [
+            [
+                "Magic foam",
+                "Polyvinyl siloxane",
+                "Haemostasis first"
+            ],
+            [
+                "Expasyl",
+                "Aluminium chloride",
+                "Gives haemostasis"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch36_single_vs_double_cord",
+        "title": "Single vs Double Cord",
+        "table": [
+            [
+                "Single cord",
+                "1-3 healthy teeth",
+                "Removed before impression"
+            ],
+            [
+                "Double cord",
+                "Many teeth, bleeding",
+                "Thin cord stays"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch36_gingettage_vs_electro",
+        "title": "Gingettage vs Electrosurgery",
+        "table": [
+            [
+                "Gingettage",
+                "Torpedo diamond",
+                "Healthy gingiva only"
+            ],
+            [
+                "Electrosurgery",
+                "Small straight electrode",
+                "Not with a pacemaker"
+            ]
+        ]
     }
 ]
 
@@ -8487,6 +8671,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "Lingual surface of an upper incisor with two ledges and three small holes.",
         "diagnosis": "Conventional pinledge.",
         "viva_pearl": "A nylon bristle keeps them parallel (TPR p2089)."
+    },
+    {
+        "id": "spot_ch36_svedopter",
+        "title": "Metal Tube With a Round Plate",
+        "clue": "Bent metal suction tube carrying a flat blade, clamped under the chin.",
+        "diagnosis": "Svedopter.",
+        "viva_pearl": "Avoid it with mandibular tori (TPR p2112)."
+    },
+    {
+        "id": "spot_ch36_comprecap",
+        "title": "Hollow White Cap",
+        "clue": "Hollow cotton cylinder pressed over a prepared tooth with coloured foam.",
+        "diagnosis": "Comprecap with Magic Foamcord.",
+        "viva_pearl": "Left for 3-4 min (TPR p2117)."
+    },
+    {
+        "id": "spot_ch36_packer",
+        "title": "Double-Ended Thin Blade",
+        "clue": "Hand instrument with short, angled, finely serrated tips.",
+        "diagnosis": "Fischer's cord packer.",
+        "viva_pearl": "Angle it towards the tooth (TPR p2124)."
+    },
+    {
+        "id": "spot_ch36_expasyl",
+        "title": "Greenish Paste Around a Tooth",
+        "clue": "Thick paste ring in the sulcus of a prepared tooth.",
+        "diagnosis": "Expasyl.",
+        "viva_pearl": "Aluminium chloride; wash off after 3-4 min (TPR p2135)."
+    },
+    {
+        "id": "spot_ch36_ground_plate",
+        "title": "Plate Under the Thigh",
+        "clue": "Box with a handpiece, a set of probes and a flat plate.",
+        "diagnosis": "Electrosurgical unit with grounding plate.",
+        "viva_pearl": "The plate completes the circuit (TPR p2142)."
     }
 ]
 
