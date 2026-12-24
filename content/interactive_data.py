@@ -6509,6 +6509,82 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Ideal size."
             }
         ]
+    },
+    "misc_ch47_attachment_classification": {
+        "title": "Functional Classes of Attachments (TPR p2758-2766)",
+        "types": [
+            {
+                "name": "Class Ia",
+                "badge": "Rigid",
+                "hemodynamics": "No movement",
+                "summary": "Beyeler."
+            },
+            {
+                "name": "Class Ib",
+                "badge": "Rigid, lockable",
+                "hemodynamics": "U-pin or screw",
+                "summary": "Score-PD."
+            },
+            {
+                "name": "Class II",
+                "badge": "Resilient",
+                "hemodynamics": "Vertical",
+                "summary": "TSE, Allegra."
+            },
+            {
+                "name": "Class III",
+                "badge": "Resilient",
+                "hemodynamics": "Hinge",
+                "summary": "AI Hinge."
+            },
+            {
+                "name": "Class IV",
+                "badge": "Resilient",
+                "hemodynamics": "Vertical and hinge",
+                "summary": "Dalbo."
+            },
+            {
+                "name": "Class V",
+                "badge": "Resilient",
+                "hemodynamics": "Rotational and vertical",
+                "summary": "Ceka, ASC 52."
+            },
+            {
+                "name": "Class VI",
+                "badge": "Resilient",
+                "hemodynamics": "Universal",
+                "summary": "Stud."
+            }
+        ]
+    },
+    "misc_ch47_intracoronal_extracoronal": {
+        "title": "Attachments by Location (TPR p2771-2784)",
+        "types": [
+            {
+                "name": "Intracoronal",
+                "badge": "Coronal",
+                "hemodynamics": "Within the contour",
+                "summary": "5 mm each way."
+            },
+            {
+                "name": "Extracoronal",
+                "badge": "Coronal",
+                "hemodynamics": "Outside the contour",
+                "summary": "Distal extension."
+            },
+            {
+                "name": "Radicular",
+                "badge": "Root",
+                "hemodynamics": "Studs, bars, magnets",
+                "summary": "Overdentures."
+            },
+            {
+                "name": "Auxiliary",
+                "badge": "Accessory",
+                "hemodynamics": "Plungers, hinges, screws",
+                "summary": "Added retention."
+            }
+        ]
     }
 }
 
@@ -10037,6 +10113,70 @@ COMPARISON_PAIRS = [
                 "Low smile line 2.4 times more"
             ]
         ]
+    },
+    {
+        "id": "comp_ch47_precision_vs_semi",
+        "title": "Precision vs Semiprecision Attachment",
+        "table": [
+            [
+                "Precision",
+                "Machined | under 0.01 mm",
+                "Interchangeable"
+            ],
+            [
+                "Semiprecision",
+                "Cast pattern | more tolerance",
+                "Economical, many alloys"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch47_rigid_vs_resilient",
+        "title": "Rigid vs Resilient Attachment",
+        "table": [
+            [
+                "Rigid",
+                "Class Ia, Ib",
+                "No movement"
+            ],
+            [
+                "Resilient",
+                "Class II to VI",
+                "Distal extension bases"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch47_intra_vs_extra",
+        "title": "Intracoronal vs Extracoronal Attachment",
+        "table": [
+            [
+                "Intracoronal",
+                "Box in the crown | pulp risk",
+                "Load near the long axis"
+            ],
+            [
+                "Extracoronal",
+                "Outside the crown | less cutting",
+                "Hygiene harder"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch47_clasp_vs_attachment",
+        "title": "Clasp vs Attachment",
+        "table": [
+            [
+                "Clasp",
+                "Uses tooth contour",
+                "Cheaper, less aesthetic"
+            ],
+            [
+                "Attachment",
+                "Independent of contour",
+                "Two crowns, costly"
+            ]
+        ]
     }
 ]
 
@@ -11622,6 +11762,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "Midline marked through the centre of the upper lip.",
         "diagnosis": "Philtrum as the midline reference.",
         "viva_pearl": "Used when facial and dental midlines differ (TPR p3120)."
+    },
+    {
+        "id": "spot_ch47_slot",
+        "title": "Slot Built into the Side of a Crown",
+        "clue": "Machined vertical groove within the crown contour, facing the edentulous space.",
+        "diagnosis": "Matrix of an intracoronal attachment.",
+        "viva_pearl": "Needs at least 5 mm in each direction (TPR p2773)."
+    },
+    {
+        "id": "spot_ch47_dalbo",
+        "title": "Attachment with a Vertical Groove",
+        "clue": "The female part engages the groove, so the denture moves vertically and also hinges.",
+        "diagnosis": "Dalbo attachment, class IV.",
+        "viva_pearl": "Also an extracoronal projection unit with play (TPR p2764, p2780)."
+    },
+    {
+        "id": "spot_ch47_screw",
+        "title": "Two Crown Sections Joined by a Screw",
+        "clue": "Male part cemented first, then the female, then a screw.",
+        "diagnosis": "Class Ib rigid lockable attachment.",
+        "viva_pearl": "Example: Score-PD (TPR p2760)."
+    },
+    {
+        "id": "spot_ch47_slit",
+        "title": "Male Part with a Slit on One Side",
+        "clue": "Slit runs part of the way through the attachment.",
+        "diagnosis": "McCollum attachment with adjustment slit.",
+        "viva_pearl": "Wedge it outward to increase retention (TPR p2776)."
+    },
+    {
+        "id": "spot_ch47_sleeve",
+        "title": "Sleeve Over a Flattened Rod",
+        "clue": "Small screw passes through both parts of a removable prosthesis.",
+        "diagnosis": "Connecting unit.",
+        "viva_pearl": "Axial rotation joint moves vertically; rotation joint does not (TPR p2782)."
     }
 ]
 
