@@ -36,7 +36,12 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Objectives & General Principles",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3146; not a past university paper):
+
+* **Long Essay:** Discuss selection of teeth for a completely edentulous patient.
+* **Short Notes:** Leon William’s contribution to selection of teeth; Selection of anterior teeth for complete denture patient; Selection and arrangement of anterior teeth.
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss the selection of anterior teeth for a completely edentulous patient.
 * **Short Notes (5 Marks each):** (a) Anthropometric methods of selecting tooth size; (b) Anatomical landmarks used in anterior tooth selection; (c) Pre-extraction records; (d) Winkler's concept.
 * **Brief Answers (2 Marks each):** (1) State Berry's biometric index; (2) How much incisor shows at rest in a young woman? (3) State Pound's formula for length; (4) What is the neutral zone? (5) Which pre-extraction record is best for size?
@@ -245,7 +250,12 @@ Size of the face; interarch spacing; distance between the distal ends of the max
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3146-3147; not a past university paper):
+
+* **Long Essay:** Discuss selection of teeth for a completely edentulous patient.
+* **Short Notes:** Leon William’s contribution to selection of teeth; Selection of anterior teeth for complete denture patient; Colour of teeth in complete denture fabrication; Selection of teeth for geriatric patient; SPA factor in complete denture; Incorporation of SPA factor in selection and positioning of artificial teeth; Dentogenic concept.
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss the selection of form and colour of anterior teeth in complete dentures. Add a note on the dentogenic concept.
 * **Short Notes (5 Marks each):** (a) SPA factors; (b) Shade selection in the edentulous patient; (c) Leon Williams' classification; (d) Effect of age on teeth.
 * **Brief Answers (2 Marks each):** (1) Define colour; (2) Name the dimensions of colour; (3) What is the squint test? (4) Which tooth material suits a smoker? (5) Why are extracted teeth not used for shade?
@@ -300,7 +310,21 @@ Size of the face; interarch spacing; distance between the distal ends of the max
   * Contacts are worn; well contoured teeth may look artificial.
   * Gingival recession can be reproduced for a natural look.
   * Blunt smile line and pathologic migration of teeth.
-  * Enamel is abraded and yellow dentine shows more."""
+  * Enamel is abraded and yellow dentine shows more.
+
+### Selection of Teeth for a Geriatric Patient
+> This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
+
+| Feature | Choice |
+| :--- | :--- |
+| **Form** | Squarer, flatter labial surface, with worn incisal edges and contacts *(TPR p610-611; TP2 p195)* |
+| **Shade** | Darker, as teeth darken progressively with age *(TPR p612)* |
+| **Upper tooth display at rest** | **0 to 2 mm above the lip line**, against 3 mm below it in a young woman and 2 mm in a young man *(TPR p607, Table 9.1)* |
+| **Lower teeth** | More visible than the upper teeth *(TP2 p195)* |
+| **Natural touches** | Gingival recession and a blunt smile line *(TP2 p195)* |
+| **Posterior set-up** | Increase the horizontal overlap to prevent cheek biting *(TP2 p195)* |
+| **Posterior form** | Nonanatomic teeth if the ridge is poor or muscle control is uncoordinated *(TPR p623)* |
+| **Used to an old denture** | Duplicate the old denture if its occlusion and vertical dimension need no change *(TPR p860-861)* |"""
             },
             {
                 "title": "4. Colour: Dimensions & Factors",
@@ -439,7 +463,12 @@ With the eyelids partly closed to reduce light, compare the tabs held along the 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Terminology",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3146; not a past university paper):
+
+* **Long Essays:** (a) Discuss selection of teeth for a completely edentulous patient. (b) Describe in brief the various posterior tooth forms for denture.
+* **Short Notes:** Non-anatomic teeth; Non-anatomic posterior tooth form.
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss the selection of posterior teeth for complete dentures. Compare anatomic and nonanatomic teeth.
 * **Short Notes (5 Marks each):** (a) Buccolingual width of posterior teeth; (b) Nonanatomic teeth; (c) Semi-anatomic teeth; (d) Factors controlling posterior tooth form.
 * **Brief Answers (2 Marks each):** (1) Cusp angle of anatomic teeth; (2) Other names for cuspless teeth; (3) Why are teeth not set on the retromolar pad? (4) Cusp angle of anatoline teeth; (5) Name two indications for 0 deg teeth.
@@ -639,7 +668,12 @@ With the eyelids partly closed to reduce light, compare the tabs held along the 
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definition & Terminology",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3146; not a past university paper):
+
+* **Long Essay:** Describe in brief the various posterior tooth forms for denture.
+* **Short Note:** Hardy’s tooth form.
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Classify the materials used for denture teeth. Compare acrylic resin and porcelain teeth and give the indications of each.
 * **Short Notes (5 Marks each):** (a) Resin versus porcelain teeth; (b) Historical development of posterior tooth forms; (c) Nonanatomic tooth designs; (d) Crossblade teeth.
 * **Brief Answers (2 Marks each):** (1) Define diatoric; (2) Expand IPN and VO; (3) How do porcelain teeth attach to the base? (4) Who designed channel teeth? (5) Give three indications for resin teeth.

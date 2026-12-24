@@ -5279,6 +5279,10 @@ Draw a **cross-section of a beaded and boxed impression** (beading 4 mm wide, 3-
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
+**From the textbook's question bank** (TPR p3141; not a past university paper):
+
+* **Short Notes:** Advantages of metallic denture bases; Chrome cobalt complete denture base.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define record base. Write the requirements of a record base and classify the materials used. Describe the fabrication of a record base with autopolymerizing acrylic resin.
 * **Short Notes (5 Marks each):** (a) Stabilized record bases; (b) Shellac base plate: fabrication, advantages and disadvantages; (c) Permanent (metal) denture bases; (d) Stone-mould and wax-confined dough methods.
@@ -5449,6 +5453,15 @@ Shellac and wax bases are commonly stabilized, at the cost of extra time. Method
 
 **Alloys:** TPR: **Type IV gold**, **chromium-based alloys**, **titanium and titanium alloys**. TP2: gold alloys, chrome base alloys, **aluminium alloys**, titanium and its alloys.
 
+### Chrome Cobalt Complete Denture Base
+> This is a question bank short note. Neither book has a separate section on it: the points are those of metal bases in general *(TPR p358-359; TP2 p25, p121-122)*.
+
+* **What it is:** a cast metal base in a chromium-based alloy. TP2 names chromium-cobalt and nickel-chromium with gold and gold alloys *(p25)*.
+* **How it is made:** duplicate the master cast, pour a refractory cast, make the wax pattern, sprue, invest and cast. The teeth are attached to it with acrylic resin.
+* **Why it is chosen:** strong and rigid in thin section, accurate, conducts heat, easy to keep clean, and causes less tissue reaction.
+* **Drawbacks:** expensive, laborious, and difficult to alter, reline or rebase.
+* Extra (not in the source): it is lighter than gold but harder to adjust and polish.
+
 
 #### 7. Errors, Failures & Corrections
 
@@ -5582,6 +5595,10 @@ Draw a classification tree: **Record base -> Temporary (autopolymerizing resin [
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions, Definitions & Terminology
+
+**From the textbook's question bank** (TPR p3141; not a past university paper):
+
+* **Short Notes:** Occlusal rims for construction of complete denture; Guidelines for occlusal rims.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define occlusal rim. Give the ideal dimensions of maxillary and mandibular occlusal rims and describe their fabrication and clinical contouring before recording jaw relations.
@@ -5877,6 +5894,11 @@ Draw lateral views of the maxillary and mandibular rims on their casts: maxillar
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
+**From the textbook's question bank** (TPR p3142-3144; not a past university paper):
+
+* **Long Essay:** Discuss in detail mandibular movements.
+* **Short Notes:** Hinge axis; Christensen’s phenomenon; Bennett movement.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the structure of the temporomandibular joint and the factors controlling mandibular movements. Classify and describe mandibular movements with their significance in complete denture construction.
 * **Short Notes (5 Marks each):** (a) Bennett movement and Bennett angle; (b) Christensen's phenomenon; (c) Condylar guidance and incisal guidance; (d) Working and nonworking condyle.
@@ -6155,6 +6177,11 @@ Draw a sagittal section of the TMJ labelling glenoid fossa, articular eminence, 
 
 #### 1. Likely Exam Questions & Definitions
 
+**From the textbook's question bank** (TPR p3142-3143; not a past university paper):
+
+* **Long Essay:** Discuss in detail mandibular movements.
+* **Short Note:** Posselt’s envelope of motion.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the border movements of the mandible in the three planes and explain the envelope of motion. Add a note on functional movements and the chewing cycle.
 * **Short Notes (5 Marks each):** (a) Posselt's envelope of motion; (b) Chewing cycle (Murphy); (c) Parafunctional movements.
@@ -6307,6 +6334,11 @@ Draw Posselt's sagittal border figure: CO/CR at the top, pure rotation down the 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
+**From the textbook's question bank** (TPR p3142-3143; not a past university paper):
+
+* **Long Essays:** (a) What are jaw relations? Discuss its biological significance during complete denture preparation. (b) Write about the maxillomandibular relations and concepts of occlusion for complete denture. (c) What is jaw relation? Classify jaw relations. Enumerate various methods of recording different jaw relations. Discuss in detail any one method of recording vertical jaw relation. (d) Mention the jaw relations to be transferred from patient to the articulator. Describe the methods to record vertical dimension of occlusion. (e) Define and classify facebows. Describe briefly a facebow used for complete denture.
+* **Short Notes:** Hinge axis; Arbitrary facebow; Parts of a facebow.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Classify maxillomandibular relations. Define facebow, give its types and parts, and describe the recording of the orientation jaw relation and its transfer to the articulator.
 * **Short Notes (5 Marks each):** (a) Arbitrary vs kinematic facebow; (b) Parts of a facebow; (c) Indications of facebow; (d) Earpiece vs facia type facebow.
@@ -6386,6 +6418,17 @@ In a rotating circle only the centre rotates; every other point translates. The 
 
 ### TP2: customizing the rims before the orientation record *(p139-141)*
 Checked before any jaw relation, including the orientation record: **lip support and labial fullness** (flange wax gives labial fullness, incisal wax gives lip support); **overjet** about 2 mm (flush in Class III, increased in Class II); **cheek support** (rims within the **neutral zone**, else displacement and cheek biting); **level of the occlusal plane** (midpoint of the interarch distance; upper rim up to or 2 mm below the upper lip during speech; lower rim at lower lip and mouth corner; posteriorly two-thirds of the retromolar pad; upper posterior plane 1/4 inch below Stensen's duct); **orientation of the plane** (parallel to the interpupillary line anteriorly and Camper's line posteriorly, checked with a **Fox plane**; ala-tragus line marked on the face with a thread dipped in dental plaster or pumice; rim reduced on a hot plate until the outer arm of the Fox plane is parallel).
+
+### Biological Significance of Jaw Relations
+> This is a question bank essay. Neither book answers it in one place, so the points are collected from the pages shown.
+
+| Relation | Why it matters to the living tissues |
+| :--- | :--- |
+| **Orientation** | Records the tilt of the maxilla to the cranium. The mandible moves against it, so the movements can be reproduced accurately *(TPR p424)* |
+| **Vertical** | Teeth must be **apart at rest**, so that muscles and mucosa recover. **Too high:** trauma to the denture-bearing area, bone resorption, muscular fatigue. **Too low:** poor mastication, angular cheilitis, aged face *(TPR p452-453, p467-469)* |
+| **Horizontal (centric)** | Edentulous patients have lost the periodontal receptors that guide closure. If the teeth do not meet in centric relation, the base shifts and the tissues are injured *(TPR p472-473)*. The **TMJ** becomes the proprioceptive source *(TP2 p159-160)* |
+
+The effects are set out in full in the topics on vertical jaw relation and centric relation. The concepts of occlusion built on these records are in Chapter 8.
 
 
 #### 4. Armamentarium: Parts of a Facebow
@@ -6573,6 +6616,11 @@ Draw a facebow on a profile face: U-frame, condylar rod on a point 13 mm in fron
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions, Definitions & Terminology
+
+**From the textbook's question bank** (TPR p3142-3144; not a past university paper):
+
+* **Long Essays:** (a) What is jaw relation? Classify jaw relations. Enumerate various methods of recording different jaw relations. Discuss in detail any one method of recording vertical jaw relation. (b) Define jaw relation. Mention the significance of physiological rest position. Discuss the effects of increased and decreased vertical jaw relation. (c) Mention the jaw relations to be transferred from patient to the articulator. Describe the methods to record vertical dimension of occlusion. (d) Define rest position of the mandible. Classify the methods of recording vertical relations for complete denture.
+* **Short Notes:** Physiological rest position; Vertical jaw relations; Niswonger’s method; Physiological methods of determining vertical dimension; Vertical jaw relation; Ill effects of altered vertical dimensions; Silverman’s speaking space; Freeway space; Significance of rest position of the mandible; Boos bimeter.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define vertical dimension of occlusion and rest. Describe the various methods of recording the vertical jaw relation and the effects of increased and decreased vertical dimension.
@@ -6847,6 +6895,11 @@ Draw two profile faces with nose and chin dots: at rest (VDR) and in occlusion (
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions, Definitions & Terminology
+
+**From the textbook's question bank** (TPR p3142-3144; not a past university paper):
+
+* **Long Essays:** (a) Write the importance of centric relation in complete denture treatment. Write in brief the methods to record centric relation in complete dentures. (b) Define centric relation. Enumerate the various methods of recording centric jaw relation for a complete denture. Describe any one method in detail. Add a note on difficulties encountered while recording centric relation. (c) Define centric relation. Mention the various methods of recording centric relation. Describe in detail the extraoral method of gothic arch tracing.
+* **Short Notes:** Significance of centric relation; Needles–House chew-in technique; Nick and notch method; Centric relation and centric occlusion; Methods of retruding the mandible; Functional method of registering centric relation; Interocclusal check records.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define centric relation. Discuss its significance in complete dentures and describe the methods of recording it.
@@ -7166,6 +7219,11 @@ Draw occlusal views of the maxillary rim (two V-notches in the molar region, a n
 
 #### 1. Likely Exam Questions & Definitions
 
+**From the textbook's question bank** (TPR p3142-3143; not a past university paper):
+
+* **Long Essays:** (a) Define centric relation. Enumerate the various methods of recording centric jaw relation for a complete denture. Describe any one method in detail. Add a note on difficulties encountered while recording centric relation. (b) Define centric relation. Mention the various methods of recording centric relation. Describe in detail the extraoral method of gothic arch tracing.
+* **Short Notes:** Christensen’s phenomenon; Gothic arch tracing.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the gothic arch tracing for recording centric relation: components, procedure, advantages, disadvantages, indications and errors. Add a note on eccentric records.
 * **Short Notes (5 Marks each):** (a) Central bearing device; (b) Intraoral vs extraoral tracers; (c) Protrusive record; (d) Pantograph.
@@ -7426,6 +7484,11 @@ Draw the arrow-point tracing with apex (CR), protrusive line and right and left 
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions, Definitions & Terminology
+
+**From the textbook's question bank** (TPR p3144-3145; not a past university paper):
+
+* **Long Essay:** Define and classify articulators. Add a note on the uses of an articulator.
+* **Short Notes:** Articulators and its uses; Arcon articulators; Requirements of articulators; Spherical theory; Bonwill theory; Conical theory.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define an articulator. Give its functions, requirements, advantages and limitations, and classify articulators in detail with examples.
@@ -7724,6 +7787,11 @@ Draw two side views of an articulator: in the arcon, the condylar ball sits on t
 
 #### 1. Likely Exam Questions & Terminology
 
+**From the textbook's question bank** (TPR p3144; not a past university paper):
+
+* **Long Essay:** List the steps in the procedure for mounting upper and lower casts on mean value articulator.
+* **Short Notes:** Semi-adjustable articulators; Average movement articulators; Three point articulator.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the parts of a semi-adjustable articulator and the procedure of mounting casts and setting the condylar guidances on it.
 * **Short Notes (5 Marks each):** (a) Mean value articulator; (b) Zeroing of the articulator; (c) Setting the horizontal condylar guidance; (d) Incisal guide table and its programming.
@@ -7980,6 +8048,10 @@ Draw a side view of the mean value articulator: upper member, lower member, cond
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
+**From the textbook's question bank** (TPR p3142, p3145; not a past university paper):
+
+* **Long Essays:** (a) Classify various complete denture occlusions. Discuss in detail balanced occlusion. (b) Mention the importance of occlusion in complete dentures. Write in brief the factors governing balanced articulation. (c) Write about the maxillomandibular relations and concepts of occlusion for complete denture. [Ch 6]
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Compare natural and artificial occlusion. Describe the ideal requirements of complete denture occlusion and the concepts of occlusion.
 * **Short Notes (5 Marks each):** (a) Differences between natural and complete denture occlusion; (b) Sears' axioms; (c) Incisal, working and balancing units; (d) Neutrocentric concept of occlusion.
@@ -8170,6 +8242,11 @@ Draw the lower arch from above divided into the incisal unit (four incisors), th
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions, Definitions & Terminology
+
+**From the textbook's question bank** (TPR p3142, p3145-3147; not a past university paper):
+
+* **Long Essays:** (a) Classify various complete denture occlusions. Discuss in detail balanced occlusion. (b) What is balanced occlusion. How do you establish it while fabricating a complete denture. (c) Mention the importance of occlusion in complete dentures. Write in brief the factors governing balanced articulation. (d) Write about the maxillomandibular relations and concepts of occlusion for complete denture. [Ch 6]
+* **Short Notes:** Law of balanced occlusion; Advantages of balanced occlusion; Rationale of balanced occlusion; Balanced occlusion; Realeff [Ch 9].
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define balanced occlusion. Discuss its importance, types and the concepts proposed to attain it in complete dentures.
@@ -8412,6 +8489,11 @@ Draw three small sketches: centric (all posterior teeth in contact), lateral exc
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions, Definitions & Terminology
+
+**From the textbook's question bank** (TPR p3145-3146; not a past university paper):
+
+* **Long Essays:** (a) Define balanced occlusion. Explain in detail, the various factors of balanced occlusion. (b) Mention the importance of occlusion in complete dentures. Write in brief the factors governing balanced articulation. (c) Define balanced occlusion. Explain in detail, the importance of five cardinal factors while fabricating complete denture for an edentulous patient.
+* **Short Notes:** Law of balanced occlusion; Hanau’s quint; Compensating curves.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Enumerate and discuss the factors affecting balanced occlusion in complete dentures.
@@ -8665,6 +8747,11 @@ Draw a see-saw: condylar and incisal guidance on one side, occlusal plane, cusp 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
+**From the textbook's question bank** (TPR p3145-3146; not a past university paper):
+
+* **Long Essay:** Classify various complete denture occlusions. Discuss in detail balanced occlusion.
+* **Short Notes:** Non balanced concept of occlusion; Monoplane occlusal scheme; Lingualized occlusion.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss the types of complete denture occlusion. Add a note on the merits and demerits of balanced, monoplane and lingualized occlusion.
 * **Short Notes (5 Marks each):** (a) Monoplane occlusion; (b) Lingualized occlusion; (c) Concepts of nonbalanced occlusion; (d) Philip M. Jones scheme.
@@ -8876,6 +8963,11 @@ Draw three coronal sections of an upper and lower first molar in centric: **bala
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions, Objectives & General Principles
+
+**From the textbook's question bank** (TPR p3146; not a past university paper):
+
+* **Long Essay:** Discuss selection of teeth for a completely edentulous patient.
+* **Short Notes:** Leon William’s contribution to selection of teeth; Selection of anterior teeth for complete denture patient; Selection and arrangement of anterior teeth.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss the selection of anterior teeth for a completely edentulous patient.
@@ -9104,6 +9196,11 @@ Draw a front face with the bizygomatic width marked (divide by 16 for one inciso
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
+**From the textbook's question bank** (TPR p3146-3147; not a past university paper):
+
+* **Long Essay:** Discuss selection of teeth for a completely edentulous patient.
+* **Short Notes:** Leon William’s contribution to selection of teeth; Selection of anterior teeth for complete denture patient; Colour of teeth in complete denture fabrication; Selection of teeth for geriatric patient; SPA factor in complete denture; Incorporation of SPA factor in selection and positioning of artificial teeth; Dentogenic concept.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss the selection of form and colour of anterior teeth in complete dentures. Add a note on the dentogenic concept.
 * **Short Notes (5 Marks each):** (a) SPA factors; (b) Shade selection in the edentulous patient; (c) Leon Williams' classification; (d) Effect of age on teeth.
@@ -9162,6 +9259,20 @@ Advocated by **Frush and Fisher (1957)** *(TPR p610-611; TP2 p194-196)*.
  * Gingival recession can be reproduced for a natural look.
  * Blunt smile line and pathologic migration of teeth.
  * Enamel is abraded and yellow dentine shows more.
+
+### Selection of Teeth for a Geriatric Patient
+> This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
+
+| Feature | Choice |
+| :--- | :--- |
+| **Form** | Squarer, flatter labial surface, with worn incisal edges and contacts *(TPR p610-611; TP2 p195)* |
+| **Shade** | Darker, as teeth darken progressively with age *(TPR p612)* |
+| **Upper tooth display at rest** | **0 to 2 mm above the lip line**, against 3 mm below it in a young woman and 2 mm in a young man *(TPR p607, Table 9.1)* |
+| **Lower teeth** | More visible than the upper teeth *(TP2 p195)* |
+| **Natural touches** | Gingival recession and a blunt smile line *(TP2 p195)* |
+| **Posterior set-up** | Increase the horizontal overlap to prevent cheek biting *(TP2 p195)* |
+| **Posterior form** | Nonanatomic teeth if the ridge is poor or muscle control is uncoordinated *(TPR p623)* |
+| **Used to an old denture** | Duplicate the old denture if its occlusion and vertical dimension need no change *(TPR p860-861)* |
 
 
 #### 4. Colour: Dimensions & Factors
@@ -9314,6 +9425,11 @@ Draw square, tapering and ovoid face outlines, each with the matching incisor be
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions & Terminology
+
+**From the textbook's question bank** (TPR p3146; not a past university paper):
+
+* **Long Essays:** (a) Discuss selection of teeth for a completely edentulous patient. (b) Describe in brief the various posterior tooth forms for denture.
+* **Short Notes:** Non-anatomic teeth; Non-anatomic posterior tooth form.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss the selection of posterior teeth for complete dentures. Compare anatomic and nonanatomic teeth.
@@ -9533,6 +9649,11 @@ Draw a side view of the lower ridge from the canine to the ascending ramus with 
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions, Definition & Terminology
+
+**From the textbook's question bank** (TPR p3146; not a past university paper):
+
+* **Long Essay:** Describe in brief the various posterior tooth forms for denture.
+* **Short Note:** Hardy’s tooth form.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Classify the materials used for denture teeth. Compare acrylic resin and porcelain teeth and give the indications of each.
