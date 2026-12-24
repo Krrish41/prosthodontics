@@ -5657,6 +5657,139 @@ CLASSIFICATION_PRESETS = {
                 "summary": "2.5 mm deep."
             }
         ]
+    },
+    "fpd_ch41_cast_evaluation_seating": {
+        "title": "Margin Faults (TPR p2459-2461)",
+        "types": [
+            {
+                "name": "Overhang",
+                "badge": "Over, Depth",
+                "hemodynamics": "Gingival harm",
+                "summary": "Trim."
+            },
+            {
+                "name": "Positive ledge",
+                "badge": "Over, Width",
+                "hemodynamics": "Gingival harm",
+                "summary": "Trim."
+            },
+            {
+                "name": "Negative ledge",
+                "badge": "Under, Width",
+                "hemodynamics": "Recurrent caries",
+                "summary": "Remake."
+            },
+            {
+                "name": "Open margin",
+                "badge": "Under, Depth",
+                "hemodynamics": "Recurrent caries",
+                "summary": "Remake."
+            }
+        ]
+    },
+    "fpd_ch41_occlusion_aesthetics_finishing": {
+        "title": "Order of Try-in Checks (TPR p2454)",
+        "types": [
+            {
+                "name": "Seating",
+                "badge": "1",
+                "hemodynamics": "Fit",
+                "summary": "Before all else."
+            },
+            {
+                "name": "Proximal contact",
+                "badge": "2",
+                "hemodynamics": "Floss",
+                "summary": "Snaps through."
+            },
+            {
+                "name": "Margin",
+                "badge": "3",
+                "hemodynamics": "Explorer",
+                "summary": "50 microns."
+            },
+            {
+                "name": "Occlusion",
+                "badge": "4",
+                "hemodynamics": "Shim stock",
+                "summary": "MIP, then eccentric."
+            },
+            {
+                "name": "Contour, aesthetics",
+                "badge": "5",
+                "hemodynamics": "Embrasure, shade",
+                "summary": "Stain, recontour."
+            },
+            {
+                "name": "Finish",
+                "badge": "6",
+                "hemodynamics": "Polish",
+                "summary": "Reglaze porcelain."
+            }
+        ]
+    },
+    "fpd_ch41_luting_zinc_cements": {
+        "title": "Mechanisms of Cementation (TPR p2471)",
+        "types": [
+            {
+                "name": "Nonadhesive",
+                "badge": "Mechanical",
+                "hemodynamics": "20-100 microns",
+                "summary": "Zinc phosphate."
+            },
+            {
+                "name": "Micromechanical",
+                "badge": "Etched",
+                "hemodynamics": "Under 2 microns",
+                "summary": "Resin."
+            },
+            {
+                "name": "Chemical",
+                "badge": "Molecular",
+                "hemodynamics": "Carboxyl to calcium",
+                "summary": "GIC, polycarboxylate."
+            }
+        ]
+    },
+    "fpd_ch41_luting_gic_resin": {
+        "title": "Resin Cements by Activation (TPR p2482)",
+        "types": [
+            {
+                "name": "Chemical",
+                "badge": "Two Parts",
+                "hemodynamics": "Peroxide and amine",
+                "summary": "Mix 20-30 s."
+            },
+            {
+                "name": "Light",
+                "badge": "One Part",
+                "hemodynamics": "At least 40 s",
+                "summary": "Light through ceramic."
+            },
+            {
+                "name": "Dual",
+                "badge": "Two Parts",
+                "hemodynamics": "Slow, then rapid",
+                "summary": "Long working time."
+            }
+        ]
+    },
+    "fpd_ch41_cementation_procedure": {
+        "title": "Cements by Purpose (TPR p2472)",
+        "types": [
+            {
+                "name": "Provisional",
+                "badge": "Soft",
+                "hemodynamics": "Provisional crowns",
+                "summary": "Easy to remove."
+            },
+            {
+                "name": "Definitive",
+                "badge": "Hard",
+                "hemodynamics": "Permanent crowns",
+                "summary": "Five types in TPR."
+            }
+        ]
     }
 }
 
@@ -8593,6 +8726,102 @@ COMPARISON_PAIRS = [
                 "Good proximal form"
             ]
         ]
+    },
+    {
+        "id": "comp_ch41_tight_vs_open",
+        "title": "Tight vs Open Contact",
+        "table": [
+            [
+                "Tight",
+                "Floss tears | Crown will not seat",
+                "Trim after marking"
+            ],
+            [
+                "Open",
+                "Floss is loose | Food impaction",
+                "Solder or refire"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch41_over_vs_under",
+        "title": "Over vs Underextended Margin",
+        "table": [
+            [
+                "Over",
+                "Overhang, positive ledge",
+                "Trim"
+            ],
+            [
+                "Under",
+                "Open margin, negative ledge",
+                "Remake"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch41_phosphate_vs_carboxylate",
+        "title": "Zinc Phosphate vs Polycarboxylate",
+        "table": [
+            [
+                "Phosphate",
+                "Slow small portions | No bond",
+                "Irritant near the pulp"
+            ],
+            [
+                "Polycarboxylate",
+                "Fast bulk mix | Chemical bond",
+                "Kind to the pulp"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch41_gic_vs_rmgic",
+        "title": "GIC vs RMGIC",
+        "table": [
+            [
+                "GIC",
+                "Low tensile | Moisture sensitive",
+                "Set 7 min"
+            ],
+            [
+                "RMGIC",
+                "Stronger | Less sensitive",
+                "Swells: not under all-ceramic"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch41_gic_vs_resin",
+        "title": "GIC vs Resin Cement",
+        "table": [
+            [
+                "GIC",
+                "Fluoride | Low tensile",
+                "High caries activity"
+            ],
+            [
+                "Resin",
+                "No fluoride | High tensile",
+                "All-ceramic, veneers"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch41_dynamic_vs_static",
+        "title": "Dynamic vs Static Seating",
+        "table": [
+            [
+                "Dynamic",
+                "Rocking",
+                "Full seating"
+            ],
+            [
+                "Static",
+                "Straight steady push",
+                "Incomplete seating"
+            ]
+        ]
     }
 ]
 
@@ -9912,6 +10141,48 @@ SPOTTER_HOTSPOTS = [
         "clue": "Castings in an investment block with a line drawn round the joint.",
         "diagnosis": "Graphite antiflux before soldering.",
         "viva_pearl": "Limits the flow of solder (TPR p2441)."
+    },
+    {
+        "id": "spot_ch41_perforation",
+        "title": "Light Through a Coping",
+        "clue": "Pinpoint of light seen inside a metal-ceramic crown.",
+        "diagnosis": "Perforation of the metal coping.",
+        "viva_pearl": "Remake; the ceramic over it is unsupported (TPR p2450)."
+    },
+    {
+        "id": "spot_ch41_fitchecker",
+        "title": "White Film in a Retainer",
+        "clue": "Thin white silicone lining with one bare metal patch.",
+        "diagnosis": "Elastomeric indicating paste showing binding.",
+        "viva_pearl": "Trim where the paste is missing (TPR p2456)."
+    },
+    {
+        "id": "spot_ch41_overhang",
+        "title": "Crown Edge Past the Finish Line",
+        "clue": "Crown margin lies below and outside the prepared edge.",
+        "diagnosis": "Overextended margin.",
+        "viva_pearl": "Can be trimmed; an open margin cannot (TPR p2459)."
+    },
+    {
+        "id": "spot_ch41_twocolours",
+        "title": "Blue and Red Dots",
+        "clue": "Occlusal surface with marks of two colours.",
+        "diagnosis": "MIP contacts and eccentric interferences.",
+        "viva_pearl": "Remove the eccentric marks, keep the MIP marks (TPR p2463-2465)."
+    },
+    {
+        "id": "spot_ch41_stringing",
+        "title": "Thread From a Spatula",
+        "clue": "Creamy cement strings out as the spatula is lifted.",
+        "diagnosis": "Glass ionomer ready to use.",
+        "viva_pearl": "Use it before the gloss is lost (TPR p2476-2478)."
+    },
+    {
+        "id": "spot_ch41_capsule",
+        "title": "Capsule in a Shaker",
+        "clue": "Small capsule held in the arm of a mechanical mixer.",
+        "diagnosis": "Encapsulated glass ionomer.",
+        "viva_pearl": "Mixed 10 s; constant powder to liquid ratio (TPR p2478)."
     }
 ]
 

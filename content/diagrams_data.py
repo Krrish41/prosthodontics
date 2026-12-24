@@ -8721,6 +8721,116 @@ def generate_svg_schematic(ch_id, title):
             </g>
             </svg>'''
 
+    elif "fpd_ch41_cast_evaluation_seating" in ch_id:
+        return '''<svg viewBox="0 0 820 566" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="566" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">TRY-IN: SEATING AND MARGINS (TPR p2450-2461)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="780" height="250" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">FOUR MARGIN FAULTS</text>
+            <path d="M80 48 L84 110 L116 110 L122 166 L52 166 L52 48 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M84 48 L88 106 L116 106 L122 136 Q132 88 118 48 Z" fill="#c4b5fd" stroke="#5b21b6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M276 48 L280 110 L312 110 L318 166 L248 166 L248 48 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M280 48 L284 106 L332 106 Q334 78 320 48 Z" fill="#c4b5fd" stroke="#5b21b6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M472 48 L476 110 L508 110 L514 166 L444 166 L444 48 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M476 48 L480 106 L494 106 Q498 78 492 48 Z" fill="#c4b5fd" stroke="#5b21b6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M668 48 L672 110 L704 110 L710 166 L640 166 L640 48 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M672 48 L675 86 L704 86 Q708 68 700 48 Z" fill="#c4b5fd" stroke="#5b21b6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="92" y="192" fill="#fb923c" font-size="13.5" text-anchor="middle" font-weight="700">OVERHANG</text><text x="92" y="212" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">over, in depth</text><text x="92" y="234" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="700">Trim and finish</text><text x="288" y="192" fill="#fb923c" font-size="13.5" text-anchor="middle" font-weight="700">POSITIVE LEDGE</text><text x="288" y="212" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">over, in width</text><text x="288" y="234" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="700">Trim and finish</text><text x="484" y="192" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="700">NEGATIVE LEDGE</text><text x="484" y="212" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">under, in width</text><text x="484" y="234" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="700">Remake</text><text x="680" y="192" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="700">OPEN MARGIN</text><text x="680" y="212" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">under, in depth</text><text x="680" y="234" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="700">Remake</text>
+            </g>
+            <g transform="translate(20, 308)">
+            <rect x="0" y="0" width="384" height="246" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">ELASTOMERIC PASTE</text>
+            <path d="M60 60 Q110 40 160 60 L176 150 L150 150 L142 92 Q110 76 78 92 L70 150 L44 150 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M78 94 Q110 80 142 94 L150 150 L70 150 Z" fill="#f8fafc" stroke="#4ade80" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.9"/><circle cx="144" cy="104" r="8" fill="#ef4444" stroke="#0b1329" stroke-width="1.4"/><path d="M80 98 Q110 84 140 98 L144 176 L76 176 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M232 80 L150 104" fill="none" stroke="#ef4444" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="150" cy="104" r="2.6" fill="#ef4444" stroke="none" stroke-width="0"/><text x="238" y="84" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="700">Paste missing:</text><text x="238" y="104" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">metal binds, trim</text><path d="M232 146 L150 140" fill="none" stroke="#4ade80" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="150" cy="140" r="2.6" fill="#4ade80" stroke="none" stroke-width="0"/><text x="238" y="140" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="700">Paste present:</text><text x="238" y="160" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">space for cement</text><text x="110" y="206" fill="#94a3b8" font-size="13" text-anchor="middle" font-weight="500">Retainer on abutment</text><text x="192" y="238" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="500">Seat, let it set, remove, inspect</text>
+            </g>
+            <g transform="translate(416, 308)">
+            <rect x="0" y="0" width="384" height="246" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">WHY IT DOES NOT SEAT</text>
+            <text x="20" y="58" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">Tight contact: mark with thin paper, trim</text><text x="20" y="85" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">Binding: paste or wax, trim</text><text x="20" y="112" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">Blebs: remove on the cast</text><text x="20" y="139" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="500">Distorted impression or die: remake</text><text x="20" y="166" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="500">Floss: snaps through, does not tear</text><text x="20" y="193" fill="#7dd3fc" font-size="13.5" text-anchor="start" font-weight="500">Gap allowed: 50 microns (TPR)</text><text x="20" y="220" fill="#7dd3fc" font-size="13.5" text-anchor="start" font-weight="500">Gap allowed: 30 micrometres (TP2)</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch41_occlusion_aesthetics_finishing" in ch_id:
+        return '''<svg viewBox="0 0 820 546" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="546" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">TRY-IN: OCCLUSION AND AESTHETICS (TPR p2461-2468)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="384" height="244" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">NORMAL HEIGHT</text>
+            <rect x="60" y="70" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="106" y="70" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="152" y="70" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="198" y="70" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="244" y="70" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="290" y="70" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="60" y="119" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="106" y="119" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="152" y="119" width="38" height="46" fill="#c4b5fd" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="198" y="119" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="244" y="119" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="290" y="119" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><path d="M236 118.5 H350" fill="none" stroke="#ef4444" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><text x="192" y="200" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="700">Neighbours hold the strip</text><text x="192" y="224" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Shim stock, 12 microns</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect x="0" y="0" width="384" height="244" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">HIGH CROWN</text>
+            <rect x="60" y="70" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="106" y="70" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="152" y="70" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="198" y="70" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="244" y="70" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="290" y="70" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="60" y="132" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="106" y="132" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="152" y="132" width="38" height="46" fill="#c4b5fd" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="198" y="132" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="244" y="132" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="290" y="132" width="38" height="46" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" rx="8"/><rect x="156" y="114" width="30" height="20" fill="#c4b5fd" stroke="#5b21b6" stroke-width="1.2" rx="4"/><path d="M236 125.0 H350" fill="none" stroke="#ef4444" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><text x="192" y="206" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="700">Strip slips out: crown is high</text><text x="192" y="230" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Grind until it is held again</text>
+            </g>
+            <g transform="translate(20, 302)">
+            <rect x="0" y="0" width="384" height="232" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">TWO COLOURS</text>
+            <rect x="40" y="56" width="140" height="110" fill="#fef3c7" stroke="#92400e" stroke-width="1.6" rx="26"/><path d="M60 110 Q110 92 160 110 M110 66 V156" fill="none" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="80" cy="88" r="6" fill="#2563eb" stroke="#0b1329" stroke-width="1.4"/><circle cx="140" cy="88" r="6" fill="#2563eb" stroke="#0b1329" stroke-width="1.4"/><circle cx="82" cy="134" r="6" fill="#2563eb" stroke="#0b1329" stroke-width="1.4"/><circle cx="140" cy="136" r="6" fill="#2563eb" stroke="#0b1329" stroke-width="1.4"/><path d="M96 76 L106 88" fill="none" stroke="#ef4444" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M150 118 L164 126" fill="none" stroke="#ef4444" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text x="206" y="82" fill="#7dd3fc" font-size="13.5" text-anchor="start" font-weight="500">Blue: MIP, correct first</text><text x="206" y="107" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="500">Red: eccentric, second</text><text x="206" y="132" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Metal: carbide bur</text><text x="206" y="157" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Ceramic: diamond</text><text x="192" y="204" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="500">Check thickness with a metal caliper</text>
+            </g>
+            <g transform="translate(416, 302)">
+            <rect x="0" y="0" width="384" height="232" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CONTOUR AND AESTHETICS</text>
+            <text x="20" y="58" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">Overcontour: inflamed gingiva</text><text x="20" y="85" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">Undercontour: looks opaque</text><text x="20" y="112" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">Dark space: add porcelain</text><text x="20" y="139" fill="#7dd3fc" font-size="13.5" text-anchor="start" font-weight="500">F sound: edge on vermilion border</text><text x="20" y="166" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="500">Shade lighter: stain</text><text x="20" y="193" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="500">Porcelain finish: reglaze</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch41_luting_zinc_cements" in ch_id:
+        return '''<svg viewBox="0 0 820 590" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="590" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">LUTING AGENTS I (TPR p2471-2475)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="780" height="276" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">THREE MECHANISMS</text>
+            <rect x="20" y="54" width="216" height="48" fill="#94a3b8" stroke="#475569" stroke-width="1" rx="0"/><rect x="20" y="132" width="216" height="54" fill="#fef3c7" stroke="#92400e" stroke-width="1" rx="0"/><path d="M20 84 L38 98 L56 84 L74 98 L92 84 L110 98 L128 84 L146 98 L164 84 L182 98 L200 84 L218 98 L236 84 L236 141 L20 141 Z" fill="#5eead4" stroke="#0f766e" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><path d="M20 140 L38 154 L56 140 L74 154 L92 140 L110 154 L128 140 L146 154 L164 140 L182 154 L200 140 L218 154 L236 140 L236 132 L20 132 Z" fill="#5eead4" stroke="#5eead4" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><rect x="282" y="54" width="216" height="48" fill="#94a3b8" stroke="#475569" stroke-width="1" rx="0"/><rect x="282" y="132" width="216" height="54" fill="#fef3c7" stroke="#92400e" stroke-width="1" rx="0"/><path d="M282 84 L289.2 90 L296.4 84 L303.6 90 L310.8 84 L318.0 90 L325.2 84 L332.4 90 L339.6 84 L346.8 90 L354.0 84 L361.2 90 L368.4 84 L375.6 90 L382.8 84 L390.0 90 L397.2 84 L404.4 90 L411.6 84 L418.8 90 L426.0 84 L433.20000000000005 90 L440.4 84 L447.6 90 L454.8 84 L462.0 90 L469.20000000000005 84 L476.4 90 L483.6 84 L490.8 90 L498.0 84 L498.0 141 L282 141 Z" fill="#5eead4" stroke="#0f766e" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><path d="M282 140 L289.2 146 L296.4 140 L303.6 146 L310.8 140 L318.0 146 L325.2 140 L332.4 146 L339.6 140 L346.8 146 L354.0 140 L361.2 146 L368.4 140 L375.6 146 L382.8 140 L390.0 146 L397.2 140 L404.4 146 L411.6 140 L418.8 146 L426.0 140 L433.20000000000005 146 L440.4 140 L447.6 146 L454.8 140 L462.0 146 L469.20000000000005 140 L476.4 146 L483.6 140 L490.8 146 L498.0 140 L498.0 132 L282 132 Z" fill="#5eead4" stroke="#5eead4" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><rect x="544" y="54" width="216" height="36" fill="#94a3b8" stroke="#475569" stroke-width="1" rx="0"/><rect x="544" y="90" width="216" height="56" fill="#5eead4" stroke="#0f766e" stroke-width="1" rx="0"/><rect x="544" y="146" width="216" height="40" fill="#fef3c7" stroke="#92400e" stroke-width="1" rx="0"/><text x="566" y="126" fill="#0f172a" font-size="12" text-anchor="middle" font-weight="700">COO</text><path d="M566 131 V152" fill="none" stroke="#b91c1c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/><text x="566" y="170" fill="#7c2d12" font-size="12.5" text-anchor="middle" font-weight="700">Ca</text><text x="609" y="126" fill="#0f172a" font-size="12" text-anchor="middle" font-weight="700">COO</text><path d="M609 131 V152" fill="none" stroke="#b91c1c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/><text x="609" y="170" fill="#7c2d12" font-size="12.5" text-anchor="middle" font-weight="700">Ca</text><text x="652" y="126" fill="#0f172a" font-size="12" text-anchor="middle" font-weight="700">COO</text><path d="M652 131 V152" fill="none" stroke="#b91c1c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/><text x="652" y="170" fill="#7c2d12" font-size="12.5" text-anchor="middle" font-weight="700">Ca</text><text x="695" y="126" fill="#0f172a" font-size="12" text-anchor="middle" font-weight="700">COO</text><path d="M695 131 V152" fill="none" stroke="#b91c1c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/><text x="695" y="170" fill="#7c2d12" font-size="12.5" text-anchor="middle" font-weight="700">Ca</text><text x="738" y="126" fill="#0f172a" font-size="12" text-anchor="middle" font-weight="700">COO</text><path d="M738 131 V152" fill="none" stroke="#b91c1c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/><text x="738" y="170" fill="#7c2d12" font-size="12.5" text-anchor="middle" font-weight="700">Ca</text><text x="128" y="214" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">1 NONADHESIVE</text><text x="128" y="236" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">20-100 microns</text><text x="128" y="257" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">All cements; only one in ZnP</text><text x="390" y="214" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">2 MICROMECHANICAL</text><text x="390" y="236" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Less than 2 microns, etched</text><text x="390" y="257" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">Resin cements</text><text x="652" y="214" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">3 CHEMICAL</text><text x="652" y="236" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Carboxyl groups to calcium</text><text x="652" y="257" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">GIC, RMGIC, polycarboxylate</text><text x="30" y="76" fill="#0f172a" font-size="12.5" text-anchor="start" font-weight="700">Crown</text><text x="30" y="120" fill="#0f172a" font-size="12.5" text-anchor="start" font-weight="700">Cement</text><text x="30" y="178" fill="#0f172a" font-size="12.5" text-anchor="start" font-weight="700">Tooth</text>
+            </g>
+            <g transform="translate(20, 334)">
+            <rect x="0" y="0" width="384" height="244" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">ZINC PHOSPHATE</text>
+            <rect x="24" y="50" width="336" height="96" fill="#bae6fd" stroke="#0369a1" stroke-width="1.5" rx="8"/><rect x="44" y="64" width="16" height="16" fill="#f8fafc" stroke="#64748b" stroke-width="1" rx="3"/><rect x="70" y="64" width="16" height="16" fill="#f8fafc" stroke="#64748b" stroke-width="1" rx="3"/><rect x="96" y="64" width="16" height="16" fill="#f8fafc" stroke="#64748b" stroke-width="1" rx="3"/><rect x="44" y="96" width="16" height="16" fill="#f8fafc" stroke="#64748b" stroke-width="1" rx="3"/><rect x="70" y="96" width="16" height="16" fill="#f8fafc" stroke="#64748b" stroke-width="1" rx="3"/><rect x="96" y="96" width="16" height="16" fill="#f8fafc" stroke="#64748b" stroke-width="1" rx="3"/><path d="M160 98 Q190 60 220 98 T280 98 T336 98" fill="none" stroke="#0369a1" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><text x="192" y="174" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">Six small portions, wide area</text><text x="192" y="197" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Cool slab: loses heat, sets slower</text><text x="192" y="220" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Set in 5-9 min; film 25 microns</text>
+            </g>
+            <g transform="translate(416, 334)">
+            <rect x="0" y="0" width="384" height="244" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">ZINC POLYCARBOXYLATE</text>
+            <rect x="24" y="50" width="336" height="96" fill="#bae6fd" stroke="#0369a1" stroke-width="1.5" rx="8"/><rect x="50" y="70" width="60" height="56" fill="#f8fafc" stroke="#64748b" stroke-width="1" rx="6"/><path d="M120 98 L171.0 98.0" fill="none" stroke="#0369a1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M180 98 L171.0 102.4 L171.0 93.6 Z" fill="#0369a1"/><ellipse cx="250" cy="98" rx="56" ry="26" fill="#f1f5f9" stroke="#0369a1" stroke-width="2"/><text x="250" y="103" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="700">Glossy</text><text x="192" y="174" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">Bulk powder, 30-60 s, on glass</text><text x="192" y="197" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Use while glossy</text><text x="192" y="220" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Gloss lost = weak bond, thick film</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch41_luting_gic_resin" in ch_id:
+        return '''<svg viewBox="0 0 820 588" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="588" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">LUTING AGENTS II (TPR p2475-2482)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="780" height="294" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CHOOSING A CEMENT</text>
+            <rect x="300" y="42" width="180" height="46" fill="#13233f" stroke="#7dd3fc" stroke-width="1.4" rx="6"/><text x="390.0" y="62" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">RESTORATION?</text><text x="390.0" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Start here</text><path d="M300 70 L158.7 109.6" fill="none" stroke="#4ade80" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M150 112 L157.5 105.3 L159.9 113.8 Z" fill="#4ade80"/><path d="M480 70 L561.8 108.2" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M570 112 L560.0 112.2 L563.7 104.2 Z" fill="#fbbf24"/><rect x="20" y="116" width="252" height="86" fill="#13233f" stroke="#4ade80" stroke-width="1.4" rx="6"/><text x="146.0" y="136" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="700">ALL-CERAMIC, VENEER</text><text x="146.0" y="157" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Also resin-bonded bridge</text><text x="146.0" y="176" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Use RESIN</text><rect x="420" y="116" width="300" height="50" fill="#13233f" stroke="#fbbf24" stroke-width="1.4" rx="6"/><text x="570.0" y="136" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">METAL OR METAL-CERAMIC</text><text x="570.0" y="157" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Retention, pulp, caries?</text><path d="M470 168 L397.9 207.7" fill="none" stroke="#cbd5e1" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M390 212 L395.8 203.8 L400.0 211.5 Z" fill="#cbd5e1"/><path d="M570 168 L570.0 203.0" fill="none" stroke="#cbd5e1" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M570 212 L565.6 203.0 L574.4 203.0 Z" fill="#cbd5e1"/><path d="M700 168 L692.0 203.2" fill="none" stroke="#cbd5e1" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M690 212 L687.7 202.2 L696.3 204.2 Z" fill="#cbd5e1"/><rect x="300" y="216" width="160" height="64" fill="#13233f" stroke="#fb923c" stroke-width="1.4" rx="6"/><text x="380.0" y="236" fill="#fb923c" font-size="13" text-anchor="middle" font-weight="700">RMGIC</text><text x="380.0" y="257" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Borderline hold</text><rect x="480" y="216" width="156" height="64" fill="#13233f" stroke="#c4b5fd" stroke-width="1.4" rx="6"/><text x="558.0" y="236" fill="#c4b5fd" font-size="13" text-anchor="middle" font-weight="700">CARBOXYLATE</text><text x="558.0" y="257" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Sensitive tooth</text><rect x="650" y="216" width="116" height="64" fill="#13233f" stroke="#7dd3fc" stroke-width="1.4" rx="6"/><text x="708.0" y="236" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">GIC</text><text x="708.0" y="257" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">High caries</text><text x="146" y="250" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="700">RMGIC swells: never under</text><text x="146" y="270" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="700">all-ceramic crowns</text>
+            </g>
+            <g transform="translate(20, 352)">
+            <rect x="0" y="0" width="384" height="224" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">GLASS IONOMER SETS</text>
+            <rect x="12.0" y="42" width="116.0" height="84" fill="#13233f" stroke="#7dd3fc" stroke-width="1.4" rx="6"/><text x="70.0" y="62" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">1 ATTACK</text><text x="70.0" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Acid frees</text><text x="70.0" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Ca, Al, F</text><rect x="134.0" y="42" width="116.0" height="84" fill="#13233f" stroke="#fbbf24" stroke-width="1.4" rx="6"/><text x="192.0" y="62" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">2 CALCIUM</text><text x="192.0" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">First</text><text x="192.0" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">cross-links</text><rect x="256.0" y="42" width="116.0" height="84" fill="#13233f" stroke="#4ade80" stroke-width="1.4" rx="6"/><text x="314.0" y="62" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="700">3 ALUMINIUM</text><text x="314.0" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Replaces Ca</text><text x="314.0" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">in 24 h</text><text x="192" y="156" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">P/L 1.3:1; mix 30-45 s; plastic spatula</text><text x="192" y="181" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="500">Varnish the margin after 7 min</text><text x="192" y="206" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="500">Early moisture dissolves it</text>
+            </g>
+            <g transform="translate(416, 352)">
+            <rect x="0" y="0" width="384" height="224" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">RESIN CEMENTS</text>
+            <text x="20" y="58" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">Chemical: peroxide + amine, mix 20-30 s</text><text x="20" y="87" fill="#fbbf24" font-size="13.5" text-anchor="start" font-weight="500">Light: not less than 40 s</text><text x="20" y="116" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="500">Dual: slow, then rapid under light</text><text x="20" y="145" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Best tensile strength; insoluble</text><text x="20" y="174" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="500">No fluoride; excess hard to remove</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch41_cementation_procedure" in ch_id:
+        return '''<svg viewBox="0 0 820 422" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="422" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">CEMENTATION (TPR p2483-2486)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="780" height="138" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">ORDER OF WORK</text>
+            <rect x="12.0" y="42" width="146.4" height="84" fill="#13233f" stroke="#7dd3fc" stroke-width="1.4" rx="6"/><text x="85.2" y="62" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">1 TOOTH</text><text x="85.2" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Clean, dry gently</text><text x="85.2" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Cotton rolls</text><rect x="164.4" y="42" width="146.4" height="84" fill="#13233f" stroke="#fbbf24" stroke-width="1.4" rx="6"/><text x="237.60000000000002" y="62" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">2 CASTING</text><text x="237.60000000000002" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">50 micron</text><text x="237.60000000000002" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">alumina</text><rect x="316.8" y="42" width="146.4" height="84" fill="#13233f" stroke="#4ade80" stroke-width="1.4" rx="6"/><text x="390.0" y="62" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="700">3 SEAT</text><text x="390.0" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Thin coat</text><text x="390.0" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Rocking force</text><rect x="469.2" y="42" width="146.4" height="84" fill="#13233f" stroke="#fb923c" stroke-width="1.4" rx="6"/><text x="542.4" y="62" fill="#fb923c" font-size="13" text-anchor="middle" font-weight="700">4 HOLD</text><text x="542.4" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">1 minute</text><text x="542.4" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Check in MIP</text><rect x="621.6" y="42" width="146.4" height="84" fill="#13233f" stroke="#c4b5fd" stroke-width="1.4" rx="6"/><text x="694.8000000000001" y="62" fill="#c4b5fd" font-size="13" text-anchor="middle" font-weight="700">5 CLEAN</text><text x="694.8000000000001" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">After the set</text><text x="694.8000000000001" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Explorer, floss</text>
+            </g>
+            <g transform="translate(20, 196)">
+            <rect x="0" y="0" width="384" height="216" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">SEATING</text>
+            <path d="M110 170 L118 96 Q170 76 222 96 L230 170 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M92 156 L104 78 Q170 44 236 78 L248 156 L234 156 L226 90 Q170 68 114 90 L106 156 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M106 156 L114 91 Q170 69 226 91 L234 156 L230 158 L222 97 Q170 77 118 97 L110 158 Z" fill="#5eead4" stroke="#0f766e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M150 46 L135.8 63.1" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M130 70 L132.4 60.3 L139.1 65.9 Z" fill="#fbbf24"/><path d="M190 46 L204.2 63.1" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M210 70 L200.9 65.9 L207.6 60.3 Z" fill="#fbbf24"/><circle cx="98" cy="164" r="6" fill="#5eead4" stroke="#0f766e" stroke-width="1.4"/><circle cx="242" cy="164" r="6" fill="#5eead4" stroke="#0f766e" stroke-width="1.4"/><text x="306" y="66" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="500">Rocking force</text><path d="M296 140 L246 164" fill="none" stroke="#5eead4" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="246" cy="164" r="2.6" fill="#5eead4" stroke="none" stroke-width="0"/><text x="326" y="132" fill="#5eead4" font-size="13.5" text-anchor="middle" font-weight="500">Excess</text><text x="326" y="150" fill="#5eead4" font-size="13.5" text-anchor="middle" font-weight="500">escapes</text><text x="192" y="204" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="500">Static force: crown seats incompletely</text>
+            </g>
+            <g transform="translate(416, 196)">
+            <rect x="0" y="0" width="384" height="216" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">INSTRUCTIONS</text>
+            <text x="20" y="58" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="500">Chew: after 1 hour (TPR)</text><text x="20" y="85" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">Load: after 24 hours (TP2)</text><text x="20" y="112" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">Hard food: not for 24 hours</text><text x="20" y="139" fill="#7dd3fc" font-size="13.5" text-anchor="start" font-weight="500">Brush now, soft; floss in 2 days or so</text><text x="20" y="166" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Sensitivity: few days is normal</text><text x="20" y="193" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="500">Obstruction or pain: come back</text>
+            </g>
+            </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -9575,6 +9685,26 @@ LAYMAN_ANALOGIES = {
     "fpd_ch40_soldering": {
         "title": "Hot Glue Follows the Heat",
         "analogy": "The filler runs to the hotter side. Put it at the cool side and warm the other, and it crosses the gap by itself."
+    },
+    "fpd_ch41_cast_evaluation_seating": {
+        "title": "A New Shoe",
+        "analogy": "Find where it pinches before you cut the leather. A tight spot can be eased; a shoe that is too short must go back to the shop."
+    },
+    "fpd_ch41_occlusion_aesthetics_finishing": {
+        "title": "A Table With One Tall Leg",
+        "analogy": "One tall leg lifts the others off the floor. Shave it a little at a time until every leg touches."
+    },
+    "fpd_ch41_luting_zinc_cements": {
+        "title": "Mortar, Velcro and Magnets",
+        "analogy": "Mortar fills rough bricks, Velcro grips fine loops, and magnets pull by themselves. These are the three ways a cement holds."
+    },
+    "fpd_ch41_luting_gic_resin": {
+        "title": "Three Kinds of Glue",
+        "analogy": "School glue washes off if wet too early. Improved glue swells a little. Epoxy holds best, but wipe the spill at once."
+    },
+    "fpd_ch41_cementation_procedure": {
+        "title": "Putting a Lid on a Full Jar",
+        "analogy": "Press straight down and the lid floats on what is inside. Rock it and the extra escapes, so the lid goes home."
     }
 }
 
@@ -11928,5 +12058,79 @@ FLASHCARDS = {
         {"q": "Investment height?", "a": "12 mm above margins."},
         {"q": "Postceramic temperature?", "a": "920 degrees C."},
         {"q": "Titanium?", "a": "Laser."}
+    ],
+    "fpd_ch41_cast_evaluation_seating": [
+        {"q": "White spot in the retainer?", "a": "Perforated coping; remake."},
+        {"q": "Check contact with?", "a": "Floss or Mylar strip."},
+        {"q": "Open contact in metal?", "a": "Solder or refabricate."},
+        {"q": "Open contact in metal-ceramic?", "a": "Refire porcelain."},
+        {"q": "Four seating problems?", "a": "Tight contact, binding, blebs, distortion."},
+        {"q": "Fit Checker?", "a": "Elastomeric indicating paste."},
+        {"q": "Paste missing means?", "a": "Binding."},
+        {"q": "Gap allowed, TPR?", "a": "About 50 microns."},
+        {"q": "Gap allowed, TP2?", "a": "Around 30 micrometres."},
+        {"q": "Overhang?", "a": "Overextended in depth; trim."},
+        {"q": "Open margin?", "a": "Underextended in depth; remake."},
+        {"q": "Anaesthesia at try-in?", "a": "Avoid if possible."}
+    ],
+    "fpd_ch41_occlusion_aesthetics_finishing": [
+        {"q": "Shim stock thickness?", "a": "12 microns."},
+        {"q": "Correct first?", "a": "MIP contacts."},
+        {"q": "Then?", "a": "Eccentric interferences."},
+        {"q": "Cut metal with?", "a": "Carbide."},
+        {"q": "Cut ceramic with?", "a": "Diamond."},
+        {"q": "Measure thickness with?", "a": "Metal caliper."},
+        {"q": "TP2 red ribbon?", "a": "Centric contacts."},
+        {"q": "TP2 green ribbon?", "a": "Eccentric contacts."},
+        {"q": "Undercontoured crown?", "a": "Looks opaque."},
+        {"q": "Letter F tests?", "a": "Incisal edge position."},
+        {"q": "Stain can correct?", "a": "A crown that is too light."},
+        {"q": "Best porcelain finish?", "a": "Reglaze."},
+        {"q": "Polished layer?", "a": "Beilby layer."}
+    ],
+    "fpd_ch41_luting_zinc_cements": [
+        {"q": "Three mechanisms?", "a": "Nonadhesive, micromechanical, chemical."},
+        {"q": "Nonadhesive size?", "a": "20-100 microns."},
+        {"q": "Micromechanical size?", "a": "Under 2 microns."},
+        {"q": "Zinc phosphate since?", "a": "1878."},
+        {"q": "Its film thickness?", "a": "25 microns."},
+        {"q": "Its setting time?", "a": "5-9 min."},
+        {"q": "Its liquid?", "a": "Phosphoric acid and water."},
+        {"q": "How is it mixed?", "a": "Small portions, wide area, cool slab."},
+        {"q": "Polycarboxylate liquid?", "a": "Polyacrylic acid."},
+        {"q": "How is it mixed?", "a": "Bulk, rapidly, on glass."},
+        {"q": "Use it while?", "a": "Glossy."},
+        {"q": "EBA?", "a": "Ethoxybenzoic acid in modified ZOE."},
+        {"q": "Least irritant?", "a": "Reinforced ZOE."}
+    ],
+    "fpd_ch41_luting_gic_resin": [
+        {"q": "Luting GIC?", "a": "Type I."},
+        {"q": "P/L ratio?", "a": "1.3:1."},
+        {"q": "Mixing time?", "a": "30-45 s."},
+        {"q": "Capsule?", "a": "10 s."},
+        {"q": "Initial set?", "a": "7 min, then varnish."},
+        {"q": "Spatula?", "a": "Plastic."},
+        {"q": "Al replaces Ca in?", "a": "24 h."},
+        {"q": "RMGIC sets in?", "a": "Under 6 min."},
+        {"q": "RMGIC avoided for?", "a": "All-ceramic."},
+        {"q": "Resin base?", "a": "Microfilled bis-GMA."},
+        {"q": "Initiator and activator?", "a": "Peroxide and amine."},
+        {"q": "Minimum light exposure?", "a": "40 s."},
+        {"q": "Resin anticariogenic?", "a": "No."},
+        {"q": "Cement for veneers?", "a": "Resin."}
+    ],
+    "fpd_ch41_cementation_procedure": [
+        {"q": "Dry the tooth?", "a": "Gently, no desiccation."},
+        {"q": "Varnish with?", "a": "Zinc phosphate."},
+        {"q": "Sandblast with?", "a": "50 micron alumina."},
+        {"q": "Seating force?", "a": "Rocking, dynamic."},
+        {"q": "Static force?", "a": "Incomplete seating."},
+        {"q": "Hold for?", "a": "1 minute."},
+        {"q": "Excess removed with?", "a": "Explorer and floss."},
+        {"q": "When?", "a": "After the set."},
+        {"q": "Chew after?", "a": "1 hour (TPR); 24 h (TP2)."},
+        {"q": "No hard food for?", "a": "24 h."},
+        {"q": "Floss after?", "a": "A couple of days."},
+        {"q": "Oxalate?", "a": "Reduces dentine sensitivity."}
     ]
 }
