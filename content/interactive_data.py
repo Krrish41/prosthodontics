@@ -6416,6 +6416,99 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Overcontour harms gingiva."
             }
         ]
+    },
+    "misc_ch51_components_facial_gingival": {
+        "title": "Components of Smile Aesthetics (TPR p3113)",
+        "types": [
+            {
+                "name": "Facial",
+                "badge": "First",
+                "hemodynamics": "Height, shape, profile",
+                "summary": "Also age and gender."
+            },
+            {
+                "name": "Gingival",
+                "badge": "Second",
+                "hemodynamics": "Health, architecture, symmetry",
+                "summary": "Zenith points."
+            },
+            {
+                "name": "Macroaesthetics",
+                "badge": "Third",
+                "hemodynamics": "Lips and tooth group",
+                "summary": "Smile line, midline."
+            },
+            {
+                "name": "Microaesthetics",
+                "badge": "Fourth",
+                "hemodynamics": "Single tooth",
+                "summary": "Translucency, shade."
+            }
+        ]
+    },
+    "misc_ch51_macroaesthetics": {
+        "title": "Elements of Macroaesthetics (TPR p3116-3126)",
+        "types": [
+            {
+                "name": "Lips",
+                "badge": "Frame",
+                "hemodynamics": "Width, fullness, symmetry",
+                "summary": "Rest and smile."
+            },
+            {
+                "name": "Smile line",
+                "badge": "Curve",
+                "hemodynamics": "Parallel to the lower lip",
+                "summary": "And to the interpupillary axis."
+            },
+            {
+                "name": "Midline",
+                "badge": "Focus",
+                "hemodynamics": "Philtrum as a guide",
+                "summary": "Balance on both sides."
+            },
+            {
+                "name": "Embrasures",
+                "badge": "Edges",
+                "hemodynamics": "Larger distally",
+                "summary": "Lost with wear."
+            },
+            {
+                "name": "Buccal corridor",
+                "badge": "Space",
+                "hemodynamics": "Small, symmetric",
+                "summary": "Gives depth."
+            }
+        ]
+    },
+    "misc_ch51_micro_golden_proportion": {
+        "title": "Proportions in Smile Design (TPR p3129-3133)",
+        "types": [
+            {
+                "name": "Golden proportion",
+                "badge": "1:1.618",
+                "hemodynamics": "Lombardi, Levin",
+                "summary": "Lateral is 62% of central."
+            },
+            {
+                "name": "Golden percentage",
+                "badge": "25-15-10",
+                "hemodynamics": "Snow",
+                "summary": "Of six anteriors."
+            },
+            {
+                "name": "Facial thirds",
+                "badge": "Three equal parts",
+                "hemodynamics": "Trichion to menton",
+                "summary": "Incisal plane in the lower third."
+            },
+            {
+                "name": "One-sixteenth",
+                "badge": "Central incisor",
+                "hemodynamics": "Face height, face width",
+                "summary": "Ideal size."
+            }
+        ]
     }
 }
 
@@ -9880,6 +9973,70 @@ COMPARISON_PAIRS = [
                 "Full coverage"
             ]
         ]
+    },
+    {
+        "id": "comp_ch51_proportion_vs_percentage",
+        "title": "Golden Proportion vs Golden Percentage",
+        "table": [
+            [
+                "Golden proportion",
+                "Levin | 62%",
+                "Neighbour to neighbour"
+            ],
+            [
+                "Golden percentage",
+                "Snow | 25-15-10",
+                "Share of six anteriors"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch51_absolute_vs_conversational",
+        "title": "Absolute vs Conversational Aesthetics",
+        "table": [
+            [
+                "Absolute",
+                "No metal on close look",
+                "Lip retracted, strong light"
+            ],
+            [
+                "Conversational",
+                "No metal in talking",
+                "Less strict"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch51_zenith",
+        "title": "Zenith: Central vs Lateral",
+        "table": [
+            [
+                "Central, canine",
+                "Distal to the axis",
+                "On the gingival line"
+            ],
+            [
+                "Lateral",
+                "On the axis",
+                "Slightly short of the line"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch51_women_vs_men",
+        "title": "Incisor Display: Women vs Men",
+        "table": [
+            [
+                "Women",
+                "3.4 mm at rest",
+                "Higher smile line"
+            ],
+            [
+                "Men",
+                "1.9 mm at rest",
+                "Low smile line 2.4 times more"
+            ]
+        ]
     }
 ]
 
@@ -11430,6 +11587,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "Strips or soft metal bands around a prepared tooth.",
         "diagnosis": "Isolation before etching.",
         "viva_pearl": "Protects the neighbouring teeth (TPR p2738; reason extra)."
+    },
+    {
+        "id": "spot_ch51_corridor",
+        "title": "Dark Space at the Corners of a Smile",
+        "clue": "Small dark gaps between the cheeks and the upper premolars.",
+        "diagnosis": "Buccal corridor.",
+        "viva_pearl": "Do not eliminate it; it gives depth (TPR p3126)."
+    },
+    {
+        "id": "spot_ch51_zenith",
+        "title": "Highest Point of the Gum Margin",
+        "clue": "Dot at the most apical point of the gingiva, slightly distal on a central incisor.",
+        "diagnosis": "Gingival zenith.",
+        "viva_pearl": "On the long axis in laterals (TPR p3116)."
+    },
+    {
+        "id": "spot_ch51_golden",
+        "title": "Rectangle Divided Again and Again",
+        "clue": "Rectangle split into a square and a smaller similar rectangle.",
+        "diagnosis": "Golden proportion.",
+        "viva_pearl": "1:1.618, Fibonacci series (TPR p3129)."
+    },
+    {
+        "id": "spot_ch51_smileline",
+        "title": "Curve Along the Upper Incisal Edges",
+        "clue": "Line through the upper edges that follows the lower lip.",
+        "diagnosis": "Smile line or incisal curve.",
+        "viva_pearl": "Parallel to the interpupillary axis (TPR p3118)."
+    },
+    {
+        "id": "spot_ch51_philtrum",
+        "title": "Groove Below the Nose Used as a Guide",
+        "clue": "Midline marked through the centre of the upper lip.",
+        "diagnosis": "Philtrum as the midline reference.",
+        "viva_pearl": "Used when facial and dental midlines differ (TPR p3120)."
     }
 ]
 
