@@ -6585,6 +6585,134 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Added retention."
             }
         ]
+    },
+    "misc_ch48_overdenture_rationale": {
+        "title": "Overdenture at a Glance (TPR p2791-2799)",
+        "types": [
+            {
+                "name": "Tooth-supported",
+                "badge": "Roots",
+                "hemodynamics": "Canines, 2-3 mm",
+                "summary": "Keeps the ridge."
+            },
+            {
+                "name": "Implant-supported",
+                "badge": "Implants",
+                "hemodynamics": "Chapter 49",
+                "summary": "For mal-adaptive patients."
+            },
+            {
+                "name": "Group 1 patient",
+                "badge": "TP2 p279",
+                "hemodynamics": "Few remaining teeth",
+                "summary": "Healthy or involved."
+            },
+            {
+                "name": "Group 2 patient",
+                "badge": "TP2 p279",
+                "hemodynamics": "Severely compromised",
+                "summary": "Selective extraction."
+            }
+        ]
+    },
+    "misc_ch48_abutment_selection_planning": {
+        "title": "Abutment Selection (TPR p2800-2803)",
+        "types": [
+            {
+                "name": "Location",
+                "badge": "Both sides",
+                "hemodynamics": "Canine, then bicuspid",
+                "summary": "Straight fulcrum."
+            },
+            {
+                "name": "Number",
+                "badge": "One each side",
+                "hemodynamics": "Canine regions",
+                "summary": "More complicates."
+            },
+            {
+                "name": "Space",
+                "badge": "Vertical",
+                "hemodynamics": "Between roots too",
+                "summary": "Do not splint neighbours."
+            },
+            {
+                "name": "Endodontic",
+                "badge": "Well filled",
+                "hemodynamics": "Single root easier",
+                "summary": "Wait 2-4 weeks."
+            },
+            {
+                "name": "Periodontal",
+                "badge": "Over 5 mm",
+                "hemodynamics": "3 mm attached gingiva",
+                "summary": "One-third root in bone."
+            }
+        ]
+    },
+    "misc_ch48_copings_studs": {
+        "title": "Types of Tooth-Supported Overdenture (TPR p2804-2822)",
+        "types": [
+            {
+                "name": "Bare root",
+                "badge": "2-3 mm",
+                "hemodynamics": "Domed, polished",
+                "summary": "Cheapest."
+            },
+            {
+                "name": "Dome coping",
+                "badge": "2-3 mm",
+                "hemodynamics": "Post, chamfer",
+                "summary": "Negligible retention."
+            },
+            {
+                "name": "Thimble coping",
+                "badge": "5-8 mm",
+                "hemodynamics": "Telescopic crown",
+                "summary": "Needs bone and space."
+            },
+            {
+                "name": "Extraradicular stud",
+                "badge": "Male on root",
+                "hemodynamics": "Ceka, ORS-OD",
+                "summary": "Needs height."
+            },
+            {
+                "name": "Intraradicular stud",
+                "badge": "Female in root",
+                "hemodynamics": "Zest, Logic",
+                "summary": "Reduced space."
+            }
+        ]
+    },
+    "misc_ch48_bars_magnets": {
+        "title": "Bars and Magnets (TPR p2830-2842)",
+        "types": [
+            {
+                "name": "Hader bar",
+                "badge": "Keyhole",
+                "hemodynamics": "1.8 mm, plastic sleeve",
+                "summary": "Mechanical."
+            },
+            {
+                "name": "Dolder bar",
+                "badge": "Pear-shaped",
+                "hemodynamics": "1.6 and 2.2 mm",
+                "summary": "Friction only."
+            },
+            {
+                "name": "Ackermann, CM bar",
+                "badge": "Round",
+                "hemodynamics": "1.8 mm, gold sleeve",
+                "summary": "Resilient."
+            },
+            {
+                "name": "Magnet",
+                "badge": "Co-Sm",
+                "hemodynamics": "Steel keeper",
+                "summary": "Reseats within 3 mm."
+            }
+        ]
     }
 }
 
@@ -10177,6 +10305,86 @@ COMPARISON_PAIRS = [
                 "Two crowns, costly"
             ]
         ]
+    },
+    {
+        "id": "comp_ch48_overdenture_vs_conventional",
+        "title": "Overdenture vs Conventional Denture",
+        "table": [
+            [
+                "Overdenture",
+                "Roots + mucosa | ridge kept",
+                "More space and cost"
+            ],
+            [
+                "Conventional",
+                "Mucosa only",
+                "Ridge resorbs"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch48_dome_vs_thimble",
+        "title": "Dome vs Thimble Coping",
+        "table": [
+            [
+                "Dome",
+                "2-3 mm | root treated",
+                "Negligible retention"
+            ],
+            [
+                "Thimble",
+                "5-8 mm | may stay vital",
+                "Retention by low taper"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch48_extra_vs_intra",
+        "title": "Extraradicular vs Intraradicular Stud",
+        "table": [
+            [
+                "Extraradicular",
+                "Male on root | Ceka",
+                "Needs height"
+            ],
+            [
+                "Intraradicular",
+                "Female in root | Zest",
+                "Reduced space"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch48_hader_vs_dolder",
+        "title": "Hader vs Dolder Bar",
+        "table": [
+            [
+                "Hader",
+                "Keyhole | 1.8 mm",
+                "Mechanical, plastic sleeve"
+            ],
+            [
+                "Dolder",
+                "Pear | 1.6, 2.2 mm",
+                "Friction, spacer"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch48_unit_vs_joint",
+        "title": "Bar Unit vs Bar Joint",
+        "table": [
+            [
+                "Bar unit",
+                "No movement",
+                "Rigid"
+            ],
+            [
+                "Bar joint",
+                "Rotation",
+                "Resilient"
+            ]
+        ]
     }
 ]
 
@@ -11797,6 +12005,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "Small screw passes through both parts of a removable prosthesis.",
         "diagnosis": "Connecting unit.",
         "viva_pearl": "Axial rotation joint moves vertically; rotation joint does not (TPR p2782)."
+    },
+    {
+        "id": "spot_ch48_bare_root",
+        "title": "Short Domed Root with a Filled Opening",
+        "clue": "Root 2-3 mm above the gum with a silver filling in the centre.",
+        "diagnosis": "Bare root overdenture abutment.",
+        "viva_pearl": "Risk of longitudinal fracture against natural teeth (TPR p2804)."
+    },
+    {
+        "id": "spot_ch48_telescopic",
+        "title": "Tall Metal Thimble on a Canine",
+        "clue": "Coping 5-8 mm high with little taper.",
+        "diagnosis": "Thimble-shaped coping.",
+        "viva_pearl": "Can carry a telescopic crown (TPR p2808)."
+    },
+    {
+        "id": "spot_ch48_oring",
+        "title": "Ball on a Root and a Rubber Ring in the Denture",
+        "clue": "Male stud on the abutment, O-ring in a housing.",
+        "diagnosis": "Extraradicular stud attachment (ORS-OD).",
+        "viva_pearl": "Resin pattern is cast with the post (TPR p2811)."
+    },
+    {
+        "id": "spot_ch48_hader",
+        "title": "Bar with a Keyhole Section",
+        "clue": "Rectangular bar with a round top and a plastic clip.",
+        "diagnosis": "Hader bar.",
+        "viva_pearl": "Diameter 1.8 mm; mechanical retention (TPR p2834)."
+    },
+    {
+        "id": "spot_ch48_keeper",
+        "title": "Flat Steel Disc on a Root",
+        "clue": "Flat metal surface with a post, facing a smooth-ended cylinder in the denture.",
+        "diagnosis": "Keeper of a magnetic attachment.",
+        "viva_pearl": "Magnet reseats the denture within 3 mm (TPR p2840)."
     }
 ]
 
