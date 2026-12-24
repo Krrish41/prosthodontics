@@ -9020,6 +9020,90 @@ def generate_svg_schematic(ch_id, title):
             </g>
             </svg>'''
 
+    elif "fpd_ch44_intro_case_selection" in ch_id:
+        return '''<svg viewBox="0 0 820 484" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="484" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">RESIN-BONDED FPD (TPR p2596-2598)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="384" height="284" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">LINGUAL VIEW</text>
+            <rect x="20" y="186" width="344" height="42" fill="#fda4af" stroke="#9f1239" stroke-width="1" rx="4"/><path d="M51.519999999999996 190 Q34.24 130.0 40 78 Q88.0 62 136 78 Q141.76 130.0 124.48 190 Q88.0 202 51.519999999999996 190 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M257.52 190 Q240.24 130.0 246 78 Q294.0 62 342 78 Q347.76 130.0 330.48 190 Q294.0 202 257.52 190 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M144 186 Q134 130 142 82 Q192 68 240 82 Q248 130 238 186 Q191 200 144 186 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M142 100 Q110 92 78 102 Q60 130 74 160 Q108 178 141 160 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M240 100 Q272 92 304 102 Q322 130 308 160 Q274 178 241 160 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><text x="191" y="132" fill="#78350f" font-size="13.5" text-anchor="middle" font-weight="700">Pontic</text><text x="106" y="136" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="700">Wing</text><text x="276" y="136" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="700">Wing</text><text x="192" y="256" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Edge up; wings on the lingual enamel only</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect x="0" y="0" width="384" height="284" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">HOW IT HOLDS</text>
+            <rect x="30" y="46" width="190" height="56" fill="#f8fafc" stroke="#475569" stroke-width="1.4" rx="6"/><text x="125" y="78" fill="#0f172a" font-size="13.5" text-anchor="middle" font-weight="700">Enamel</text><path d="M30 102 L36 90 L42 102 L48 90 L54 102 L60 90 L66 102 L72 90 L78 102 L84 90 L90 102 L96 90 L102 102 L108 90 L114 102 L120 90 L126 102 L132 90 L138 102 L144 90 L150 102 L156 90 L162 102 L168 90 L174 102 L180 90 L186 102 L192 90 L198 102 L204 90 L210 102 L220 102 L220 146 L214 156 L202 146 L190 156 L178 146 L166 156 L154 146 L142 156 L130 146 L118 156 L106 146 L94 156 L82 146 L70 156 L58 146 L30 146 Z" fill="#5eead4" stroke="#0f766e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><text x="125" y="130" fill="#134e4a" font-size="13.5" text-anchor="middle" font-weight="700">Resin</text><path d="M30 146 L46 146 L58 156 L70 146 L82 156 L94 146 L106 156 L118 146 L130 156 L142 146 L154 156 L166 146 L178 156 L190 146 L202 156 L220 146 V200 H30 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><text x="125" y="184" fill="#0f172a" font-size="13.5" text-anchor="middle" font-weight="700">Metal retainer</text><text x="234" y="96" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="500">Etched tags</text><text x="234" y="152" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="500">Undercuts</text><text x="234" y="170" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="500">in the casting</text><text x="192" y="232" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Resin locks into both sides</text>
+            </g>
+            <g transform="translate(20, 342)">
+            <rect x="0" y="0" width="780" height="130" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CHOOSE AND AVOID</text>
+            <text x="20" y="56" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="500">Young, single tooth, sound enamel</text><text x="20" y="83" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="500">Short span; splint; after orthodontics</text><text x="20" y="110" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="500">Enamel only, no anaesthesia, rebond</text><text x="400" y="56" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="500">Thin, short, deep overlap, long span</text><text x="400" y="83" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="500">Little enamel, parafunction, nickel allergy</text><text x="400" y="110" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="500">Longevity doubtful, plaque, greying</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch44_types_retention" in ch_id:
+        return '''<svg viewBox="0 0 820 520" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="520" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">FOUR WAYS TO HOLD THE METAL (TPR p2599-2604)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="780" height="244" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">FITTING SURFACE IN SECTION</text>
+            <rect x="20" y="120" width="170" height="40" fill="#f8fafc" stroke="#475569" stroke-width="1.4" rx="6"/><text x="105" y="146" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="500">Enamel</text><rect x="20" y="104" width="170" height="16" fill="#5eead4" stroke="#0f766e" stroke-width="1" rx="6"/><rect x="20" y="56" width="170" height="48" fill="#94a3b8" stroke="#334155" stroke-width="1.2" rx="6"/><path d="M52 56 L64 56 L73 104 L43 104 Z" fill="#5eead4" stroke="#0f766e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M99 56 L111 56 L120 104 L90 104 Z" fill="#5eead4" stroke="#0f766e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M146 56 L158 56 L167 104 L137 104 Z" fill="#5eead4" stroke="#0f766e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/><text x="105" y="186" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">ROCHETTE 1973</text><text x="105" y="207" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Funnel holes</text><text x="105" y="226" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="500">Mechanical</text><rect x="210" y="120" width="170" height="40" fill="#f8fafc" stroke="#475569" stroke-width="1.4" rx="6"/><text x="295" y="146" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="500">Enamel</text><rect x="210" y="104" width="170" height="16" fill="#5eead4" stroke="#0f766e" stroke-width="1" rx="6"/><rect x="210" y="56" width="170" height="48" fill="#94a3b8" stroke="#334155" stroke-width="1.2" rx="6"/><path d="M210 104 L214.0 97 L218.5 104 L222.5 97 L227.0 104 L231.0 97 L235.5 104 L239.5 97 L244.0 104 L248.0 97 L252.5 104 L256.5 97 L261.0 104 L265.0 97 L269.5 104 L273.5 97 L278.0 104 L282.0 97 L286.5 104 L290.5 97 L295.0 104 L299.0 97 L303.5 104 L307.5 97 L312.0 104 L316.0 97 L320.5 104 L324.5 97 L329.0 104 L333.0 97 L337.5 104 L341.5 97 L346.0 104 L350.0 97 L354.5 104 L358.5 97 L363.0 104 L367.0 97 L371.5 104 L380 104 Z" fill="#5eead4" stroke="#0f766e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><text x="295" y="186" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">MARYLAND 1981</text><text x="295" y="207" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Etched metal</text><text x="295" y="226" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="500">Micromechanical</text><rect x="400" y="120" width="170" height="40" fill="#f8fafc" stroke="#475569" stroke-width="1.4" rx="6"/><text x="485" y="146" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="500">Enamel</text><rect x="400" y="104" width="170" height="16" fill="#5eead4" stroke="#0f766e" stroke-width="1" rx="6"/><rect x="400" y="56" width="170" height="48" fill="#94a3b8" stroke="#334155" stroke-width="1.2" rx="6"/><path d="M411 104 V90 H425 V104 Z" fill="#5eead4" stroke="#0f766e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M437 104 V90 H451 V104 Z" fill="#5eead4" stroke="#0f766e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M465 104 V90 H479 V104 Z" fill="#5eead4" stroke="#0f766e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M491 104 V90 H505 V104 Z" fill="#5eead4" stroke="#0f766e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M519 104 V90 H533 V104 Z" fill="#5eead4" stroke="#0f766e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M545 104 V90 H559 V104 Z" fill="#5eead4" stroke="#0f766e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/><text x="485" y="186" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">VIRGINIA 1983</text><text x="485" y="207" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Salt voids</text><text x="485" y="226" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="500">Macromechanical</text><rect x="590" y="120" width="170" height="40" fill="#f8fafc" stroke="#475569" stroke-width="1.4" rx="6"/><text x="675" y="146" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="500">Enamel</text><rect x="590" y="104" width="170" height="16" fill="#5eead4" stroke="#0f766e" stroke-width="1" rx="6"/><rect x="590" y="56" width="170" height="48" fill="#94a3b8" stroke="#334155" stroke-width="1.2" rx="6"/><rect x="590" y="99" width="170" height="6" fill="#f472b6" stroke="#9d174d" stroke-width="0.8" rx="6"/><text x="675" y="186" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">ADHESIVE Now</text><text x="675" y="207" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Primer or silica</text><text x="675" y="226" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="500">Chemical</text>
+            </g>
+            <g transform="translate(20, 302)">
+            <rect x="0" y="0" width="384" height="206" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">ETCHING THE METAL</text>
+            <text x="20" y="58" fill="#fbbf24" font-size="13.5" text-anchor="start" font-weight="500">No beryllium: 3.5% nitric acid,</text><text x="20" y="85" fill="#fbbf24" font-size="13.5" text-anchor="start" font-weight="500">250 mA/cm2, 5 min</text><text x="20" y="112" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">With beryllium: 10% sulphuric acid,</text><text x="20" y="139" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">300 mA/cm2</text><text x="20" y="166" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Then 18% hydrochloric acid, 10 min</text><text x="20" y="193" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="500">One step: both acids, 99 s</text>
+            </g>
+            <g transform="translate(416, 302)">
+            <rect x="0" y="0" width="384" height="206" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CHEMICAL BOND, MESH</text>
+            <text x="20" y="58" fill="#fbbf24" font-size="13.5" text-anchor="start" font-weight="500">Panavia: 10-MDP</text><text x="20" y="85" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="500">Superbond: 4-META</text><text x="20" y="112" fill="#7dd3fc" font-size="13.5" text-anchor="start" font-weight="500">Rocatec: silica coat, then silane</text><text x="20" y="139" fill="#c4b5fd" font-size="13.5" text-anchor="start" font-weight="500">Tin plating: precious alloys (TP2)</text><text x="20" y="166" fill="#94a3b8" font-size="13.5" text-anchor="start" font-weight="500">Cast mesh: nylon mesh on the die</text><text x="20" y="193" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Air abrasion helps every type</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch44_tooth_preparation" in ch_id:
+        return '''<svg viewBox="0 0 820 484" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="484" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">TOOTH PREPARATION (TPR p2606-2615)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="384" height="276" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">ANTERIOR, LINGUAL VIEW</text>
+            <rect x="56" y="222" width="170" height="36" fill="#fda4af" stroke="#9f1239" stroke-width="1" rx="4"/><path d="M76 226 Q44 130 60 58 Q140 42 222 58 Q238 130 206 226 Q141 242 76 226 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M66 90 Q140 76 216 90 Q224 140 200 200 Q141 220 82 200 Q58 140 66 90 Z" fill="#bae6fd" stroke="#0369a1" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M93 120 H115 L111 130 H97 Z" fill="#38bdf8" stroke="#0c4a6e" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M167 120 H189 L185 130 H171 Z" fill="#38bdf8" stroke="#0c4a6e" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M130 166 H152 L148 176 H134 Z" fill="#38bdf8" stroke="#0c4a6e" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M208 102 L212 102 L201 184 L196 184 Z" fill="#ef4444" stroke="#7f1d1d" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M250 72 L190 72" fill="none" stroke="#fbbf24" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="190" cy="72" r="2.6" fill="#fbbf24" stroke="none" stroke-width="0"/><text x="254" y="68" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="500">Stop 1.5-2 mm</text><text x="254" y="85" fill="#fbbf24" font-size="13" text-anchor="start" font-weight="500">from the edge</text><path d="M250 124 L190 124" fill="none" stroke="#7dd3fc" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="190" cy="124" r="2.6" fill="#7dd3fc" stroke="none" stroke-width="0"/><text x="254" y="128" fill="#7dd3fc" font-size="13" text-anchor="start" font-weight="500">Countersinks</text><path d="M250 158 L206 152" fill="none" stroke="#ef4444" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="206" cy="152" r="2.6" fill="#ef4444" stroke="none" stroke-width="0"/><text x="254" y="162" fill="#ef4444" font-size="13" text-anchor="start" font-weight="500">Groove</text><path d="M250 206 L199 203" fill="none" stroke="#4ade80" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="199" cy="203" r="2.6" fill="#4ade80" stroke="none" stroke-width="0"/><text x="254" y="202" fill="#4ade80" font-size="13" text-anchor="start" font-weight="500">Chamfer above</text><text x="254" y="219" fill="#4ade80" font-size="13" text-anchor="start" font-weight="500">the gingiva</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect x="0" y="0" width="384" height="276" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">POSTERIOR, OCCLUSAL VIEW</text>
+            <path d="M40 80 Q92 48 130 84 Q146 126 124 166 Q84 194 42 164 Q22 122 40 80 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M246 74 Q304 48 352 78 Q370 126 350 172 Q300 196 248 172 Q232 124 246 74 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><rect x="148" y="92" width="86" height="66" fill="#fde68a" stroke="#b45309" stroke-width="1.6" rx="14"/><path d="M126 82 Q152 126 122 168 Q84 194 42 164" fill="none" stroke="#fbbf24" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M250 76 Q234 124 250 170 Q300 196 348 170" fill="none" stroke="#fbbf24" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M136 112 H112 Q100 126 112 140 H136 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M242 112 H268 Q280 126 268 140 H242 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><text x="191" y="130" fill="#78350f" font-size="13" text-anchor="middle" font-weight="500">Pontic</text><text x="191" y="214" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="500">Yellow: wrap of at least 180 degrees</text><text x="191" y="236" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Grey: occlusal rests beside the space</text><text x="191" y="258" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Rest 1.5-2 mm wide, 1-1.5 mm deep</text>
+            </g>
+            <g transform="translate(20, 334)">
+            <rect x="0" y="0" width="780" height="138" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">SEQUENCE</text>
+            <rect x="12.0" y="42" width="146.4" height="84" fill="#13233f" stroke="#7dd3fc" stroke-width="1.4" rx="6"/><text x="85.2" y="62" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">1 CINGULUM</text><text x="85.2" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">No. 1 round,</text><text x="85.2" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">wheel diamond</text><rect x="164.4" y="42" width="146.4" height="84" fill="#13233f" stroke="#fbbf24" stroke-width="1.4" rx="6"/><text x="237.60000000000002" y="62" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">2 STOP</text><text x="237.60000000000002" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Countersink or</text><text x="237.60000000000002" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">cingulum rest</text><rect x="316.8" y="42" width="146.4" height="84" fill="#13233f" stroke="#4ade80" stroke-width="1.4" rx="6"/><text x="390.0" y="62" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="700">3 PROXIMAL</text><text x="390.0" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Two planes</text><text x="390.0" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">or a groove</text><rect x="469.2" y="42" width="146.4" height="84" fill="#13233f" stroke="#fb923c" stroke-width="1.4" rx="6"/><text x="542.4" y="62" fill="#fb923c" font-size="13" text-anchor="middle" font-weight="700">4 AXIAL</text><text x="542.4" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Round-end</text><text x="542.4" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">diamond</text><rect x="621.6" y="42" width="146.4" height="84" fill="#13233f" stroke="#c4b5fd" stroke-width="1.4" rx="6"/><text x="694.8000000000001" y="62" fill="#c4b5fd" font-size="13" text-anchor="middle" font-weight="700">BEHIND</text><text x="694.8000000000001" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Lower contour,</text><text x="694.8000000000001" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">knife-edge</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch44_bonding_failures" in ch_id:
+        return '''<svg viewBox="0 0 820 462" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="462" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">BONDING AND FAILURES (TPR p2615-2617)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="780" height="138" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">BONDING SEQUENCE</text>
+            <rect x="12.0" y="42" width="121.0" height="84" fill="#13233f" stroke="#7dd3fc" stroke-width="1.4" rx="6"/><text x="72.5" y="62" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">1 CLEAN</text><text x="72.5" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Pumice</text><text x="72.5" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">and water</text><rect x="139.0" y="42" width="121.0" height="84" fill="#13233f" stroke="#fbbf24" stroke-width="1.4" rx="6"/><text x="199.5" y="62" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">2 ETCH</text><text x="199.5" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">37% acid</text><text x="199.5" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">15 s</text><rect x="266.0" y="42" width="121.0" height="84" fill="#13233f" stroke="#4ade80" stroke-width="1.4" rx="6"/><text x="326.5" y="62" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="700">3 PRIME</text><text x="326.5" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Metal and</text><text x="326.5" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">enamel</text><rect x="393.0" y="42" width="121.0" height="84" fill="#13233f" stroke="#fb923c" stroke-width="1.4" rx="6"/><text x="453.5" y="62" fill="#fb923c" font-size="13" text-anchor="middle" font-weight="700">4 SEAT</text><text x="453.5" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Finger</text><text x="453.5" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">pressure 60 s</text><rect x="520.0" y="42" width="121.0" height="84" fill="#13233f" stroke="#c4b5fd" stroke-width="1.4" rx="6"/><text x="580.5" y="62" fill="#c4b5fd" font-size="13" text-anchor="middle" font-weight="700">5 COVER</text><text x="580.5" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Clean excess,</text><text x="580.5" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Oxyguard</text><rect x="647.0" y="42" width="121.0" height="84" fill="#13233f" stroke="#ef4444" stroke-width="1.4" rx="6"/><text x="707.5" y="62" fill="#ef4444" font-size="13" text-anchor="middle" font-weight="700">6 FINISH</text><text x="707.5" y="83" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Occlusion,</text><text x="707.5" y="102" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">polish</text>
+            </g>
+            <g transform="translate(20, 196)">
+            <rect x="0" y="0" width="384" height="254" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">MARGIN AND OXYGEN</text>
+            <rect x="30" y="150" width="320" height="60" fill="#f8fafc" stroke="#475569" stroke-width="1.4" rx="6"/><text x="120" y="186" fill="#0f172a" font-size="13.5" text-anchor="middle" font-weight="700">Enamel</text><path d="M30 86 H214 Q236 92 240 132 H30 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><text x="120" y="114" fill="#0f172a" font-size="13.5" text-anchor="middle" font-weight="700">Metal wing</text><rect x="30" y="132" width="210" height="18" fill="#5eead4" stroke="#0f766e" stroke-width="1.2" rx="6"/><path d="M240 128 Q262 132 268 150 H240 Z" fill="#fdba74" stroke="#9a3412" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M226 88 Q262 98 286 150" fill="none" stroke="#c084fc" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M292 84 L262 108" fill="none" stroke="#c4b5fd" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="262" cy="108" r="2.6" fill="#c4b5fd" stroke="none" stroke-width="0"/><text x="284" y="78" fill="#c4b5fd" font-size="13" text-anchor="middle" font-weight="500">Oxyguard</text><path d="M306 122 L258 142" fill="none" stroke="#fb923c" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="258" cy="142" r="2.6" fill="#fb923c" stroke="none" stroke-width="0"/><text x="312" y="118" fill="#fb923c" font-size="13" text-anchor="middle" font-weight="500">Unset resin</text><text x="192" y="236" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Resin sets only where air is shut out (TP2)</text>
+            </g>
+            <g transform="translate(416, 196)">
+            <rect x="0" y="0" width="384" height="254" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CAUSES OF FAILURE</text>
+            <text x="20" y="58" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="500">Patient: malaligned, short, thin,</text><text x="20" y="85" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="500">poor enamel, allergy, heavy bite</text><text x="20" y="112" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">Preparation: under 180 degrees,</text><text x="20" y="139" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">little reduction, no protrusive room</text><text x="20" y="166" fill="#fbbf24" font-size="13.5" text-anchor="start" font-weight="500">Bond: contamination, long mixing,</text><text x="20" y="193" fill="#fbbf24" font-size="13.5" text-anchor="start" font-weight="500">wrong cement</text><text x="20" y="220" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="500">Recall: test each wing</text>
+            </g>
+            </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -9930,6 +10014,22 @@ LAYMAN_ANALOGIES = {
     "fpd_ch43_fpd_adhesive_cementation": {
         "title": "Wallpaper, Not a Nail",
         "analogy": "A nail holds by itself. Wallpaper needs a clean wall, primer and paste in the right order, and then it strengthens the wall."
+    },
+    "fpd_ch44_intro_case_selection": {
+        "title": "A Shelf Glued to Good Plaster",
+        "analogy": "Strong glue holds a small shelf on a sound wall. On crumbling plaster, or with a long shelf, it falls. Enamel is the plaster."
+    },
+    "fpd_ch44_types_retention": {
+        "title": "Four Ways to Stick a Tile",
+        "analogy": "Make holes in it, roughen its back, cast it with pits, or paint on a primer. The tile and wall are the same; only the back changes."
+    },
+    "fpd_ch44_tooth_preparation": {
+        "title": "A Hand Holding a Glass",
+        "analogy": "The palm underneath stops it slipping down, the fingers wrapped past half way stop it turning. The rest is the palm and the wrap is the fingers."
+    },
+    "fpd_ch44_bonding_failures": {
+        "title": "Sealing a Jam Jar",
+        "analogy": "Jam keeps only when air is shut out. This resin sets only when air is shut out, so the edge is covered."
     }
 }
 
@@ -12487,5 +12587,65 @@ FLASHCARDS = {
         {"q": "RMGIC?", "a": "Contraindicated; expands."},
         {"q": "Check occlusion?", "a": "After cementation."},
         {"q": "Self-etch cements?", "a": "G-CEM, RelyX."}
+    ],
+    "fpd_ch44_intro_case_selection": [
+        {"q": "GPT8 key words?", "a": "Luted, primarily enamel, etched, resin cement."},
+        {"q": "Other name?", "a": "Adhesive bridge."},
+        {"q": "First described by?", "a": "Rochette, 1973."},
+        {"q": "First used on?", "a": "Mandibular anterior teeth."},
+        {"q": "Acid etch?", "a": "Buonocore."},
+        {"q": "Bis-GMA?", "a": "Bowen, 1962 (TP2)."},
+        {"q": "Retainer sits on?", "a": "Lingual or palatal enamel."},
+        {"q": "Teeth replaced?", "a": "One."},
+        {"q": "Best age group?", "a": "Children and adolescents."},
+        {"q": "Overlap to avoid?", "a": "Deep vertical."},
+        {"q": "Metal allergy?", "a": "Contraindication."},
+        {"q": "Chief advantage?", "a": "Enamel only preparation."},
+        {"q": "Thin teeth?", "a": "Greying."}
+    ],
+    "fpd_ch44_types_retention": [
+        {"q": "Four classes?", "a": "Mechanical, micromechanical, macromechanical, chemical."},
+        {"q": "Rochette retention?", "a": "Flared perforations."},
+        {"q": "Boyer, 110 months?", "a": "50% failure."},
+        {"q": "Maryland year?", "a": "1981."},
+        {"q": "Maryland developers?", "a": "Livaditis and Thompson."},
+        {"q": "Nitric acid etch?", "a": "3.5%, 250 mA/cm2, 5 min."},
+        {"q": "Cleaning acid?", "a": "18% HCl, 10 min."},
+        {"q": "Beryllium alloys?", "a": "10% sulphuric, 300 mA/cm2."},
+        {"q": "One-step time?", "a": "99 s."},
+        {"q": "Virginia developers?", "a": "Moon and Hudgins, 1983."},
+        {"q": "Salt size?", "a": "150-250 microns."},
+        {"q": "Panavia molecule?", "a": "10-MDP."},
+        {"q": "Superbond molecule?", "a": "4-META."},
+        {"q": "Superbond catalyst?", "a": "Tri-n-butylborane."},
+        {"q": "Rocatec coat?", "a": "Silica."}
+    ],
+    "fpd_ch44_tooth_preparation": [
+        {"q": "Wrap?", "a": "At least 180 degrees."},
+        {"q": "Anterior finish line?", "a": "Supragingival chamfer."},
+        {"q": "Posterior finish line?", "a": "Knife-edge."},
+        {"q": "Clearance, TPR?", "a": "0.5 mm."},
+        {"q": "Clearance, TP2?", "a": "0.6-0.8 mm; 1.0 optimal."},
+        {"q": "Extra for protrusion (TP2)?", "a": "0.2 mm."},
+        {"q": "Stop from the incisal edge?", "a": "1.5-2 mm."},
+        {"q": "Anterior vertical stop?", "a": "Countersink or cingulum rest."},
+        {"q": "Metal would show?", "a": "Cut a proximal groove."},
+        {"q": "Occlusal rest depth?", "a": "1-1.5 mm."},
+        {"q": "Rest walls?", "a": "Very distinct."},
+        {"q": "Height of contour, TPR?", "a": "Within 2 mm of the gingival margin."}
+    ],
+    "fpd_ch44_bonding_failures": [
+        {"q": "Impression?", "a": "Putty and light body, double mix."},
+        {"q": "Clean with?", "a": "Pumice and water."},
+        {"q": "Etch time, TPR?", "a": "15 s."},
+        {"q": "Etch time, TP2?", "a": "30-60 s."},
+        {"q": "On the casting?", "a": "Metal primer or silane."},
+        {"q": "Finger pressure?", "a": "60 s."},
+        {"q": "Anaerobic resin?", "a": "Sets without air."},
+        {"q": "Oxyguard?", "a": "Covers the margins."},
+        {"q": "Reduce greying?", "a": "Opaque resin."},
+        {"q": "Three failure groups?", "a": "Patient, preparation, bond."},
+        {"q": "Bonding failure causes?", "a": "Contamination, long mixing, wrong agent."},
+        {"q": "Look for at recall?", "a": "Debonding, plaque."}
     ]
 }

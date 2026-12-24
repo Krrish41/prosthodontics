@@ -6057,6 +6057,110 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Resin optional."
             }
         ]
+    },
+    "fpd_ch44_intro_case_selection": {
+        "title": "Case Selection (TPR p2597)",
+        "types": [
+            {
+                "name": "Good abutment",
+                "badge": "Indicated",
+                "hemodynamics": "Sound enamel",
+                "summary": "Long, thick crown."
+            },
+            {
+                "name": "Poor enamel",
+                "badge": "Avoid",
+                "hemodynamics": "Caries, hypoplasia",
+                "summary": "Nothing to etch."
+            },
+            {
+                "name": "Heavy load",
+                "badge": "Avoid",
+                "hemodynamics": "Deep overlap, habits",
+                "summary": "Debonds."
+            },
+            {
+                "name": "Special use",
+                "badge": "Indicated",
+                "hemodynamics": "Splint, retention",
+                "summary": "Also long-term temporary."
+            }
+        ]
+    },
+    "fpd_ch44_types_retention": {
+        "title": "Classification of RBFPDs (TPR p2599-2604)",
+        "types": [
+            {
+                "name": "Mechanical",
+                "badge": "1973",
+                "hemodynamics": "Rochette",
+                "summary": "Perforations."
+            },
+            {
+                "name": "Micromechanical",
+                "badge": "1981",
+                "hemodynamics": "Maryland",
+                "summary": "Etched base metal."
+            },
+            {
+                "name": "Macromechanical",
+                "badge": "1983",
+                "hemodynamics": "Virginia, Cast mesh",
+                "summary": "Voids or mesh."
+            },
+            {
+                "name": "Chemical",
+                "badge": "Current",
+                "hemodynamics": "Panavia, Superbond, Rocatec",
+                "summary": "Primer or silica."
+            }
+        ]
+    },
+    "fpd_ch44_tooth_preparation": {
+        "title": "What Each Part Resists (TP2 p637-638)",
+        "types": [
+            {
+                "name": "Occlusal rest",
+                "badge": "Support",
+                "hemodynamics": "Gingival displacement",
+                "summary": "Spoon-shaped."
+            },
+            {
+                "name": "Retentive surface",
+                "badge": "Retention",
+                "hemodynamics": "Occlusal displacement",
+                "summary": "Low height of contour."
+            },
+            {
+                "name": "Proximal wrap",
+                "badge": "Resistance",
+                "hemodynamics": "Torque",
+                "summary": "180 degrees."
+            }
+        ]
+    },
+    "fpd_ch44_bonding_failures": {
+        "title": "Causes of Failure (TPR p2617)",
+        "types": [
+            {
+                "name": "Patient selection",
+                "badge": "Case",
+                "hemodynamics": "Short, thin, malaligned",
+                "summary": "Also poor enamel."
+            },
+            {
+                "name": "Tooth preparation",
+                "badge": "Design",
+                "hemodynamics": "Under 180 degrees",
+                "summary": "No protrusive clearance."
+            },
+            {
+                "name": "Bonding",
+                "badge": "Technique",
+                "hemodynamics": "Contamination",
+                "summary": "Prolonged mixing."
+            }
+        ]
     }
 }
 
@@ -9265,6 +9369,86 @@ COMPARISON_PAIRS = [
                 "Bond optional"
             ]
         ]
+    },
+    {
+        "id": "comp_ch44_rochette_vs_maryland",
+        "title": "Rochette vs Maryland",
+        "table": [
+            [
+                "Rochette",
+                "Perforated | 1973",
+                "Resin exposed"
+            ],
+            [
+                "Maryland",
+                "Etched | 1981",
+                "Base metal only"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch44_virginia_vs_mesh",
+        "title": "Virginia vs Cast Mesh",
+        "table": [
+            [
+                "Virginia",
+                "Salt voids | Resin pattern",
+                "Thick retainer"
+            ],
+            [
+                "Cast mesh",
+                "Nylon mesh | Wax pattern",
+                "Poor adaptation"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch44_panavia_vs_superbond",
+        "title": "Panavia vs Superbond",
+        "table": [
+            [
+                "Panavia",
+                "10-MDP",
+                "Noble and base metal"
+            ],
+            [
+                "Superbond",
+                "4-META",
+                "Noble needs a special primer"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch44_anterior_vs_posterior",
+        "title": "Anterior vs Posterior Preparation",
+        "table": [
+            [
+                "Anterior",
+                "Countersink | Chamfer",
+                "0.5 mm clearance"
+            ],
+            [
+                "Posterior",
+                "Occlusal rest | Knife-edge",
+                "Clearance often not needed"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch44_rbfpd_vs_conventional",
+        "title": "Resin-Bonded vs Conventional FPD",
+        "table": [
+            [
+                "Resin-bonded",
+                "Enamel only | One tooth",
+                "Rebonding possible"
+            ],
+            [
+                "Conventional",
+                "Full preparation",
+                "Corrects alignment"
+            ]
+        ]
     }
 ]
 
@@ -10703,6 +10887,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "Coloured gel brushed inside an all-ceramic crown.",
         "diagnosis": "Hydrofluoric acid etching.",
         "viva_pearl": "15-30%; not for alumina or zirconia (TPR p2586)."
+    },
+    {
+        "id": "spot_ch44_rochette",
+        "title": "Wings With Holes",
+        "clue": "Pontic with two metal wings, each with several round holes.",
+        "diagnosis": "Rochette bridge.",
+        "viva_pearl": "First resin-bonded prosthesis, 1973; exposed resin wears (TPR p2599-2600)."
+    },
+    {
+        "id": "spot_ch44_maryland",
+        "title": "Wings With a Frosted Surface",
+        "clue": "Solid wings with a finely etched fitting surface.",
+        "diagnosis": "Maryland bridge.",
+        "viva_pearl": "Livaditis and Thompson, 1981; electrolytic etching (TPR p2600)."
+    },
+    {
+        "id": "spot_ch44_virginia",
+        "title": "Wings With Many Small Pits",
+        "clue": "Solid wings covered inside with tiny cube-like voids.",
+        "diagnosis": "Virginia bridge.",
+        "viva_pearl": "Lost salt technique, 150-250 microns, any metal (TPR p2602)."
+    },
+    {
+        "id": "spot_ch44_mesh",
+        "title": "Wings With Cross-Hatching",
+        "clue": "Net pattern on the fitting surface.",
+        "diagnosis": "Cast mesh fixed partial denture.",
+        "viva_pearl": "Nylon mesh; wax may lock the undercuts (TPR p2603)."
+    },
+    {
+        "id": "spot_ch44_countersink",
+        "title": "Flat Notches on a Lingual Surface",
+        "clue": "Incisor with three small ledges and a proximal groove.",
+        "diagnosis": "Anterior preparation with countersinks.",
+        "viva_pearl": "Vertical stops, flat-end tapering diamond (TPR p2609)."
     }
 ]
 
