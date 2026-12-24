@@ -44,7 +44,7 @@ CHAPTERS = [
 * **Long Essays:** (a) What is a major connector? Describe the different types of maxillary and mandibular major connectors. (b) Write the components of removable partial dentures and discuss major connectors. (c) Discuss the requirement of major connectors, explain the indication, contraindication, advantages, disadvantages and design features of mandibular major connectors.
 * **Short Note:** Requirements of major connector.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define major connector; (2) What is beading? (3) Minimum distance from the gingival margin in each jaw; (4) Why must a major connector be rigid? (5) Blatterfein's five steps.
 
@@ -244,7 +244,7 @@ The mandibular connector has to be **long and narrow** because of the floor of t
 
 * **Long Essays:** (a) Enumerate the various component of a removable partial denture and discuss in detail about maxillary major connectors. (b) What is a major connector? Describe the different types of maxillary and mandibular major connectors.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Palatal strap; (b) Horseshoe connector; (c) Complete palate.
 * **Brief Answers (2 Marks each):** (1) Name the maxillary major connectors; (2) Most versatile maxillary connector; (3) Minimum width of a palatal strap; (4) Connector for a large inoperable torus; (5) Why is a horseshoe not used in a distal extension?
@@ -542,7 +542,7 @@ TPR Table 21.1 lists it as **mostly avoided**."""
 * **Long Essays:** (a) Define major connectors in removable partial denture. Discuss with diagrams different mandibular major connectors. (b) Discuss the requirement of major connectors, explain the indication, contraindication, advantages, disadvantages and design features of mandibular major connectors.
 * **Short Notes:** Kennedy's bar; Linguoplate; Lingual bar; Selection of mandibular major connector.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Space needed for a lingual bar; (2) Step-back design; (3) Size of the upper bar of a Kennedy bar; (4) Two indications for a labial bar; (5) Shape of a sublingual bar.
 
@@ -790,7 +790,7 @@ A **modification of the lingual bar**, placed **deeper**: more inferiorly and po
 * **Long Essay:** Write an essay on minor connector.
 * **Short Notes:** Form and location of minor connector; Minor connector.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Finish lines; (b) Latticework versus meshwork.
 * **Brief Answers (2 Marks each):** (1) Define minor connector; (2) What is a tissue stop? (3) Which minor connector is flexible? (4) Which attachment cannot be relined? (5) Define finish line.
@@ -1034,7 +1034,7 @@ In a partial denture it is the junction of the **acrylic base** and the **metal 
 * **Long Essay:** Classify 'rests' in removable partial denture. Describe the function and topography of occlusal rest, illustrating with diagram the occlusal rest seat.
 * **Short Notes:** Functions of occlusal rest; Rest and rest seat; Occlusal rest.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define rest and rest seat; (2) Primary and secondary rests; (3) Dimensions of an occlusal rest seat; (4) Why less than 90 degrees? (5) Can a rest seat be cut in amalgam?
 
@@ -1224,7 +1224,7 @@ TP2 says in one place that the seat is prepared **only on enamel** *(p365)*, but
 
 * **Short Notes:** Canine rests; Rest and rest seat.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Cingulum rest; (b) Incisal rest.
 * **Brief Answers (2 Marks each):** (1) Why is a lingual rest preferred to an incisal rest? (2) Dimensions of an incisal rest seat; (3) Which canine suits a cingulum rest? (4) Which angle of the tooth is used with a bar clasp? (5) When are rests put on incisors?

@@ -41,7 +41,7 @@ CHAPTERS = [
 * **Essays:** Describe the methods to control saliva and soft tissue management for fixed partial denture procedure. Describe in detail the various isolation and gingival retraction techniques in FPD impression making.
 * **Short notes:** Fluid control; Tissue management in FPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Svedopter; Antisialogogues; Rubber dam in FPD.
 * **Brief Answers (2 Marks each):** (1) Two uses of high vacuum suction; (2) Dose of atropine as an antisialogogue; (3) Why is rubber dam avoided with addition silicone? (4) Contraindications of anticholinergics; (5) How does local anaesthesia reduce saliva?
@@ -226,7 +226,7 @@ The clamp and tori rows explain the textbook rules *(TPR p2106, p2112)*; the wor
 * **Essay:** Define gingival retraction. What are the various methods of gingival retraction followed in fixed partial denture work.
 * **Short notes:** Chemical methods of gingival retraction; Gingival sulcus dilatation; Gingival retraction techniques.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Copper band; Magic foam cord; Expasyl; Importance of finish line exposure.
 * **Brief Answers (2 Marks each):** (1) Define gingival displacement; (2) Four groups of methods; (3) What is a Comprecap? (4) Active agent in Expasyl; (5) Two objectives of gingival displacement."""
@@ -398,7 +398,7 @@ The full copper band impression is described in the Chapter 37 topic on special 
 * **Essay:** Define gingival retraction. What are the various methods of gingival retraction followed in fixed partial denture work.
 * **Short notes:** Retraction cords; Chemical methods of gingival retraction; Gingival retraction techniques.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Double-cord technique; Chemicals used with retraction cord; Contraindications of epinephrine cord.
 * **Brief Answers (2 Marks each):** (1) Ideal requirements of a cord; (2) Fischer's cord packer; (3) Concentration of aluminium chloride; (4) Why is a cord never red? (5) Why is the cord moistened before removal?"""
@@ -609,7 +609,7 @@ Use another agent in these patients."""
 * **Essay:** Describe in detail the various isolation and gingival retraction techniques in FPD impression making.
 * **Short notes:** Gingettage; Electrosurgery and gingival retraction; Tissue management in FPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Types of electrosurgical current; Contraindications of electrosurgery; Removal of an edentulous cuff.
 * **Brief Answers (2 Marks each):** (1) Three criteria for gingettage; (2) Who described rotary curettage? (3) Purpose of the grounding plate; (4) Speed of the electrode; (5) Sequence of strokes around a tooth."""

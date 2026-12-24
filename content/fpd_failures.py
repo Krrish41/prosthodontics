@@ -42,7 +42,7 @@ CHAPTERS = [
 * **Essay:** Classify and discuss in detail the fixed partial denture failures. (Start here; the details run through all five topics of this chapter.)
 * **Short notes:** Abutment failures; Biologic failures in FPDs.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Secondary caries under a retainer; Pulpal degeneration of an abutment; Periodontal failure of an FPD.
 * **Brief Answers (2 Marks each):** (1) Classes of FPD failure; (2) Cause of root caries; (3) Why is vitality testing difficult? (4) Karlsson's finding; (5) Order of materials for facial caries repair."""
@@ -235,7 +235,7 @@ TP2 has **no aesthetic or psychogenic** class."""
 * **Essay:** Classify and discuss in detail the fixed partial denture failures. (Second part of the biologic failures.)
 * **Short notes:** Biologic failures in FPDs; Abutment failures.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Tooth perforation and its management; Subpontic inflammation; Occlusal problems after FPD cementation; Maintenance failure.
 * **Brief Answers (2 Marks each):** (1) How is a perforation located? (2) What is superfloss? (3) Treatment of mobility from interference; (4) Symptoms of occlusal problems; (5) Four causes of maintenance failure."""
@@ -390,7 +390,7 @@ See also **FPD Occlusion IV: Occlusal Interferences & Pathogenic Occlusion**."""
 * **Essay:** Classify and discuss in detail the fixed partial denture failures. (First part of the mechanical failures.)
 * **Short notes:** Mechanical failures in FPDs; Abutment failures.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Loss of retention; Connector failure; Fracture of the abutment tooth; Retrofit technique.
 * **Brief Answers (2 Marks each):** (1) How is a loose retainer detected? (2) Causes of occlusal wear; (3) Two causes of connector failure; (4) Define retrofit; (5) Treatment of root fracture."""
@@ -582,7 +582,7 @@ TP2 on **solder joint failure**: too little width, depth or bulk, or improper so
 * **Essay:** Classify and discuss in detail the fixed partial denture failures. (Second part of the mechanical failures.)
 * **Short notes:** Mechanical failures in FPDs; All ceramic failure.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Causes of porcelain fracture in metal-ceramic restorations; Intraoral repair of fractured porcelain; Facing repair.
 * **Brief Answers (2 Marks each):** (1) Minimum angle between veneer surface and metal; (2) Harm of ultrasonic cleaning; (3) Time of hydrofluoric acid etching; (4) Is silane light cured? (5) Types of all-ceramic crown fracture."""
@@ -750,7 +750,7 @@ For the correct preparation see **Tooth Preparation VIII: All-Ceramic (Jacket) C
 * **Essay:** Classify and discuss in detail the fixed partial denture failures. (Last part: aesthetic and psychogenic failures, and removal.)
 * **Short notes:** Aesthetic failures of FPDs; Crown removers.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Methods of removing a failed FPD; Delayed aesthetic failure; Psychogenic failure.
 * **Brief Answers (2 Marks each):** (1) Types of crown remover; (2) Safest way to remove a crown; (3) Why a lingual slot in front? (4) Two causes of gingival recession round a crown; (5) Role of counselling."""

@@ -49,7 +49,7 @@ CHAPTERS = [
 
 * **Short note:** Indication, contraindication and advantages of dental implants
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define dental implant. Discuss the history, indications, contraindications, advantages and disadvantages of implants.
 * **Short Notes (5 Marks each):** History of implants; Absolute and relative contraindications; Implant-supported prosthesis versus conventional complete denture.
@@ -144,7 +144,7 @@ CHAPTERS = [
 7. Lack of operator experience
 8. Inability to restore with a prosthesis
 
-**The books differ on expectations:** TPR lists unrealistic expectations of a *conventional* denture as an indication *(p2853)*; TP2 lists unrealistic expectations of the *implant* as a contraindication *(p580)*."""
+**Answer: unrealistic expectations of the implant are a contraindication.** TPR lists unrealistic expectations of a *conventional* denture as an indication *(p2853)*; TP2 lists unrealistic expectations of the *implant* as a contraindication *(p580)*."""
             },
             {
                 "title": "6. Advantages",
@@ -246,7 +246,7 @@ CHAPTERS = [
 
 * **Short notes:** Classification of dental implants; Endosseous implant system; Indications for subperiosteal implants
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify dental implants. Describe endosteal implants in detail.
 * **Short Notes (5 Marks each):** Root form implants; Blade implants; Submerged versus nonsubmerged implants.
@@ -473,7 +473,7 @@ In TP2 *(p753-754)* a single-stage implant has its **prosthetic post in the mout
 
 * **Short note:** Osseointegration
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define osseointegration. Discuss the theories of implant-bone integration, the factors that affect it and the criteria for success.
 * **Short Notes (5 Marks each):** Fibro-osseous integration; Biointegration; Criteria for success of implants; Primary stability.
@@ -685,7 +685,7 @@ With hydroxyapatite the coating merges with the tissue, so no clear interface ca
 
 * **Short notes:** Component parts of implant restoration *(abutment, superstructure and accessories are in the next topic)*; Implant fixture; Fixture design
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Enumerate the component parts of an implant restoration and describe the fixture in detail.
 * **Short Notes (5 Marks each):** Implant threads; Surface treatment of implants; External versus internal connection.
@@ -873,7 +873,7 @@ TP2 names four main two-stage fixtures *(p581)*: titanium screw, hydroxyapatite-
 
 * **Short notes:** Component parts of implant restoration *(fixture is in the previous topic)*; Implant denture *(planning is in the topic on the completely edentulous patient)*
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify implant abutments. Describe the types of superstructure and Misch's prosthetic options.
 * **Short Notes (5 Marks each):** Implant abutments; Overdenture attachments on implants; Misch classification of prosthetic options; Gingival former; Implant analogue and impression coping.
@@ -1087,7 +1087,7 @@ TP2 names four main two-stage fixtures *(p581)*: titanium screw, hydroxyapatite-
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """**Predicted** (no past university papers in workspace; the question bank has no separate question on diagnosis):
+                "content": """**Predicted** (no past university papers available; the question bank has no separate question on diagnosis):
 
 * **Long Essay (15 Marks):** Discuss diagnosis for implant treatment, with the classification of available bone and bone density.
 * **Short Notes (5 Marks each):** Misch and Judy classification of available bone; Misch classification of bone density; Radiographs in implant dentistry; Treatment planning in poor quality bone.
@@ -1303,7 +1303,7 @@ TP2 says an OPG shows both width and height *(p580)*. TPR credits it only with *
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """**Predicted** (no past university papers in workspace; the question bank has no separate question on this part):
+                "content": """**Predicted** (no past university papers available; the question bank has no separate question on this part):
 
 * **Long Essay (15 Marks):** Enumerate the factors in preimplant assessment. Discuss implant stents and guides.
 * **Short Notes (5 Marks each):** Surgical guide; Radiographic stent; Bone mapping; A-P spread and cantilever; Interarch space in implant planning; Mandibular flexure.
@@ -1535,7 +1535,7 @@ TP2 pierces with a **needle** under anaesthesia, mainly in the **maxilla**; comp
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """**Predicted** (no past university papers in workspace; the question bank has no separate question on this part):
+                "content": """**Predicted** (no past university papers available; the question bank has no separate question on this part):
 
 * **Long Essay (15 Marks):** Discuss treatment planning for single-tooth implant replacement in the aesthetic and nonaesthetic zones.
 * **Short Notes (5 Marks each):** Emergence profile; Sinus lift; Immediate implantation; Preserving the gingival papilla; Ridge augmentation.
@@ -1700,14 +1700,14 @@ The text gives 6-8 months for graft healing *(p2956)*, the table 6-10 months *(p
             "Division A: implants wider than 4 mm, separate crowns, or a bridge on two implants (TPR p2963).",
             "Division B: narrower implants, one for each missing root, splinted, no cantilever (TPR p2965).",
             "Division C: subperiosteal implant, or nerve repositioning and augmentation; division D: graft first (TPR p2966).",
-            "The books disagree on joining implants to teeth: TPR allows it with conditions, TP2 says ideally never (TPR p2967; TP2 p584).",
+            "Joining implants to teeth is best avoided, because only the tooth moves in its ligament (TP2 p584); TPR allows it with conditions (p2967).",
             "Cement-retained restorations are the most common; screw-retained ones are retrievable (TPR p2968-2969)."
         ],
         "clinical_pearl": "If a tooth and an implant must share a bridge, lute the tooth with definitive cement. Temporary cement on the tooth is what lets it intrude.",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """**Predicted** (no past university papers in workspace; the question bank has no separate question on this part):
+                "content": """**Predicted** (no past university papers available; the question bank has no separate question on this part):
 
 * **Long Essay (15 Marks):** Discuss implant treatment planning for the partially edentulous patient.
 * **Short Notes (5 Marks each):** Connecting implants to natural teeth; Cement-retained versus screw-retained restorations; Implant planning by bone division.
@@ -1896,7 +1896,7 @@ The text gives 6-8 months for graft healing *(p2956)*, the table 6-10 months *(p
 
 * **Short note:** Implant denture
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss implant treatment options for the completely edentulous patient.
 * **Short Notes (5 Marks each):** Implant-supported overdentures; Prosthesis movement; Mandibular overdenture options OD-1 to OD-5; Misch classification of edentulous arches.
@@ -2093,7 +2093,7 @@ A five-implant plan with PM0 behaves like RP-4, although the table is titled RP-
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """**Predicted** (no past university papers in workspace; the question bank has no separate question on surgery):
+                "content": """**Predicted** (no past university papers available; the question bank has no separate question on surgery):
 
 * **Long Essay (15 Marks):** Describe the surgical placement of a two-stage endosteal root form implant.
 * **Short Notes (5 Marks each):** Implant kit; Physiodispenser; Flap designs for implant surgery; Second-stage surgery; One-stage versus two-stage surgery.
@@ -2314,7 +2314,7 @@ The gingival former stays 2-5 weeks on TPR p2910, but impressions start at 1-2 w
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """**Predicted** (no past university papers in workspace; the question bank has no separate question on this part):
+                "content": """**Predicted** (no past university papers available; the question bank has no separate question on this part):
 
 * **Long Essay (15 Marks):** Describe impression procedures for implant prostheses.
 * **Short Notes (5 Marks each):** Open tray impression; Closed tray impression; Loading of implants; Implant occlusion; Progressive bone loading.
@@ -2502,7 +2502,7 @@ The choice depends on bone density and number of implants.
 
 * **Short note:** Implant failures
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify implant failures. Discuss their causes and management.
 * **Short Notes (5 Marks each):** Maintenance of implants; Implant Quality Scale; Screw loosening; Causes of peri-implant bone loss.
@@ -2690,7 +2690,7 @@ The choice depends on bone density and number of implants.
 
 * **Short note:** Implant biomaterials
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify implant materials. Discuss titanium and hydroxyapatite in detail.
 * **Short Notes (5 Marks each):** Titanium as an implant material; Hydroxyapatite; Bioactive materials; Plasma spray coating; Polymers in implantology.
@@ -2709,7 +2709,7 @@ The choice depends on bone density and number of implants.
 * Bioactive and bioinert materials are **osteoconductive** *(TPR p3016)*.
 * The most used nonmetallic implants are oxidic, carbonitic or graphitic oxide-like materials *(TPR p3016)*.
 
-The books differ on bonding: TPR gives bioinert metals a chemical bond *(p3016)*; TP2 says metals have **no chemical bonding**, only mechanical retention *(p747)*."""
+**Answer:** titanium holds by **osseointegration and mechanical interlock**; true chemical bonding belongs to bioactive ceramics. TPR gives bioinert metals a chemical bond *(p3016)*; TP2 says metals have **no chemical bonding**, only mechanical retention *(p747)*."""
             },
             {
                 "title": "3. Classification by Material",

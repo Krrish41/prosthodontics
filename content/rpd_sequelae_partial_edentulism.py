@@ -40,7 +40,7 @@ CHAPTERS = [
 * **Long Essay:** Discuss in detail the sequelae of tooth loss or partial edentulism.
 * **Short Note:** Classify supraerupted teeth (see the next topic).
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Effect of tooth loss on speech; (b) Loss of masticatory efficiency; (c) Loss of vertical dimension after loss of posterior teeth; (d) Mandibular deviation.
 * **Brief Answers (2 Marks each):** (1) Define edentulism; (2) Which sounds are affected by anterior tooth loss? (3) What is masticatory efficiency? (4) What is combination syndrome? (5) Why is the ridge uneven in a partially edentulous arch?
@@ -216,7 +216,7 @@ Specific destructive changes in patients with a **maxillary complete denture** a
 
 * **Short Note:** Classify supraerupted teeth.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Tipped molars and their effect on RPD design; (b) Management of supraerupted teeth.
 * **Brief Answers (2 Marks each):** (1) Direction of tilt of upper and lower molars; (2) What is Class IV(E)? (3) What is Class IV(O)? (4) What is enameloplasty used for? (5) Which major connector is obstructed by a tipped lower molar?"""

@@ -51,7 +51,7 @@ CHAPTERS = [
 
 The second half of that essay, evaluation of the abutment, is in the Chapter 33 topic on abutment selection.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define tooth preparation; (2) Two ways to protect the adjacent tooth; (3) Two causes of pulpal damage; (4) What did De Van state? (5) How far should the finish line be from the alveolar crest?"""
             },
@@ -239,7 +239,7 @@ If a deep proximal finish line would need **extensive bone removal** between the
 * **Essay:** Discuss various marginal preparations on abutments in crown and bridge restoration. Give the indication, significance, merits and demerits of each.
 * **Short Notes:** Finishing lines of prepared teeth; Marginal integrity; Gingival finish lines; Cervical finish lines in tooth preparation.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Margin versus finish line; (2) Four indications of a subgingival margin; (3) What is lipping? (4) Acceptable marginal gap; (5) Advantages of a bevel."""
             },
@@ -480,7 +480,7 @@ The error has a **horizontal** and a **vertical** part. They show whether the ma
 
 For the essays, begin with the table of principles in the first topic, and add structural durability from the next topic.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define retention form; (2) Define resistance form; (3) Primary and secondary retention; (4) Optimum taper; (5) How is an undercut seen in the mouth?"""
             },
@@ -720,7 +720,7 @@ Resistance depends on the cement's **compressive strength and modulus of elastic
 
 Structural durability is also the third part of the essays on biomechanical principles *(TPR p3164)*.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Rotary instruments used in tooth preparation; Occlusal reduction.
 * **Brief Answers (2 Marks each):** (1) Occlusal clearance for metal-ceramic; (2) Which are the functional cusps? (3) Name the five instruments of a standard kit; (4) Uses of an end-cutting diamond; (5) Results of inadequate axial reduction."""
@@ -926,7 +926,7 @@ Cut enough in the **interproximal and furcation** areas. Periodontal disease oft
                 "title": "1. Likely Exam Questions",
                 "content": """The question bank has no separate question on the all-metal crown. It supports the short notes on **depth orienting groove**, **functional cusp bevel** and **comparison between full veneer and partial veneer crown** *(TPR p3166)*. The metal-ceramic molar question uses the same occlusal and lingual steps.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Give the indications and contraindications of complete crowns. Describe the preparation of a mandibular molar for an all-metal crown.
 * **Short Notes (5 Marks each):** Seating groove; Putty index; Proximal reduction.
@@ -1135,7 +1135,7 @@ Cut enough in the **interproximal and furcation** areas. Periodontal disease oft
 * **Essay:** Describe in detail the procedure of preparing vital teeth to receive a metal ceramic retainer.
 * **Short Notes:** Facial veneers in full crown; Advantages of porcelain fused to metal crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Wing preparation; Two-plane labial reduction; Putty index.
 * **Brief Answers (2 Marks each):** (1) Depth of incisal reduction; (2) Diamond used on the labial surface; (3) Finish lines used; (4) Why is a wing formed? (5) Which wax checks the lingual clearance?"""
@@ -1315,7 +1315,7 @@ Disadvantages, and more on the material, are in the next topic and in the Chapte
 
 The books describe the steps on a **maxillary premolar**. Section 8 shows how to apply them to a molar.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Shoulder with bevel; Two-plane facial reduction.
 * **Brief Answers (2 Marks each):** (1) Teeth on which it is used; (2) Facial depth for base and noble metal; (3) Width of the gingival bevel; (4) When is no wing made? (5) Two disadvantages."""
@@ -1503,7 +1503,7 @@ The rules for cusps, bevel and finish lines are from the books *(TPR p1960; TP2 
 
 The classification of retainers is in the Chapter 32 topic on retainers.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Half-moon fracture; Radial shoulder.
 * **Brief Answers (2 Marks each):** (1) Labial depth; (2) Finish lines for all-ceramic crowns; (3) Two contraindications; (4) Use of a No. 6 round bur; (5) Wax thickness for the clearance check."""
@@ -1688,7 +1688,7 @@ The classification of retainers is in the Chapter 32 topic on retainers.
 
 The comparison with full veneer crowns is in the next topic.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define partial veneer crown; (2) Three-quarter versus four-fifth crown; (3) Purpose of a flare; (4) Which groove is cut first? (5) Width of the buccal bevel."""
             },
@@ -1894,7 +1894,7 @@ Axial: fine chamfer diamond or torpedo bur. Occlusal: flat-end tapering fissure 
 * **Short Notes:** Comparison between full veneer and partial veneer crown; Types of partial crowns.
 * This topic also completes the essay on partial veneer crowns and their advantages and disadvantages **over other types of retainers**.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Seven-eighths crown; Reverse three-quarter crown; Proximal half crown.
 * **Brief Answers (2 Marks each):** (1) When are boxes preferred to grooves? (2) Which surface does a reverse three-quarter crown leave? (3) Function of a countersink; (4) Where are the grooves of a seven-eighths crown? (5) Contraindication of a proximal half crown."""
@@ -2062,7 +2062,7 @@ Its place among other solutions for a tilted molar is in the Chapter 33 topic on
 
 * **Essay:** Define partial veneer crown. Write in detail step-by-step preparation of maxillary canine to receive 3/4 crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Path of insertion of an anterior three-quarter crown; Incisal offset; Avoiding metal display.
 * **Brief Answers (2 Marks each):** (1) Depth of incisal reduction; (2) Offset in canine and incisor; (3) What breaks the contact? (4) Use of a contrabevel; (5) Two ways to gain retention with a short lingual wall."""
@@ -2255,7 +2255,7 @@ Its place among other solutions for a tilted molar is in the Chapter 33 topic on
                 "title": "1. Likely Exam Questions",
                 "content": """The question bank has no separate question on pinledges. It supports the short note on **types of partial crowns** and the essays on partial veneer crowns *(TPR p3164-3166)*.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define pinledge. Give its indications, contraindications and designs, and describe the conventional preparation on a maxillary central incisor.
 * **Short Notes (5 Marks each):** Pin-modified three-quarter crown; Preparation of pinholes; Pinledge with proximal groove.

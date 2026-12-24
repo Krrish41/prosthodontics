@@ -40,7 +40,7 @@ CHAPTERS = [
 * **Essay:** Define overdentures. Describe advantages, disadvantages and treatment planning of tooth supported overdenture. *(Treatment planning is in the second topic.)*
 * **Short notes:** Tooth supported over dentures; Overdentures; Rationale for overdenture; Proprioception
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Indications and contraindications of overdentures; Overdenture as preventive prosthodontics.
 * **Brief Answers (2 Marks each):** (1) Define overdenture; (2) Synonyms; (3) Why is it reversible? (4) Why does it need more space? (5) Two requirements of an overdenture."""
@@ -255,7 +255,7 @@ TP2 adds *(p279-280)*
 * **Essay (planning part):** Describe the treatment planning of tooth supported overdenture.
 * **Short note:** Abutment selection for tooth-supported overdentures
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss selection and preparation of abutments for a tooth-supported overdenture. Outline the clinical steps.
 * **Short Notes (5 Marks each):** Immediate overdenture; Periodontal requirements of overdenture abutments; Maintenance of overdenture abutments.
@@ -455,7 +455,7 @@ General immediate denture steps are in the complete denture topics of Chapter 17
 * Classification of tooth supported overdentures
 * Stud attachments
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify tooth-supported overdentures. Describe copings and stud attachments.
 * **Short Notes (5 Marks each):** Telescopic crown; Dome-shaped coping; Intraradicular attachments; Bare root overdenture.
@@ -670,7 +670,7 @@ General immediate denture steps are in the complete denture topics of Chapter 17
 * Hader bar
 * Dolder bar
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe bar and magnetic attachments used with overdentures.
 * **Short Notes (5 Marks each):** Magnets in prosthodontics; Bar joint versus bar unit; Resiliency of a bar.

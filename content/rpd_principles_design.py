@@ -29,7 +29,7 @@ CHAPTERS = [
             "Distal extension denture: class I lever. Indirect retention: class II lever. Class III lever: not seen (TPR p1390-1391; TP2 p402-403).",
             "Three fulcrum lines: horizontal, sagittal and vertical (TPR p1392-1396).",
             "Rotation is greatest around the horizontal line (TPR p1393).",
-            "TPR calls that movement not the most damaging; TP2 calls it the most deleterious. Quote both (TPR p1393; TP2 p403).",
+            "That movement is the greatest; it harms most when the ridge is poorly supported (TPR p1393; TP2 p403).",
             "Periodontal fibres resist vertical forces better than horizontal ones (TPR p1393).",
             "Class III dentures rarely receive rotational stress, because there is no fulcrum line (TP2 p401)."
         ],
@@ -42,7 +42,7 @@ CHAPTERS = [
 * **Long Essay:** Discuss the various biomechanical considerations in designing a RPD.
 * **Short Notes:** Fulcrum axis and its importance in RPD design; Problems of Kennedy class I and class II partial dentures.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define lever; (2) Name six simple machines; (3) Which lever is a distal extension denture? (4) Name three fulcrum lines; (5) What is the neutral zone?
 
@@ -159,7 +159,9 @@ It happens when these surfaces are **incorrectly prepared**.
 
 TP2 runs the sagittal line back to the **retromolar pad**, and says it also has severe effects on the soft tissues.
 
-### Where the two books differ
+### How damaging is it?
+
+**Answer:** it is the **greatest** movement; it damages most when the base is poorly supported and the clasp grips rigidly.
 
 * **TPR** *(p1393)*: movement around the horizontal line is the **greatest but not the most damaging**, because it loads the abutments vertically.
 * **TP2** *(p403)*: forces across this line produce the **most deleterious effect** on the tissues and abutments."""
@@ -283,7 +285,7 @@ The pairing of points 3 to 5 with each line is **extra**: the books describe eac
 * **Long Essay (part of):** Discuss the various biomechanical considerations in designing a RPD.
 * **Short Notes:** Factors affecting support in distal extension situation; Requirements of clasp design.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Discuss the factors that influence the magnitude of stress transmitted to the abutment teeth.
 * **Brief Answers (2 Marks each):** (1) Effect of clasp length; (2) Ideal area for occlusal load; (3) Chrome vs gold clasp; (4) Support from a flabby ridge; (5) Ideal thickness of mucosa."""
@@ -495,7 +497,7 @@ The impression methods are described in Chapter 26."""
 
 The definition of **direct retainer**, the clasp assembly and the types of clasp are in the **Direct Retainers** topics (Chapter 21). This topic adds how the clasp is used to control stress.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Quadrilateral configuration; (2) Why avoid a simple circlet in distal extension? (3) Fixed splinting; (4) Adhesion vs cohesion; (5) Disadvantage of a mesial rest.
 
@@ -748,7 +750,7 @@ It may **weaken the strong tooth**. TPR: never join an **extremely weak** tooth 
 * **Long Essay:** Discuss direct and indirect retention in RPD.
 * **Short Note:** Principles of indirect retention.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** How is stress on the abutment controlled by the design of the components?
 * **Brief Answers (2 Marks each):** (1) L-beam principle; (2) Indirect retainer in Class IV; (3) Extent of a distal extension base; (4) Shape of the rest seat in Class I; (5) Role of a lingual plate.
@@ -968,7 +970,7 @@ Rest forms are in Chapter 21. Rest seat preparation is in Chapter 25."""
 
 For essay (b), the indications are in the topic **Removable Partial Dentures II: Indications & Contraindications** (Chapter 18).
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Who gave the principles of design? (2) Two types of stress breaker; (3) Two hinge attachments; (4) What is physiologic basing? (5) Broad stress distribution.
 
@@ -1213,7 +1215,7 @@ The example "split lingual plate or bar" is **extra**; the books only name the s
 * **Long Essay (part of):** Discuss in detail the principles and philosophies of designing a cast partial denture.
 * **Short Note:** Problems of Kennedy class I and class II partial dentures.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essays (15 Marks):** (a) Discuss the design considerations for each Kennedy class. (b) Describe the step-by-step procedure of designing a cast partial denture on the diagnostic cast.
 * **Short Notes (5 Marks each):** Colour coding; Design of Kennedy Class IV.
@@ -1242,7 +1244,9 @@ The example "split lingual plate or bar" is **extra**; the books only name the s
 
 **Connectors** must meet all their requirements. TP2: a **lingual plate** may be given.
 
-### Where the two books differ
+### Retention in perspective
+
+**Answer:** support and stability first, then just enough retention; **one clasp assembly on each side**.
 
 * **TPR**: "Retention should not be the prime objective." **TP2** calls direct retention "very important", because the undercut decides the clasp.
 * **TP2** prints "two clasps on each terminal abutment" for Class I. TPR gives **one** assembly on each. The bilateral configuration in TP2 itself *(p407)* has **two clasps in all**, so take one on each side."""

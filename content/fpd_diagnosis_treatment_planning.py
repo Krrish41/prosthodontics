@@ -43,7 +43,7 @@ CHAPTERS = [
 
 * **Short Notes:** Importance of radiographs in FPD; Diagnostic cast and its importance in FPDs.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the diagnosis of a patient for a fixed partial denture.
 * **Short Notes (5 Marks each):** Medical history in fixed prosthodontics; Chief complaint; Intraoral examination for an FPD.
@@ -245,7 +245,7 @@ Assess it with **House's classification** (see the Chapter 2 topic).
 
 * **Short Note:** Interocclusal check records.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the mounting of diagnostic casts for a fixed partial denture.
 * **Short Notes (5 Marks each):** Materials for interocclusal records; Anterior deprogramming jig; Custom anterior guidance; Selection of an articulator for FPD.
@@ -507,7 +507,7 @@ Assess it with **House's classification** (see the Chapter 2 topic).
                 "title": "1. Likely Exam Questions",
                 "content": """The question bank has no separate question on this part. It supports the essay on indications and contraindications of an FPD *(TPR p3162)*.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss treatment planning for a fixed partial denture.
 * **Short Notes (5 Marks each):** Indications of implant-supported FPD; Selection of material for FPD; Treatment of ridge defects; Sequence of mouth preparation; Occlusal correction before FPD.
@@ -743,7 +743,7 @@ Individual procedures are described in the Chapter 25 topics.
 
 The definition, indications and contraindications of an FPD are in the Chapter 31 topic *(TPR p1704, p1710-1712)*.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Crown-root ratio; Mobility of an abutment; Johnston's factors.
 * **Brief Answers (2 Marks each):** (1) Ideal crown-root ratio; (2) Who gave root surface area values? (3) Why not a pulp-capped tooth? (4) Best root form; (5) Tylman's statement."""
@@ -994,7 +994,7 @@ The four groups are only a memory aid (extra); the book gives one list."""
 
 * **Short Note:** Double abutments.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the biomechanical considerations in the design of an FPD.
 * **Short Notes (5 Marks each):** Span length and flexure; Canine replacement FPD; Arch form in FPD; Secondary abutment.
@@ -1181,7 +1181,7 @@ The grooves improve the **resistance and structural durability** of the retainer
 
 * **Short Notes:** Pier abutment and its significance; Cantilever bridge.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the special abutment problems in FPD and their management.
 * **Short Notes (5 Marks each):** Nonrigid connector in a pier abutment; Requirements of a cantilever abutment.
@@ -1366,7 +1366,7 @@ A pier is also called an **intermediate abutment** *(TPR p1864)*."""
 
 * **Short Notes:** Tilted molar abutment; Telescopic crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the management of a tilted molar abutment.
 * **Short Notes (5 Marks each):** Proximal half crown; Pin-retained restorations; Central core; Extensively damaged abutments.

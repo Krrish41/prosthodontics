@@ -44,7 +44,7 @@ CHAPTERS = [
 * **Long Essays:** (a) Define surveyor. What are the principles of surveying. Draw the diagram of surveyor and list out its uses. (b) Define surveyor. Write parts and explain the uses of surveyor. (c) Write in brief the importance of dental cast surveyor in designing biologically acceptable removable partial denture.
 * **Short Notes:** Surveyor; Surveyor draw figure and mark parts; Undercut gauge and their application in surveying.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define surveying; (2) Name three types of surveyor; (3) What is the analysing rod? (4) Sizes of undercut gauge; (5) Who first used a surveyor?
 
@@ -276,7 +276,7 @@ A **0.010 inch** undercut is ideal for chrome alloys. Gold and wrought alloys ca
 * **Long Essays:** (a) What is a surveyor? Mention its uses and describe step-by-step procedure of surveying a diagnostic cast. (b) Discuss in detail how surveyor is utilized in selecting the path of insertion and removable of RPD. Add a note on tripoding.
 * **Short Note:** Tripodisation.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define tripoding; (2) What is zero tilt? (3) What is an anterior tilt? (4) Name the two methods of tripoding; (5) Landmarks used to transfer tripod marks.
 
@@ -508,7 +508,7 @@ TP2 also gives scribing a vertical line on the base as an alternative to tripodi
 * **Long Essay:** Discuss in detail how surveyor is utilized in selecting the path of insertion and removable of RPD. Add a note on tripoding.
 * **Short Notes:** Path of insertion in RPD; Factors influencing the path of insertion on removable prosthesis.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define path of insertion; (2) Why does Class I have multiple paths? (3) Name the factors; (4) What is a gum fit denture? (5) Interferences in the mandible.
 
@@ -724,7 +724,7 @@ Guiding planes have their own topic, **Surveying IV**."""
 
 * **Short Note:** Guide planes.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define guiding planes; (2) Dimensions of a guiding plane; (3) What is a proximal plate? (4) Four functions of guiding planes; (5) Advantages of guiding planes on anterior teeth.
 
@@ -885,7 +885,7 @@ This is done during **prosthetic mouth preparation**. The clinical procedure is 
 
 * **Short Notes:** Survey lines; Near zone and far zone.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay:** Define survey line. Describe Blatterfein's classification and the clasps used for each.
 * **Brief Answers (2 Marks each):** (1) Define survey line; (2) Define height of contour; (3) What is the near zone? (4) Clasp for a high survey line; (5) Which survey line is most desirable?
@@ -938,7 +938,7 @@ TP2 applies this to both the **buccal and lingual** surfaces. It also calls the 
 | **High** | **Occlusal** third in both | **Occlusal** third in both |
 | **Low** | **Gingival** third in both | Closer to the **cervical** third in both |
 
-**The books differ only on the medium line.** TPR's line is one third lower than TP2's. Give the version of the book you quote."""
+**The books differ only on the medium line.** TPR's line is one third lower than TP2's. **Answer: from the occlusal third near the rest to the middle third**, the usual medium line."""
             },
             {
                 "title": "5. Each Line: Where It Occurs & Its Clasp",
@@ -1079,7 +1079,7 @@ The **depth** of the undercut then guides the **alloy**. A deeper undercut needs
 * **Short Note:** Block out.
 * This topic also completes the long essays on the **uses of a surveyor**.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes:** Survey of the master cast; Relief; Internal rest; Placing an internal attachment.
 * **Brief Answers (2 Marks each):** (1) Define block out; (2) Define relief; (3) Types of block out; (4) Areas of parallel block out; (5) Two differences between block out and relief.

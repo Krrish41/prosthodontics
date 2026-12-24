@@ -36,7 +36,7 @@ CHAPTERS = [
                 "title": "1. Likely Exam Questions",
                 "content": """**From the textbook's question bank** (TPR p3159; not a past university paper): Chapter 28 has two short notes, "Postinsertion problems in cast RPDs" and "Adjusting clasps in RPD". They are answered in topics III and II of this chapter.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Describe the procedure for insertion of a removable partial denture.
 * **Short Notes (5 Marks each):** Objectives of the insertion appointment; Pressure indicating paste; Checking border extension of a partial denture.
@@ -225,7 +225,7 @@ All posterior borders are **well rounded**. The flange is made **thin** only her
 
 * **Short Note:** Adjusting clasps in RPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Discuss occlusal correction during insertion of a removable partial denture.
 * **Short Notes (5 Marks each):** Remount procedure for a partial denture; Occlusal indicator wax; Criteria for choosing the intact arch.
@@ -425,7 +425,7 @@ All posterior borders are **well rounded**. The flange is made **thin** only her
 
 * **Short Note:** Postinsertion problems in cast RPDs.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Discuss postinsertion problems of removable partial dentures and their management.
 * **Short Notes (5 Marks each):** Instructions to a partial denture patient; Cheek and tongue biting; Gagging with a partial denture; Recall and maintenance.

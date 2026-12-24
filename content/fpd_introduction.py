@@ -44,7 +44,7 @@ CHAPTERS = [
 * **Short Notes:** Contraindication for FPDs; Indications for FPDs.
 * **Essay, listed under Chapter 33:** Define fixed partial denture. Enumerate the indications and contraindications for its use and give an account of the factors affecting the selection of abutment teeth. This topic answers the first two parts. Abutment selection belongs to Chapter 33.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define fixed partial denture. Discuss its indications, contraindications, advantages and disadvantages.
 * **Short Notes (5 Marks each):** Crown; Laminate veneer; Inlay and onlay.
@@ -258,7 +258,7 @@ The components are described in full in the Chapter 32 topics.
 * **Essay, Chapter 32 list:** Describe the method of classifying fixed bridge. Explain the various design of pontics and their indications in bridges. (Pontics are in the Chapter 32 topics.)
 * **Essay, Chapter 32 list:** Name various types of bridges. Diagrammatically name the parts of bridge. Classify retainers. Discuss in detail about radicular retainers. (The first part is answered here.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify fixed partial dentures and describe each type with examples.
 * **Brief Answers (2 Marks each):** (1) Short-span and long-span FPD; (2) What is Division III? (3) Requirements of an ideal classification; (4) Microretention; (5) Combination-supported FPD."""
@@ -373,7 +373,7 @@ Criteria 2 and 3 are described in the topics on designs, criterion 4 in the topi
 | **Torque** | Minimal, so it is the ideal FPD *(TP2)* | High; the **weaker abutment** suffers most *(TP2)* |
 | **Example** | First molar replacement | Canine-to-canine |
 
-**The books differ:** a bridge replacing two teeth is short span in TPR, but may be called long span in TP2.
+**Answer:** judge the span by Ante's law and the length, not only the count. A bridge replacing two teeth is short span in TPR, but may be called long span in TP2.
 
 ### Reducing torque in a long span *(TP2 p628)*
 
@@ -489,7 +489,7 @@ The implant types are described in Chapter 49."""
 * **Short Note:** Spring cantilever bridges.
 * **Essay, Chapter 32 list:** Name various types of bridges.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify fixed partial dentures by type of connector. Compare fixed-fixed and fixed-movable designs.
 * **Short Notes (5 Marks each):** Cantilever FPD; Fixed-movable FPD; Fixed-fixed FPD.
@@ -520,7 +520,9 @@ Selection of cantilever cases is discussed in Chapter 33."""
                 "title": "4. Spring Cantilever FPD",
                 "content": """**Definition:** the abutment is **not adjacent** to the space, and the pontic is supported from one side only *(TPR p1715)*. A posterior abutment replaces an **anterior** tooth, and a **bar (loop connector)** joins the two.
 
-### Where the books differ
+### The two descriptions side by side
+
+**Answer:** a long **resilient** palatal bar carries **one** pontic from a pair of splinted premolars or a single molar.
 
 | Point | TPR *(p1715)* | TP2 *(p623-624)* |
 | :--- | :--- | :--- |
@@ -683,7 +685,7 @@ The bar is **closely adapted** to the palatal soft tissue and runs over it, so t
 
 * **Short Note:** Fixed removable bridges.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Describe the Andrews bridge system: components, indications, biomechanics and advantages.
 * **Brief Answers (2 Marks each):** (1) Who developed the Andrews bridge? (2) Shape of the bar and why; (3) Why is a conventional FPD poor in severe ridge loss? (4) How is a removable bridge taken out by the dentist? (5) Other methods to hide a ridge defect."""
@@ -823,7 +825,7 @@ When **few teeth remain**, all of them are prepared for copings and one removabl
 * **Short Note:** Classifications of FPDs (the material group is given here).
 * **Essay, Chapter 32 list:** Name various types of bridges.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify fixed partial dentures by material and discuss the advantages and disadvantages of each.
 * **Short Notes (5 Marks each):** Metal-ceramic FPD; All-ceramic FPD; Resin facings; Fibre-reinforced composite bridge.
@@ -952,7 +954,7 @@ Laminate veneers are described in Chapter 46."""
 5. Finish and polish.
 6. Cement. The fibre projects and **fits into the grooves** of the prepared teeth.
 
-**The books differ on use:** TPR *(p1722)* treats FRC as provisional only. TP2 *(p631)* describes it as a bridge in its own right and lists it as a permanent splint *(p630)*."""
+**Answer:** mainly **provisional or long-term temporary**. TPR *(p1722)* treats FRC as provisional only. TP2 *(p631)* describes it as a bridge in its own right and lists it as a permanent splint *(p630)*."""
             },
             {
                 "title": "9. High-Yield Viva Pearls & Rapid Review",
@@ -1032,7 +1034,7 @@ Laminate veneers are described in Chapter 46."""
                 "title": "1. Likely Exam Questions",
                 "content": """**From the textbook's question bank** (TPR p3160; not a past university paper): only "Classifications of FPDs" touches this topic; the duration group is given here.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Discuss fixed splints: principle, purposes, classification and telescopic copings.
 * **Short Notes (5 Marks each):** Long-term temporary FPD; Cross-arch splinting; Telescopic copings in splints; Temporary splints.

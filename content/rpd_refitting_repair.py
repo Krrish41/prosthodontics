@@ -36,7 +36,7 @@ CHAPTERS = [
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """**From the textbook's question bank** (TPR p3159; not a past university paper): Chapter 29 has two short notes, "Rebasing of removal partial denture" and "Repair of RPD" (printed so). They are answered in topics II and III of this chapter.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Discuss relining of a removable partial denture.
 * **Short Notes (5 Marks each):** Assessing the need to reline; Chairside reline; Laboratory reline; Choice of impression material for a reline.
@@ -249,7 +249,7 @@ So mandibular class I and II are refitted **routinely**. Inform the patient at t
 
 * **Short Note:** Rebasing of removal partial denture (printed so).
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Reconstruction of a partial denture; Differentiate relining, rebasing and reconstruction.
 * **Brief Answers (2 Marks each):** (1) Define rebasing; (2) Three indications for rebasing; (3) Why a butt joint? (4) Indications for reconstruction; (5) How is resin removed from the framework?
@@ -416,7 +416,7 @@ Neither book quotes a glossary definition of reconstruction. In it, the **entire
 
 * **Short Note:** Repair of RPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify repairs of a removable partial denture. Describe the repair of the denture base, teeth and metal parts.
 * **Short Notes (5 Marks each):** Repair of a fractured base; Repair of a clasp; Adding teeth to a partial denture; Crown under an existing partial denture.

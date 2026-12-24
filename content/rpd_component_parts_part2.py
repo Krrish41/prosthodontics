@@ -46,7 +46,7 @@ CHAPTERS = [
 * **Long Essays:** (a) Define a clasp. Describe the parts of clasps. Illustrate with diagram about the various configurations of clasps and their relevance to survey lines. (b) Write the components of cast partial denture and write in detail about direct retainers. (c) Define and classify direct retainers. List the differences between occlusal approaching and gingival approaching clasps. Explain in detail combination clasps.
 * **Short Notes:** Clasp assembly; Reciprocal arm; Compare retentive and reciprocal arm in removable partial dentures; Direct retainers.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define direct retainer; (2) Define clasp assembly; (3) What is the height of contour? (4) State Prothero's cone theory; (5) Functions of the reciprocal arm.
 
@@ -93,7 +93,7 @@ CHAPTERS = [
 | **Extracoronal (clasps)** | **Manufactured** retainers (Dalbo); **custom-made** retainers: occlusally approaching (circumferential, or Aker's) and gingivally approaching (bar, or Roach's) |
 | **Intracoronal (attachments)** | Internal, external, stud, bar and special attachments |
 
-**Where the books differ:** TPR puts prefabricated external attachments in the **extracoronal** group. TP2 lists external, stud and bar attachments under **intracoronal**, although it also names Dalbo as an extracoronal manufactured retainer.
+**Answer:** external, stud and bar attachments are **extracoronal**. TPR puts prefabricated external attachments in the **extracoronal** group. TP2 lists external, stud and bar attachments under **intracoronal**, although it also names Dalbo as an extracoronal manufactured retainer.
 
 A denture held by clasps is a **clasp retained partial denture**. This separates it from an **attachment retained partial denture** *(TPR p1209)*. The clasp is the **most commonly used** extracoronal direct retainer.
 
@@ -311,7 +311,7 @@ This is a question bank short note. Neither book gives a separate list in this c
 * **Long Essay:** Define, classify and describe the commonly used clasps in RPD. *(Use this topic for the requirements.)*
 * **Short Notes:** Direct retainers; Cast clasp vs wrought clasp.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Functional requirements of a clasp; (b) Factors affecting the retention of a clasp; (c) Reciprocation and encirclement.
 * **Brief Answers (2 Marks each):** (1) Define passivity; (2) Undercut for a chrome alloy clasp; (3) Angle of gingival convergence; (4) Broken contact; (5) Why is a round clasp more flexible?
@@ -548,7 +548,7 @@ Encirclement also stops the **tooth from moving out** of the clasp during functi
 * **Long Essays:** (a) Write in detail about various modifications of circumferential clasps and add a note on intracoronal direct retainers. (b) Define, classify and describe the commonly used clasps in RPD.
 * **Short Notes:** Embrasure clasps; Rules for using ring clasp; Akers' clasp with diagram; Occlusally approaching clasp.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Why is a simple circlet not used in a distal extension? (2) Indication for a ring clasp; (3) Two disadvantages of a reverse circlet; (4) What is an onlay clasp? (5) Name the types of cast circumferential clasps.
 
@@ -816,7 +816,7 @@ TP2 also describes it for a **distal** space with a **distolingual** undercut an
 * **Long Essay:** Define and classify direct retainers. List the differences between occlusal approaching and gingival approaching clasps. Explain in detail combination clasps.
 * **Short Notes:** Bar clasp/gingivally approaching clasp; Combination clasps; I-bar clasps; Types of bar clasps; Occlusally approaching clasp.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define combination clasp; (2) Contraindications of a bar clasp; (3) What is clasping for convenience? (4) When is a Y clasp used? (5) Push and pull type retention.
 
@@ -858,7 +858,7 @@ TP2 adds use on **maxillary canines and premolars** for aesthetics, and in **dee
 2. Easily **distorted** by careless handling. TP2: also breaks easily.
 3. Poor **horizontal stabilization**.
 
-**Source conflict:** TP2 *(p382)* says a cast circumferential clasp cannot be used when the undercut is **adjacent** to the edentulous space, and uses a combination clasp there. TPR says the combination clasp is for the **mesiobuccal** undercut, which is **away** from a distal space. TP2 agrees with TPR elsewhere: only a round clasp can engage an undercut away from the base *(p377)*, and a cast clasp must never engage the mesiobuccal undercut of a distal extension abutment *(p379)*. Answer **mesiobuccal**."""
+**Answer: the mesiobuccal undercut.** TP2 *(p382)* says a cast circumferential clasp cannot be used when the undercut is **adjacent** to the edentulous space, and uses a combination clasp there. TPR says the combination clasp is for the **mesiobuccal** undercut, which is **away** from a distal space. TP2 agrees with TPR elsewhere: only a round clasp can engage an undercut away from the base *(p377)*, and a cast clasp must never engage the mesiobuccal undercut of a distal extension abutment *(p379)*."""
             },
             {
                 "title": "3. Bar Clasp: Form & Retention",
@@ -1080,7 +1080,7 @@ A modified I clasp introduced by **Kratochvil**. It has a **mesial rest**, an **
 
 * **Long Essay:** Write in detail about various modifications of circumferential clasps and add a note on intracoronal direct retainers.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Precision attachments; (b) Contraindications of intracoronal retainers; (c) Stud attachments.
 * **Brief Answers (2 Marks each):** (1) Matrix and patrix; (2) Who developed the internal attachment? (3) Two examples of internal attachments; (4) Zest anchor; (5) Dolder and Hader are examples of what?
@@ -1307,7 +1307,7 @@ The lingual arm comes from the major connector. An **incomplete cut** separates 
 
 * **Short Notes:** Role of indirect retainers and types used; Indirect retainer.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define indirect retainer. Discuss its principle, the factors that influence its effectiveness, its functions and types.
 * **Brief Answers (2 Marks each):** (1) Define fulcrum line; (2) Position in Class I; (3) What is a lug seat? (4) How does an indirect retainer show the need for relining? (5) Rugae support.
@@ -1428,7 +1428,7 @@ In a distal extension denture, an occlusal rest placed in front is the second su
                 "content": """### Continuous bar retainer and linguoplate *(TPR p1267-1268; TP2 p395)*
 
 * The **terminal rests** at each end are the indirect retainers. The connector itself is not, because it lies on **unprepared lingual inclines**.
-* **Height in a distal extension:** TPR says **never above the middle third** of the anterior teeth, to avoid orthodontic movement. TP2's text says **just above the middle third**, for the same reason, and its Fig 18.217 says **more than two-thirds** of the tooth surface. The books conflict. TPR's limit is the safer answer, and matches the aim both books give.
+* **Height in a distal extension:** TPR says **never above the middle third** of the anterior teeth, to avoid orthodontic movement. TP2's text says **just above the middle third**, for the same reason, and its Fig 18.217 says **more than two-thirds** of the tooth surface. **Answer: not above the middle third**, which meets the aim both books give.
 
 ### Modification areas *(TPR p1268-1269; TP2 p395-396)*
 
@@ -1552,7 +1552,7 @@ In a distal extension denture, an occlusal rest placed in front is the second su
 
 * **Short Note:** Types of dentures bases for removable partial dentures.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Ideal requirements of a denture base; (b) Metal denture base.
 * **Brief Answers (2 Marks each):** (1) Define denture base; (2) Functions of the denture base; (3) Why acrylic for a distal extension? (4) Two disadvantages of a metal base; (5) Least thickness of acrylic.
@@ -1648,7 +1648,7 @@ In a distal extension denture, an occlusal rest placed in front is the second su
 4. **Less aesthetic.**
 5. Cannot support the lips and cheeks or replace lost bone *(TPR)*.
 
-**The books conflict on two points.** TP2 lists **restoration of facial contours** as an advantage of the metal base. TPR says it **cannot** support lips and cheeks. TP2 also gives **thinner metal bases** for severe ridge resorption, while TPR says metal cannot make up for lost bone."""
+**Answers: metal bases cannot restore facial contour, and severe resorption needs acrylic.** TP2 lists **restoration of facial contours** as an advantage of the metal base. TPR says it **cannot** support lips and cheeks. TP2 also gives **thinner metal bases** for severe ridge resorption, while TPR says metal cannot make up for lost bone."""
             },
             {
                 "title": "6. Acrylic vs Metal, and Errors",
@@ -1740,7 +1740,7 @@ In a distal extension denture, an occlusal rest placed in front is the second su
 
 * **Short Notes:** Artificial teeth for removable partial dentures; Tube teeth.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Reinforced acrylic pontics; (b) Facings; (c) Metal pontics.
 * **Brief Answers (2 Marks each):** (1) Define tube teeth; (2) What are diatoric holes? (3) When are porcelain teeth used? (4) Expand RAP; (5) Metal pontic with acrylic window.
@@ -1805,7 +1805,7 @@ The acrylic base itself is held to the metal connector by **nail heads, diagonal
 3. Difficult for **single tooth** replacement.
 4. Needs **bulk** for strength *(TP2)*.
 
-**Conflict inside TP2** *(p398)*: under "Acrylic teeth" it says they **cannot be rebased**; under "Plastic teeth" it says they are **easy to reline**. It also says they need bulk, and that they are strong in small dimensions. TPR supports relining, since the acrylic base that carries them can be relined *(p1272)*."""
+**Answer: acrylic teeth on an acrylic base can be relined.** In TP2 *(p398)*, under "Acrylic teeth" it says they **cannot be rebased**; under "Plastic teeth" it says they are **easy to reline**. It also says they need bulk, and that they are strong in small dimensions. TPR supports relining, since the acrylic base that carries them can be relined *(p1272)*."""
             },
             {
                 "title": "4. Facings",

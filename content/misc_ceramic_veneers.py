@@ -39,7 +39,7 @@ CHAPTERS = [
 
 * **Short notes:** Indications, contraindications of ceramic laminate veneers.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define ceramic laminate veneer. Discuss its indications, contraindications, advantages and disadvantages.
 * **Short Notes (5 Marks each):** History of laminate veneers; Shade selection for veneers.
@@ -101,7 +101,7 @@ It is also called **"bonded artificial enamel"** *(TPR p2747)*."""
 | **Crowding** | Poor space and path (extra) |
 | **Endodontically treated** teeth | **Poor surface for bonding**; full coverage indicated |
 
-**Note:** devitalized **discoloured** teeth are listed as an indication *(p2702)* and root-treated teeth as a contraindication *(p2703)* in the same chapter. State both; the second is the safer rule for a badly restored root-treated tooth."""
+**Note:** devitalized **discoloured** teeth are listed as an indication *(p2702)* and root-treated teeth as a contraindication *(p2703)* in the same chapter. **Answer:** a sound discoloured root-treated tooth can be veneered; a badly restored one needs a crown."""
             },
             {
                 "title": "7. Advantages & Disadvantages",
@@ -203,7 +203,7 @@ General shade principles are in the Chapter 39 topics."""
                 "title": "1. Likely Exam Questions",
                 "content": """**Question bank** (TPR p3173): no question on preparation is listed for this chapter.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the tooth preparation for a ceramic laminate veneer.
 * **Short Notes (5 Marks each):** Types of veneer preparation; Depth cutters; Incisal coverage; Preserving the contact area.
@@ -390,7 +390,7 @@ General shade principles are in the Chapter 39 topics."""
 
 * **Short notes:** Cementation of ceramic laminate veneer. (Inspection and try-in here; bonding in the next topic.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Provisional restorations for veneers; Try-in of laminate veneers; Factors influencing veneer colour.
 * **Brief Answers (2 Marks each):** (1) What is spot etching? (2) Why is a spacer impression avoided? (3) Which ceramics are preferred? (4) What are try-in pastes? (5) Share of ceramic in the final colour."""
@@ -548,7 +548,7 @@ The methods are in the Chapter 43 topics on metal-free ceramics."""
 
 * **Short notes:** Cementation of ceramic laminate veneer.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the cementation of ceramic laminate veneers. Add a note on failures.
 * **Short Notes (5 Marks each):** Failures of laminate veneers; Maintenance of veneers; Luting cement for veneers.

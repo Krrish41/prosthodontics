@@ -43,7 +43,7 @@ CHAPTERS = [
 
 * **Short Notes:** Tissue conditioners; Treatment of abused tissues.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss tissue conditioners: composition, uses, procedure and maintenance.
 * **Short Notes (5 Marks each):** (a) Tissue conditioners; (b) Composition and gelation of tissue conditioners; (c) Uses of tissue conditioners; (d) Management of abused tissues in a denture wearer.
 * **Brief Answers (2 Marks each):** (1) Composition of the liquid; (2) Two tissue changes that conditioners cannot treat; (3) How long does the patient close in centric? (4) How is the material cleaned? (5) Why must it be changed?
@@ -242,7 +242,7 @@ Mixing spatula, monomer dropper, mixing jar, powder measure, polymer, monomer, l
 
 * **Short Notes:** Resilient liners; Soft liners.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss soft liners in complete dentures: definition, requirements, types, indications and limitations.
 * **Short Notes (5 Marks each):** (a) Resilient liners; (b) Requirements of a soft liner; (c) Limitations of permanent soft liners.
 * **Brief Answers (2 Marks each):** (1) Define resilient liner; (2) Minimum thickness; (3) Two categories of materials; (4) Name one silicone liner; (5) Why is it not used in the upper denture?
@@ -367,7 +367,7 @@ Soft liners work well as temporary tissue conditioners. As a **definitive base f
 
 * **Short Notes:** Indications for relining and rebasing; Relining and rebasing.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define relining and rebasing. Discuss the indications, contraindications and preparatory procedures.
 * **Short Notes (5 Marks each):** (a) Relining versus rebasing; (b) Contraindications of relining; (c) Tissue changes under complete dentures; (d) Preparation of dentures for relining.
 * **Brief Answers (2 Marks each):** (1) Define reline; (2) Define rebase; (3) When is an immediate denture relined? (4) How long are dentures left out before the impression? (5) Two disadvantages of relining.
@@ -598,7 +598,7 @@ Existing dentures; impression material (metallic oxide paste, elastomer or tissu
 
 * **Short Note:** Relining and rebasing.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the impression techniques for relining a complete denture, with their advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Functional reline technique; (b) Open-mouth reline technique; (c) Closed-mouth techniques; (d) Chairside relining.
 * **Brief Answers (2 Marks each):** (1) Who proposed the open-mouth technique? (2) Purpose of tissue stops; (3) How is hydrostatic pressure reduced? (4) Wax used in technique B; (5) Two disadvantages of chairside relining.
@@ -813,7 +813,7 @@ Similar to tissue conditioners. Controlled by the choice of **viscosity** and by
 
 * **Short Notes:** Relining and rebasing; Reline jig.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the laboratory procedures for relining and rebasing complete dentures.
 * **Short Notes (5 Marks each):** (a) Hooper's duplicator (TP2 calls it a favourite university short note); (b) Jig method; (c) Flask method of relining; (d) Articulator method.
 * **Brief Answers (2 Marks each):** (1) Define jig; (2) Depth of the tooth index; (3) Difference between Hooper's duplicator and the Jectron jig; (4) How much base is left in rebasing? (5) Two causes of occlusal error after relining.
@@ -1006,7 +1006,7 @@ For relining, resin is placed on the tissue surface and the upper member is clos
 
 * **Short Note:** Causes of midline fracture of maxillary denture [Ch 14].
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the causes of fracture of complete dentures and describe the repair of a midline fracture.
 * **Short Notes (5 Marks each):** (a) Midline fracture of the maxillary denture; (b) Repair of a fractured denture base; (c) Replacement of a debonded tooth; (d) Causes of tooth debonding.
 * **Brief Answers (2 Marks each):** (1) Most common cause of denture fracture; (2) Why are dovetails cut? (3) Curing time for a repair; (4) Role of a high labial frenum; (5) Two ways to prevent midline fracture.

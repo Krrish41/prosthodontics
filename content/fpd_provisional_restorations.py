@@ -42,7 +42,7 @@ CHAPTERS = [
 * **Essay:** What is a provisional restoration? What are the requirements of provisional restoration? Write an account on various types of provisional restoration.
 * **Short notes:** Classification of provisional restorations; Temporary protection of prepared abutment; Need for provisional restoration.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Biologic requirements of a provisional restoration; Long-term temporary restorations; Preformed versus custom-made provisionals.
 * **Brief Answers (2 Marks each):** (1) Define provisional restoration; (2) Four bases of classification; (3) Duration of a short-term temporary; (4) Why are connectors made larger? (5) Two indications of a long-term temporary."""
@@ -229,7 +229,7 @@ TP2 *(p661)* adds that cast metal temporaries still have a history of **frequent
 * **Essay:** What is a provisional restoration? What are the requirements of provisional restoration? Write an account on various types of provisional restoration.
 * **Short notes:** Material for provisional restoration; Preformed crowns; Temporary crowns/provisional crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Bis-acryl composites; Polycarbonate crowns; Cellulose acetate crowns; Ideal requirements of a provisional material.
 * **Brief Answers (2 Marks each):** (1) Shrinkage of PMMA; (2) What is the R' group? (3) How is the oxygen-inhibited layer removed? (4) Thickness of a cellulose acetate crown; (5) Use of a stretching block."""
@@ -420,7 +420,7 @@ Precision-milled, **acrylate polymer-filled** single and multiple unit provision
 
 * **Short notes:** Temporary crowns/provisional crown; Temporary protection of prepared abutment; Preformed crowns.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify the techniques of making provisional restorations and describe the direct technique.
 * **Short Notes (5 Marks each):** Direct technique with a polycarbonate crown; Putty index technique; Overimpression.
@@ -594,7 +594,7 @@ The idea is close to its **direct-indirect** technique in the next topic."""
 
 * **Short notes:** Direct-indirect technique; Temporary crowns/provisional crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the indirect technique of making a provisional FPD and compare it with the direct technique.
 * **Short Notes (5 Marks each):** Vacuum-formed template; Nickel-chromium crown as a provisional; Errors in seating the cast in an overimpression.
@@ -776,7 +776,7 @@ The order is reversed: a **preformed crown** is first checked in the mouth for e
 
 * **Short notes:** Temporary protection of prepared abutment; Temporary crowns/provisional crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Temporary cements; Limitations of provisional restorations; Removal of a provisional restoration.
 * **Brief Answers (2 Marks each):** (1) Why noneugenol cement? (2) Why not glass ionomer? (3) Where is the cement placed? (4) How is a provisional FPD removed? (5) Two causes of fracture of a provisional."""

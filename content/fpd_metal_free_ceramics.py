@@ -40,7 +40,7 @@ CHAPTERS = [
 
 * **Short notes:** Metal free ceramic; Indications for all ceramic crown. (Indications by material are in the next topic.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define metal-free ceramics. Trace their development and classify them. Add a note on advantages and contraindications.
 * **Short Notes (5 Marks each):** Classification of dental ceramics; Advantages of all-ceramic over metal-ceramic restorations.
@@ -227,7 +227,7 @@ CHAPTERS = [
 
 * **Short notes:** Mechanisms of strengthening ceramics; Zirconia; Indications for all ceramic crown; Metal free ceramic.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the mechanisms of strengthening dental ceramics and describe the materials used.
 * **Short Notes (5 Marks each):** Transformation toughening; Lithium disilicate; Alumina-based ceramics.
@@ -390,7 +390,7 @@ CHAPTERS = [
 
 * **Short notes:** Metal free ceramic. (Fabrication part.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the methods of fabrication of all-ceramic restorations.
 * **Short Notes (5 Marks each):** CAD-CAM in fixed prosthodontics; Slip-casting; Pressable ceramics; Castable ceramic.
@@ -560,7 +560,7 @@ Also available for **zirconia** cores."""
 * **Essay:** Discuss various luting agents used in crown and bridge cementing. Describe the procedure and care to be taken to cement all-ceramic crown. (Agents: **Luting Agents I and II**. Procedure: here.)
 * **Short notes:** Adhesive cementation; All ceramic bridges; Preparation for anterior all-ceramic crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Connector design in all-ceramic FPDs; Silane coupling agent; Self-etch resin cement.
 * **Brief Answers (2 Marks each):** (1) Minimum zirconia connector; (2) Acid for etching ceramic; (3) Why not etch zirconia? (4) Why not RMGIC? (5) When is occlusion checked?"""

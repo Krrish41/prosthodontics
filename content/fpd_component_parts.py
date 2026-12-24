@@ -44,7 +44,7 @@ CHAPTERS = [
 
 For an essay on all component parts, use sections 2 to 7 here with the topics on pontics and connectors.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Telescopic retainers; Conservative retainers; Full versus partial veneer retainers.
 * **Brief Answers (2 Marks each):** (1) Define retainer; (2) Major and minor retainers; (3) Name five partial veneer retainers; (4) Which retainer needs the most tooth reduction? (5) Why are acrylic retainers not definitive?"""
@@ -272,7 +272,7 @@ The copings must be accurately **parallel**. This is obtained with a **milling m
 * **Essays:** Define pontic. Explain various types of pontic used in FPD. Describe the method of classifying fixed bridge. Explain the various design of pontics and their indications in bridges.
 * **Short Notes:** Hygienic pontic; Sanitary pontic; Ovate pontic; Ridge lap pontics; Pontic in fixed partial denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Modified ridge lap pontic; Conical pontic; Perel pontic.
 * **Brief Answers (2 Marks each):** (1) Origin of the word pontic; (2) What is a fish belly pontic? (3) T-shaped contact; (4) Minimum thickness of a sanitary pontic; (5) Pontic for a knife-edged ridge."""
@@ -531,7 +531,7 @@ The modified sanitary pontic adds **strength to the connectors** and still leave
 * **Essays:** Define pontic. Explain various types of pontic used in FPD. (The material and fabrication groups are answered here.)
 * **Short Note:** Pontic in fixed partial denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify pontics by material. Give the indications, advantages and disadvantages of each.
 * **Short Notes (5 Marks each):** Metal-ceramic pontic; Prefabricated pontic facings; Custom-made pontic.
@@ -597,7 +597,7 @@ The modified sanitary pontic adds **strength to the connectors** and still leave
 
 *(TPR p1759; TP2 p532)*
 
-**The books differ:** TPR lists fairly good aesthetics as an advantage; TP2 lists this pontic as **unaesthetic**."""
+**Answer:** acceptable at first, but it stains because it is porous. TPR lists fairly good aesthetics as an advantage; TP2 lists this pontic as **unaesthetic**."""
             },
             {
                 "title": "6. Fibre-Reinforced Composite Pontic",
@@ -653,7 +653,7 @@ Materials and fabrication are in the Chapter 31 topic on types by material. TP2 
 
 **Rule for every facing:** tissue contact is made by the **backing** (or by glazed porcelain alone), **never by the junction** *(TP2 p533-534)*.
 
-**Unclear in TP2:** for the trupontic, p533 says it is indicated with limited **inter-arch** distance, and that it cannot be used with reduced **inter-occlusal** distance because of its gingival bulk. The two statements conflict. The second one fits the design *(extra explanation)*."""
+**Answer: it cannot be used where the inter-occlusal space is reduced.** In TP2, for the trupontic, p533 says it is indicated with limited **inter-arch** distance, and that it cannot be used with reduced **inter-occlusal** distance because of its gingival bulk. The two statements conflict. The second one fits the design *(extra explanation)*."""
             },
             {
                 "title": "10. High-Yield Viva Pearls & Rapid Review",
@@ -747,7 +747,7 @@ Materials and fabrication are in the Chapter 31 topic on types by material. TP2 
 * **Essay:** Classify bridge pontics. Give the biomechanical requirements in design and fabrication of pontic. (The classification is in the topic on mucosal contact.)
 * **Short Notes:** Pontic design; Residual ridge in partially edentulous patient.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the factors that influence pontic design and the design of each pontic surface.
 * **Short Notes (5 Marks each):** Siebert's classification; Black triangles; Gingival surface of the pontic.
@@ -862,7 +862,7 @@ In a heavily resorbed ridge, **large open gingival embrasures** between pontics 
 * Lingual embrasures are **wider** than facial ones *(both)*.
 * A **pinpoint** contact on a resorbed ridge may leave **black spaces**, so a larger contact is given for a natural look *(TP2 p529)*.
 
-**The books differ:** below the height of contour the lingual surface recedes "smoothly and **convexly**" in TPR *(p1769)*, but "sharply and **concavely**" in TP2 *(p529)*. A convex surface is easier to clean *(extra explanation)*."""
+**Answer: smooth and convex**, which is easier to clean. The books: below the height of contour the lingual surface recedes "smoothly and **convexly**" in TPR *(p1769)*, but "sharply and **concavely**" in TP2 *(p529)*. A convex surface is easier to clean *(extra explanation)*."""
             },
             {
                 "title": "9. A Correct Posterior & Anterior Pontic (TP2)",
@@ -963,7 +963,7 @@ In a heavily resorbed ridge, **large open gingival embrasures** between pontics 
 * **Essay:** Describe the component parts of FPD.
 * **Short Notes:** Non-rigid connectors; Semi-rigid connector; Connectors in FPD; Types of connectors used in FPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define and classify connectors. Describe nonrigid connectors and their indications.
 * **Short Notes (5 Marks each):** Tenon-mortise connector; Split pontic connector; Cross-pin and wing connector; Loop connector.
@@ -980,7 +980,7 @@ In a heavily resorbed ridge, **large open gingival embrasures** between pontics 
 | **Rigid** | Cast; soldered; **loop** | Rigid (cast or soldered) |
 | **Nonrigid** | Tenon-mortise; split pontic; cross-pin and wing | Tenon-mortise; **loop**; split pontic; cross-pin and wing |
 
-**The books differ on the loop connector:** rigid in TPR, nonrigid in TP2."""
+**Answer: the loop connector is rigid**, a cast bar that keeps a diastema: rigid in TPR, nonrigid in TP2."""
             },
             {
                 "title": "3. Rigid Connectors: Cast & Soldered",

@@ -41,7 +41,7 @@ CHAPTERS = [
 * **Long Essay:** Discuss diagnosis and treatment planning for cast removable partial dentures.
 * **Short Note:** Treatment planning of removable partial denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes:** Systemic diseases that affect partial denture treatment; Evaluation of abutment teeth; Radiographic examination.
 * **Brief Answers (2 Marks each):** (1) Why should partial denture materials be radiopaque in an epileptic patient? (2) Define clinical diagnosis and derived diagnosis; (3) Two drugs that affect prosthodontic treatment; (4) Objectives of radiographs; (5) Signs of trauma from occlusion.
@@ -333,7 +333,7 @@ Splint **only after** periodontal health is restored. Splinting methods come wit
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """**From the textbook's question bank** (TPR p3154-3155; not a past university paper): this topic is part of the long essay "Discuss diagnosis and treatment planning for cast removable partial dentures".
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay:** Describe how diagnostic impressions and diagnostic casts are made for a partially edentulous patient. Add a note on the uses of a diagnostic cast.
 * **Short Notes:** Uses of diagnostic casts; Composition of alginate; Trimming of a dentulous cast.
@@ -614,7 +614,7 @@ A dentulous cast is trimmed **differently** from an edentulous cast."""
 * **Long Essay:** Discuss diagnosis and treatment planning for cast removable partial dentures.
 * **Short Note:** Treatment planning of removable partial denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes:** Mock surgery; Uses of mounted diagnostic casts; Phases of treatment planning.
 * **Brief Answers (2 Marks each):** (1) What is a primary cast? (2) When is a complete denture chosen for a patient with few teeth? (3) In which jaw position is the denture made when natural centric stops are missing? (4) Limit of tilting the cast; (5) Two advantages of a treatment plan.
@@ -707,7 +707,7 @@ A **complete denture** may be indicated for:
 | **V** | **Insertion**; postinsertion instructions | **Fabrication** |
 | **VI** | **Maintenance and recall** | **Insertion**; postinsertion management; recall and review |
 
-**Where the books differ:** TPR designs in **Phase I** and gives maintenance its own phase. TP2 gives the design its own **Phase III**. So insertion is **Phase V** in TPR and **Phase VI** in TP2.
+**Answer: use the TPR phases**, and name the design step inside Phase I. TPR designs in **Phase I** and gives maintenance its own phase. TP2 gives the design its own **Phase III**. So insertion is **Phase V** in TPR and **Phase VI** in TP2.
 
 ### Using the plan *(TP2 p320)*
 

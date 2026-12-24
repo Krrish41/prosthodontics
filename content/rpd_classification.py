@@ -41,7 +41,7 @@ CHAPTERS = [
 * **Long Essay:** Explain the modes of classification of removable partial denture with diagram. Discuss the importance of such classification.
 * **Short Notes:** Kennedy's classification; Need for classification of partial edentulous system; Demerits of Kennedy's classification. (Applegate's rules, the Applegate-Kennedy classification and the ACP classification are in the next topics.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Year and author of the most used classification; (2) Which Kennedy class is most common? (3) Which class has no modification? (4) Two requirements of a classification; (5) Which Kennedy class is fully tooth supported?
 
@@ -218,7 +218,7 @@ Cummer's was the **first** to be professionally recognised *(TPR p1067; TP2 p290
 
 * **Short Notes:** Applegate's rules for Kennedy's classification; Applegate-Kennedy classification.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe Kennedy's classification with Applegate's rules and modifications. Add a note on its merits and demerits.
 * **Short Notes (5 Marks each):** (a) Modification spaces; (b) Class V and Class VI; (c) Swenson's classification.
@@ -411,7 +411,7 @@ Based on the anterior and posterior segments. It resembled Kennedy's system with
 
 * **Long Essay:** Explain the modes of classification of removable partial denture with diagram. (This topic supplies the systems based on support.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Bailyn's classification; (b) Neurohr's classification; (c) Beckett's classification; (d) Godfrey's classification.
 * **Brief Answers (2 Marks each):** (1) What does Bailyn's P II mean? (2) Year of Bailyn's system; (3) Four factors of Beckett; (4) Godfrey's Class D; (5) Why is Neurohr's system unpopular?"""
@@ -580,7 +580,7 @@ Osborne and Lammie's system is similar to that of Watt et al."""
             "Skinner stated that 131,072 combinations are possible (TPR p1105; TP2 p301).",
             "Skinner's Class III, all abutments anterior to the base, makes up about 72 per cent (TPR p1106).",
             "Austin and Lidge (1957) stated 65,000 combinations (TP2 p302).",
-            "The books differ on the year of Skinner's system: 1957 in TPR, 1959 in TP2 (TPR p1105; TP2 p301)."
+            "Skinner's system: 1959 (TP2 p301), the year of his paper (extra); TPR prints 1957 (p1105)."
         ],
         "clinical_pearl": "Skinner's largest group has all abutments in front of the denture base. In Kennedy's words these are the free-end cases, Classes I and II, so the two systems agree that free-end arches are the commonest.",
         "sections": [
@@ -590,7 +590,7 @@ Osborne and Lammie's system is similar to that of Watt et al."""
 
 * **Long Essay:** Explain the modes of classification of removable partial denture with diagram. (This topic supplies the systems based on position.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Cummer's classification; (b) Mauk's classification; (c) Skinner's classification; (d) Friedman's ABC classification.
 * **Brief Answers (2 Marks each):** (1) First recognised classification; (2) Number of possible combinations by Skinner; (3) What is C in Friedman's system? (4) What is Mauk's Class VI? (5) Diagonal versus diametric."""
@@ -764,7 +764,7 @@ Based on **anterior, lateral and terminal** spaces."""
 
 * **Short Note:** ACP classification.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the ACP classification of partial edentulism and compare it with Kennedy's classification.
 * **Brief Answers (2 Marks each):** (1) Year of the ACP classification; (2) Four diagnostic criteria; (3) Residual bone height in Class III; (4) Which class changes the vertical dimension? (5) Type of maxilla in Class IV.

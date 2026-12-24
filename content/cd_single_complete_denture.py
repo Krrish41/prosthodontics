@@ -40,7 +40,7 @@ CHAPTERS = [
 
 * **Short Notes:** Single complete dentures; Mouth preparation for single complete dentures.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define a single complete denture. Discuss its indications, its problems and the methods of correcting the occlusal plane of the opposing natural teeth.
 * **Short Notes (5 Marks each):** (a) Occlusal plane correction for a single complete denture; (b) Indications for a single complete denture; (c) Yurkstas and Bruce techniques; (d) Boucher's technique of occlusal modification.
 * **Brief Answers (2 Marks each):** (1) Define single complete denture; (2) Which natural teeth are retained the longest? (3) Shape of the Yurkstas template; (4) Why are porcelain teeth used in Boucher's technique? (5) Three adverse changes in the denture foundation.
@@ -249,7 +249,7 @@ Gross occlusal discrepancies are very common when a maxillary denture opposes a 
 
 * **Short Note:** Single complete dentures.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the selection of teeth and the methods of achieving balanced occlusion in a single complete denture.
 * **Short Notes (5 Marks each):** (a) Functional chew-in technique; (b) Tooth materials to oppose natural teeth; (c) Acrylic resin teeth with amalgam stops; (d) Mandibular single complete denture; (e) Fracture of a single complete denture.
 * **Brief Answers (2 Marks each):** (1) Who described the first chew-in technique? (2) Best material to oppose natural teeth; (3) What is IPN resin? (4) Vig's modification; (5) When is articulator equilibration preferred?
@@ -475,7 +475,7 @@ Common, because the denture receives excessive load from the natural teeth.
 
 * **Short Note:** Combination syndrome.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define combination syndrome. Discuss its features, pathogenesis, treatment planning and prevention.
 * **Short Notes (5 Marks each):** (a) Features of combination syndrome; (b) Pathogenesis of combination syndrome; (c) Prevention of combination syndrome; (d) Kelly's syndrome.
 * **Brief Answers (2 Marks each):** (1) Who described it and when? (2) Give its synonym; (3) What did Saunders et al. add? (4) Where is the fulcrum of rotation? (5) How far is the lower base extended?

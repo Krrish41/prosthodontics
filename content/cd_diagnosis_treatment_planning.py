@@ -34,7 +34,7 @@ CHAPTERS = [
 * **Long Essay:** A patient forty-years-old suffering from diabetes comes to you for complete denture. Give your outline of the treatment with special reference to impression procedure.
 * **Short Notes:** Mental attitudes of patients; House’s classification; Importance of counselling for complete denture wearer; Psychological evaluation of edentulous patients; Pre-extraction records; Diagnostic casts.
 
-### Likely Questions (Predicted — No Past University Papers in Workspace)
+### Likely Questions (Predicted — No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify mental attitude of completely edentulous patients according to M.M. House and discuss in detail patient evaluation, systemic medical history, and dental history prior to complete denture fabrication.
 * **Short Notes (5 Marks each):** (a) House classification of mental attitude and its prosthodontic management; (b) Role of systemic medical diseases and medications in complete denture prognosis; (c) Value of pre-extraction records and mounted diagnostic casts.
 * **Brief Answers (2 Marks each):** (1) Define diagnosis; (2) What is the duration of a nutritional history food record? (3) How is the chief complaint recorded? (4) Name three skin complexions and their systemic significance; (5) Why are diagnostic casts mounted with a facebow?
@@ -264,7 +264,7 @@ Diagnosis comprises three integrated phases: **patient evaluation**, **history t
 * **Long Essays:** (a) What do you understand by the term ‘examination of the patient’? Name the objectives of examination of patient. Discuss in detail the clinical significance of anatomical landmarks of edentulous maxilla and mandible. (b) Role of saliva in success of complete denture prosthodontics.
 * **Short Notes:** Gagging; Maxillary torus; Classification of soft palate; Residual alveolar ridge; Saliva.
 
-### Likely Questions (Predicted — No Past University Papers in Workspace)
+### Likely Questions (Predicted — No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe in detail the systematic extraoral and intraoral clinical examination of a completely edentulous patient, citing all named classifications (Leon Williams, House, Atwood, Neil, Wright) and their prosthodontic significance.
 * **Short Notes (5 Marks each):** (a) Atwood's classification of residual alveolar ridges and resorption patterns; (b) Neil's lateral throat form and Wright's tongue position classification; (c) Evaluation of palatal morphology, soft palate flexure, and House's mucosal/muscular classifications; (d) Management of flabby tissue, hyperplastic tissue, bony undercuts, and tori.
 * **Brief Answers (2 Marks each):** (1) State the direction of resorption in maxilla and mandible; (2) What are the landmarks for Leon Williams face form? (3) Name the frena most frequently corrected surgically; (4) Define House Class 1 mucosal thickness; (5) Why is a Class III soft palate unfavourable?
@@ -488,7 +488,7 @@ All original labelled SVG panels for these seven diagrams are available interact
 
 * **Short Note:** Prosthodontic Diagnostic Index.
 
-### Likely Questions (Predicted — No Past University Papers in Workspace)
+### Likely Questions (Predicted — No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss radiographic evaluation of an edentulous patient (including Wical and Swoope's method), the sequence of treatment planning, and the American College of Prosthodontics Prosthodontic Diagnostic Index (PDI) for complete edentulism.
 * **Short Notes (5 Marks each):** (a) Wical and Swoope method of estimating mandibular ridge resorption; (b) Prosthodontic Diagnostic Index (PDI) Classes I to IV; (c) Mouth preparation phases and prosthodontic treatment options.
 * **Brief Answers (2 Marks each):** (1) Define treatment planning (Zarb and Bolender); (2) List the four criteria of the ACP PDI; (3) State the mandibular bone height cutoffs for PDI Classes I-IV; (4) List the five components of mouth preparation; (5) Name four radiographic findings screened on an edentulous OPG.

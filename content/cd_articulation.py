@@ -39,7 +39,7 @@ CHAPTERS = [
 * **Long Essay:** Define and classify articulators. Add a note on the uses of an articulator.
 * **Short Notes:** Articulators and its uses; Arcon articulators; Requirements of articulators; Spherical theory; Bonwill theory; Conical theory.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define an articulator. Give its functions, requirements, advantages and limitations, and classify articulators in detail with examples.
 * **Short Notes (5 Marks each):** (a) Arcon and nonarcon articulators; (b) Requirements of an articulator; (c) Theories of occlusion used in articulator design; (d) Fully adjustable articulators.
 * **Brief Answers (2 Marks each):** (1) Define articulation; (2) What is the Bonwill triangle? (3) Who coined the term arcon? (4) Give two limitations of articulators; (5) What is a stereographic record?
@@ -323,7 +323,7 @@ The restorations made on an articulator should not interfere with mastication, s
 * **Long Essay:** List the steps in the procedure for mounting upper and lower casts on mean value articulator.
 * **Short Notes:** Semi-adjustable articulators; Average movement articulators; Three point articulator.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the parts of a semi-adjustable articulator and the procedure of mounting casts and setting the condylar guidances on it.
 * **Short Notes (5 Marks each):** (a) Mean value articulator; (b) Zeroing of the articulator; (c) Setting the horizontal condylar guidance; (d) Incisal guide table and its programming.
 * **Brief Answers (2 Marks each):** (1) What is the intercondylar distance of a mean value articulator? (2) What is the midincisal pin for? (3) Why is the incisal pin of the Dentatus curved? (4) Define incisal guide table; (5) What is a centric stop?

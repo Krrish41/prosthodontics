@@ -43,7 +43,7 @@ CHAPTERS = [
 * **Essay:** What are the objectives of impression and classify and discuss the technique of recording impression of fixed partial denture.
 * **Short notes:** Agar agar.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Ideal requirements of an FPD impression material; Water cooled trays; Why alginate is not used for FPD impressions.
 * **Brief Answers (2 Marks each):** (1) Define impression; (2) Three baths of agar; (3) Syneresis and imbibition; (4) Three requirements of an impression for a cast restoration; (5) Direction of gelation in agar.
@@ -221,7 +221,7 @@ The equipment and these faults limit routine use in FPD. It suits **gingettage**
 
 * **Short notes:** Rubber base impression materials.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify elastomeric impression materials. Compare their properties, advantages and disadvantages in fixed prosthodontics.
 * **Short Notes (5 Marks each):** Addition silicone; Polyether; Consistencies of elastomers; Automixing.
@@ -398,7 +398,7 @@ Not available for **polysulphide**, which is too sticky *(TPR p2165)*."""
 
 * **Short notes:** Triple trays; Impression techniques for FPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Custom tray versus stock tray; Tray adhesives; Closed-mouth impression; Making a cast from a triple tray impression.
 * **Brief Answers (2 Marks each):** (1) Why the name triple tray? (2) Two disadvantages of a triple tray; (3) Composition of tray adhesive; (4) Retention features of a stock tray; (5) Position of the crossbar."""
@@ -558,7 +558,7 @@ All earlier techniques in the chapter are **open-mouth**. This one is **closed-m
 * **Essay:** What are the objectives of impression and classify and discuss the technique of recording impression of fixed partial denture.
 * **Short notes:** Impression techniques for FPD; Double mix double impression technique in crown and bridge.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Putty-wash technique; Custom tray for FPD impressions; Single mix technique.
 * **Brief Answers (2 Marks each):** (1) Single impression versus double impression; (2) Purpose of the polyethylene sheet; (3) Why seat the tray from the back? (4) Storage time of a resin tray; (5) Duration of putty in the mouth."""
@@ -756,7 +756,7 @@ TPR describes the same idea with a **triple tray** *(p2188)*."""
 
 * **Short notes:** Disinfection of impressions; Impression techniques for FPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Copper band impression; Matrix impression system; Hydraulic and hydrophobic technique; Impressions for pin retained restorations.
 * **Brief Answers (2 Marks each):** (1) Who developed the H and H technique? (2) Who described the matrix system? (3) Disinfectant for polyether; (4) Use of a lentulo spiral; (5) Five points checked in a set impression."""

@@ -41,7 +41,7 @@ CHAPTERS = [
 * **Long Essay:** Enumerate various postinsertion problems in complete denture wearers. Write in detail about their causes and management. Add a note on laboratory remounting.
 * **Short Note:** Problems associated with complete denture use.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify postinsertion complaints in complete denture patients. Discuss the causes and management of a loose denture.
 * **Short Notes (5 Marks each):** (a) Lack of seal; (b) Xerostomia and complete dentures; (c) Increased displacing forces; (d) Support problems in complete dentures.
 * **Brief Answers (2 Marks each):** (1) Four symptoms of a loose denture; (2) Effect of an overextended posterior palatal seal; (3) How does trapped air break the seal? (4) Four drugs that cause xerostomia; (5) How is a unilateral undercut managed without trimming the denture?
@@ -316,7 +316,7 @@ TP2: forces generated in chewing can destabilize the dentures. **Temporary** use
 * **Long Essay:** Enumerate various postinsertion problems in complete denture wearers. Write in detail about their causes and management. Add a note on laboratory remounting.
 * **Short Notes:** Problems associated with complete denture use; Speech problems.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** A patient returns with pain one week after complete denture insertion. Discuss the possible causes and their management.
 * **Short Notes (5 Marks each):** (a) Cheek, lip and tongue biting; (b) Gagging in denture patients; (c) Speech problems after denture insertion; (d) Clattering of dentures; (e) Poor appearance after insertion.
 * **Brief Answers (2 Marks each):** (1) Effect of a deep postdam; (2) Structure that strikes a thick distobuccal flange; (3) Two causes of cheek biting; (4) Why is taste altered? (5) Drug combination for gagging."""

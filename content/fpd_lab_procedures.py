@@ -47,7 +47,7 @@ CHAPTERS = [
 * **Essay:** Define 'die'. Describe any one technique of making separable dies for fixed partial prosthesis. *(definition here; techniques in the next topic)*
 * **Short notes:** Die materials; Die spacer; Divestment; Electroformed dies; Foundation restoration.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Requirements of a die; Working cast with separate dies; Accutrac system.
 * **Brief Answers (2 Marks each):** (1) Define die; (2) Thickness of die spacer; (3) Shape of the die handle; (4) Two gypsum hardeners; (5) Why is divestment not used for base metal alloys?
@@ -237,7 +237,7 @@ Used only for **laminate veneers**. Two casts are made.
 * **Essay:** Define 'die'. Describe any one technique of making separable dies for fixed partial prosthesis.
 * **Short notes:** Die lock trays; Dowel pin; Pindex; Separable die.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Prepour versus postpour technique; Curved dowel pins; Advantages of removable dies.
 * **Brief Answers (2 Marks each):** (1) Define dowel pin; (2) Use of a bobby pin; (3) Why is a groove cut in the base of the cast? (4) What fixes the pin in the postpour technique? (5) Purpose of the red light in the Pindex.
@@ -416,7 +416,7 @@ TPR *(p2328)* prints "two pins for each die, each for an edentulous area and the
                 "title": "1. Likely Exam Questions",
                 "content": """**From the textbook's question bank** (TPR p3169-3170): no question is set on wax patterns.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the fabrication of a wax pattern for a posterior full crown.
 * **Short Notes (5 Marks each):** Inlay casting wax; Wax distortion; PKT instruments; Emergence profile.
@@ -619,7 +619,7 @@ TPR *(p2328)* prints "two pins for each die, each for an edentulous area and the
                 "title": "1. Likely Exam Questions",
                 "content": """**From the textbook's question bank** (TPR p3169-3170): no question is set on occlusal waxing.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the wax-adding technique for the occlusal surface of a posterior retainer. Compare cusp-fossa and cusp-marginal ridge schemes.
 * **Short Notes (5 Marks each):** Cusp-fossa occlusion; Remargination; Marginal discrepancies in a wax pattern.
@@ -804,7 +804,7 @@ TPR prints no row for the mesiobuccal cusp of the first molar.
                 "title": "1. Likely Exam Questions",
                 "content": """**From the textbook's question bank** (TPR p3169-3170): no question is set on these points.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Wax cutback; Wax pattern for a pontic; Wax pattern of an anterior crown.
 * **Brief Answers (2 Marks each):** (1) Advantages of a full contour wax pattern; (2) Number of cones for a canine; (3) Instrument for depth grooves; (4) How is a pontic pattern sectioned? (5) Why is ceramic placed on the gingival surface of a pontic?"""
@@ -963,7 +963,7 @@ Pontic designs are in Chapter 32."""
 
 * **Short notes:** Sprue; Crucible former; Ring liners; Casting rings.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define sprue. Discuss the materials, requirements and placement of a sprue former.
 * **Short Notes (5 Marks each):** Spruing of multiple units; Ringless casting; Reservoir.
@@ -1145,7 +1145,7 @@ The two books quote **different** definitions of the casting ring. TPR describes
 
 * **Short notes:** Investment material; Casting machines.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe investing, burnout and casting of a wax pattern for a fixed partial denture.
 * **Short Notes (5 Marks each):** Gypsum-bonded investment; Burnout; Centrifugal casting machine; Heat sources for casting.
@@ -1330,7 +1330,7 @@ TP2 *(p685)* says that wax does **not melt but sublimes** into gases that leave 
 
 * **Short notes:** Casting defects; Casting failures; Gold alloys in FPDs.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the recovery, finishing and polishing of a casting. Add a note on casting defects.
 * **Short Notes (5 Marks each):** Pickling; Finishing of metal for ceramic application; Porosity in castings.
@@ -1517,7 +1517,7 @@ Casting defects **weaken the connector** and can cause a failure in use *(TPR p2
 
 * **Short notes:** Bonding between metal and porcelain.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the laboratory procedure of ceramic veneering of a metal framework.
 * **Short Notes (5 Marks each):** Opaque porcelain; Resin veneering; Ceramic versus resin veneer.
@@ -1711,7 +1711,7 @@ Heat or light activated **laboratory composites** can also be used.
 
 * **Short notes:** Soldering techniques; Soldering index.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define soldering. Discuss the materials and technique of soldering a fixed partial denture.
 * **Short Notes (5 Marks each):** Flux and antiflux; Preceramic and postceramic soldering; Laser welding.

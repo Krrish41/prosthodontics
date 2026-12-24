@@ -40,7 +40,7 @@ CHAPTERS = [
 
 * **Short Note:** Waxing and carving.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the laboratory steps from the approved trial denture to the closed flask, including waxing, dearticulation, flasking and separating media.
 * **Short Notes (5 Marks each):** (a) Requirements of waxing; (b) Three-pour flasking technique; (c) Separating media; (d) Cold mould seal; (e) Festooning and stippling.
 * **Brief Answers (2 Marks each):** (1) Define flasking; (2) Name the parts of a flask; (3) Why is the trial denture sealed to the cast? (4) Composition of sodium alginate separating medium; (5) At what angle is the carver held?
@@ -109,7 +109,7 @@ After processing, **remounting and selective grinding** correct the processing e
 9. Festooning: **triangular markings** between the teeth. Root carving is less prominent for premolars and **least for molars**. Merge elevations and depressions.
 10. Stippling: periodontal brush or toothbrush on the attached gingival part, especially interdentally; less pronounced posteriorly. Flame to a gloss.
 
-**Discrepancy inside TPR:** the text gives 60 degrees for anterior teeth *(p746)*, but the caption of Fig 12.1D says 45 degrees anteriorly *(p753)*. The text agrees with TP2 *(TP2 p224)*.
+**Answer: 60 degrees.** The text gives 60 degrees for anterior teeth *(p746)*, but the caption of Fig 12.1D says 45 degrees anteriorly *(p753)*. The text agrees with TP2 *(TP2 p224)*.
 
 ### Palatal Surface *(TPR p753)*
 * Contour to accommodate the tongue, about **2.5 mm** thick. Excess thickness interferes with **speech**.
@@ -308,7 +308,7 @@ Polishing is as for the maxillary trial denture."""
 
 * **Short Note:** Porosities in complete denture [Ch 14].
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the compression moulding technique from dewaxing to cooling of the flask.
 * **Short Notes (5 Marks each):** (a) Stages of polymerization of heat cure acrylic; (b) Trial closure; (c) Bench curing; (d) Curing cycles; (e) Dewaxing.
 * **Brief Answers (2 Marks each):** (1) Polymer-monomer ratio; (2) What are diatorics? (3) What is flash? (4) Boiling point of monomer; (5) Why is the flask cooled slowly?
@@ -466,7 +466,7 @@ Retentive holes in the **ridge lap** of the teeth that strengthen attachment to 
 | **Too little monomer** | TPR p774 | Polymer to monomer 3:1 by volume |
 | **Too much monomer** | TP2 p233 | Same |
 
-* The books differ on monomer: TPR blames **too little**, TP2 **too much**. Quote both.
+* The books differ on monomer: TPR blames **too little**, TP2 **too much**. **Answer:** both cause porosity: too little gives granular porosity, too much gives shrinkage and gaseous porosity.
 * **Effects:** porosity concentrates stress and speeds up **crack growth** *(TPR p919)*. Surface irregularities and microporosities favour **microbial colonization** *(TP2 p249)*.
 * Extra (not in the source): **gaseous porosity** is typical of thick parts, where the heat of reaction boils the monomer; **contraction porosity** comes from too little dough or pressure."""
             },
@@ -564,7 +564,7 @@ Retentive holes in the **ridge lap** of the teeth that strengthen attachment to 
 * **Long Essay:** Enumerate various postinsertion problems in complete denture wearers. Write in detail about their causes and management. Add a note on laboratory remounting. [Ch 14]
 * **Short Notes:** Remounting; Selective grinding.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define remounting. Describe laboratory remounting and the correction of occlusal errors by selective grinding.
 * **Short Notes (5 Marks each):** (a) Laboratory remounting; (b) BULL rule; (c) Correction of centric errors; (d) Working side errors; (e) Deflasking.
 * **Brief Answers (2 Marks each):** (1) Define selective grinding; (2) How does a processing error show on the articulator? (3) Expand BULL; (4) Why is a second colour of articulating paper used? (5) Types of remounting.
@@ -756,7 +756,7 @@ Reduce the **distolingual inclines of the upper buccal** cusps and the **mesiobu
 
 * **Short Notes:** Abrasives and polishing agents for dental prosthesis; Finishing and polishing of resin prosthesis.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe how the processed denture is recovered from the cast, finished and polished.
 * **Short Notes (5 Marks each):** (a) Finishing of a complete denture; (b) Polishing of a complete denture; (c) Shell blaster.
 * **Brief Answers (2 Marks each):** (1) Define finishing; (2) Define polishing; (3) How is denture thickness checked? (4) Bur used for frenal relief; (5) Why is the denture stored in water?

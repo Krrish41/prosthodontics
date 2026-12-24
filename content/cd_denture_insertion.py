@@ -42,7 +42,7 @@ CHAPTERS = [
 
 * **Short Notes:** Pressure indicating paste; Phonetics in complete denture [Ch 11].
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the procedures carried out at the denture insertion appointment.
 * **Short Notes (5 Marks each):** (a) Pressure indicating paste; (b) Inspection of a processed denture; (c) Speech in complete dentures; (d) Frenal relief.
 * **Brief Answers (2 Marks each):** (1) What do brush streaks in PIP mean? (2) How is the posterior seal tested? (3) Why does the labial frenum need a deep notch? (4) When does f sound like v? (5) What is a palatograph?
@@ -248,7 +248,7 @@ Examine vertical and horizontal relations as at try-in, and ask about comfort *(
 
 * **Short Notes:** Remount cast; Realeff [Ch 9].
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the causes and correction of occlusal discrepancies at denture insertion. Add a note on clinical remounting.
 * **Short Notes (5 Marks each):** (a) Clinical remounting; (b) Remount cast; (c) Disadvantages of intraoral occlusal correction; (d) Occlusal indicator wax; (e) Realeff.
 * **Brief Answers (2 Marks each):** (1) Define remount cast; (2) Why place articulating paper bilaterally? (3) What is Realeff? (4) Two disadvantages of articulating paper; (5) How is the lower cast mounted in a clinical remount?
@@ -434,7 +434,7 @@ Place a material such as **ZnOE** on the teeth and let the patient bite. **Perfo
 
 * **Short Notes:** Postinsertion instruction to the patients wearing dentures; Hygiene of complete denture; Denture cleansers.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the instructions given to a complete denture patient at insertion, including denture care and recall.
 * **Short Notes (5 Marks each):** (a) Instructions to a new denture wearer; (b) Denture cleansers; (c) Night wear of dentures; (d) Recall schedule.
 * **Brief Answers (2 Marks each):** (1) Which denture is inserted first and why? (2) Time needed to learn chewing; (3) Composition of a home-made cleanser; (4) Two situations in which night wear is allowed; (5) How is calculus removed from a denture?
@@ -633,7 +633,7 @@ Store the dentures in **water** or a dilute medicinal solution at night *(TP2 p2
             "Creams last longer; powders are cleaner and act sooner (TPR p844).",
             "A rising quantity of adhesive means that the patient needs professional help (TPR p844).",
             "About 0.5 to 1.5 g is enough; the material swells by 50 to 150 per cent in water (TP2 p247).",
-            "The books differ on xerostomia: TPR lists it as an indication; TP2 also does, but contraindicates adhesives in medication-induced xerostomia (TPR p842; TP2 p247)."
+            "Xerostomia is an indication for adhesive, with saliva substitutes; TP2 warns against it when the dryness is caused by medicines (TPR p842; TP2 p247)."
         ],
         "clinical_pearl": "Ask how long a tube of adhesive lasts. A patient who needs more each month is telling you that the ridge or the denture has changed, and that is a reason to examine the fit, not to recommend a stronger product.",
         "sections": [
@@ -643,7 +643,7 @@ Store the dentures in **water** or a dilute medicinal solution at night *(TP2 p2
 
 * **Short Note:** Denture adhesive.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss denture adhesives: composition, mechanism of action, indications, contraindications and method of use.
 * **Short Notes (5 Marks each):** (a) Denture adhesives; (b) Indications and contraindications of denture adhesives; (c) Powder and cream adhesives.
 * **Brief Answers (2 Marks each):** (1) Define denture adhesive; (2) Main ingredient of present adhesives; (3) Two contraindications; (4) Function of silicon dioxide; (5) What does an increasing need for adhesive suggest? (6) Four ADA requirements of a denture adhesive.

@@ -47,7 +47,7 @@ CHAPTERS = [
 
 * **Short Note:** Interim RPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Classify temporary partial dentures and describe the fabrication of an interim partial denture.
 * **Short Notes (5 Marks each):** Forms of removable partial dentures; Gum fit denture; Stone matrix technique; Natural retentive factors.
@@ -256,7 +256,7 @@ CHAPTERS = [
 
 * **Short Note:** Transitional RPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Addition of teeth to a transitional denture; Differentiate interim and transitional dentures.
 * **Brief Answers (2 Marks each):** (1) Define transitional denture; (2) Connector of choice in the mandible; (3) How is a tooth attached to a metal base? (4) Recall interval; (5) Depth of the depression cut in the cast.
@@ -393,7 +393,7 @@ More on repair casts is in the Chapter 29 topic on repair."""
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """**From the textbook's question bank** (TPR p3159-3160): Chapter 30 has twelve short notes. None is set on this topic.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Discuss the uses of a treatment partial denture.
 * **Short Notes (5 Marks each):** Tissue conditioning with a partial denture; Surgical splint; Establishing a new vertical dimension; Night guard.
@@ -566,7 +566,7 @@ For full detail, see the Chapter 15 topic on tissue conditioners."""
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """**From the textbook's question bank** (TPR p3159-3160): Chapter 30 has twelve short notes. None is set on this topic.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Describe the types and fabrication of immediate partial dentures.
 * **Short Notes (5 Marks each):** Advantages of an immediate partial denture; Preparation of the master cast; Definitive versus temporary types.
@@ -716,7 +716,7 @@ For the complete denture version, see the Chapter 17 topics."""
 
 * **Short Notes:** Indication, advantages, disadvantages of Swing-Lock denture; Guide plane dentures.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss removable partial dentures for a patient with periodontally weak teeth.
 * **Short Notes (5 Marks each):** Lingual plate in a guide plane denture; Fabrication of a swing-lock denture.
@@ -922,7 +922,7 @@ Neither book quotes a glossary definition for these two. Describe them as below.
 
 * **Short Note:** I-bar RPDs.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the design philosophy and components of the I-bar removable partial denture.
 * **Short Notes (5 Marks each):** Mesial rest and its advantages; Proximal plate; I-bar retainer; Design variations for tipped abutments.
@@ -1107,7 +1107,7 @@ The philosophy is explained for **distal extension** bases."""
 
 * **Short Notes:** RPI denture; RPA denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Modifications of the proximal plate; Differentiate the I-bar and RPI systems.
 * **Brief Answers (2 Marks each):** (1) Expand RPI and RPA; (2) Who developed RPI? (3) Principle of RPI; (4) Shape of the I-bar tip in RPI; (5) Indications for RPA.
@@ -1161,7 +1161,7 @@ There is **no separate reciprocal arm** *(TPR p1678)*."""
 * It **does not release** in function. Its **flexibility** gives a **stress-breaking** effect.
 * The rest closes the space at the occlusal end, so the **gingival part of the plate can be relieved** without food packing.
 
-**Where is the rest? The sources conflict.** TPR's text *(p1680)* calls it a **distal rest**. TPR's own Fig 30.30 and TP2's Fig 22.41 *(p481)* both **draw it on the mesial side**, as in RPI. In an answer, draw the mesial rest and mention TPR's wording if asked."""
+**Where is the rest? On the mesial side.** TPR's text *(p1680)* calls it a **distal rest**. TPR's own Fig 30.30 and TP2's Fig 22.41 *(p481)* both **draw it on the mesial side**, as in RPI."""
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
@@ -1239,7 +1239,7 @@ There is **no separate reciprocal arm** *(TPR p1678)*."""
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """**From the textbook's question bank** (TPR p3159-3160): Chapter 30 has twelve short notes. None is set on this topic.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss removable partial overdentures: advantages, abutment selection and preparation.
 * **Short Notes (5 Marks each):** Criteria for overdenture abutments; Preparation of an overdenture abutment; Implant-supported partial denture.
@@ -1430,7 +1430,7 @@ Overdentures are covered again in Chapter 48, and implants in Chapter 49."""
 
 * **Short Notes:** Unilateral dentures; Sectional dentures.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Claspless dentures; ZA anchor; Use of proximal undercuts in partial dentures.
 * **Brief Answers (2 Marks each):** (1) Define unilateral denture; (2) Why is it not recommended? (3) Who described the two-part denture? (4) What locks its parts? (5) Materials of the ZA nipple.
@@ -1586,7 +1586,7 @@ Neither book quotes a glossary definition for the two-part or claspless denture.
 
 * **Short Notes:** Every denture; Spoon denture; Disjunct denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Design principles of the Every denture; Stress breaking in a disjunct denture.
 * **Brief Answers (2 Marks each):** (1) Gingival clearance in a spoon denture; (2) Other name for the Every denture; (3) Purpose of the wire stops; (4) What is a disjunct bar? (5) Main disadvantage of a spoon denture.

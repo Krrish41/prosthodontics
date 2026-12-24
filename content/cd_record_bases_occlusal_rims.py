@@ -37,7 +37,7 @@ CHAPTERS = [
 
 * **Short Notes:** Advantages of metallic denture bases; Chrome cobalt complete denture base.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define record base. Write the requirements of a record base and classify the materials used. Describe the fabrication of a record base with autopolymerizing acrylic resin.
 * **Short Notes (5 Marks each):** (a) Stabilized record bases; (b) Shellac base plate: fabrication, advantages and disadvantages; (c) Permanent (metal) denture bases; (d) Stone-mould and wax-confined dough methods.
 * **Brief Answers (2 Marks each):** (1) Give two synonyms of record base; (2) What is the maximum thickness of a record base? (3) Why is the finger-adapted dough method prone to distortion? (4) Where are reinforcing wires placed in shellac bases? (5) Name three materials used to stabilize a record base.
@@ -102,7 +102,7 @@ TP2 notes the resin base plate is made like a special tray but **without a space
 * The base plate should **not abrade the surface of the cast** during removal and placement.
 * It should **bond to the undercut blockout material**, so the blockout and base plate form one single temporary denture base.
 
-[NOTE] On colour the two books differ: TPR asks for a colour that **blends** with the mucosa; Elder (TP2) asks for one that **contrasts** enough to show the borders. Quote both with their source."""
+[NOTE] On colour the two books differ: TPR asks for a colour that **blends** with the mucosa; Elder (TP2) asks for one that **contrasts** enough to show the borders. **Answer:** a tissue-like colour for the try-in, contrasting enough to see the borders."""
             },
             {
                 "title": "4. Temporary Bases: Autopolymerizing Resin Techniques (Step by Step)",
@@ -335,7 +335,7 @@ Shellac and wax bases are commonly stabilized, at the cost of extra time. Method
 
 * **Short Notes:** Occlusal rims for construction of complete denture; Guidelines for occlusal rims.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define occlusal rim. Give the ideal dimensions of maxillary and mandibular occlusal rims and describe their fabrication and clinical contouring before recording jaw relations.
 * **Short Notes (5 Marks each):** (a) Lines marked on occlusal rims; (b) Effects of under- and over-extended maxillary rims on the face; (c) Orientation of the occlusal plane with the Fox plane; (d) Factors controlling the form of an occlusal rim.
 * **Brief Answers (2 Marks each):** (1) Define low lip line; (2) Define high lip line; (3) How is the cuspid line marked? (4) What is the height of the maxillary rim anteriorly? (5) Name the line the occlusal plane parallels in profile.
@@ -408,7 +408,7 @@ Shellac and wax bases are commonly stabilized, at the cost of extra time. Method
 | **Maxillary** | **22 mm** high from the depth of the sulcus at the canine eminence; anterior edge at the midline **about 8 mm** from the incisive papilla; **4-6 mm** wide anteriorly; occlusal table **10-12 mm** above the ridge crest anteriorly; **18 mm** from sulcus depth posteriorly; **5-7 mm** above the crest posteriorly; **8-12 mm** wide posteriorly |
 | **Mandibular** | **6-8 mm** above the crest anteriorly; **18 mm** from sulcus depth at the canine eminence; **3-6 mm** above the crest posteriorly; plane flush with **two-thirds the height of the retromolar pad**; width **4-6 mm** anterior, **8-12 mm** posterior |
 
-[NOTE] Where the books differ, keep both: posterior width **8-10 mm (TPR)** vs **8-12 mm (TP2)**; mandibular posterior height **up to the retromolar pad (TPR)** vs **two-thirds of the pad height (TP2)**. TP2's Fig. 8.32a labels the maxillary rim 6-8 mm and 3-6 mm above the crest, while its text says 10-12 mm and 5-7 mm; quote the text figures and mention the figure if asked."""
+[NOTE] **Answers:** posterior width **8-10 mm**; mandibular height to **two-thirds of the retromolar pad**; maxillary rim **10-12 mm** and **5-7 mm** from the crest. The books: posterior width **8-10 mm (TPR)** vs **8-12 mm (TP2)**; mandibular posterior height **up to the retromolar pad (TPR)** vs **two-thirds of the pad height (TP2)**. TP2's Fig. 8.32a labels the maxillary rim 6-8 mm and 3-6 mm above the crest, while its text says 10-12 mm and 5-7 mm."""
             },
             {
                 "title": "4. Fabrication of Occlusal Rims (Laboratory Steps)",

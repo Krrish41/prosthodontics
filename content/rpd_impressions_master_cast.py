@@ -41,7 +41,7 @@ CHAPTERS = [
 * **Long Essay (part of):** Classify impression techniques. Describe the impression technique for distal extended RPD.
 * **Short Notes:** Impression procedure in cast RPD; Impression in distal extension partial denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Anatomic impression; Functional impression; Dual impression technique.
 * **Brief Answers (2 Marks each):** (1) Define anatomic form; (2) Define functional form; (3) Indications of a functional impression; (4) What is a dual impression? (5) Material of choice for a tooth-supported partial denture.
@@ -84,7 +84,9 @@ CHAPTERS = [
 | **Most class IV** | **Long-span anterior** ridge (class IV) |
 | **Most maxillary** distal extension bases *(TPR p1492)* | All tooth and tissue-supported dentures *(TP2 p430, p432)* |
 
-### Where the books differ: the maxillary distal extension
+### The maxillary distal extension
+
+**Answer:** make a functional impression for every **mandibular** distal extension; in the maxilla it is needed only when the ridge tissue is displaceable.
 
 * **TPR** *(p1492, p1497)*: a functional impression **may not be needed**. The mucosa is firm, and the crest and slopes of the ridge bear the stress.
 * **TP2** *(p429, p432)*: anatomic impressions are **contraindicated** for distal extension cases. Dual impressions are indicated for **all** class I and II.
@@ -246,7 +248,7 @@ Both impressions of a dual technique are **master impressions** *(TP2 p432)*."""
 
 * **Long Essay:** Describe the impression methods of registering support in distal extension base prosthesis. *(This topic covers support. The methods are in topics III to V.)*
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Discuss the factors influencing support of a distal extension denture base.
 * **Short Notes (5 Marks each):** Stress-bearing areas in partial dentures; Buccal shelf; Role of occlusal load in support.
@@ -279,7 +281,7 @@ The factors below decide **how far the ridge is displaced**, and so how much sup
 
 The crest of both ridges is **mainly cancellous**, so TPR says it should not be considered a prime source of support *(p1498)*.
 
-**Note a conflict inside both books:** they also name the **maxillary crest** as the area of maximum support *(TPR p1499; TP2 p431)*. In the exam, say that the maxillary crest is the primary stress-bearing area, and that the mandibular crest is relieved."""
+**Answer: maxillary crest, primary support; mandibular crest, relieved.** Both books also name the **maxillary crest** as the area of maximum support *(TPR p1499; TP2 p431)*."""
             },
             {
                 "title": "4. Factors 3 to 5: Design, Coverage and Load",
@@ -417,7 +419,7 @@ The crest of both ridges is **mainly cancellous**, so TPR says it should not be 
 * **Long Essays:** (a) Describe the impression methods of registering support in distal extension base prosthesis. (b) Classify impression techniques. Describe the impression technique for distal extended RPD.
 * **Short Notes:** Pick-up impressions; Mclean's physiological impression; Comparison of McLean and Hindels' impression technique; Classification of RPD impression techniques.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) What is a pick-up impression? (2) Disadvantage of McLean's technique; (3) What is special about Hindels' tray? (4) Define physiologic impression; (5) Why does bone resorb under these dentures?
 
@@ -618,7 +620,7 @@ The tissue is recorded **compressed**, but in the mouth it is not always compres
 * **Long Essay (part of):** Describe the impression methods of registering support in distal extension base prosthesis.
 * **Short Notes:** Functional relining technique; Ridge correction technique; Fluid wax impression technique.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define fluid wax; (2) Name two fluid waxes; (3) Why is the mouth kept half open? (4) Disadvantages of functional reline; (5) Appearance of wax in contact with tissue.
 
@@ -843,7 +845,7 @@ It is an **open mouth technique**, so tissue displacement is less than under occ
 * **Long Essay (part of):** Describe the impression methods of registering support in distal extension base prosthesis.
 * **Short Notes:** Altered cast technique; Impression in distal extension partial denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Selective pressure impression in partial dentures; Master cast for a removable partial denture.
 * **Brief Answers (2 Marks each):** (1) Which area is relieved in the mandible? (2) Indications of the altered cast technique; (3) Position of the two saw cuts; (4) Why are grooves cut? (5) Number of sides on upper and lower cast bases.

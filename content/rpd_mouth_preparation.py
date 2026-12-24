@@ -41,7 +41,7 @@ CHAPTERS = [
 * **Long Essays:** (a) Discuss mouth preparation in removable partial denture. (b) Describe the importance of mouth preparation in designing of partial dentures.
 * **Short Notes:** Mouth preparation prior to RPD surveying; Importance of mouth preparation in partial denture treatment.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define mouth preparation; (2) Objectives of mouth preparation; (3) Healing time after surgery; (4) Uses of a tissue conditioner; (5) Aims of orthodontic preparation.
 
@@ -279,7 +279,7 @@ Tissue conditioner materials are described in the complete denture topics on mou
 
 * **Long Essay (part of):** Discuss mouth preparation in removable partial denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Discuss the methods of correcting the occlusal plane before a removable partial denture.
 * **Short Notes (5 Marks each):** Enameloplasty; Correction of malalignment; Overdenture abutments in partial dentures.
@@ -510,7 +510,7 @@ The results in rows 1 and 2 are **extra**, inferred from the instructions in the
 * **Long Essay (part of):** Discuss mouth preparation in removable partial denture.
 * **Short Note:** Importance of mouth preparation in partial denture treatment.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Describe the preparation of guiding planes and retentive undercuts on abutment teeth.
 * **Short Notes (5 Marks each):** Dimpling; Preparation of guiding planes.
@@ -725,7 +725,7 @@ In both, the height of contour lies **near the occlusal surface**.
 
 The definition, functions, types and dimensions of rests are in **Rests & Rest Seats I** (Chapter 21).
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Rest seat for an embrasure clasp; Rest seat on an amalgam restoration.
 * **Brief Answers (2 Marks each):** (1) Outline of an occlusal rest seat; (2) How do you check its depth? (3) Bur for a rest seat in amalgam; (4) Why an extra depression in a crown preparation? (5) Test for clearance of an embrasure clasp."""
@@ -920,7 +920,7 @@ An embrasure clasp is **two clasps joined at the body**, in one embrasure.
 
 The forms and choice of canine rests are in **Rests & Rest Seats II** (Chapter 21).
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Cingulum rest seat; Incisal rest seat; Cast restorations on abutments.
 * **Brief Answers (2 Marks each):** (1) Dimensions of an incisal rest seat; (2) Bur for a cingulum seat; (3) Ideal crown for an abutment; (4) Metal between rest and inlay margin; (5) Why resurvey after veneering?"""

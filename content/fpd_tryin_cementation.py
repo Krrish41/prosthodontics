@@ -30,7 +30,7 @@ CHAPTERS = [
             "Try in without local anaesthesia if possible, so that the patient's tactile sense helps (TPR p2454).",
             "Four causes of incomplete seating: tight contact, binding, blebs, distorted impression or die (TPR p2455).",
             "A proper contact lets floss snap through with resistance, without tearing (TPR p2459).",
-            "Acceptable marginal discrepancy: about 50 microns (TPR p2459); around 30 micrometres (TP2 p696).",
+            "Acceptable marginal discrepancy: up to about 50 microns (TPR p2459); aim for 30 micrometres (TP2 p696).",
             "Overextended margins can be trimmed; underextended margins mean a remake (TPR p2459-2460)."
         ],
         "clinical_pearl": "Never trim a tight contact by guesswork. Mark it first with thin articulating paper. One blind stroke can turn a tight contact into an open one, and in an all-metal crown that means soldering or a remake.",
@@ -41,7 +41,7 @@ CHAPTERS = [
 
 * **Essay:** Discuss in detail the steps involved in try-in of a fixed partial denture. (This topic and the next one.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Evaluation of a prosthesis on the cast; Correction of tight proximal contact; Evaluation of marginal integrity.
 * **Brief Answers (2 Marks each):** (1) Causes of incomplete seating; (2) What does a white spot in a retainer mean? (3) What is Fit Checker? (4) Effects of an open contact; (5) Acceptable marginal gap."""
@@ -205,7 +205,7 @@ In TP2, a deficient contact in a **gold casting** is corrected by soldering *(TP
             "Which detection material is the most reliable? (Answer: Elastomeric detection paste [TP2 p696].)",
             "Describe a proper proximal contact. (Answer: Floss snaps through with resistance, without tearing [TPR p2459].)",
             "What does an open contact cause? (Answer: Food impaction, then secondary caries, caries of the adjacent tooth, gingivitis and bone loss [TPR p2459].)",
-            "What marginal discrepancy is acceptable? (Answer: About 50 microns in TPR; TP2 p696 says around 30 micrometres [TPR p2459].)",
+            "What marginal discrepancy is acceptable? (Answer: Up to about 50 microns [TPR p2459]; aim for 30 micrometres [TP2 p696].)",
             "How is the explorer used at the margin? (Answer: Tip perpendicular to the margin, moved occlusocervically, round the whole tooth, with finger pressure on the crown [TPR p2459].)",
             "What are positive and negative ledges? (Answer: Margins overextended and underextended in width [TPR p2459-2460].)",
             "Which margin faults need a remake? (Answer: Negative ledges and open margins [TPR p2460].)",
@@ -236,7 +236,7 @@ In TP2, a deficient contact in a **gold casting** is corrected by soldering *(TP
 
 * **Essay:** Discuss in detail the steps involved in try-in of a fixed partial denture. (Second half of the answer; the first half is in the previous topic.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Occlusal correction of an FPD at try-in; Evaluation of aesthetics at try-in; Finishing and polishing of porcelain.
 * **Brief Answers (2 Marks each):** (1) What is shim stock? (2) Why two colours of paper? (3) Effect of undercontouring in a metal-ceramic crown; (4) What is the Beilby layer? (5) Best way to finish porcelain."""
@@ -416,7 +416,7 @@ The polished surface has a microcrystalline layer, the **Beilby layer** *(TP2 p6
 * **Essay:** Discuss various luting agents used in crown and bridge cementing. Describe the procedure and care to be taken to cement metal-ceramic crown. (Agents: this topic and the next. Procedure: the last topic of this chapter.)
 * **Short notes:** Cements used in crown and bridge.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Mechanisms of cementation; Ideal requirements of a luting agent; Zinc phosphate cement; Zinc polycarboxylate cement.
 * **Brief Answers (2 Marks each):** (1) Define cementation; (2) Why a cool glass slab? (3) Why use polycarboxylate while glossy? (4) What is EBA cement? (5) Two disadvantages of zinc phosphate."""
@@ -642,7 +642,7 @@ TP2 adds: **no postoperative sensitivity**; **thixotropic**, so it may be too th
 * **Essay:** Discuss various luting agents used in crown and bridge cementing. Describe the procedure and care to be taken to cement metal-ceramic crown. (Second half of the agents.)
 * **Short notes:** Resin cements; Cements used in crown and bridge.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Glass ionomer as a luting agent; Resin-modified glass ionomer; Compare luting cements.
 * **Brief Answers (2 Marks each):** (1) P/L ratio of type I GIC; (2) Why a plastic spatula? (3) Why is RMGIC not used under all-ceramic crowns? (4) What is a dual cure cement? (5) What are HEMA and 4-META?"""
@@ -849,7 +849,7 @@ The full adhesive procedure is in the chapter on **metal-free ceramic restoratio
 
 * **Essay:** Discuss various luting agents used in crown and bridge cementing. Describe the **procedure and care** to be taken to cement metal-ceramic crown. (The procedure is here; the agents are in the two topics before.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Cementation of a metal-ceramic crown; Postcementation instructions.
 * **Brief Answers (2 Marks each):** (1) Which cement needs a varnish? (2) How is the casting cleaned? (3) Why a dynamic seating force? (4) How is excess cement removed? (5) When may the patient floss?"""

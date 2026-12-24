@@ -36,7 +36,7 @@ CHAPTERS = [
                 "title": "1. Likely Exam Questions",
                 "content": """**Question bank** (TPR p3176): the only question listed for this chapter is **Golden proportion**, answered in the third topic.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Enumerate the components of smile aesthetics. Discuss facial and gingival aesthetics.
 * **Short Notes (5 Marks each):** Appearance zone; Gingival zenith; Planning of a smile design.
@@ -187,7 +187,7 @@ The facial thirds are given with the other proportions in the third topic."""
                 "title": "1. Likely Exam Questions",
                 "content": """**Question bank** (TPR p3176): no question on macroaesthetics is listed.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss macroaesthetics in smile design.
 * **Short Notes (5 Marks each):** Smile line; Buccal corridor; Incisal embrasures; Phonetics in deciding incisor length.
@@ -371,7 +371,7 @@ The tissues around the mouth sag with age, which causes this change."""
 
 * **Short notes:** Golden proportion.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the role of proportion in smile design.
 * **Short Notes (5 Marks each):** Golden percentage; Microaesthetics; Absolute and conversational aesthetics.

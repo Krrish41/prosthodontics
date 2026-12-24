@@ -43,7 +43,7 @@ CHAPTERS = [
 
 * **Essay:** Discuss in detail mandibular movements and occlusal contact in natural dentition.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Envelope of motion; Laterotrusive contacts; Bruxism; Protrusive contacts.
 * **Brief Answers (2 Marks each):** (1) Define centric occlusion; (2) Occlusion versus articulation; (3) What is mandibular side shift? (4) Mediotrusive contact; (5) Bruxism versus clenching."""
@@ -245,7 +245,7 @@ The tracings are detailed in the Chapter 6 topic on border movements."""
                 "title": "1. Likely Exam Questions",
                 "content": """The question bank has no separate question on this part. It supports the essay on mandibular movements *(TPR p3163)*.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the determinants of mandibular movement and their effect on occlusal morphology.
 * **Short Notes (5 Marks each):** Vertical determinants; Horizontal determinants; Cusp-fossa and cusp-marginal ridge; Ligaments of the TMJ.
@@ -335,7 +335,7 @@ The reverse is also true for each factor."""
 | **Disadvantage** | Only when several contacting teeth and their opponents are restored | Functional cusp may wedge into an embrasure: **food impaction**, displaced teeth |
 | **Use** | **Full mouth reconstruction** | Most **daily cast restorations** |
 
-**Functional cusps.** TP2 *(p554)* gives maxillary palatal cusps as functional, but prints **mandibular buccal** cusps as **nonfunctional (guiding)**. This conflicts with TPR *(p1767)*, where the functional cusps are **maxillary palatal and mandibular buccal**. Answer with the TPR version; the guiding cusps are maxillary buccal and mandibular lingual *(extra explanation)*."""
+**Functional cusps.** TP2 *(p554)* gives maxillary palatal cusps as functional, but prints **mandibular buccal** cusps as **nonfunctional (guiding)**. This conflicts with TPR *(p1767)*, where the functional cusps are **maxillary palatal and mandibular buccal**. **Answer: maxillary palatal and mandibular buccal**; the guiding cusps are maxillary buccal and mandibular lingual *(extra explanation)*."""
             },
             {
                 "title": "7. Errors & Results",
@@ -423,7 +423,7 @@ The reverse is also true for each factor."""
 
 * **Short Notes:** Concepts of occlusion in FPDs; Mutually protected occlusion; Unilateral balanced occlusion; Canine guided occlusion; Ideal occlusion.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the concepts of occlusion in fixed prosthodontics.
 * **Short Notes (5 Marks each):** Long centric; Gnathology; Biological occlusion; Pankey-Mann-Schuyler system.
@@ -639,7 +639,7 @@ Lack of contact is called **disclusion** *(TPR p1904)*.
 
 * **Short Notes:** Pathogenic occlusion; Interferences and correction.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify occlusal interferences. Describe pathogenic occlusion and its treatment.
 * **Short Notes (5 Marks each):** Nonworking interference; Occlusal splints.
@@ -792,7 +792,7 @@ This is reached by **occlusal equalization** procedures or by appliances such as
                 "title": "1. Likely Exam Questions",
                 "content": """The question bank has no question on this part. TPR refers to it only as an indication for a fully adjustable articulator *(p1812)*; the account here is from TP2.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe full mouth rehabilitation: indications and procedure.
 * **Short Notes (5 Marks each):** Kinematic facebow; Pantograph; True hinge axis; Uses of a pantograph.
@@ -973,7 +973,7 @@ This is reached by **occlusal equalization** procedures or by appliances such as
 
 * **Short Notes:** Interocclusal check records; Interferences and correction. The types of record are in the Chapter 33 topic on records, and the types of interference in topic IV of this chapter. This topic gives the check record and grinding for a denture against an FPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Clinical remounting; Selective grinding of anatomic teeth; BULL rule.
 * **Brief Answers (2 Marks each):** (1) Define selective grinding; (2) Define remount procedure; (3) Why is laboratory remounting preferred? (4) Hanau formula; (5) Why no carborundum paste on anatomic teeth?"""

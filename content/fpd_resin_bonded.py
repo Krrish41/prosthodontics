@@ -40,7 +40,7 @@ CHAPTERS = [
 
 * **Short notes:** Resin bonded fixed partial dentures; Advantages and disadvantages; Indications and contraindications; Adhesive bridge; Acid-etch bridge.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define resin-bonded fixed partial denture. Discuss its indications, contraindications, advantages and disadvantages.
 * **Short Notes (5 Marks each):** Development of the resin-bonded bridge; Case selection.
@@ -217,7 +217,7 @@ TP2 puts the clearance need as **2 to 3 mm of vertical frictional retention in t
 * **Essay:** Classify resin-bonded bridges. Discuss in detail the tooth preparation for an anterior bridge. (Classification here; preparation in the next topic.)
 * **Short notes:** Maryland bridge; Rochette bridge; Virginia bridge; Adhesive bridge; Acid-etch bridge.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Etching of the metal retainer; Lost salt technique; Chemical bonding of resin to metal.
 * **Brief Answers (2 Marks each):** (1) Two limits of the Rochette bridge; (2) Etching solution for non-beryllium alloys; (3) What is 4-META? (4) Size of salt crystals; (5) What is Rocatec?"""
@@ -437,7 +437,7 @@ TPR: **all these techniques gave similar retention** *(TPR p2601)*."""
 
 * **Essay:** Classify resin-bonded bridges. Discuss in detail the tooth preparation for an anterior bridge.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the principles and steps of tooth preparation for resin-bonded FPDs.
 * **Short Notes (5 Marks each):** Posterior preparation for a Maryland bridge; Rests in RBFPD; 180 degree wrap.
@@ -607,7 +607,7 @@ Posterior designs must resist **more occlusal force**; aesthetics is a smaller c
 
 * **Short notes:** Resin bonded fixed partial dentures; Adhesive bridge; Acid-etch bridge. (Clinical part.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the clinical procedure for bonding a resin-bonded FPD. Add a note on causes of failure.
 * **Short Notes (5 Marks each):** Causes of failure of RBFPDs; Anaerobic resin cements; Recall of RBFPDs.

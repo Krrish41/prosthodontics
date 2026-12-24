@@ -38,7 +38,7 @@ CHAPTERS = [
                 "title": "1. Likely Exam Questions",
                 "content": """**From the textbook's question bank** (TPR p3168; not a past university paper): the bank has no question on colour science alone. Its short notes on shade guides, shade selection guidelines and metamerism are in the next two topics, and this topic is their base.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the dimensions of colour. Discuss the systems used to describe colour and their importance in shade selection.
 * **Short Notes (5 Marks each):** Munsell colour order system; CIELAB system; Additive and subtractive colour mixing.
@@ -220,7 +220,7 @@ CHAPTERS = [
 
 * **Short notes:** Shade guides; Metamerism.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the factors that affect colour perception. Describe the shade guides used in fixed prosthodontics.
 * **Short Notes (5 Marks each):** Light sources for shade selection; Vita 3D-Master; Electronic shade taking devices.
@@ -390,7 +390,7 @@ TPR describes the colourimeter as measuring absorbance "in a solution"; that is 
 
 * **Short notes:** Shade selection guidelines for FPDs.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the procedure of shade selection for a metal-ceramic fixed partial denture and how the shade is communicated to the laboratory.
 * **Short Notes (5 Marks each):** Shade distribution chart; Laboratory prescription form; Changes in tooth colour and surface with age.

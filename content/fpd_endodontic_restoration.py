@@ -40,7 +40,7 @@ CHAPTERS = [
 
 * **Short notes:** Management of mutilated teeth; Rationale for use of posts; Post and core crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the principles and treatment options for restoring endodontically treated teeth.
 * **Short Notes (5 Marks each):** Why root-treated teeth fracture; Ideal requirements of a post.
@@ -213,7 +213,7 @@ The vital damaged abutment is also discussed under Chapter 33, diagnosis and tre
 
 For the classification of retainers (extracoronal, intracoronal, radicular), see the Chapter 32 topic on retainers. For radicular retainers, use this topic with the next three.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Fibre posts; Parallel versus tapered posts; Cast post versus prefabricated post.
 * **Brief Answers (2 Marks each):** (1) Active and passive posts; (2) Stiffest post material; (3) What is FRC? (4) Define cast post and core; (5) Two aesthetic posts."""
@@ -395,7 +395,7 @@ Also called the **one-piece post**.
 
 * **Short notes:** Ferrule; Retention form for post-retained crown; Radicular retainers.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the factors in post selection and the preparation of the tooth to receive a post.
 * **Short Notes (5 Marks each):** Length of post; Antirotational features; Peeso reamers and Gates Glidden drills.
@@ -609,7 +609,7 @@ For the same number, a **Peeso is one step wider** than a Gates."""
 
 * **Short notes:** Post and core crown; Richmond crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the fabrication of a custom cast post and core for a maxillary central incisor.
 * **Short Notes (5 Marks each):** Direct versus indirect technique; Cast post for a molar with divergent canals.
@@ -796,7 +796,7 @@ The alginate and other post space impressions of TP2 are in the Chapter 37 topic
 
 * **Short notes:** Cementation of posts; Cores; Post and core crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the placement of a prefabricated post and core. Add a note on core materials.
 * **Short Notes (5 Marks each):** Placement of a fibre post; Threaded posts; Retention of the post to the core.

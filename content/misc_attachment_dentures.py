@@ -39,7 +39,7 @@ CHAPTERS = [
 * Precision attachments
 * Semi-precision attachments
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define attachment. Classify attachments used in prosthodontics and describe each class with examples.
 * **Short Notes (5 Marks each):** Resilient attachments; Retention in attachments; Precision versus semiprecision attachments.
@@ -222,7 +222,7 @@ Location is the **most commonly used** basis *(p2772)*. It is described in the n
 * Extracoronal attachment
 * Advantages of attachment retained partial dentures
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe intracoronal and extracoronal attachments. Discuss the merits and demerits of attachment-retained partial dentures.
 * **Short Notes (5 Marks each):** Connecting units; Auxiliary attachments; Intracoronal versus extracoronal attachments.

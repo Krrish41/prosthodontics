@@ -36,7 +36,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Core Definitions",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted -- No Past University Papers Available)
 
 * **Long Essay (15 Marks):** Define removable partial denture. Classify removable partial dentures and describe the types of temporary partial dentures.
 * **Short Notes (5 Marks each):** (a) Temporary removable partial dentures; (b) Acrylic versus cast partial dentures; (c) Distal extension partial denture; (d) Retention, support and stability.
@@ -141,7 +141,7 @@ A treatment denture may also be used after surgery to **protect a surgical site*
 
 > **Model:** "It is the reproduction for demonstration or display purposes, accuracy is not implied." *(TPR Reference, p1007)*
 
-**The books differ on abutment:** TP2 includes the **implant**; TPR's wording does not. A fixed partial denture is **cemented** over the abutments, while an RPD is attached by the **clasp assembly** (direct retainers) *(TPR p1006)*.
+**Answer: a tooth, root or implant can be an abutment.** TP2 includes the **implant**; TPR's wording does not. A fixed partial denture is **cemented** over the abutments, while an RPD is attached by the **clasp assembly** (direct retainers) *(TPR p1006)*.
 
 ### Jaw Relation Terms Repeated in TP2 *(p287)*
 > **Centric relation:** "It is the most posterior relation of mandible to the maxilla at the established vertical dimension from which lateral movements could be made." *(TP2 Reference, p287)*
@@ -244,7 +244,7 @@ The latest term for centric occlusion is **intercuspal position (ICP)** or **max
 
 * **Short Note:** Indications of removable partial dentures.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the indications and contraindications of removable partial dentures. When is an RPD preferred to a fixed partial denture?
 * **Short Notes (5 Marks each):** (a) Intraoral factors indicating an RPD; (b) Contraindications of RPD; (c) Ante's law and its bearing on the choice of prosthesis.
@@ -430,7 +430,7 @@ It is used to assess the periodontal support available for an FPD *(TPR p1010)*.
 
 * **Short Note:** Steps in the fabrication of a cast removable partial denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Enumerate and describe the clinical and laboratory steps in the fabrication of a clasp-retained cast partial denture.
 * **Short Notes (5 Marks each):** (a) Refractory cast; (b) Diagnostic casts for RPD; (c) Mouth preparation for RPD; (d) Framework try-in.
@@ -491,7 +491,7 @@ The stages resemble a complete denture, with a few additional procedures *(TP2 p
 7. **Duplication of the master cast:** **reversible hydrocolloid** (agar), the material of choice.
 8. **Refractory cast:** usually an **investment material**, which withstands the high heat of casting.
 
-**The books differ on the secondary impression:**
+**The secondary impression: alginate in a stock or custom tray for a tooth-borne case; a custom tray functional impression for a distal extension.**
 
 | Point | TPR *(p1014)* | TP2 *(p309)* |
 | :--- | :--- | :--- |
@@ -609,7 +609,7 @@ The stages resemble a complete denture, with a few additional procedures *(TP2 p
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted -- No Past University Papers Available)
 
 * **Long Essay (15 Marks):** Enumerate the component parts of a cast removable partial denture and give the function of each.
 * **Short Notes (5 Marks each):** (a) Functions of the components of an RPD; (b) Types of minor connector; (c) Rest and rest seat.

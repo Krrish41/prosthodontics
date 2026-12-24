@@ -39,7 +39,7 @@ CHAPTERS = [
 * **Long Essay:** Describe step-by-step procedures for try-in.
 * **Short Note:** Try-in.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define try-in. Describe in detail the evaluation of the trial dentures in a complete denture patient.
 * **Short Notes (5 Marks each):** (a) Evaluation of the mandibular trial denture; (b) Tests for retention of the maxillary trial denture; (c) Lack of tongue space; (d) Verification of the occlusal plane.
 * **Brief Answers (2 Marks each):** (1) Define trial denture; (2) How is stability tested? (3) How is lingual overextension told from lack of tongue space? (4) How is the posterior palatal seal checked? (5) What is linea alba buccalis?
@@ -141,7 +141,7 @@ The lower posterior teeth belong in the **neutral zone**. After inserting the de
 | **Linea alba buccalis** | Zone of hyperkeratinization at the level of occlusal interdigitation |
 | **Corners of the mouth** (extraoral) | Plane is kept lower, at the level of the corners |
 
-**Note:** TP2's arrangement chapter gives the junction of the **upper and middle thirds** of the pad *(TP2 p218)*, and TPR the **upper two-third** *(TPR p651)*. Quote the source with the answer."""
+**Note:** TP2's arrangement chapter gives the junction of the **upper and middle thirds** of the pad *(TP2 p218)*, and TPR the **upper two-third** *(TPR p651)*. **Answer: two-thirds of the way up the pad**, which is what both describe."""
             },
             {
                 "title": "6. Maxillary Trial Denture: Outline, Seal, Retention",
@@ -271,7 +271,7 @@ As for the lower denture *(TPR p724)*.
 * **Long Essays:** (a) Define denture aesthetics. Give in detail the aesthetic requirements of complete denture. (b) Describe step-by-step procedures for try-in.
 * **Short Notes:** Phonetics in complete denture; Try-in.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** How will you verify jaw relations, occlusion, aesthetics and phonetics at the try-in stage of complete dentures?
 * **Short Notes (5 Marks each):** (a) Verification of centric relation at try-in; (b) Evenness of occlusal contact; (c) Aesthetic evaluation at try-in; (d) Phonetics at try-in; (e) Verification of vertical dimension.
 * **Brief Answers (2 Marks each):** (1) Three signs of an error in centric relation; (2) Use of a Mylar strip; (3) Position of the incisors in f and v; (4) Causes of uneven contact; (5) Why is patient approval needed?

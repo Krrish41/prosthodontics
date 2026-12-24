@@ -13246,33 +13246,33 @@ SPOTTER_HOTSPOTS = [
 
 EXAM_RUBRIC_CRITERIA = [
     {
-        "section": "1. Verbatim Definitions & Terminology",
+        "section": "1. Definitions & Terminology",
         "weight": "2 Marks",
-        "criteria": "Exact textbook/GPT definitions with source tag and page citation, zero paraphrasing."
+        "criteria": "Textbook or GPT definitions word for word."
     },
     {
-        "section": "2. Classifications (Authors & Classes)",
+        "section": "2. Classifications",
         "weight": "3 Marks",
-        "criteria": "Named classifications (House, Leon Williams, Atwood, Neil, Wright, ACP PDI) with all classes accurately described."
+        "criteria": "Each classification with its author and every class described."
     },
     {
-        "section": "3. Applied Anatomy & Governing Principles",
+        "section": "3. Anatomy & Governing Principles",
         "weight": "3 Marks",
-        "criteria": "Every landmark stated as what it is followed by its prosthodontic significance (support, retention, stability, seal)."
+        "criteria": "Every landmark as what it is, then why it matters for support, retention, stability or seal."
     },
     {
-        "section": "4. Diagnostic Sequence, Materials & Precautions",
+        "section": "4. Clinical & Laboratory Steps, Materials",
         "weight": "3 Marks",
-        "criteria": "Systematic history, systemic/medication considerations, facebow-mounted casts, panoramic radiograph, and 5-step mouth preparation."
+        "criteria": "Steps in the correct order, with the material, its properties and any time or temperature."
     },
     {
-        "section": "5. Comparisons, Errors & Viva Pearls",
+        "section": "5. Comparisons, Errors & Numbers",
         "weight": "2 Marks",
-        "criteria": "Clean comparative matrices, failure prevention, and exact numerical cutoffs (e.g., PDI mm thresholds, 3-5 day diet, <10/45/70 deg)."
+        "criteria": "Differences in a table, common faults with cause and correction, and exact values."
     },
     {
-        "section": "6. Must-Draw Labelled Schematics",
+        "section": "6. Labelled Diagram",
         "weight": "2 Marks",
-        "criteria": "Neat, labelled line drawings (face forms, profiles, Atwood orders, soft palate, lateral throat form, tongue positions, Wical-Swoope)."
+        "criteria": "A neat, labelled line drawing of the main structure, step or component."
     }
 ]

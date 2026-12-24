@@ -40,7 +40,7 @@ CHAPTERS = [
 
 * **Long Essays:** (a) Classify various complete denture occlusions. Discuss in detail balanced occlusion. (b) Mention the importance of occlusion in complete dentures. Write in brief the factors governing balanced articulation. (c) Write about the maxillomandibular relations and concepts of occlusion for complete denture. [Ch 6]
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Compare natural and artificial occlusion. Describe the ideal requirements of complete denture occlusion and the concepts of occlusion.
 * **Short Notes (5 Marks each):** (a) Differences between natural and complete denture occlusion; (b) Sears' axioms; (c) Incisal, working and balancing units; (d) Neutrocentric concept of occlusion.
 * **Brief Answers (2 Marks each):** (1) Define occlusion; (2) What is lever balance? (3) What is group function? (4) Name the types of complete denture occlusion; (5) Why is the second molar not used for heavy chewing in dentures?
@@ -218,7 +218,7 @@ Generally **occlusion** deals with the static relationship and **articulation** 
 * **Long Essays:** (a) Classify various complete denture occlusions. Discuss in detail balanced occlusion. (b) What is balanced occlusion. How do you establish it while fabricating a complete denture. (c) Mention the importance of occlusion in complete dentures. Write in brief the factors governing balanced articulation. (d) Write about the maxillomandibular relations and concepts of occlusion for complete denture. [Ch 6]
 * **Short Notes:** Law of balanced occlusion; Advantages of balanced occlusion; Rationale of balanced occlusion; Balanced occlusion; Realeff [Ch 9].
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define balanced occlusion. Discuss its importance, types and the concepts proposed to attain it in complete dentures.
 * **Short Notes (5 Marks each):** (a) Enter bolus, exit balance; (b) Protrusive balance; (c) Trapozzano's triad and Boucher's concept; (d) Lott's laws of occlusion.
 * **Brief Answers (2 Marks each):** (1) Define balanced occlusion; (2) List Hanau's nine factors; (3) What is Levin's quad? (4) What is lever balance? (5) What is meant by realeff?
@@ -447,7 +447,7 @@ Steep cusps displace the base more than shallow or cuspless forms. An increase i
 * **Long Essays:** (a) Define balanced occlusion. Explain in detail, the various factors of balanced occlusion. (b) Mention the importance of occlusion in complete dentures. Write in brief the factors governing balanced articulation. (c) Define balanced occlusion. Explain in detail, the importance of five cardinal factors while fabricating complete denture for an edentulous patient.
 * **Short Notes:** Law of balanced occlusion; Hanau’s quint; Compensating curves.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate and discuss the factors affecting balanced occlusion in complete dentures.
 * **Short Notes (5 Marks each):** (a) Hanau's quint; (b) Compensating curves; (c) Incisal guidance; (d) Curve of Spee, Wilson and Monson; (e) Pleasure curve.
 * **Brief Answers (2 Marks each):** (1) Write Thielman's formula; (2) Define compensating curve; (3) Which factor is not under the dentist's control? (4) Define cusp angle; (5) Define incisal guide angle.
@@ -653,7 +653,7 @@ With a steep condylar guidance, decrease the incisal guidance to limit jaw separ
             "Define compensating curves. (Answer: The anteroposterior and lateral curvatures in the alignment of the occluding surfaces and incisal edges of the artificial teeth that are used to develop a balanced occlusion [TPR p580].)",
             "Which curve gives protrusive balance? (Answer: The anteroposterior curve, or curve of Spee, described in 1890 [TPR p580].)",
             "What is Monson's curve in relation to Spee and Wilson? (Answer: In three dimensions it combines both; sphere of 8 inch diameter centred at the glabella [TPR p582].)",
-            "How do the two books differ on Wilson's curve? (Answer: TPR convex downwards, for molars [p581]; TP2 convex upwards, same as anti-Monson [p215].)",
+            "Which way does Wilson's curve face? (Answer: Convex downwards, for the molars [TPR p581]; TP2 prints convex upwards, which is the anti-Monson curve [p215].)",
             "What is the pleasure curve used for? (Answer: Arranging nonanatomic teeth in balance: premolars and first molar in reverse curve, second molar in Monson's curve [TPR p582-583].)",
             "Why are mesiodistal cusps reduced? (Answer: They lock the occlusion and prevent repositioning as the base settles [TP2 p216].)",
             "What cusps suit a deep bite? (Answer: High cuspal inclines, because separation in protrusion is greater [TP2 p216].)",
@@ -685,7 +685,7 @@ With a steep condylar guidance, decrease the incisal guidance to limit jaw separ
 * **Long Essay:** Classify various complete denture occlusions. Discuss in detail balanced occlusion.
 * **Short Notes:** Non balanced concept of occlusion; Monoplane occlusal scheme; Lingualized occlusion.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the types of complete denture occlusion. Add a note on the merits and demerits of balanced, monoplane and lingualized occlusion.
 * **Short Notes (5 Marks each):** (a) Monoplane occlusion; (b) Lingualized occlusion; (c) Concepts of nonbalanced occlusion; (d) Philip M. Jones scheme.
 * **Brief Answers (2 Marks each):** (1) Define monoplane occlusion; (2) What are balancing ramps? (3) What is MLI? (4) What is an occlusal pivot? (5) Overjet and overbite in monoplane occlusion?

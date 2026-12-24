@@ -37,7 +37,7 @@ CHAPTERS = [
 
 * **Short Notes:** Fabrication of custom tray for completely edentulous arches; Advantages of special trays for complete denture.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define custom tray. Describe the types of custom trays used for complete denture final impressions and the materials and methods used to fabricate them.
 * **Short Notes (5 Marks each):** (a) Spacer and tissue stops; (b) Custom tray with window for a flabby ridge; (c) Sprinkle-on versus dough method of autopolymerizing resin tray fabrication; (d) Light-polymerized and thermoplastic tray materials.
 * **Brief Answers (2 Marks each):** (1) What is a close fitting tray? (2) Give the dimensions of a maxillary tray handle; (3) How many handles does a mandibular custom tray need and why? (4) Why should a self-cure acrylic tray be used only 24 h after fabrication? (5) Where does the distal outline of the maxillary custom tray run?
@@ -270,7 +270,7 @@ CHAPTERS = [
 
 * **Long Essay:** Define and explain the need for border moulding procedure. Describe the various impression techniques in complete denture.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define border moulding. Describe the methods and techniques of border moulding and the sequence for the maxillary and mandibular custom trays with the muscles recorded in each area.
 * **Short Notes (5 Marks each):** (a) Sectional versus single-step border moulding; (b) Border moulding of the lingual flange of the mandibular tray; (c) Greenstick compound in border moulding; (d) Ideal requisites of a material for simultaneous border moulding.
 * **Brief Answers (2 Marks each):** (1) What is the purpose of border moulding? (2) How is the masseteric notch recorded? (3) Which muscles determine the retromylohyoid curtain? (4) Why is greenstick compound not used for single-step moulding? (5) How is retromolar pad extension verified?
@@ -509,7 +509,7 @@ Whichever technique, the **anterior portion is moulded before the posterior**, a
 * **Long Essays:** (a) Mention the objectives of impression making and discuss the procedures of merits and demerits of different impression techniques for complete denture patients. (b) Define posterior palatal seal and mention its importance. Discuss in detail, its boundaries and methods of recording it for complete denture patient. (c) Define and explain the need for border moulding procedure. Describe the various impression techniques in complete denture.
 * **Short Notes:** Fluid wax impression; Posterior palatal seal; Impression technique for flabby ridge; Mouth temperature fluid wax.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the steps in making the final (secondary) impression for a completely edentulous patient, including tray preparation, material selection and recording of the posterior palatal seal.
 * **Short Notes (5 Marks each):** (a) Final impression of a flabby ridge with a window tray; (b) Final impression with record bases and occlusal rims; (c) Fluid wax technique for the posterior palatal seal; (d) Causes for remaking an impression.
 * **Brief Answers (2 Marks each):** (1) Why is the PPS border material not trimmed? (2) Where are escape holes placed? (3) How is a final impression disinfected? (4) Name four fluid waxes and their proponents; (5) Why do old denture wearers leave their dentures out before the final impression?
@@ -790,7 +790,7 @@ Fluid wax: **glossy = contact**; greenstick compound: the opposite reading *(TP2
 
 * **Short Note:** Cast indexing.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define definitive cast. Describe beading and boxing of complete denture final impressions and the methods of indexing the master cast.
 * **Short Notes (5 Marks each):** (a) Wax beading and boxing; (b) Plaster-pumice boxing; (c) Split remounting plates; (d) Requirements of a cast index.
 * **Brief Answers (2 Marks each):** (1) Define beading and boxing; (2) Why is pumice added to plaster in boxing? (3) Give the height of boxing above the impression; (4) Why is stone preferred over plaster for the master cast? (5) Name the purposes of indexing.

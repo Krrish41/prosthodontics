@@ -43,7 +43,7 @@ CHAPTERS = [
                 "title": "1. Likely Exam Questions",
                 "content": """**Question bank** (TPR p3175-3176): no question on this part alone. Its questions are answered in the next topics.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define maxillofacial prosthetics. Classify maxillofacial defects and prostheses.
 * **Short Notes (5 Marks each):** Objectives of maxillofacial rehabilitation; Management of a maxillofacial trauma patient; Classification of maxillofacial prostheses.
@@ -226,7 +226,7 @@ In an edentulous patient the prosthesis may serve as a **splint** for the fractu
 
 * Cleft palate prosthesis
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify cleft palate. Discuss the role of the prosthodontist in cleft lip and palate rehabilitation.
 * **Short Notes (5 Marks each):** Veau's classification; Feeding plate; Complete denture for a cleft palate patient; Cleft palate team.
@@ -479,7 +479,7 @@ TP2 states the lip failure as between the **frontonasal** and maxillary processe
 
 * Write in brief the treatment planning for maxillary obturator prosthesis *(surgical planning and classification here; types and design in the next topics)*
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the surgical considerations that improve the prognosis of an obturator. Describe Aramany's classification.
 * **Short Notes (5 Marks each):** Aramany's classification; Skin graft in maxillectomy; Terminology of maxillectomy.
@@ -644,7 +644,7 @@ Palatal defects are classified by **surgical extension** (Spiro and Shah), **inc
 
 * Palatal speech prosthesis
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify velopharyngeal defects and discuss their prosthetic management.
 * **Short Notes (5 Marks each):** Palatal lift prosthesis; Speech bulb; Meatal obturator; Passavant's ridge.
@@ -837,7 +837,7 @@ TP2 records the velopharyngeal extension by asking the patient to **swallow**, *
 * Surgical obturator
 * Write in brief the treatment planning for maxillary obturator prosthesis
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define and classify obturators. Describe the surgical, interim and definitive obturators.
 * **Brief Answers (2 Marks each):** (1) Define obturator; (2) Thickness of a surgical obturator; (3) Why no posterior teeth on an interim obturator? (4) Open and closed bulbs; (5) Retention of a surgical obturator in an edentulous patient."""
@@ -1072,7 +1072,7 @@ A separate acrylic bulb can be joined to the denture with **magnets** *(Figs 50.
 
 * Write in brief the treatment planning for maxillary obturator prosthesis *(design part)*
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the design of a definitive obturator for partially edentulous maxillectomy patients.
 * **Short Notes (5 Marks each):** Design for Aramany class I; Attachment-retained obturator; Complete denture for a maxillectomy patient; Impression for a definitive obturator.
@@ -1319,7 +1319,7 @@ A separate acrylic bulb can be joined to the denture with **magnets** *(Figs 50.
 
 * Mandibular resection devices
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify mandibular defects. Discuss prosthetic rehabilitation after mandibulectomy.
 * **Short Notes (5 Marks each):** Cantor and Curtis classification; Mandibular guidance flange; Palatal ramp; Complete denture in a discontinuity defect.
@@ -1551,7 +1551,7 @@ A separate acrylic bulb can be joined to the denture with **magnets** *(Figs 50.
 
 * Retention in maxillofacial prosthodontics
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss retention in intraoral and extraoral maxillofacial prostheses.
 * **Short Notes (5 Marks each):** Magnets in maxillofacial prosthetics; Craniofacial implants; Adhesive retention; Extracoronal retainers in obturators.
@@ -1720,7 +1720,7 @@ A separate acrylic bulb can be joined to the denture with **magnets** *(Figs 50.
                 "title": "1. Likely Exam Questions",
                 "content": """**Question bank** (TPR p3175-3176): no question on this part is listed.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the fabrication of an ocular prosthesis. Add a note on ear and nose prostheses.
 * **Short Notes (5 Marks each):** Radiation carriers; Radiation shields; Positioning stents; Nasal stent; Auricular prosthesis.
@@ -1750,7 +1750,7 @@ A separate acrylic bulb can be joined to the denture with **magnets** *(Figs 50.
 | **Evisceration** | Eyeball and extraocular muscles removed | Eyeball removed, **sclera preserved** |
 | **Exenteration** | **Entire orbital content** removed | Named only (printed "excentration") |
 
-**The books differ on evisceration.** Standard surgical use agrees with TP2: the contents are removed and the sclera is kept (extra).
+**Answer for evisceration:** the contents are removed and the sclera is kept (extra).
 
 | Prosthesis *(TPR p3092)* | Replaces |
 | :--- | :--- |
@@ -1922,7 +1922,7 @@ A separate acrylic bulb can be joined to the denture with **magnets** *(Figs 50.
                 "title": "1. Likely Exam Questions",
                 "content": """**Question bank** (TPR p3175-3176): no question on materials is listed.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify materials used in maxillofacial prosthetics. Discuss silicones.
 * **Short Notes (5 Marks each):** Ideal requirements of facial materials; HTV and RTV silicones; Adhesives; Polyurethane elastomers.
@@ -2053,7 +2053,7 @@ A separate acrylic bulb can be joined to the denture with **magnets** *(Figs 50.
 | **Colouring** | Hard to colour outside; mill pigments into the gum *(TPR p3104)* | **Difficult** *(TPR p3105)*; allows **intrinsic** colour *(TP2 p735)* |
 | **Stability** *(TPR p3104)* | Colour stable, inert, excellent thermal stability | Colour stable, inert, wide temperature range |
 
-**The books differ** on colouring RTV; both views are in the table.
+**Answer:** RTV can be coloured intrinsically, but matching is difficult.
 
 **Foaming silicone** *(TP2 p735)*: an RTV type. An additive releases **gas** when the catalyst is added, giving a foamy consistency.
 

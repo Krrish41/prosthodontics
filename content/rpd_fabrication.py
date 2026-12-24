@@ -40,7 +40,7 @@ CHAPTERS = [
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """**From the textbook's question bank** (TPR p3158; not a past university paper): Chapter 27 has five short notes. They are answered in topics V and VI of this chapter. None is set on this topic.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Describe the steps in fabrication of a cast partial denture framework.
 * **Short Notes (5 Marks each):** Duplication of the master cast; Refractory cast; Beading; Block out.
@@ -274,7 +274,7 @@ For **silicone**, base and catalyst are mixed by hand or in an automixer-like ma
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """**Predicted** (no past university papers in workspace; the textbook's question bank sets nothing on this topic):
+                "content": """**Predicted** (no past university papers available; the textbook's question bank sets nothing on this topic):
 
 * **Long Essay (part of):** Describe the steps in fabrication of a cast partial denture framework.
 * **Short Notes (5 Marks each):** Waxing of the framework; Spruing of a partial denture framework.
@@ -461,7 +461,7 @@ TP2 attaches auxiliary sprues at the **same level** as the main sprue *(p455)*."
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """**Predicted** (no past university papers in workspace; the textbook's question bank sets nothing on this topic):
+                "content": """**Predicted** (no past university papers available; the textbook's question bank sets nothing on this topic):
 
 * **Long Essay (part of):** Describe the steps in fabrication of a cast partial denture framework.
 * **Short Notes (5 Marks each):** Investing the framework; Burnout; Induction casting; Recovery and finishing of a casting.
@@ -663,7 +663,7 @@ A **gas-oxygen or oxyacetylene** torch is used, depending on the melting tempera
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """**Predicted** (no past university papers in workspace; the textbook's question bank sets nothing on this topic):
+                "content": """**Predicted** (no past university papers available; the textbook's question bank sets nothing on this topic):
 
 * **Long Essay (10 Marks):** Discuss the try-in of a cast partial denture framework.
 * **Short Notes (5 Marks each):** Framework fits the cast but not the mouth; Fitting the framework; Correcting occlusion of the framework.
@@ -816,7 +816,7 @@ A **gas-oxygen or oxyacetylene** torch is used, depending on the melting tempera
 
 * **Short Note:** Occlusal registration in removable partial denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Describe the methods of recording jaw relations for a removable partial denture.
 * **Short Notes (5 Marks each):** Functionally generated path technique; Static method; Record base for a partial denture.
@@ -995,7 +995,7 @@ Facebow and articulator details are in the complete denture topic on articulatio
 
 * **Short Notes:** Distal extension denture base in removable partial denture construction; Denture base materials for RPD; Selection of prosthetic replacement teeth for RPD; Denture base for cast RPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Discuss the selection of artificial teeth for a removable partial denture.
 * **Brief Answers (2 Marks each):** (1) Ideal requirements of a denture base; (2) Indications of a metal base; (3) Factors in shade selection; (4) Advantage of gold occlusals; (5) How is posterior tooth size chosen?
@@ -1029,7 +1029,7 @@ Definitions of the denture base and the full account of each type of base and to
 
 **Most commonly used:** the **combination** of metal and acrylic *(TPR p1575)*.
 
-### Where the books conflict
+### Can it be relined?
 
 * **TPR** *(p1272)*: the combination base **can be relined**, and is the usual choice for distal extension.
 * **TP2** *(p459)*: the combination base **cannot be relined**; acrylic is chosen for a distal extension.
@@ -1191,7 +1191,7 @@ TPR *(p1576)*: acrylic denture teeth are the **most aesthetic** type and come in
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """**Predicted** (no past university papers in workspace; the textbook's question bank sets its short note on tooth selection, which is topic VI):
+                "content": """**Predicted** (no past university papers available; the textbook's question bank sets its short note on tooth selection, which is topic VI):
 
 * **Long Essay (10 Marks):** Discuss arrangement of teeth and occlusion in removable partial dentures.
 * **Short Notes (5 Marks each):** Occlusion for different classes of partial denture; Positioning the tooth next to the clasp; Aesthetic try-in; Processing the partial denture base.
