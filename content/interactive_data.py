@@ -7039,6 +7039,424 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Weak edge."
             }
         ]
+    },
+    "misc_ch49_intro_indications": {
+        "title": "Contraindications to Implants (TPR p2854)",
+        "types": [
+            {
+                "name": "High dose irradiation",
+                "badge": "Absolute",
+                "hemodynamics": "Tumour site radiation",
+                "summary": "Do not place."
+            },
+            {
+                "name": "Haematologic disorder",
+                "badge": "Absolute",
+                "hemodynamics": "Bleeding, infection",
+                "summary": "Do not place."
+            },
+            {
+                "name": "Psychosis",
+                "badge": "Absolute",
+                "hemodynamics": "Dysmorphophobia",
+                "summary": "Do not place."
+            },
+            {
+                "name": "Diabetes",
+                "badge": "Relative",
+                "hemodynamics": "Healing impaired",
+                "summary": "Control first."
+            },
+            {
+                "name": "Smoking, alcohol",
+                "badge": "Relative",
+                "hemodynamics": "Poor blood supply",
+                "summary": "Stop first."
+            },
+            {
+                "name": "Under 18 years",
+                "badge": "Relative",
+                "hemodynamics": "Jaw still growing",
+                "summary": "Wait."
+            }
+        ]
+    },
+    "misc_ch49_classification": {
+        "title": "Implants by Location (TPR p2856-2871)",
+        "types": [
+            {
+                "name": "Endosteal",
+                "badge": "One plate",
+                "hemodynamics": "In the bone",
+                "summary": "Root form is most popular."
+            },
+            {
+                "name": "Transosteal",
+                "badge": "Two plates",
+                "hemodynamics": "Through the bone",
+                "summary": "Supports an overdenture."
+            },
+            {
+                "name": "Subperiosteal",
+                "badge": "No plate",
+                "hemodynamics": "On the bone",
+                "summary": "Cast frame for poor bone."
+            },
+            {
+                "name": "Mucosal",
+                "badge": "Button",
+                "hemodynamics": "In the mucosa",
+                "summary": "Fixed to the denture."
+            }
+        ]
+    },
+    "misc_ch49_osseointegration": {
+        "title": "Theories of Integration (TPR p2874-2878)",
+        "types": [
+            {
+                "name": "Fibro-osseous",
+                "badge": "Weiss",
+                "hemodynamics": "Collagen membrane",
+                "summary": "Failure in root forms."
+            },
+            {
+                "name": "Osseointegration",
+                "badge": "Branemark",
+                "hemodynamics": "Direct bone contact",
+                "summary": "Accepted."
+            },
+            {
+                "name": "Biointegration",
+                "badge": "Putter",
+                "hemodynamics": "Bonds to hydroxyapatite",
+                "summary": "Bioactive retention."
+            }
+        ]
+    },
+    "misc_ch49_fixture_design": {
+        "title": "Parts of the Fixture (TPR p2880-2887)",
+        "types": [
+            {
+                "name": "Body",
+                "badge": "In bone",
+                "hemodynamics": "Threads, vents",
+                "summary": "Anchors and spreads load."
+            },
+            {
+                "name": "Crest module",
+                "badge": "Top",
+                "hemodynamics": "Platform, antirotation",
+                "summary": "Holds the abutment."
+            },
+            {
+                "name": "Collar",
+                "badge": "Smooth band",
+                "hemodynamics": "0.5-1 or 3-5 mm",
+                "summary": "Fixes the bone level."
+            }
+        ]
+    },
+    "misc_ch49_abutments_superstructure": {
+        "title": "Misch Prosthetic Options (TPR p2904-2906)",
+        "types": [
+            {
+                "name": "FP-1",
+                "badge": "Fixed",
+                "hemodynamics": "Crown only",
+                "summary": "Looks natural."
+            },
+            {
+                "name": "FP-2",
+                "badge": "Fixed",
+                "hemodynamics": "Crown and part of root",
+                "summary": "Long gingival half."
+            },
+            {
+                "name": "FP-3",
+                "badge": "Fixed",
+                "hemodynamics": "Teeth and soft tissue",
+                "summary": "Hybrid."
+            },
+            {
+                "name": "RP-4",
+                "badge": "Removable",
+                "hemodynamics": "Implants only",
+                "summary": "Rigid."
+            },
+            {
+                "name": "RP-5",
+                "badge": "Removable",
+                "hemodynamics": "Implants and soft tissue",
+                "summary": "Moves."
+            }
+        ]
+    },
+    "misc_ch49_diagnosis_bone": {
+        "title": "Misch Bone Density (TPR p2928-2929)",
+        "types": [
+            {
+                "name": "D1",
+                "badge": "Over 1250 HU",
+                "hemodynamics": "Dense cortical",
+                "summary": "Anterior mandible."
+            },
+            {
+                "name": "D2",
+                "badge": "850-1250 HU",
+                "hemodynamics": "Thick cortex, coarse trabeculae",
+                "summary": "Mandible, anterior maxilla."
+            },
+            {
+                "name": "D3",
+                "badge": "350-850 HU",
+                "hemodynamics": "Thin cortex, fine trabeculae",
+                "summary": "Maxilla, posterior mandible."
+            },
+            {
+                "name": "D4",
+                "badge": "130-350 HU",
+                "hemodynamics": "Fine trabecular",
+                "summary": "Posterior maxilla."
+            }
+        ]
+    },
+    "misc_ch49_preimplant_stents": {
+        "title": "Stents and Mapping (TPR p2938-2945)",
+        "types": [
+            {
+                "name": "Radiographic stent",
+                "badge": "Imaging",
+                "hemodynamics": "Steel ball or gutta-percha",
+                "summary": "Measures bone height."
+            },
+            {
+                "name": "Surgical guide",
+                "badge": "Surgery",
+                "hemodynamics": "Hole in clear acrylic",
+                "summary": "Shows the site."
+            },
+            {
+                "name": "CT guide",
+                "badge": "Surgery",
+                "hemodynamics": "Metal sleeves",
+                "summary": "Site and angle."
+            },
+            {
+                "name": "Bone mapping",
+                "badge": "Chairside",
+                "hemodynamics": "File through a template",
+                "summary": "Shows bone width."
+            }
+        ]
+    },
+    "misc_ch49_single_tooth": {
+        "title": "Subantral Plans (TPR p2959)",
+        "types": [
+            {
+                "name": "SA-1",
+                "badge": "Over 12 mm",
+                "hemodynamics": "Implant directly",
+                "summary": "4-6 months."
+            },
+            {
+                "name": "SA-2",
+                "badge": "10-12 mm",
+                "hemodynamics": "Sinus lift with implant",
+                "summary": "6-8 months."
+            },
+            {
+                "name": "SA-3",
+                "badge": "5-10 mm",
+                "hemodynamics": "Sinus graft with implant",
+                "summary": "6-8 months."
+            },
+            {
+                "name": "SA-4",
+                "badge": "Under 5 mm",
+                "hemodynamics": "Graft, delayed implant",
+                "summary": "10-20 months."
+            }
+        ]
+    },
+    "misc_ch49_partially_edentulous": {
+        "title": "Plan by Division, Posterior Mandible (TPR p2963-2966)",
+        "types": [
+            {
+                "name": "Division A",
+                "badge": "Abundant",
+                "hemodynamics": "Over 4 mm wide implants",
+                "summary": "Separate crowns or bridge."
+            },
+            {
+                "name": "Division B",
+                "badge": "Barely enough",
+                "hemodynamics": "Under 4 mm, splinted",
+                "summary": "No cantilever."
+            },
+            {
+                "name": "Division C",
+                "badge": "Compromised",
+                "hemodynamics": "Subperiosteal",
+                "summary": "Or nerve repositioning."
+            },
+            {
+                "name": "Division D",
+                "badge": "Deficient",
+                "hemodynamics": "Graft first",
+                "summary": "Then as A or B."
+            }
+        ]
+    },
+    "misc_ch49_edentulous_overdenture": {
+        "title": "Mandibular Overdenture Options (TPR p2978)",
+        "types": [
+            {
+                "name": "OD-1",
+                "badge": "B, D free",
+                "hemodynamics": "PM6",
+                "summary": "Retention only."
+            },
+            {
+                "name": "OD-2",
+                "badge": "B, D bar",
+                "hemodynamics": "PM3-PM6",
+                "summary": "Minor stability."
+            },
+            {
+                "name": "OD-3A",
+                "badge": "A, C, E bar",
+                "hemodynamics": "PM2-PM6",
+                "summary": "Good posterior ridge."
+            },
+            {
+                "name": "OD-3B",
+                "badge": "B, C, D bar",
+                "hemodynamics": "PM3-PM6",
+                "summary": "Poor posterior ridge."
+            },
+            {
+                "name": "OD-4",
+                "badge": "A, B, D, E bar",
+                "hemodynamics": "PM2-PM6",
+                "summary": "10 mm cantilever."
+            },
+            {
+                "name": "OD-5",
+                "badge": "A to E bar",
+                "hemodynamics": "PM0",
+                "summary": "15 mm cantilever."
+            }
+        ]
+    },
+    "misc_ch49_surgical_phase": {
+        "title": "Implant Incisions (TP2 p755)",
+        "types": [
+            {
+                "name": "Crestal",
+                "badge": "Along the crest",
+                "hemodynamics": "Vertical releases",
+                "summary": "Usual choice."
+            },
+            {
+                "name": "Extended crestal",
+                "badge": "Near the mental foramen",
+                "hemodynamics": "Buccal release only",
+                "summary": "Spares the nerve."
+            },
+            {
+                "name": "Arcuate vestibular",
+                "badge": "Half circle",
+                "hemodynamics": "Reflected in two stages",
+                "summary": "Up to the canine."
+            },
+            {
+                "name": "Single tooth",
+                "badge": "Away from the tooth",
+                "hemodynamics": "Saves the papilla",
+                "summary": "Best aesthetics."
+            }
+        ]
+    },
+    "misc_ch49_prosthetic_phase": {
+        "title": "Loading Protocols (TPR p3011)",
+        "types": [
+            {
+                "name": "Delayed",
+                "badge": "After healing",
+                "hemodynamics": "3 or 4-6 months",
+                "summary": "Definitive prosthesis."
+            },
+            {
+                "name": "Progressive",
+                "badge": "Carl Misch",
+                "hemodynamics": "Provisional, soft diet",
+                "summary": "For soft bone."
+            },
+            {
+                "name": "Immediate",
+                "badge": "At placement",
+                "hemodynamics": "35 N, splinted",
+                "summary": "Good bone only."
+            }
+        ]
+    },
+    "misc_ch49_maintenance_failures": {
+        "title": "Implant Quality Scale (TP2 p754)",
+        "types": [
+            {
+                "name": "I Optimum",
+                "badge": "Rigid",
+                "hemodynamics": "Loss under 1.5 mm",
+                "summary": "Maintain."
+            },
+            {
+                "name": "II Satisfactory",
+                "badge": "Rigid",
+                "hemodynamics": "Loss 1.5-3 mm",
+                "summary": "Reduce stress."
+            },
+            {
+                "name": "III Compromised",
+                "badge": "0-0.5 mm mobility",
+                "hemodynamics": "Loss over 3 mm",
+                "summary": "Treat or revise."
+            },
+            {
+                "name": "IV Failure",
+                "badge": "Vertical mobility",
+                "hemodynamics": "Over half the bone lost",
+                "summary": "Remove."
+            },
+            {
+                "name": "V Absolute failure",
+                "badge": "Lost",
+                "hemodynamics": "Removed or exfoliated",
+                "summary": "Bone graft."
+            }
+        ]
+    },
+    "misc_ch49_materials": {
+        "title": "Biologic Classification (TPR p3015-3016)",
+        "types": [
+            {
+                "name": "Biotolerant",
+                "badge": "Tolerated",
+                "hemodynamics": "Gold, stainless steel",
+                "summary": "May not induce bone."
+            },
+            {
+                "name": "Bioinert",
+                "badge": "Osteoconductive",
+                "hemodynamics": "Titanium, alumina",
+                "summary": "No degradation."
+            },
+            {
+                "name": "Bioactive",
+                "badge": "Osteoconductive",
+                "hemodynamics": "Hydroxyapatite",
+                "summary": "May degrade."
+            }
+        ]
     }
 }
 
@@ -10839,6 +11257,230 @@ COMPARISON_PAIRS = [
                 "Easy, weak edge"
             ]
         ]
+    },
+    {
+        "id": "comp_ch49_endosteal_vs_transosteal",
+        "title": "Endosteal vs Transosteal Implant",
+        "table": [
+            [
+                "Endosteal",
+                "One cortical plate",
+                "Root form, blade"
+            ],
+            [
+                "Transosteal",
+                "Both cortical plates",
+                "Mandibular staple"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch49_submerged_vs_nonsubmerged",
+        "title": "Submerged vs Nonsubmerged Implant",
+        "table": [
+            [
+                "Submerged",
+                "Two-stage",
+                "Collar 0.5-1 mm"
+            ],
+            [
+                "Nonsubmerged",
+                "One-stage",
+                "Collar 3-5 mm"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch49_osseo_vs_fibro",
+        "title": "Osseointegration vs Fibro-osseous Integration",
+        "table": [
+            [
+                "Osseointegration",
+                "Branemark",
+                "Direct bone contact"
+            ],
+            [
+                "Fibro-osseous",
+                "Weiss",
+                "Collagen between them"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch49_osseo_vs_bio",
+        "title": "Osseointegration vs Biointegration",
+        "table": [
+            [
+                "Osseointegration",
+                "Mechanical",
+                "Titanium"
+            ],
+            [
+                "Biointegration",
+                "Bioactive bond",
+                "Hydroxyapatite coating"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch49_external_vs_internal",
+        "title": "External vs Internal Connection",
+        "table": [
+            [
+                "External",
+                "Above the crest, hexagon",
+                "Screw loosening"
+            ],
+            [
+                "Internal",
+                "Below the crest",
+                "Axial loading"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch49_rp4_vs_rp5",
+        "title": "RP-4 vs RP-5",
+        "table": [
+            [
+                "RP-4",
+                "Implants only",
+                "Rigid"
+            ],
+            [
+                "RP-5",
+                "Implants and soft tissue",
+                "Moves"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch49_division_vs_density",
+        "title": "Bone Division vs Bone Density",
+        "table": [
+            [
+                "Division A-D",
+                "Quantity",
+                "Millimetres"
+            ],
+            [
+                "Density D1-D4",
+                "Quality",
+                "Hounsfield units"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch49_radiographic_vs_surgical",
+        "title": "Radiographic Stent vs Surgical Guide",
+        "table": [
+            [
+                "Radiographic stent",
+                "Steel ball",
+                "Measures bone"
+            ],
+            [
+                "Surgical guide",
+                "Drill hole",
+                "Directs the drill"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch49_direct_vs_indirect_sinus",
+        "title": "Direct vs Indirect Sinus Lift",
+        "table": [
+            [
+                "Direct",
+                "Lateral window",
+                "Usually delayed implant"
+            ],
+            [
+                "Indirect",
+                "Through the osteotomy",
+                "Implant at once"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch49_cement_vs_screw",
+        "title": "Cement- vs Screw-Retained",
+        "table": [
+            [
+                "Cement",
+                "Passive, aesthetic",
+                "Most common"
+            ],
+            [
+                "Screw",
+                "Retrievable",
+                "Limited space"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch49_overdenture_vs_fixed",
+        "title": "Implant Overdenture vs Fixed Prosthesis",
+        "table": [
+            [
+                "Overdenture",
+                "Fewer implants",
+                "Needs attachments"
+            ],
+            [
+                "Fixed",
+                "More implants",
+                "A or B bone throughout"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch49_open_vs_closed_tray",
+        "title": "Open vs Closed Tray",
+        "table": [
+            [
+                "Open tray",
+                "Coping in the impression",
+                "Multiple implants"
+            ],
+            [
+                "Closed tray",
+                "Coping on the implant",
+                "Single implant"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch49_early_vs_late_failure",
+        "title": "Early Loading vs Late Failure",
+        "table": [
+            [
+                "Early loading",
+                "First year",
+                "Overload, infection"
+            ],
+            [
+                "Late",
+                "5-10 years",
+                "During function"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch49_ti_vs_cocr",
+        "title": "Titanium vs Co-Cr-Mo",
+        "table": [
+            [
+                "Titanium",
+                "Root form",
+                "More ductile"
+            ],
+            [
+                "Co-Cr-Mo",
+                "Subperiosteal frame",
+                "Least ductile"
+            ]
+        ]
     }
 ]
 
@@ -12543,6 +13185,62 @@ SPOTTER_HOTSPOTS = [
         "clue": "Small device that lifts the nostril in a unilateral cleft.",
         "diagnosis": "Nasal stent.",
         "viva_pearl": "Improves nasal symmetry (TPR p3095)."
+    },
+    {
+        "id": "spot_ch49_subperiosteal",
+        "title": "Cast Frame with Projecting Posts",
+        "clue": "Metal lattice shaped to a bony ridge, with abutments standing up.",
+        "diagnosis": "Subperiosteal implant.",
+        "viva_pearl": "Rests on bone, first attributed to Dahl (TPR p2870)."
+    },
+    {
+        "id": "spot_ch49_blade",
+        "title": "Flat Wedge with Vents",
+        "clue": "Thin metal plate with holes and one or two posts.",
+        "diagnosis": "Blade implant.",
+        "viva_pearl": "For narrow ridges; introduced by Linkow (TPR p2852, p2858)."
+    },
+    {
+        "id": "spot_ch49_cover_screw",
+        "title": "Small Flat Screw",
+        "clue": "Low-profile screw that closes the top of a two-piece fixture.",
+        "diagnosis": "Cover screw.",
+        "viva_pearl": "Also called healing screw (TPR p2909)."
+    },
+    {
+        "id": "spot_ch49_gingival_former",
+        "title": "Dome-Shaped Cap above the Gum",
+        "clue": "Smooth cylinder placed at second surgery.",
+        "diagnosis": "Gingival former.",
+        "viva_pearl": "Forms the gingival cuff in 2-5 weeks (TPR p2910)."
+    },
+    {
+        "id": "spot_ch49_impression_coping",
+        "title": "Post with Deep Undercuts and a Long Screw",
+        "clue": "Projects through a hole in the impression tray.",
+        "diagnosis": "Open tray impression coping.",
+        "viva_pearl": "Stays in the impression (TPR p2998-2999)."
+    },
+    {
+        "id": "spot_ch49_analogue",
+        "title": "Metal Replica in a Stone Cast",
+        "clue": "Looks like a fixture but sits in the laboratory cast.",
+        "diagnosis": "Implant analogue.",
+        "viva_pearl": "Not intended for human implantation (TPR p2913)."
+    },
+    {
+        "id": "spot_ch49_bb_stent",
+        "title": "Clear Plate with Steel Balls",
+        "clue": "Acrylic plate with metal balls, worn during an OPG.",
+        "diagnosis": "Radiographic stent.",
+        "viva_pearl": "Gives true bone height (TPR p2938)."
+    },
+    {
+        "id": "spot_ch49_paralleling_pins",
+        "title": "Pins with Depth Marks",
+        "clue": "Placed in one osteotomy while the next is drilled.",
+        "diagnosis": "Paralleling pins.",
+        "viva_pearl": "Check implant angle (TPR p2980)."
     }
 ]
 
