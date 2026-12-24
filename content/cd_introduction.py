@@ -37,7 +37,12 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Introduction",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3136; not a past university paper):
+
+* **Long Essay:** Discuss in detail the effects of ageing in a completely edentulous patient.
+* **Short Note:** Nutrition guidelines for prosthetic patients.
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss the effects of ageing on the oral tissues and their significance in complete denture treatment.
 * **Short Notes (5 Marks each):** (a) Nutrition in the geriatric denture patient; (b) Dietary counselling; (c) Effect of dentures on dietary intake; (d) Changes in the facial skin with age and edentulousness.
 * **Brief Answers (2 Marks each):** (1) Causes of decreased bone in old age; (2) Which taste thresholds rise with age? (3) Daily fluid requirement of the elderly; (4) Four drugs that disturb nutrition; (5) Length of a diet record.
@@ -233,7 +238,12 @@ Residual ridge resorption is discussed in the next topic."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definition",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3136; not a past university paper):
+
+* **Long Essay:** Describe aetiology, pathology and clinical manifestations of RRR and prosthetic management of same.
+* **Short Note:** Residual ridge resorption.
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define residual ridge resorption. Discuss its classification, aetiology, consequences and management.
 * **Short Notes (5 Marks each):** (a) Atwood's classification; (b) Aetiology of RRR; (c) Consequences of RRR; (d) Pattern of resorption in the maxilla and mandible; (e) Mandibular rotation after resorption.
 * **Brief Answers (2 Marks each):** (1) Define RRR; (2) Rate of RRR in the first year; (3) What is a pseudo-class 3 relation? (4) Two bone-resorbing factors; (5) Best method to prevent RRR.
@@ -474,7 +484,11 @@ RRR varies **directly** with bone-resorbing factors and **inversely** with bone-
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3136; not a past university paper):
+
+* **Short Notes:** Surfaces of a complete denture; Component parts of a complete denture.
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define a complete denture. Describe its surfaces and component parts with their functions.
 * **Short Notes (5 Marks each):** (a) Surfaces of a complete denture; (b) Denture flanges; (c) Denture base materials; (d) Objectives of complete denture treatment; (e) Denture border.
 * **Brief Answers (2 Marks each):** (1) Define complete denture prosthodontics; (2) Synonyms of the impression and polished surfaces; (3) Two effects of an overextended border; (4) Why is a V-shaped notch given? (5) Two disadvantages of a metal base.

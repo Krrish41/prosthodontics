@@ -34,7 +34,12 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3139-3141; not a past university paper):
+
+* **Long Essays:** (a) Define impressions in complete dentures. Write in detail the principles, objectives and theories of impressions. (b) Define retention, stability and support. Write in detail about the factors influencing the retention, stability and support in complete denture. (c) Mention the objectives of impression making and discuss the procedures of merits and demerits of different impression techniques for complete denture patients. (d) Define and discuss various impression theories and techniques in complete denture fabrication. (e) Explain how impression surface and periphery of the maxillary complete denture contribute to retention of denture. (f) Define retention. Enumerate and discuss various factors responsible for retention in complete denture.
+* **Short Notes:** Mucostatic vs mucocompressive impression techniques; Interfacial surface tension; Retention and stability; Selective pressure impression technique in complete denture patients; Retention in complete dentures; Significance of peripheral seal in complete denture; Mucostatic impression; Mechanism of complete denture support; Pascal’s law.
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define retention, stability, and support. Enumerate the principles and objectives of complete denture impression making and discuss in detail the physical, anatomical, physiological, mechanical, and muscular factors affecting retention.
 * **Short Notes (5 Marks each):** (a) Theories of impression making (mucostatic, mucocompressive, selective pressure); (b) Stephan's law / interfacial surface tension and why it acts mainly in the maxillary denture; (c) Rigid versus elastic impression materials used in complete dentures.
 * **Brief Answers (2 Marks each):** (1) Define complete denture impression (GPT); (2) State the maxillary and mandibular denture-bearing areas; (3) What is the snowshoe effect? (4) Quote Muller De Van's (1952) statement; (5) Why are suction chambers and discs avoided?
@@ -138,7 +143,24 @@ CHAPTERS = [
 6. **Contour of polished surface:** Harmonious with surrounding oral musculature (lips, cheeks, tongue).
 
 ### C. Support & Snowshoe Effect *(TPR p165-166; TP2 p85)*
-Maximizing denture-bearing coverage distributes vertical occlusal forces over the widest possible area, reducing force per unit area -- known as the **snowshoe effect**. Confine loads to stress-bearing areas and relieve non-stress-bearing areas."""
+Maximizing denture-bearing coverage distributes vertical occlusal forces over the widest possible area, reducing force per unit area -- known as the **snowshoe effect**. Confine loads to stress-bearing areas and relieve non-stress-bearing areas.
+
+### How the Impression Surface & the Periphery Retain a Maxillary Denture
+> This is a question bank essay. Neither book answers it in one place, so the points are collected from the pages shown.
+
+| Part | What it contributes | What spoils it |
+| :--- | :--- | :--- |
+| **Impression surface** | Close adaptation gives a thin film of saliva, so **adhesion, cohesion, interfacial surface tension and capillarity** act *(TPR p154-159)*. A large area (about **24 cm2**) increases all of them *(TPR p152; TP2 p80)* | Tissues displaced in the impression rebound; voids; thick ropy saliva |
+| **Periphery** | The **peripheral seal** keeps air out, so **atmospheric pressure** resists dislodgement *(TPR p159)*. **Border moulding** fits the border to the moving tissues, and the **posterior palatal seal** closes the posterior border *(TPR p189)* | Overextension (muscles lift the denture), underextension (no seal), unrelieved frena |
+
+The two work together: without the seal, air enters and the forces of the impression surface are lost.
+
+### Pascal's Law
+> Extra, not in the source. The question bank asks for a short note, but neither book explains the law. Their account of the mucostatic impression is on *TPR p168* and *TP2 p65*.
+
+* **The law:** pressure applied to a confined fluid is transmitted equally and undiminished in all directions.
+* **Use in prosthodontics:** it is the basis of the **mucostatic theory** (Page). The mucosa is mostly water. Held under a closely adapted base, it is said to behave like a confined fluid and spread the load evenly over the bone. The tissues are therefore recorded at rest, without pressure.
+* **Criticism:** the tissue fluid is **not truly confined**. It can move away under load through the vessels and at the denture borders, so the law does not strictly apply."""
             },
             {
                 "title": "4. Principles & Objectives of Impression Making",
@@ -283,7 +305,12 @@ Maximizing denture-bearing coverage distributes vertical occlusal forces over th
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3136, p3138-3141; not a past university paper):
+
+* **Long Essays:** (a) Write in detail about the anatomical landmarks of maxillary and mandibular edentulous arches in relation to complete denture construction. (b) Give a short summary of the applied anatomy regarding denture foundation area for complete denture. (c) Define posterior palatal seal and mention its importance. Discuss in detail, its boundaries and methods of recording it for complete denture patient. (d) What do you understand by the term ‘examination of the patient’? Name the objectives of examination of patient. Discuss in detail the clinical significance of anatomical landmarks of edentulous maxilla and mandible. [Ch 2]
+* **Short Notes:** Primary stress-bearing area in maxilla and mandible; Relief areas in complete denture; Stress-bearing areas; Significance of hamular notch; Clinical consideration of microscopic anatomy of complete denture foundation; Maxillary tuberosity; Macroscopic anatomy of supporting and limiting structures of maxilla; Muscles of soft palate; Vibrating line of palate and its importance (the printed line breaks off after "importance in"); Fluid wax impression; Posterior palatal seal; Functions of posterior palatal seal; Important anatomical landmarks in complete denture construction; Vibrating line.
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Classify the anatomical landmarks of the edentulous maxilla into supporting, limiting, stress-bearing, and relief areas. Define Posterior Palatal Seal (PPS) and describe in detail its boundaries, functions, methods of recording, and errors.
 * **Short Notes (5 Marks each):** (a) Anterior vs posterior vibrating line and Valsalva manoeuvre; (b) Functional scraping vs fluid wax technique for recording PPS; (c) Relief areas in the edentulous maxilla (incisive papilla, midpalatine raphe, torus palatinus).
 * **Brief Answers (2 Marks each):** (1) What is the incidence of torus palatinus? (2) What is the pterygomaxillary seal length? (3) Give the head position for the fluid wax PPS technique; (4) How do you test for under-postdamming clinically? (5) What pressure and time are used when adding a PPS in a pressure pot?
@@ -364,7 +391,20 @@ Maximizing denture-bearing coverage distributes vertical occlusal forces over th
 ### Functions of PPS *(TPR p189-190; TP2 p71)*
 * **In the impression tray (TPR p189):** (1) Positive posterior contact stopping wash material from sliding down the pharynx; (2) Guides tray positioning; (3) Slightly displaces soft tissues; (4) Verifies retention/seal of potential border.
 * **In the complete denture (TPR p189-190; TP2 p71):** (1) **Primary:** retention via constant soft-palate contact during speech, mastication, deglutition; (2) **Reduces gag reflex** (prevents gap & awareness); (3) **Prevents food accumulation** under posterior border; (4) **Reduces tongue discomfort** against posterior margin; (5) **Compensates for volumetric polymerization shrinkage** of PMMA acrylic resin.
-* **Special rules (TP2 p72):** Do **not** place posterior border over midpalatine raphe or posterior nasal spine; if a **midpalatine fissure** exists, extend PPS into it for seal; remove interfering torus palatinus."""
+* **Special rules (TP2 p72):** Do **not** place posterior border over midpalatine raphe or posterior nasal spine; if a **midpalatine fissure** exists, extend PPS into it for seal; remove interfering torus palatinus.
+
+### Muscles of the Soft Palate
+> The question bank asks for a short note, but neither book describes these muscles as a group. The sources say only that the **aponeurosis of tensor veli palatini** marks the posterior vibrating line *(TPR p188)*, that a few of its fibres lie in the hamular notch *(TP2 p72)*, and that **palatoglossus** bounds the retromylohyoid space posteromedially *(TP2 p77)*. The table is extra, from general anatomy.
+
+| Muscle | Action | Significance for the denture |
+| :--- | :--- | :--- |
+| **Tensor veli palatini** | Tightens the soft palate; opens the auditory tube | Hooks round the hamulus; its aponeurosis gives the firm area for the posterior palatal seal |
+| **Levator veli palatini** | Raises the soft palate | Lifts the palate in speech and swallowing; a denture extended on to the movable part is displaced |
+| **Palatoglossus** | Raises the tongue, narrows the fauces | Pulls on the distolingual tissues when the tongue is protruded |
+| **Palatopharyngeus** | Raises the pharynx and larynx | Active in swallowing |
+| **Musculus uvulae** | Shortens the uvula | Behind the denture border |
+
+**Nerve supply:** all by the **pharyngeal plexus**, except tensor veli palatini, which is supplied by the **mandibular nerve**."""
             },
             {
                 "title": "5. Step-by-Step Procedures: Four Methods of Recording PPS",
@@ -488,7 +528,12 @@ Maximizing denture-bearing coverage distributes vertical occlusal forces over th
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3136, p3138-3141; not a past university paper):
+
+* **Long Essays:** (a) Write in detail about the anatomical landmarks of maxillary and mandibular edentulous arches in relation to complete denture construction. (b) Give a short summary of the applied anatomy regarding denture foundation area for complete denture. (c) What do you understand by the term ‘examination of the patient’? Name the objectives of examination of patient. Discuss in detail the clinical significance of anatomical landmarks of edentulous maxilla and mandible. [Ch 2]
+* **Short Notes:** Primary stress-bearing area in maxilla and mandible; Buccal shelf area; Relief areas in complete denture; Stress-bearing areas; Retromolar pad; Alveolingual sulcus; Important anatomical landmarks in complete denture construction.
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the supporting, limiting, stress-bearing, and relief areas of the edentulous mandible with their prosthodontic significance. Explain the three regions of the alveololingual sulcus and the boundaries of the retromylohyoid space.
 * **Short Notes (5 Marks each):** (a) Buccal shelf area -- boundaries and why it is the primary stress-bearing area; (b) Retromolar pad versus pear-shaped pad and retromolar papilla; (c) Alveololingual sulcus and the S-shape of the lingual flange.
 * **Brief Answers (2 Marks each):** (1) What forms the masseteric notch? (2) What is the extent of mandibular denture coverage over the retromolar pad? (3) Name the muscles attaching to the superior and inferior genial tubercles; (4) Why does the mental foramen need relief in severe resorption? (5) Contrast maxillary and mandibular resorption directions.
@@ -820,6 +865,10 @@ Maximizing denture-bearing coverage distributes vertical occlusal forces over th
             {
                 "title": "1. Likely Exam Questions, Definitions & Scope Note",
                 "content": """*Batch note:* Covers **TP2 Reference Chapter 6 (p90-98)** in full. Cross-source comparison with **TPR Reference Custom Trays (p257-278)** is scheduled for **Batch B2**.
+
+**From the textbook's question bank** (TPR p3140; not a past university paper):
+
+* **Short Note:** Fabrication of custom tray for completely edentulous arches.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Short Essay / 10 Marks:** Enumerate the ideal requirements of a special tray. Describe the conditioning of the primary cast, spacer/stopper design, and fabrication of a cold-cure acrylic special tray by the dough technique.

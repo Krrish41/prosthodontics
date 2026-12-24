@@ -29,7 +29,12 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted — No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3136-3137; not a past university paper):
+
+* **Long Essay:** A patient forty-years-old suffering from diabetes comes to you for complete denture. Give your outline of the treatment with special reference to impression procedure.
+* **Short Notes:** Mental attitudes of patients; House’s classification; Importance of counselling for complete denture wearer; Psychological evaluation of edentulous patients; Pre-extraction records; Diagnostic casts.
+
+### Likely Questions (Predicted — No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Classify mental attitude of completely edentulous patients according to M.M. House and discuss in detail patient evaluation, systemic medical history, and dental history prior to complete denture fabrication.
 * **Short Notes (5 Marks each):** (a) House classification of mental attitude and its prosthodontic management; (b) Role of systemic medical diseases and medications in complete denture prognosis; (c) Value of pre-extraction records and mounted diagnostic casts.
 * **Brief Answers (2 Marks each):** (1) Define diagnosis; (2) What is the duration of a nutritional history food record? (3) How is the chief complaint recorded? (4) Name three skin complexions and their systemic significance; (5) Why are diagnostic casts mounted with a facebow?
@@ -94,7 +99,18 @@ Diagnosis comprises three integrated phases: **patient evaluation**, **history t
 
 ### Nutritional History *(p73)*
 * Obtain a **3 to 5 day food intake record**.
-* Well-nourished mucosa resists functional denture loading far better than malnourished tissues; institute **dietary counselling** when deficits are found."""
+* Well-nourished mucosa resists functional denture loading far better than malnourished tissues; institute **dietary counselling** when deficits are found.
+
+### Why Counselling Matters to a Complete Denture Wearer
+> This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
+
+1. **Expectations:** unrealistic expectations are detrimental to success; the patient must be told what is possible *(TPR p76)*.
+2. **Attitude:** a **Class III** patient needs an education programme before treatment, and may be refused if interest cannot be raised. A **Class IV** patient needs psychiatric counselling first *(TPR p71)*.
+3. **Past experience:** traumatic dental or denture experiences call for more counselling and education *(TPR p76)*.
+4. **Nutrition:** a well-nourished mucosa withstands denture stress better, so malnourished patients need dietary counselling *(TPR p73; TP2 p52)*.
+5. **Systemic disease:** patients with neurological conditions must understand the limits of retention *(TPR p74)*; in epilepsy, relatives also learn quick removal of the denture *(TPR p75)*.
+6. **At insertion:** use and care of the denture. The dentist is **solely responsible** for educating the patient *(TPR p845)*.
+7. **After insertion:** the patient must know that the denture needs constant refitting over time *(TPR p934)*."""
             },
             {
                 "title": "5. Medical History: Systemic Conditions & Drug Effects on Complete Dentures",
@@ -117,7 +133,29 @@ Diagnosis comprises three integrated phases: **patient evaluation**, **history t
 * **Antihypertensives & Antidepressants:** Cause **xerostomia**, reducing physical retention and increasing mucosal soreness.
 * **Diuretics:** Alter tissue fluid volume and mucosal resiliency, directly affecting denture retention and stability.
 * **Psychotropic Drugs:** Induce tardive dyskinesia / uncontrollable tongue and facial movements that dislodge dentures.
-* **Drug Interactions:** Multiple prescriptions may act synergistically or antagonistically; document every medication name and purpose."""
+* **Drug Interactions:** Multiple prescriptions may act synergistically or antagonistically; document every medication name and purpose.
+
+### Outline of Treatment: Complete Dentures for a Diabetic Patient
+> This is a question bank essay. Neither book answers it in one place, so the points are collected from the pages shown.
+
+| Stage | What to do & why |
+| :--- | :--- |
+| **1. Medical control** | The patient must be under medical control **before any dental treatment** *(TPR p74)* |
+| **2. Appointments** | Planned around **medication and mealtimes** *(TPR p74)* |
+| **3. Examination** | Look for **candidiasis**, reduced **salivary flow** and slow healing *(TPR p74)*. Red mucosa may be due to diabetes *(TPR p82)* |
+| **4. Mouth preparation** | Remove the cause and let the tissues return to normal before the impression *(TPR p82)*: inflamed tissues give a **wrong recording** *(TP2 p42)*. Old dentures out for at least **72 hours** *(TP2 p52)* |
+| **5. Impression** | See the list below |
+| **6. Insertion** | Special instructions on denture and tissue care *(TP2 p37)*; special emphasis on **denture hygiene** *(TPR p74)* |
+| **7. Follow-up** | Special recall visits to watch the tissue response. Diabetics show an **excessive rate of bone resorption**, so **frequent relining** may be needed *(TP2 p37)* |
+
+**The impression in this patient** (the general principles of impression making, *TPR p151-152; TP2 p79-80*, applied here):
+
+1. Make it only on **healthy tissue**.
+2. Custom tray with **relief** over the weak areas: a **selective pressure** impression, so the load falls on the stress-bearing areas.
+3. **Maximum extension** within physiologic limits, to spread the load, but no overextended border that could ulcerate.
+4. Physiologic **border moulding** for a good seal, because reduced saliva weakens retention.
+5. **Atraumatic removal**, as healing is slow.
+6. Extra (not in the source): in a dry mouth an elastomer is kinder to the mucosa than plaster or zinc oxide eugenol paste."""
             },
             {
                 "title": "6. Dental History, Pre-Extraction Records, Diagnostic Casts & Case Sheet Protocol",
@@ -221,7 +259,12 @@ Diagnosis comprises three integrated phases: **patient evaluation**, **history t
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Scope & Definitions",
-                "content": """### Likely Questions (Predicted — No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3136-3137; not a past university paper):
+
+* **Long Essays:** (a) What do you understand by the term ‘examination of the patient’? Name the objectives of examination of patient. Discuss in detail the clinical significance of anatomical landmarks of edentulous maxilla and mandible. (b) Role of saliva in success of complete denture prosthodontics.
+* **Short Notes:** Gagging; Maxillary torus; Classification of soft palate; Residual alveolar ridge; Saliva.
+
+### Likely Questions (Predicted — No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe in detail the systematic extraoral and intraoral clinical examination of a completely edentulous patient, citing all named classifications (Leon Williams, House, Atwood, Neil, Wright) and their prosthodontic significance.
 * **Short Notes (5 Marks each):** (a) Atwood's classification of residual alveolar ridges and resorption patterns; (b) Neil's lateral throat form and Wright's tongue position classification; (c) Evaluation of palatal morphology, soft palate flexure, and House's mucosal/muscular classifications; (d) Management of flabby tissue, hyperplastic tissue, bony undercuts, and tori.
 * **Brief Answers (2 Marks each):** (1) State the direction of resorption in maxilla and mandible; (2) What are the landmarks for Leon Williams face form? (3) Name the frena most frequently corrected surgically; (4) Define House Class 1 mucosal thickness; (5) Why is a Class III soft palate unfavourable?
@@ -304,7 +347,41 @@ Clinical examination systematically evaluates extraoral structures (head/neck, f
 * **Frenal Attachments & Floor of Mouth:** Resorption brings attachments near the ridge crest, breaking border seal. Most often corrected surgically: **maxillary labial frenum** and **mandibular lingual frenum** (buccal frena rarely need surgery). A **floor of mouth flush with the ridge crest at rest** (sublingual gland/mylohyoid zones) gives poor lower denture retention/stability.
 * **Gag Reflex (Palatal Sensitivity):** Normal airway-protective reflex; exaggerated gagging arises from systemic, psychological, physiological, or iatrogenic causes and is managed via **clinical, psychological, or pharmacological** measures.
 * **Tori (Palatal / Lingual):** Covered by extremely thin mucosa prone to trauma and acts as a **rocking fulcrum** compromising stability. Provide adequate relief; **remove surgically only if large**.
-* **Salivary Glands & Saliva:** Verify major gland duct orifices are patent. **Xerostomia** reduces retention and lubrication (soreness); **excessive saliva** complicates impressions; **thick ropy saliva** breaks intimate denture-mucosa contact."""
+* **Salivary Glands & Saliva:** Verify major gland duct orifices are patent. **Xerostomia** reduces retention and lubrication (soreness); **excessive saliva** complicates impressions; **thick ropy saliva** breaks intimate denture-mucosa contact.
+
+### Examination of the Patient: Meaning & Objectives
+> The question bank asks for the objectives. Neither book gives a list under this name, so this one is put together from what each part of the examination is for.
+
+**Examination** is one of the three parts of diagnosis, with patient evaluation and history *(TPR p68)*. It is extraoral and intraoral, and radiographs and mounted diagnostic casts complete it.
+
+1. Detect any **pathologic condition** of the head, neck and mouth *(TPR p78)*.
+2. Judge the **denture foundation**: mucosa, ridges, palate, tongue and saliva *(TPR p82-96)*.
+3. Find what must be **treated before impressions**, such as inflamed or flabby tissue, tori and high frena *(TPR p82-96)*.
+4. Confirm the findings on **diagnostic casts**: interarch space and undercuts *(TPR p78)*.
+5. Screen the jaws for hidden pathology and resorption with **radiographs** *(TPR p96)*.
+6. Collect the guides for tooth selection, and reach a **predictable result** *(TPR p68, p78-79)*.
+
+The landmarks of the maxilla and mandible, with the significance of each, are in the two Chapter 4 topics on maxillary and mandibular landmarks.
+
+### Role of Saliva in Complete Denture Success
+> This is a question bank essay and short note. Neither book answers it in one place, so the points are collected from the pages shown.
+
+| Role | Detail |
+| :--- | :--- |
+| **Retention** | Acts through **adhesion, cohesion, interfacial surface tension and capillarity**; needs a **thin, even film** *(TPR p154-159)* |
+| **Lubrication** | Lost in xerostomia, so soreness increases *(TPR p96)* |
+| **Taste** | Gives the environment in which the taste buds work *(TPR p126)* |
+| **Denture adhesives** | Need ample saliva to work *(TP2 p247)* |
+
+| Class *(TPR p96; TP2 p42)* | Effect | What to do |
+| :--- | :--- | :--- |
+| **Class I:** normal quality and quantity | Ideal cohesion and adhesion *(TP2)* | -- |
+| **Class II:** excessive, with much mucus *(TP2)* | Complicates impression making *(TPR p96)*; can cause gagging *(TP2 p80)* | Antisialagogue, such as methantheline bromide *(TP2 p55)* |
+| **Class III:** xerostomia; the rest is mucinous *(TP2)* | Poor retention and tissue irritation | Saliva substitutes and sips of water; **pilocarpine** if some gland function remains *(TPR p860)* |
+
+* **Thick, ropy saliva** collects under the denture and prevents intimate contact *(TPR p96; TP2 p42)*. Leave the **fovea palatina uncovered** in these patients *(TP2 p75)*.
+* **Thin, watery saliva:** best retention *(TPR p154)*; TP2 says it can also compromise retention *(p80)*.
+* Salivary flow decreases and its quality changes **with age** *(TPR p50)*."""
             },
             {
                 "title": "4. Errors, Findings & Clinical Interventions Table",
@@ -407,7 +484,11 @@ All original labelled SVG panels for these seven diagrams are available interact
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted — No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3137; not a past university paper):
+
+* **Short Note:** Prosthodontic Diagnostic Index.
+
+### Likely Questions (Predicted — No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss radiographic evaluation of an edentulous patient (including Wical and Swoope's method), the sequence of treatment planning, and the American College of Prosthodontics Prosthodontic Diagnostic Index (PDI) for complete edentulism.
 * **Short Notes (5 Marks each):** (a) Wical and Swoope method of estimating mandibular ridge resorption; (b) Prosthodontic Diagnostic Index (PDI) Classes I to IV; (c) Mouth preparation phases and prosthodontic treatment options.
 * **Brief Answers (2 Marks each):** (1) Define treatment planning (Zarb and Bolender); (2) List the four criteria of the ACP PDI; (3) State the mandibular bone height cutoffs for PDI Classes I-IV; (4) List the five components of mouth preparation; (5) Name four radiographic findings screened on an edentulous OPG.

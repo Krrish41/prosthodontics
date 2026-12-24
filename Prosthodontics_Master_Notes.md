@@ -297,6 +297,11 @@
 
 #### 1. Likely Exam Questions & Introduction
 
+**From the textbook's question bank** (TPR p3136; not a past university paper):
+
+* **Long Essay:** Discuss in detail the effects of ageing in a completely edentulous patient.
+* **Short Note:** Nutrition guidelines for prosthetic patients.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss the effects of ageing on the oral tissues and their significance in complete denture treatment.
 * **Short Notes (5 Marks each):** (a) Nutrition in the geriatric denture patient; (b) Dietary counselling; (c) Effect of dentures on dietary intake; (d) Changes in the facial skin with age and edentulousness.
@@ -509,6 +514,11 @@ Draw a face in profile and label it from above downwards: sagging middle third, 
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions & Definition
+
+**From the textbook's question bank** (TPR p3136; not a past university paper):
+
+* **Long Essay:** Describe aetiology, pathology and clinical manifestations of RRR and prosthetic management of same.
+* **Short Note:** Residual ridge resorption.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define residual ridge resorption. Discuss its classification, aetiology, consequences and management.
@@ -768,6 +778,10 @@ Draw the six Atwood ridge sections in two rows of three, labelled 1 to 6. Beneat
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions & Definitions
+
+**From the textbook's question bank** (TPR p3136; not a past university paper):
+
+* **Short Notes:** Surfaces of a complete denture; Component parts of a complete denture.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define a complete denture. Describe its surfaces and component parts with their functions.
@@ -1274,6 +1288,11 @@ Draw two columns, clinic and laboratory, and join the 16 TPR steps with arrows t
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
+**From the textbook's question bank** (TPR p3136-3137; not a past university paper):
+
+* **Long Essay:** A patient forty-years-old suffering from diabetes comes to you for complete denture. Give your outline of the treatment with special reference to impression procedure.
+* **Short Notes:** Mental attitudes of patients; House’s classification; Importance of counselling for complete denture wearer; Psychological evaluation of edentulous patients; Pre-extraction records; Diagnostic casts.
+
 ### Likely Questions (Predicted — No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Classify mental attitude of completely edentulous patients according to M.M. House and discuss in detail patient evaluation, systemic medical history, and dental history prior to complete denture fabrication.
 * **Short Notes (5 Marks each):** (a) House classification of mental attitude and its prosthodontic management; (b) Role of systemic medical diseases and medications in complete denture prognosis; (c) Value of pre-extraction records and mounted diagnostic casts.
@@ -1344,6 +1363,17 @@ A permanent written health and dental record must be compiled using a **combinat
 * Obtain a **3 to 5 day food intake record**.
 * Well-nourished mucosa resists functional denture loading far better than malnourished tissues; institute **dietary counselling** when deficits are found.
 
+### Why Counselling Matters to a Complete Denture Wearer
+> This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
+
+1. **Expectations:** unrealistic expectations are detrimental to success; the patient must be told what is possible *(TPR p76)*.
+2. **Attitude:** a **Class III** patient needs an education programme before treatment, and may be refused if interest cannot be raised. A **Class IV** patient needs psychiatric counselling first *(TPR p71)*.
+3. **Past experience:** traumatic dental or denture experiences call for more counselling and education *(TPR p76)*.
+4. **Nutrition:** a well-nourished mucosa withstands denture stress better, so malnourished patients need dietary counselling *(TPR p73; TP2 p52)*.
+5. **Systemic disease:** patients with neurological conditions must understand the limits of retention *(TPR p74)*; in epilepsy, relatives also learn quick removal of the denture *(TPR p75)*.
+6. **At insertion:** use and care of the denture. The dentist is **solely responsible** for educating the patient *(TPR p845)*.
+7. **After insertion:** the patient must know that the denture needs constant refitting over time *(TPR p934)*.
+
 
 #### 5. Medical History: Systemic Conditions & Drug Effects on Complete Dentures
 
@@ -1367,6 +1397,28 @@ No prosthodontic treatment should begin until the patient's systemic status is e
 * **Diuretics:** Alter tissue fluid volume and mucosal resiliency, directly affecting denture retention and stability.
 * **Psychotropic Drugs:** Induce tardive dyskinesia / uncontrollable tongue and facial movements that dislodge dentures.
 * **Drug Interactions:** Multiple prescriptions may act synergistically or antagonistically; document every medication name and purpose.
+
+### Outline of Treatment: Complete Dentures for a Diabetic Patient
+> This is a question bank essay. Neither book answers it in one place, so the points are collected from the pages shown.
+
+| Stage | What to do & why |
+| :--- | :--- |
+| **1. Medical control** | The patient must be under medical control **before any dental treatment** *(TPR p74)* |
+| **2. Appointments** | Planned around **medication and mealtimes** *(TPR p74)* |
+| **3. Examination** | Look for **candidiasis**, reduced **salivary flow** and slow healing *(TPR p74)*. Red mucosa may be due to diabetes *(TPR p82)* |
+| **4. Mouth preparation** | Remove the cause and let the tissues return to normal before the impression *(TPR p82)*: inflamed tissues give a **wrong recording** *(TP2 p42)*. Old dentures out for at least **72 hours** *(TP2 p52)* |
+| **5. Impression** | See the list below |
+| **6. Insertion** | Special instructions on denture and tissue care *(TP2 p37)*; special emphasis on **denture hygiene** *(TPR p74)* |
+| **7. Follow-up** | Special recall visits to watch the tissue response. Diabetics show an **excessive rate of bone resorption**, so **frequent relining** may be needed *(TP2 p37)* |
+
+**The impression in this patient** (the general principles of impression making, *TPR p151-152; TP2 p79-80*, applied here):
+
+1. Make it only on **healthy tissue**.
+2. Custom tray with **relief** over the weak areas: a **selective pressure** impression, so the load falls on the stress-bearing areas.
+3. **Maximum extension** within physiologic limits, to spread the load, but no overextended border that could ulcerate.
+4. Physiologic **border moulding** for a good seal, because reduced saliva weakens retention.
+5. **Atraumatic removal**, as healing is slow.
+6. Extra (not in the source): in a dry mouth an elastomer is kinder to the mucosa than plaster or zinc oxide eugenol paste.
 
 
 #### 6. Dental History, Pre-Extraction Records, Diagnostic Casts & Case Sheet Protocol
@@ -1485,6 +1537,11 @@ In a 15-mark answer, draw a vertical decision flowchart linking **Chairside Obse
 
 #### 1. Likely Exam Questions, Scope & Definitions
 
+**From the textbook's question bank** (TPR p3136-3137; not a past university paper):
+
+* **Long Essays:** (a) What do you understand by the term ‘examination of the patient’? Name the objectives of examination of patient. Discuss in detail the clinical significance of anatomical landmarks of edentulous maxilla and mandible. (b) Role of saliva in success of complete denture prosthodontics.
+* **Short Notes:** Gagging; Maxillary torus; Classification of soft palate; Residual alveolar ridge; Saliva.
+
 ### Likely Questions (Predicted — No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe in detail the systematic extraoral and intraoral clinical examination of a completely edentulous patient, citing all named classifications (Leon Williams, House, Atwood, Neil, Wright) and their prosthodontic significance.
 * **Short Notes (5 Marks each):** (a) Atwood's classification of residual alveolar ridges and resorption patterns; (b) Neil's lateral throat form and Wright's tongue position classification; (c) Evaluation of palatal morphology, soft palate flexure, and House's mucosal/muscular classifications; (d) Management of flabby tissue, hyperplastic tissue, bony undercuts, and tori.
@@ -1571,6 +1628,40 @@ Clinical examination systematically evaluates extraoral structures (head/neck, f
 * **Gag Reflex (Palatal Sensitivity):** Normal airway-protective reflex; exaggerated gagging arises from systemic, psychological, physiological, or iatrogenic causes and is managed via **clinical, psychological, or pharmacological** measures.
 * **Tori (Palatal / Lingual):** Covered by extremely thin mucosa prone to trauma and acts as a **rocking fulcrum** compromising stability. Provide adequate relief; **remove surgically only if large**.
 * **Salivary Glands & Saliva:** Verify major gland duct orifices are patent. **Xerostomia** reduces retention and lubrication (soreness); **excessive saliva** complicates impressions; **thick ropy saliva** breaks intimate denture-mucosa contact.
+
+### Examination of the Patient: Meaning & Objectives
+> The question bank asks for the objectives. Neither book gives a list under this name, so this one is put together from what each part of the examination is for.
+
+**Examination** is one of the three parts of diagnosis, with patient evaluation and history *(TPR p68)*. It is extraoral and intraoral, and radiographs and mounted diagnostic casts complete it.
+
+1. Detect any **pathologic condition** of the head, neck and mouth *(TPR p78)*.
+2. Judge the **denture foundation**: mucosa, ridges, palate, tongue and saliva *(TPR p82-96)*.
+3. Find what must be **treated before impressions**, such as inflamed or flabby tissue, tori and high frena *(TPR p82-96)*.
+4. Confirm the findings on **diagnostic casts**: interarch space and undercuts *(TPR p78)*.
+5. Screen the jaws for hidden pathology and resorption with **radiographs** *(TPR p96)*.
+6. Collect the guides for tooth selection, and reach a **predictable result** *(TPR p68, p78-79)*.
+
+The landmarks of the maxilla and mandible, with the significance of each, are in the two Chapter 4 topics on maxillary and mandibular landmarks.
+
+### Role of Saliva in Complete Denture Success
+> This is a question bank essay and short note. Neither book answers it in one place, so the points are collected from the pages shown.
+
+| Role | Detail |
+| :--- | :--- |
+| **Retention** | Acts through **adhesion, cohesion, interfacial surface tension and capillarity**; needs a **thin, even film** *(TPR p154-159)* |
+| **Lubrication** | Lost in xerostomia, so soreness increases *(TPR p96)* |
+| **Taste** | Gives the environment in which the taste buds work *(TPR p126)* |
+| **Denture adhesives** | Need ample saliva to work *(TP2 p247)* |
+
+| Class *(TPR p96; TP2 p42)* | Effect | What to do |
+| :--- | :--- | :--- |
+| **Class I:** normal quality and quantity | Ideal cohesion and adhesion *(TP2)* | -- |
+| **Class II:** excessive, with much mucus *(TP2)* | Complicates impression making *(TPR p96)*; can cause gagging *(TP2 p80)* | Antisialagogue, such as methantheline bromide *(TP2 p55)* |
+| **Class III:** xerostomia; the rest is mucinous *(TP2)* | Poor retention and tissue irritation | Saliva substitutes and sips of water; **pilocarpine** if some gland function remains *(TPR p860)* |
+
+* **Thick, ropy saliva** collects under the denture and prevents intimate contact *(TPR p96; TP2 p42)*. Leave the **fovea palatina uncovered** in these patients *(TP2 p75)*.
+* **Thin, watery saliva:** best retention *(TPR p154)*; TP2 says it can also compromise retention *(p80)*.
+* Salivary flow decreases and its quality changes **with age** *(TPR p50)*.
 
 
 #### 4. Errors, Findings & Clinical Interventions Table
@@ -1686,6 +1777,10 @@ All original labelled SVG panels for these seven diagrams are available interact
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions, Definitions & Terminology
+
+**From the textbook's question bank** (TPR p3137; not a past university paper):
+
+* **Short Note:** Prosthodontic Diagnostic Index.
 
 ### Likely Questions (Predicted — No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss radiographic evaluation of an edentulous patient (including Wical and Swoope's method), the sequence of treatment planning, and the American College of Prosthodontics Prosthodontic Diagnostic Index (PDI) for complete edentulism.
@@ -1846,6 +1941,11 @@ Draw a schematic mandible in lateral/OPG view showing the **inferior mandibular 
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions & Introduction
+
+**From the textbook's question bank** (TPR p3137-3138; not a past university paper):
+
+* **Long Essay:** Discuss the sequelae of wearing complete dentures.
+* **Short Notes:** Denture stomatitis; Denture sore mouth; Angular cheilitis.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Enumerate the sequelae of wearing complete dentures. Discuss the classification, aetiology and management of denture stomatitis.
@@ -2094,6 +2194,11 @@ Draw three outlines of the palate. Mark a few red points in the first (type 1), 
 
 #### 1. Likely Exam Questions
 
+**From the textbook's question bank** (TPR p3137-3138; not a past university paper):
+
+* **Long Essay:** Discuss the sequelae of wearing complete dentures.
+* **Short Notes:** Denture hyperplasia; Epulis fissuratum; Flabby ridge; Combination syndrome.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss the soft tissue lesions caused by ill-fitting complete dentures and their management.
 * **Short Notes (5 Marks each):** (a) Epulis fissuratum; (b) Flabby ridge; (c) Combination syndrome; (d) Traumatic ulcers; (e) Oral cancer in denture wearers.
@@ -2324,6 +2429,11 @@ Draw a lateral view of an edentulous maxilla opposing natural lower anterior tee
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions & Definition
+
+**From the textbook's question bank** (TPR p3137-3138; not a past university paper):
+
+* **Long Essay:** Discuss the sequelae of wearing complete dentures.
+* **Short Notes:** Burning mouth syndrome; Gagging.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define burning mouth syndrome. Discuss its aetiology, clinical features and management in denture wearers.
@@ -2590,6 +2700,11 @@ Draw a sagittal section of the mouth with an upper denture running on to the sof
 
 #### 1. Likely Exam Questions & Definitions
 
+**From the textbook's question bank** (TPR p3137-3138; not a past university paper):
+
+* **Long Essay:** Discuss in detail mouth preparation for complete denture patient.
+* **Short Note:** Preprosthetic surgery.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss mouth preparation for complete dentures.
 * **Short Notes (5 Marks each):** (a) Tissue conditioning before impressions; (b) Retained roots and unerupted teeth; (c) Hypertrophic frenum; (d) Hypermobile ridge tissue; (e) Classification of preprosthetic surgery.
@@ -2791,6 +2906,11 @@ Draw two front views of the upper ridge: a normal labial frenum attached well ab
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions & Definitions
+
+**From the textbook's question bank** (TPR p3137-3138; not a past university paper):
+
+* **Long Essay:** Discuss in detail mouth preparation for complete denture patient.
+* **Short Notes:** Preprosthetic surgery; Tori; Vestibuloplasty; Ridge augmentation; Maxillary torus [Ch 2].
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define and classify preprosthetic surgery. Discuss the management of bony abnormalities before complete denture treatment.
@@ -3029,6 +3149,11 @@ Draw coronal ridge sections with an undercut on one side and on both sides, mark
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
+**From the textbook's question bank** (TPR p3139-3141; not a past university paper):
+
+* **Long Essays:** (a) Define impressions in complete dentures. Write in detail the principles, objectives and theories of impressions. (b) Define retention, stability and support. Write in detail about the factors influencing the retention, stability and support in complete denture. (c) Mention the objectives of impression making and discuss the procedures of merits and demerits of different impression techniques for complete denture patients. (d) Define and discuss various impression theories and techniques in complete denture fabrication. (e) Explain how impression surface and periphery of the maxillary complete denture contribute to retention of denture. (f) Define retention. Enumerate and discuss various factors responsible for retention in complete denture.
+* **Short Notes:** Mucostatic vs mucocompressive impression techniques; Interfacial surface tension; Retention and stability; Selective pressure impression technique in complete denture patients; Retention in complete dentures; Significance of peripheral seal in complete denture; Mucostatic impression; Mechanism of complete denture support; Pascal’s law.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define retention, stability, and support. Enumerate the principles and objectives of complete denture impression making and discuss in detail the physical, anatomical, physiological, mechanical, and muscular factors affecting retention.
 * **Short Notes (5 Marks each):** (a) Theories of impression making (mucostatic, mucocompressive, selective pressure); (b) Stephan's law / interfacial surface tension and why it acts mainly in the maxillary denture; (c) Rigid versus elastic impression materials used in complete dentures.
@@ -3136,6 +3261,23 @@ Both textbooks classify impressions across purpose, theory, and technique; TP2 a
 
 ### C. Support & Snowshoe Effect *(TPR p165-166; TP2 p85)*
 Maximizing denture-bearing coverage distributes vertical occlusal forces over the widest possible area, reducing force per unit area -- known as the **snowshoe effect**. Confine loads to stress-bearing areas and relieve non-stress-bearing areas.
+
+### How the Impression Surface & the Periphery Retain a Maxillary Denture
+> This is a question bank essay. Neither book answers it in one place, so the points are collected from the pages shown.
+
+| Part | What it contributes | What spoils it |
+| :--- | :--- | :--- |
+| **Impression surface** | Close adaptation gives a thin film of saliva, so **adhesion, cohesion, interfacial surface tension and capillarity** act *(TPR p154-159)*. A large area (about **24 cm2**) increases all of them *(TPR p152; TP2 p80)* | Tissues displaced in the impression rebound; voids; thick ropy saliva |
+| **Periphery** | The **peripheral seal** keeps air out, so **atmospheric pressure** resists dislodgement *(TPR p159)*. **Border moulding** fits the border to the moving tissues, and the **posterior palatal seal** closes the posterior border *(TPR p189)* | Overextension (muscles lift the denture), underextension (no seal), unrelieved frena |
+
+The two work together: without the seal, air enters and the forces of the impression surface are lost.
+
+### Pascal's Law
+> Extra, not in the source. The question bank asks for a short note, but neither book explains the law. Their account of the mucostatic impression is on *TPR p168* and *TP2 p65*.
+
+* **The law:** pressure applied to a confined fluid is transmitted equally and undiminished in all directions.
+* **Use in prosthodontics:** it is the basis of the **mucostatic theory** (Page). The mucosa is mostly water. Held under a closely adapted base, it is said to behave like a confined fluid and spread the load evenly over the bone. The tissues are therefore recorded at rest, without pressure.
+* **Criticism:** the tissue fluid is **not truly confined**. It can move away under load through the vessels and at the denture borders, so the law does not strictly apply.
 
 
 #### 4. Principles & Objectives of Impression Making
@@ -3297,6 +3439,11 @@ In a 15-mark answer, draw: (1) **Two-glass-slab meniscus** vs **immersed slabs**
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
+**From the textbook's question bank** (TPR p3136, p3138-3141; not a past university paper):
+
+* **Long Essays:** (a) Write in detail about the anatomical landmarks of maxillary and mandibular edentulous arches in relation to complete denture construction. (b) Give a short summary of the applied anatomy regarding denture foundation area for complete denture. (c) Define posterior palatal seal and mention its importance. Discuss in detail, its boundaries and methods of recording it for complete denture patient. (d) What do you understand by the term ‘examination of the patient’? Name the objectives of examination of patient. Discuss in detail the clinical significance of anatomical landmarks of edentulous maxilla and mandible. [Ch 2]
+* **Short Notes:** Primary stress-bearing area in maxilla and mandible; Relief areas in complete denture; Stress-bearing areas; Significance of hamular notch; Clinical consideration of microscopic anatomy of complete denture foundation; Maxillary tuberosity; Macroscopic anatomy of supporting and limiting structures of maxilla; Muscles of soft palate; Vibrating line of palate and its importance (the printed line breaks off after "importance in"); Fluid wax impression; Posterior palatal seal; Functions of posterior palatal seal; Important anatomical landmarks in complete denture construction; Vibrating line.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Classify the anatomical landmarks of the edentulous maxilla into supporting, limiting, stress-bearing, and relief areas. Define Posterior Palatal Seal (PPS) and describe in detail its boundaries, functions, methods of recording, and errors.
 * **Short Notes (5 Marks each):** (a) Anterior vs posterior vibrating line and Valsalva manoeuvre; (b) Functional scraping vs fluid wax technique for recording PPS; (c) Relief areas in the edentulous maxilla (incisive papilla, midpalatine raphe, torus palatinus).
@@ -3382,6 +3529,19 @@ In a 15-mark answer, draw: (1) **Two-glass-slab meniscus** vs **immersed slabs**
 * **In the impression tray (TPR p189):** (1) Positive posterior contact stopping wash material from sliding down the pharynx; (2) Guides tray positioning; (3) Slightly displaces soft tissues; (4) Verifies retention/seal of potential border.
 * **In the complete denture (TPR p189-190; TP2 p71):** (1) **Primary:** retention via constant soft-palate contact during speech, mastication, deglutition; (2) **Reduces gag reflex** (prevents gap & awareness); (3) **Prevents food accumulation** under posterior border; (4) **Reduces tongue discomfort** against posterior margin; (5) **Compensates for volumetric polymerization shrinkage** of PMMA acrylic resin.
 * **Special rules (TP2 p72):** Do **not** place posterior border over midpalatine raphe or posterior nasal spine; if a **midpalatine fissure** exists, extend PPS into it for seal; remove interfering torus palatinus.
+
+### Muscles of the Soft Palate
+> The question bank asks for a short note, but neither book describes these muscles as a group. The sources say only that the **aponeurosis of tensor veli palatini** marks the posterior vibrating line *(TPR p188)*, that a few of its fibres lie in the hamular notch *(TP2 p72)*, and that **palatoglossus** bounds the retromylohyoid space posteromedially *(TP2 p77)*. The table is extra, from general anatomy.
+
+| Muscle | Action | Significance for the denture |
+| :--- | :--- | :--- |
+| **Tensor veli palatini** | Tightens the soft palate; opens the auditory tube | Hooks round the hamulus; its aponeurosis gives the firm area for the posterior palatal seal |
+| **Levator veli palatini** | Raises the soft palate | Lifts the palate in speech and swallowing; a denture extended on to the movable part is displaced |
+| **Palatoglossus** | Raises the tongue, narrows the fauces | Pulls on the distolingual tissues when the tongue is protruded |
+| **Palatopharyngeus** | Raises the pharynx and larynx | Active in swallowing |
+| **Musculus uvulae** | Shortens the uvula | Behind the denture border |
+
+**Nerve supply:** all by the **pharyngeal plexus**, except tensor veli palatini, which is supplied by the **mandibular nerve**.
 
 
 #### 5. Step-by-Step Procedures: Four Methods of Recording PPS
@@ -3519,6 +3679,11 @@ In a 15-mark answer, draw: (1) **Edentulous maxillary arch** labelling primary/s
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions, Definitions & Terminology
+
+**From the textbook's question bank** (TPR p3136, p3138-3141; not a past university paper):
+
+* **Long Essays:** (a) Write in detail about the anatomical landmarks of maxillary and mandibular edentulous arches in relation to complete denture construction. (b) Give a short summary of the applied anatomy regarding denture foundation area for complete denture. (c) What do you understand by the term ‘examination of the patient’? Name the objectives of examination of patient. Discuss in detail the clinical significance of anatomical landmarks of edentulous maxilla and mandible. [Ch 2]
+* **Short Notes:** Primary stress-bearing area in maxilla and mandible; Buccal shelf area; Relief areas in complete denture; Stress-bearing areas; Retromolar pad; Alveolingual sulcus; Important anatomical landmarks in complete denture construction.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the supporting, limiting, stress-bearing, and relief areas of the edentulous mandible with their prosthodontic significance. Explain the three regions of the alveololingual sulcus and the boundaries of the retromylohyoid space.
@@ -3887,6 +4052,10 @@ In a 15-mark answer, draw a **cross-section of a trimmed primary cast** marking 
 
 *Batch note:* Covers **TP2 Reference Chapter 6 (p90-98)** in full. Cross-source comparison with **TPR Reference Custom Trays (p257-278)** is scheduled for **Batch B2**.
 
+**From the textbook's question bank** (TPR p3140; not a past university paper):
+
+* **Short Note:** Fabrication of custom tray for completely edentulous arches.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Short Essay / 10 Marks:** Enumerate the ideal requirements of a special tray. Describe the conditioning of the primary cast, spacer/stopper design, and fabrication of a cold-cure acrylic special tray by the dough technique.
 * **Short Notes (5 Marks each):** (a) Composition and mechanism of Cold Mould Seal; (b) Shellac composition, advantages, disadvantages, and handle fabrication; (c) Stages of acrylic polymerization and Dresen vs Merkerly handles.
@@ -4045,6 +4214,10 @@ In a short essay, draw a **cross-section of a maxillary cast with relief wax, 2 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
+**From the textbook's question bank** (TPR p3140-3141; not a past university paper):
+
+* **Short Notes:** Fabrication of custom tray for completely edentulous arches; Advantages of special trays for complete denture.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define custom tray. Describe the types of custom trays used for complete denture final impressions and the materials and methods used to fabricate them.
 * **Short Notes (5 Marks each):** (a) Spacer and tissue stops; (b) Custom tray with window for a flabby ridge; (c) Sprinkle-on versus dough method of autopolymerizing resin tray fabrication; (d) Light-polymerized and thermoplastic tray materials.
@@ -4101,6 +4274,16 @@ Custom trays are fabricated depending on the condition of the ridge *(TPR Refere
 * **Appropriately relieved and spaced** if necessary.
 * The **handle** is designed to avoid displacing the lips.
 * It **allows free movement of muscle attachments**.
+
+### Advantages of a Special Tray
+> This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
+
+1. **Even thickness** of the impression material *(TP2 p91)*.
+2. **Supports the greenstick compound**, so the sulcus is recorded in function and the denture border is not overextended *(TP2 p90-91)*.
+3. Confines and controls the material, and records **minute detail** *(TPR p257)*.
+4. Helps to develop the **border seal** *(TPR p257)*.
+5. **Pressure can be planned**: relieved areas are recorded at rest and contacted areas under pressure *(TPR p257; TP2 p91)*.
+6. Extra (not in the source): it fits the patient better than a stock tray, so it needs less material and is more comfortable.
 
 
 #### 4. Laboratory Procedure: Outlining & Preparing the Preliminary Cast
@@ -4282,6 +4465,10 @@ Draw the **maxillary and mandibular casts in occlusal view with three concentric
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions, Definitions & Terminology
+
+**From the textbook's question bank** (TPR p3139; not a past university paper):
+
+* **Long Essay:** Define and explain the need for border moulding procedure. Describe the various impression techniques in complete denture.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define border moulding. Describe the methods and techniques of border moulding and the sequence for the maxillary and mandibular custom trays with the muscles recorded in each area.
@@ -4535,6 +4722,11 @@ Draw **maxillary and mandibular tray outlines** with the sections numbered in se
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions, Definitions & Terminology
+
+**From the textbook's question bank** (TPR p3139-3141; not a past university paper):
+
+* **Long Essays:** (a) Mention the objectives of impression making and discuss the procedures of merits and demerits of different impression techniques for complete denture patients. (b) Define posterior palatal seal and mention its importance. Discuss in detail, its boundaries and methods of recording it for complete denture patient. (c) Define and explain the need for border moulding procedure. Describe the various impression techniques in complete denture.
+* **Short Notes:** Fluid wax impression; Posterior palatal seal; Impression technique for flabby ridge; Mouth temperature fluid wax.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the steps in making the final (secondary) impression for a completely edentulous patient, including tray preparation, material selection and recording of the posterior palatal seal.
@@ -4831,6 +5023,10 @@ Draw a **cross-section of a border-moulded tray** showing the 0.5-1 mm cut-back 
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions, Definitions & Terminology
+
+**From the textbook's question bank** (TPR p3141; not a past university paper):
+
+* **Short Note:** Cast indexing.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define definitive cast. Describe beading and boxing of complete denture final impressions and the methods of indexing the master cast.
