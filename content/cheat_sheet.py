@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests + Ch 21 Part 2 / TP2 Ch 18 Retainers, Denture Base and Artificial Teeth + Ch 22 / TP2 Ch 17 Diagnosis and Treatment Planning + Ch 23 / TP2 Ch 18 Surveying + Ch 24 / TP2 Ch 18 Principles and Design + Ch 25 / TP2 Ch 17 and Ch 19 Mouth Preparation + Ch 26 / TP2 Ch 20 Secondary Impressions and Master Cast + Ch 27 / TP2 Ch 21 Fabrication of Removable Partial Denture + Ch 28 / TP2 Ch 21 Denture Insertion + Ch 29 / TP2 Ch 23 Refitting and Repair + Ch 30 / TP2 Ch 22 Forms of Removable Partial Dentures + Fixed Partial Dentures Ch 31 / TP2 Ch 24 and Ch 30 Introduction + Ch 32 / TP2 Ch 25 Component Parts + Ch 33 / TP2 Ch 24, Ch 26 and Ch 28 Diagnosis and Treatment Planning + Ch 34 / TP2 Ch 27 Occlusion + Ch 35 / TP2 Ch 29 Tooth Preparation + Ch 36 / TP2 Ch 31 Fluid Control and Gingival Displacement + Ch 37 / TP2 Ch 31 Impression Making for FPD + Ch 38 / TP2 Ch 32 Provisional Restorations)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests + Ch 21 Part 2 / TP2 Ch 18 Retainers, Denture Base and Artificial Teeth + Ch 22 / TP2 Ch 17 Diagnosis and Treatment Planning + Ch 23 / TP2 Ch 18 Surveying + Ch 24 / TP2 Ch 18 Principles and Design + Ch 25 / TP2 Ch 17 and Ch 19 Mouth Preparation + Ch 26 / TP2 Ch 20 Secondary Impressions and Master Cast + Ch 27 / TP2 Ch 21 Fabrication of Removable Partial Denture + Ch 28 / TP2 Ch 21 Denture Insertion + Ch 29 / TP2 Ch 23 Refitting and Repair + Ch 30 / TP2 Ch 22 Forms of Removable Partial Dentures + Fixed Partial Dentures Ch 31 / TP2 Ch 24 and Ch 30 Introduction + Ch 32 / TP2 Ch 25 Component Parts + Ch 33 / TP2 Ch 24, Ch 26 and Ch 28 Diagnosis and Treatment Planning + Ch 34 / TP2 Ch 27 Occlusion + Ch 35 / TP2 Ch 29 Tooth Preparation + Ch 36 / TP2 Ch 31 Fluid Control and Gingival Displacement + Ch 37 / TP2 Ch 31 Impression Making for FPD + Ch 38 / TP2 Ch 32 Provisional Restorations + Ch 39 Shade Selection and Lab Communication)
 """
 
 CHAPTERS = [
@@ -608,6 +608,19 @@ CHAPTERS = [
 * **Direct-indirect:** shell on a minimally cut cast, relined in the mouth.
 * **Cement:** noneugenol before resin cement; reinforced ZOE for sensitivity; not GIC or phosphate.
 * **Removal:** forceps for a crown, floss under each connector for an FPD."""
+            },
+            {
+                "title": "42. Shade Selection and Lab Communication (TPR Ch 39 p2266-2297)",
+                "content": """* **Light:** 400-700 nm. **Additive:** red, green, blue. **Subtractive:** yellow, cyan, magenta.
+* **Munsell 1915:** hue (10 families), chroma (from 0), value (black 0, white 10). **5R 4/6** = hue, value, chroma.
+* **CIELAB 1976:** L∗ light, a∗ red-green, b∗ yellow-blue; Delta E is the difference.
+* **Teeth:** hue 6 YR-9.3 Y, value 4-8, chroma 0-6. **Value matters most.**
+* **Metamerism:** different colour under different light. **Ideal light 5500 K.**
+* **Guides:** Vita Lumin 16 (1956, hue A-D), Chromascop 20, 3D-Master 26 (value first).
+* **Devices:** Shade Eye colourimeter, Easyshade spectrophotometer.
+* **Selection:** start of the visit, moist teeth, 10 inches, 5 seconds, rest on grey, squint for value.
+* **Chart:** cervical, middle, incisal matched separately; more translucency, lower value.
+* **Laboratory:** written prescription: prosthesis, units, occlusion, connector, pontic."""
             }
         ],
         "comparisons": [],

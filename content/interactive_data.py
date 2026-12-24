@@ -5346,6 +5346,75 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Hard to remove."
             }
         ]
+    },
+    "fpd_ch39_colour_science": {
+        "title": "Dimensions of Colour (TPR p2273-2277)",
+        "types": [
+            {
+                "name": "Hue",
+                "badge": "Which Colour",
+                "hemodynamics": "10 families",
+                "summary": "Set by wavelength."
+            },
+            {
+                "name": "Chroma",
+                "badge": "How Strong",
+                "hemodynamics": "Starts at 0",
+                "summary": "Weak, moderate, strong."
+            },
+            {
+                "name": "Value",
+                "badge": "How Light",
+                "hemodynamics": "Black 0, white 10",
+                "summary": "Most important in matching."
+            }
+        ]
+    },
+    "fpd_ch39_perception_shade_guides": {
+        "title": "Shade Guides (TPR p2283-2285)",
+        "types": [
+            {
+                "name": "Vita Lumin",
+                "badge": "16 Tabs",
+                "hemodynamics": "Hue A-D",
+                "summary": "First guide, 1956."
+            },
+            {
+                "name": "Chromascop",
+                "badge": "20 Tabs",
+                "hemodynamics": "5 hue groups",
+                "summary": "Chroma 10-40."
+            },
+            {
+                "name": "Vita 3D-Master",
+                "badge": "26 Tabs",
+                "hemodynamics": "5 value groups",
+                "summary": "Value, hue, chroma."
+            }
+        ]
+    },
+    "fpd_ch39_selection_lab_communication": {
+        "title": "Regions Matched Separately (TPR p2288)",
+        "types": [
+            {
+                "name": "Cervical",
+                "badge": "Neck",
+                "hemodynamics": "Matched first if no tab fits",
+                "summary": "Gingival portion."
+            },
+            {
+                "name": "Middle",
+                "badge": "Body",
+                "hemodynamics": "Main shade",
+                "summary": "Dentine shows with age."
+            },
+            {
+                "name": "Incisal",
+                "badge": "Edge",
+                "hemodynamics": "Translucent when young",
+                "summary": "Lost with wear."
+            }
+        ]
     }
 }
 
@@ -8042,6 +8111,86 @@ COMPARISON_PAIRS = [
                 "Before resin cement"
             ]
         ]
+    },
+    {
+        "id": "comp_ch39_additive_vs_subtractive",
+        "title": "Additive vs Subtractive",
+        "table": [
+            [
+                "Additive",
+                "Light | Red, green, blue",
+                "All give white"
+            ],
+            [
+                "Subtractive",
+                "Pigment | Yellow, cyan, magenta",
+                "All give black"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch39_munsell_vs_cielab",
+        "title": "Munsell vs CIELAB",
+        "table": [
+            [
+                "Munsell",
+                "1915 | Hue, chroma, value",
+                "Descriptive"
+            ],
+            [
+                "CIELAB",
+                "1976 | L∗, a∗, b∗",
+                "Quantitative"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch39_lumin_vs_3dmaster",
+        "title": "Vita Lumin vs 3D-Master",
+        "table": [
+            [
+                "Vita Lumin",
+                "16 tabs",
+                "Hue first"
+            ],
+            [
+                "3D-Master",
+                "26 tabs",
+                "Value first"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch39_colourimeter_vs_spectro",
+        "title": "Colourimeter vs Spectrophotometer",
+        "table": [
+            [
+                "Colourimeter",
+                "Absorbance through filters",
+                "Shade Eye"
+            ],
+            [
+                "Spectrophotometer",
+                "Reflection or transmission",
+                "Easyshade"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch39_young_vs_old",
+        "title": "Young vs Older Tooth",
+        "table": [
+            [
+                "Young",
+                "Translucent edge",
+                "Textured surface"
+            ],
+            [
+                "Older",
+                "Dentine dominates",
+                "Smooth surface"
+            ]
+        ]
     }
 ]
 
@@ -9263,6 +9412,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "Cast held in an impression by an elastic band.",
         "diagnosis": "Indirect provisional setting in an overimpression.",
         "viva_pearl": "Overseating thins the occlusal surface (TP2 p669)."
+    },
+    {
+        "id": "spot_ch39_munsell",
+        "title": "Ring Round a Grey Pillar",
+        "clue": "Coloured ring round a vertical scale from black to white, with a wedge going outward.",
+        "diagnosis": "Munsell colour order system.",
+        "viva_pearl": "Pillar is value, ring is hue, wedge is chroma (TPR p2273)."
+    },
+    {
+        "id": "spot_ch39_lumin",
+        "title": "Sixteen Tabs in a Row",
+        "clue": "Tooth-coloured tabs marked A to D with numbers 1 to 4.",
+        "diagnosis": "Vita Lumin Vacuum shade guide.",
+        "viva_pearl": "Letter is hue, number is chroma (TPR p2283)."
+    },
+    {
+        "id": "spot_ch39_3dmaster",
+        "title": "Tabs at Different Heights",
+        "clue": "Five groups of tabs in tiers marked L, M and R.",
+        "diagnosis": "Vita 3D-Master shade guide.",
+        "viva_pearl": "Choose value first (TPR p2285)."
+    },
+    {
+        "id": "spot_ch39_easyshade",
+        "title": "Box With a Hand Probe",
+        "clue": "Tabletop unit with a screen and a cable to a probe held on the tooth.",
+        "diagnosis": "Spectrophotometer, Easyshade.",
+        "viva_pearl": "Measures reflection against wavelength (TPR p2287)."
+    },
+    {
+        "id": "spot_ch39_chart",
+        "title": "Tooth Drawn as a Grid",
+        "clue": "Outline of an incisor with B2, B3 and B4 in different areas.",
+        "diagnosis": "Shade distribution chart.",
+        "viva_pearl": "Each region is matched independently (TPR p2288)."
     }
 ]
 

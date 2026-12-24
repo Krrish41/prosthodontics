@@ -8438,6 +8438,79 @@ def generate_svg_schematic(ch_id, title):
             </g>
             </svg>'''
 
+    elif "fpd_ch39_colour_science" in ch_id:
+        return '''<svg viewBox="0 0 820 626" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="626" fill="#0b1329" stroke="none" stroke-width="0" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">COLOUR SCIENCE (TPR p2269-2279)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="384" height="288" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">MUNSELL SOLID</text>
+            <rect x="178" y="56" width="28" height="18" fill="#fafafa" stroke="#64748b" stroke-width="0.8" rx="0"/><rect x="178" y="74" width="28" height="18" fill="#e2e2e2" stroke="#64748b" stroke-width="0.8" rx="0"/><rect x="178" y="92" width="28" height="18" fill="#cacaca" stroke="#64748b" stroke-width="0.8" rx="0"/><rect x="178" y="110" width="28" height="18" fill="#b2b2b2" stroke="#64748b" stroke-width="0.8" rx="0"/><rect x="178" y="128" width="28" height="18" fill="#9a9a9a" stroke="#64748b" stroke-width="0.8" rx="0"/><rect x="178" y="146" width="28" height="18" fill="#828282" stroke="#64748b" stroke-width="0.8" rx="0"/><rect x="178" y="164" width="28" height="18" fill="#6a6a6a" stroke="#64748b" stroke-width="0.8" rx="0"/><rect x="178" y="182" width="28" height="18" fill="#525252" stroke="#64748b" stroke-width="0.8" rx="0"/><rect x="178" y="200" width="28" height="18" fill="#3a3a3a" stroke="#64748b" stroke-width="0.8" rx="0"/><rect x="178" y="218" width="28" height="18" fill="#222222" stroke="#64748b" stroke-width="0.8" rx="0"/><rect x="178" y="236" width="28" height="18" fill="#0a0a0a" stroke="#64748b" stroke-width="0.8" rx="0"/><ellipse cx="192" cy="156" rx="120" ry="34" fill="none" stroke="#fbbf24" stroke-width="7" stroke-opacity=".85"/><path d="M192 156 L287.5 121.1" fill="none" stroke="#ef4444" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M296 118 L286.0 117.0 L289.1 125.2 Z" fill="#ef4444"/><text x="192" y="50" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">White 10</text><text x="192" y="274" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Black 0</text><text x="60" y="90" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="700">VALUE</text><text x="60" y="108" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="500">light to dark</text><path d="M100 96 L178 96" fill="none" stroke="#7dd3fc" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="178" cy="96" r="2.6" fill="#7dd3fc" stroke="none" stroke-width="0" fill-opacity="1"/><text x="62" y="226" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">HUE: the ring</text><path d="M74 212 L92 178" fill="none" stroke="#fbbf24" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="92" cy="178" r="2.6" fill="#fbbf24" stroke="none" stroke-width="0" fill-opacity="1"/><text x="318" y="90" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="700">CHROMA</text><text x="318" y="108" fill="#ef4444" font-size="13" text-anchor="middle" font-weight="500">0 outward</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect x="0" y="0" width="384" height="288" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">READING THE NUMBERS</text>
+            <text x="20" y="56" fill="#fbbf24" font-size="13.5" text-anchor="start" font-weight="500">5R 4/6 = hue 5R, value 4, chroma 6</text><text x="20" y="83" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Hue: 10 families x 10 segments</text><text x="20" y="110" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="500">Value matters most in matching</text><text x="20" y="137" fill="#7dd3fc" font-size="13.5" text-anchor="start" font-weight="500">CIELAB: L∗ light-dark, 0-100</text><text x="20" y="164" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="500">a∗ red (+) to green (-)</text><text x="20" y="191" fill="#fbbf24" font-size="13.5" text-anchor="start" font-weight="500">b∗ yellow (+) to blue (-)</text><text x="20" y="218" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Delta E = colour difference</text><text x="192" y="252" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="700">Teeth: 6 YR-9.3 Y, V 4-8, C 0-6</text>
+            </g>
+            <g transform="translate(20, 346)">
+            <rect x="0" y="0" width="384" height="266" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">ADDITIVE: LIGHT</text>
+            <circle cx="192" cy="104" r="58" fill="#22c55e" stroke="#e2e8f0" stroke-width="1.4" fill-opacity="0.55"/><circle cx="150" cy="172" r="58" fill="#ef4444" stroke="#e2e8f0" stroke-width="1.4" fill-opacity="0.55"/><circle cx="234" cy="172" r="58" fill="#3b82f6" stroke="#e2e8f0" stroke-width="1.4" fill-opacity="0.55"/><text x="192" y="84" fill="#f8fafc" font-size="13" text-anchor="middle" font-weight="700">Green</text><text x="122" y="196" fill="#f8fafc" font-size="13" text-anchor="middle" font-weight="700">Red</text><text x="262" y="196" fill="#f8fafc" font-size="13" text-anchor="middle" font-weight="700">Blue</text><text x="160" y="136" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Yellow</text><text x="225" y="136" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Cyan</text><text x="192" y="198" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Magenta</text><text x="192" y="158" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">White</text><text x="192" y="254" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">Primary: red, green, blue</text>
+            </g>
+            <g transform="translate(416, 346)">
+            <rect x="0" y="0" width="384" height="266" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">SUBTRACTIVE: PIGMENT</text>
+            <circle cx="192" cy="104" r="58" fill="#06b6d4" stroke="#e2e8f0" stroke-width="1.4" fill-opacity="0.55"/><circle cx="150" cy="172" r="58" fill="#d946ef" stroke="#e2e8f0" stroke-width="1.4" fill-opacity="0.55"/><circle cx="234" cy="172" r="58" fill="#eab308" stroke="#e2e8f0" stroke-width="1.4" fill-opacity="0.55"/><text x="192" y="84" fill="#f8fafc" font-size="13" text-anchor="middle" font-weight="700">Cyan</text><text x="122" y="196" fill="#f8fafc" font-size="13" text-anchor="middle" font-weight="700">Magenta</text><text x="262" y="196" fill="#f8fafc" font-size="13" text-anchor="middle" font-weight="700">Yellow</text><text x="160" y="136" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Blue</text><text x="225" y="136" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Green</text><text x="192" y="198" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Red</text><text x="192" y="158" fill="#f8fafc" font-size="12" text-anchor="middle" font-weight="700">Black</text><text x="192" y="254" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="500">Primary: yellow, cyan, magenta</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch39_perception_shade_guides" in ch_id:
+        return '''<svg viewBox="0 0 820 652" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="652" fill="#0b1329" stroke="none" stroke-width="0" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">PERCEPTION AND SHADE GUIDES (TPR p2279-2288)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="384" height="288" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">SHADE TAB</text>
+            <path d="M70 60 Q100 46 130 60 Q142 110 134 176 Q100 192 66 176 Q58 110 70 60 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M70 60 Q100 46 130 60 L134 92 Q100 78 65 92 Z" fill="#dbeafe" stroke="#64748b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M64 146 Q100 132 137 146 L134 176 Q100 192 66 176 Z" fill="#fcd34d" stroke="#b45309" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><rect x="92" y="184" width="16" height="66" fill="#94a3b8" stroke="#475569" stroke-width="1.4" rx="3"/><path d="M212 60 Q240 58 244 110 Q246 160 232 180 L222 180 Q228 120 212 60 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M212 60 Q228 120 222 180 L212 180 Q214 120 206 70 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M214 180 L228 180 L222 250" fill="none" stroke="#94a3b8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M290 70 L226 74" fill="none" stroke="#7dd3fc" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="226" cy="74" r="2.6" fill="#7dd3fc" stroke="none" stroke-width="0" fill-opacity="1"/><text x="296" y="74" fill="#7dd3fc" font-size="13.5" text-anchor="start" font-weight="500">Incisal</text><path d="M290 116 L242 116" fill="none" stroke="#fbbf24" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="242" cy="116" r="2.6" fill="#fbbf24" stroke="none" stroke-width="0" fill-opacity="1"/><text x="296" y="120" fill="#fbbf24" font-size="13.5" text-anchor="start" font-weight="500">Body</text><path d="M290 166 L234 166" fill="none" stroke="#fb923c" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="234" cy="166" r="2.6" fill="#fb923c" stroke="none" stroke-width="0" fill-opacity="1"/><text x="296" y="170" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">Neck</text><path d="M290 212 L216 150" fill="none" stroke="#cbd5e1" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="216" cy="150" r="2.6" fill="#cbd5e1" stroke="none" stroke-width="0" fill-opacity="1"/><text x="262" y="232" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Opaque</text><text x="262" y="250" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">backing</text><text x="100" y="272" fill="#94a3b8" font-size="13.5" text-anchor="middle" font-weight="500">Front</text><text x="222" y="272" fill="#94a3b8" font-size="13.5" text-anchor="middle" font-weight="500">Side</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect x="0" y="0" width="384" height="288" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">THREE FACTORS</text>
+            <rect x="142" y="44" width="100" height="44" fill="#13233f" stroke="#fbbf24" stroke-width="1.4" rx="6"/><text x="192" y="71" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">LIGHT</text><rect x="18" y="176" width="110" height="44" fill="#13233f" stroke="#4ade80" stroke-width="1.4" rx="6"/><text x="73" y="203" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="700">OBJECT</text><rect x="256" y="176" width="112" height="44" fill="#13233f" stroke="#c4b5fd" stroke-width="1.4" rx="6"/><text x="312" y="203" fill="#c4b5fd" font-size="13.5" text-anchor="middle" font-weight="700">OBSERVER</text><path d="M156 92 L90.1 163.4" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M84 170 L93.3 166.4 L86.9 160.4 Z" fill="#fbbf24"/><path d="M134 198 L241.0 198.0" fill="none" stroke="#4ade80" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M250 198 L241.0 193.6 L241.0 202.4 Z" fill="#4ade80"/><text x="192" y="146" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="700">Colour</text><text x="192" y="164" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="700">seen</text><text x="192" y="184" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500"></text><text x="73" y="242" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Neutral room</text><text x="312" y="242" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Fatigue, age</text><text x="192" y="270" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="700">New light, new colour: metamerism</text>
+            </g>
+            <g transform="translate(20, 346)">
+            <rect x="0" y="0" width="780" height="144" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">COLOUR TEMPERATURE (K)</text>
+            <path d="M50 92 H740" fill="none" stroke="#e2e8f0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="91.42857142857143" cy="92" r="7" fill="#fb923c" stroke="#0b1329" stroke-width="1.6" fill-opacity="1"/><circle cx="122.85714285714286" cy="92" r="7" fill="#fb923c" stroke="#0b1329" stroke-width="1.6" fill-opacity="1"/><circle cx="138.57142857142856" cy="92" r="7" fill="#fb923c" stroke="#0b1329" stroke-width="1.6" fill-opacity="1"/><circle cx="327.14285714285717" cy="92" r="7" fill="#7dd3fc" stroke="#0b1329" stroke-width="1.6" fill-opacity="1"/><circle cx="531.4285714285714" cy="92" r="7" fill="#4ade80" stroke="#0b1329" stroke-width="1.6" fill-opacity="1"/><circle cx="688.5714285714286" cy="92" r="7" fill="#7dd3fc" stroke="#0b1329" stroke-width="1.6" fill-opacity="1"/><text x="66" y="62" fill="#fb923c" font-size="13.5" text-anchor="middle" font-weight="500">LED 2700</text><text x="150" y="132" fill="#fb923c" font-size="13.5" text-anchor="middle" font-weight="500">Incandescent 2900</text><path d="M138.57142857142856 85 L190 68" fill="none" stroke="#fb923c" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><text x="200" y="62" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">Warm fluorescent 3000</text><text x="327.14285714285717" y="122" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Cool fluorescent 4200</text><text x="531.4285714285714" y="62" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="700">IDEAL 5500 K</text><text x="678.5714285714286" y="122" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="500">Overcast 6500</text>
+            </g>
+            <g transform="translate(20, 502)">
+            <rect x="0" y="0" width="780" height="138" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">THREE SHADE GUIDES</text>
+            <rect x="14" y="42" width="244" height="88" fill="#13233f" stroke="#fbbf24" stroke-width="1.4" rx="6"/><text x="136" y="64" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">VITA LUMIN: 16 TABS</text><text x="136" y="86" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">4 hue groups A-D</text><text x="136" y="108" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Chroma 1-4</text><rect x="268" y="42" width="244" height="88" fill="#13233f" stroke="#fb923c" stroke-width="1.4" rx="6"/><text x="390" y="64" fill="#fb923c" font-size="13.5" text-anchor="middle" font-weight="700">CHROMASCOP: 20 TABS</text><text x="390" y="86" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">5 hue groups</text><text x="390" y="108" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Chroma 10-40</text><rect x="522" y="42" width="244" height="88" fill="#13233f" stroke="#4ade80" stroke-width="1.4" rx="6"/><text x="644" y="64" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="700">3D-MASTER: 26 TABS</text><text x="644" y="86" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">5 value groups</text><text x="644" y="108" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Value, hue, chroma</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch39_selection_lab_communication" in ch_id:
+        return '''<svg viewBox="0 0 820 496" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="496" fill="#0b1329" stroke="none" stroke-width="0" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">SHADE SELECTION (TPR p2288-2296)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="384" height="288" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">SHADE DISTRIBUTION CHART</text>
+            <path d="M110 60 Q180 34 250 60 Q282 130 274 232 Q180 252 86 232 Q78 130 110 60 Z" fill="#fef3c7" stroke="#b45309" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M96 108 Q180 90 264 108 M85 176 Q180 162 275 176" fill="none" stroke="#92400e" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/><path d="M152 48 L146 240 M208 48 L214 240" fill="none" stroke="#92400e" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 4"/><path d="M86 232 L88 190 Q108 210 118 238 Z M274 232 L272 190 Q252 210 242 238 Z" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M156 243 Q180 222 204 243 Q180 246 156 243 Z" fill="#fb923c" stroke="#9a3412" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="180" cy="152" rx="17" ry="7" fill="#ffffff" stroke="#64748b"/><text x="126" y="86" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="700">B3</text><text x="180" y="80" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="700">B4</text><text x="234" y="86" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="700">B3</text><text x="118" y="146" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="700">B3</text><text x="180" y="134" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="700">B2</text><text x="244" y="146" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="700">B3</text><text x="180" y="206" fill="#0f172a" font-size="13" text-anchor="middle" font-weight="700">B2</text><text x="44" y="88" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Cervical</text><text x="40" y="144" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Middle</text><text x="40" y="206" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Incisal</text><path d="M306 152 L196 152" fill="none" stroke="#4ade80" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="196" cy="152" r="2.6" fill="#4ade80" stroke="none" stroke-width="0" fill-opacity="1"/><text x="340" y="148" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="500">Hypo-</text><text x="340" y="165" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="500">calcified</text><path d="M312 222 L266 222" fill="none" stroke="#7dd3fc" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="266" cy="222" r="2.6" fill="#7dd3fc" stroke="none" stroke-width="0" fill-opacity="1"/><text x="344" y="220" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="500">Trans-</text><text x="344" y="237" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="500">lucent</text><path d="M180 262 L180 240" fill="none" stroke="#fb923c" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="180" cy="240" r="2.6" fill="#fb923c" stroke="none" stroke-width="0" fill-opacity="1"/><text x="180" y="276" fill="#fb923c" font-size="13" text-anchor="middle" font-weight="500">Stain</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect x="0" y="0" width="384" height="288" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">POSITION</text>
+            <rect x="22" y="58" width="52" height="40" fill="#fde68a" stroke="#fbbf24" stroke-width="1.4" rx="6"/><text x="48" y="116" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="500">Light</text><path d="M78 78 L259.1 102.8" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M268 104 L259.7 98.4 L258.5 107.1 Z" fill="#fbbf24"/><circle cx="160" cy="118" r="24" fill="#fcd9b6" stroke="#92400e" stroke-width="1.6" fill-opacity="1"/><path d="M134 200 Q134 150 160 148 Q186 150 186 200 Z" fill="#38bdf8" stroke="#1e293b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="306" cy="118" r="24" fill="#fcd9b6" stroke="#92400e" stroke-width="1.6" fill-opacity="1"/><path d="M280 200 Q280 150 306 148 Q332 150 332 200 Z" fill="#94a3b8" stroke="#1e293b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M184 160 L276 128" fill="none" stroke="#fcd9b6" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M188 214 V226 M282 214 V226 M188 220 H282" fill="none" stroke="#4ade80" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><text x="235" y="242" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="700">10 inches</text><text x="150" y="262" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="500">Operator</text><text x="314" y="262" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Patient upright</text>
+            </g>
+            <g transform="translate(20, 346)">
+            <rect x="0" y="0" width="780" height="138" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">ORDER OF WORK</text>
+            <rect x="12" y="42" width="146" height="84" fill="#13233f" stroke="#7dd3fc" stroke-width="1.4" rx="6"/><text x="85" y="64" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">1 SCAN</text><text x="85" y="88" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Drop the worst</text><text x="85" y="108" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">matches</text><rect x="164" y="42" width="146" height="84" fill="#13233f" stroke="#fbbf24" stroke-width="1.4" rx="6"/><text x="237" y="64" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">2 LOOK</text><text x="237" y="88" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">5 seconds, then</text><text x="237" y="108" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">rest on grey</text><rect x="316" y="42" width="146" height="84" fill="#13233f" stroke="#4ade80" stroke-width="1.4" rx="6"/><text x="389" y="64" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="700">3 SQUINT</text><text x="389" y="88" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Judge value</text><text x="389" y="108" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">better</text><rect x="468" y="42" width="146" height="84" fill="#13233f" stroke="#fb923c" stroke-width="1.4" rx="6"/><text x="541" y="64" fill="#fb923c" font-size="13" text-anchor="middle" font-weight="700">4 COMPARE</text><text x="541" y="88" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">One tab on</text><text x="541" y="108" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">each side</text><rect x="620" y="42" width="146" height="84" fill="#13233f" stroke="#c4b5fd" stroke-width="1.4" rx="6"/><text x="693" y="64" fill="#c4b5fd" font-size="13" text-anchor="middle" font-weight="700">5 RECHECK</text><text x="693" y="88" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Under another</text><text x="693" y="108" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">light source</text>
+            </g>
+            </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -9240,6 +9313,18 @@ LAYMAN_ANALOGIES = {
     "fpd_ch38_cementation_removal_limitations": {
         "title": "A Sticky Note, Not Glue",
         "analogy": "It must hold for now and come off clean later. Strong glue tears the page."
+    },
+    "fpd_ch39_colour_science": {
+        "title": "Tea in a Cup",
+        "analogy": "Hue is which drink it is. Chroma is how strong you made it. Value is how much milk makes it light or dark."
+    },
+    "fpd_ch39_perception_shade_guides": {
+        "title": "A Shirt From the Shop",
+        "analogy": "It looked blue under the shop lights and purple outside. The shirt did not change; the light did."
+    },
+    "fpd_ch39_selection_lab_communication": {
+        "title": "Tasting Before You Are Tired",
+        "analogy": "Judge the first spoon, take short tastes, and rest in between. Then write the recipe down; do not shout it to the kitchen."
     }
 }
 
@@ -11392,5 +11477,50 @@ FLASHCARDS = {
         {"q": "Direction of force?", "a": "Along the long axis."},
         {"q": "Fracture risks?", "a": "Long span, bruxism, low clearance."},
         {"q": "Odour because?", "a": "Resin is porous."}
+    ],
+    "fpd_ch39_colour_science": [
+        {"q": "Visible light?", "a": "400-700 nm."},
+        {"q": "Additive primaries?", "a": "Red, green, blue."},
+        {"q": "Subtractive primaries?", "a": "Yellow, cyan, magenta."},
+        {"q": "Green + blue light?", "a": "Cyan."},
+        {"q": "Opposite of yellow?", "a": "Blue."},
+        {"q": "Munsell year?", "a": "1915."},
+        {"q": "CIELAB year?", "a": "1976."},
+        {"q": "Three dimensions?", "a": "Hue, chroma, value."},
+        {"q": "Hue families?", "a": "10."},
+        {"q": "Black and white values?", "a": "0 and 10."},
+        {"q": "Most important dimension?", "a": "Value."},
+        {"q": "Positive b*?", "a": "Yellow."},
+        {"q": "Value of teeth?", "a": "4-8."},
+        {"q": "Chroma of teeth?", "a": "0-6."}
+    ],
+    "fpd_ch39_perception_shade_guides": [
+        {"q": "Three factors?", "a": "Observer, object, light."},
+        {"q": "Metamerism?", "a": "Different colour under different light."},
+        {"q": "Ideal light?", "a": "About 5500 K."},
+        {"q": "Overcast sky?", "a": "6500 K."},
+        {"q": "White LED?", "a": "2700 K."},
+        {"q": "First shade guide?", "a": "Vita, 1956."},
+        {"q": "Vita Lumin tabs?", "a": "16."},
+        {"q": "Chromascop tabs?", "a": "20."},
+        {"q": "3D-Master tabs?", "a": "26."},
+        {"q": "Group A-D shows?", "a": "Hue."},
+        {"q": "3D-Master chosen by?", "a": "Value first."},
+        {"q": "Shade Eye is a?", "a": "Colourimeter."},
+        {"q": "Easyshade is a?", "a": "Spectrophotometer."}
+    ],
+    "fpd_ch39_selection_lab_communication": [
+        {"q": "Select when?", "a": "Start of the visit."},
+        {"q": "Distance?", "a": "10 inches."},
+        {"q": "Each look?", "a": "5 seconds."},
+        {"q": "Rest eyes on?", "a": "Neutral grey."},
+        {"q": "Squint for?", "a": "Value."},
+        {"q": "Two close shades?", "a": "One tab on each side."},
+        {"q": "Teeth kept?", "a": "Clean and moist."},
+        {"q": "No match?", "a": "Gingival, then incisal portion."},
+        {"q": "More translucency?", "a": "Lower value."},
+        {"q": "Old tooth surface?", "a": "Smooth, polished."},
+        {"q": "Locate a stain with?", "a": "Periodontal probe."},
+        {"q": "Prevents try-in problems?", "a": "Written work authorization."}
     ]
 }
