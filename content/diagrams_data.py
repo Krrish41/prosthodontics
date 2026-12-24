@@ -8333,6 +8333,111 @@ def generate_svg_schematic(ch_id, title):
             </g>
             </svg>'''
 
+    elif "fpd_ch38_requirements_classification" in ch_id:
+        return '''<svg viewBox="0 0 820 500" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="500" fill="#0b1329" stroke="none" stroke-width="0" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">PROVISIONAL RESTORATIONS (TPR p2215-2221; TP2 p659-662)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="384" height="292" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">WHAT IT PROTECTS</text>
+            <path d="M46 190 Q36 130.0 52 90 Q65.0 80 84 98 Q103.0 80 116 90 Q132 130.0 122 190 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M46 190 L54 240 H114 L122 190 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M262 190 Q252 130.0 268 90 Q281.0 80 300 98 Q319.0 80 332 90 Q348 130.0 338 190 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M262 190 L270 240 H330 L338 190 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M134 190 Q124 130.0 140 90 Q163.0 80 192 98 Q221.0 80 244 90 Q260 130.0 250 190 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M152 190 L161 124 Q192 116 223 124 L232 190 H241 L236 234 H148 L143 190 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M182 226 V160 Q192 144 202 160 V226 Z" fill="#f87171" stroke="#b91c1c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M150 50 H234 L228 74 Q212 88 192 76 Q172 88 156 74 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M304 76 L214 88" fill="none" stroke="#fbbf24" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="214" cy="88" r="2.6" fill="#fbbf24" stroke="none" stroke-width="0"/><text x="334" y="60" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="500">Occlusal</text><text x="334" y="77" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="500">contact</text><path d="M82 87 L128 132" fill="none" stroke="#4ade80" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="128" cy="132" r="2.6" fill="#4ade80" stroke="none" stroke-width="0"/><text x="66" y="64" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">Proximal</text><text x="66" y="81" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">contact</text><path d="M70 262 L140 192" fill="none" stroke="#ef4444" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="140" cy="192" r="2.6" fill="#ef4444" stroke="none" stroke-width="0"/><text x="62" y="278" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="500">Smooth, close margin</text><path d="M296 262 L202 206" fill="none" stroke="#f87171" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="202" cy="206" r="2.6" fill="#f87171" stroke="none" stroke-width="0"/><text x="300" y="278" fill="#f87171" font-size="13.5" text-anchor="middle" font-weight="500">Pulp covered</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect x="0" y="0" width="384" height="292" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CLASSIFICATION</text>
+            <rect x="122" y="42" width="140" height="30" fill="#13233f" stroke="#38bdf8" stroke-width="1.4" rx="8"/><text x="192" y="62" fill="#38bdf8" font-size="13.5" text-anchor="middle" font-weight="700">PROVISIONALS</text><path d="M192 72 V88 M58 88 H326 M58 88 V100 M148 88 V100 M238 88 V100 M326 88 V100" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><rect x="16" y="100" width="84" height="94" fill="#13233f" stroke="#4ade80" stroke-width="1.4" rx="8"/><text x="58" y="122" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="700">Method</text><text x="58" y="143" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Preformed</text><text x="58" y="162" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Custom</text><rect x="105" y="100" width="84" height="94" fill="#13233f" stroke="#fbbf24" stroke-width="1.4" rx="8"/><text x="147" y="122" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">Material</text><text x="147" y="143" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Resin</text><text x="147" y="162" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Metal</text><rect x="194" y="100" width="84" height="94" fill="#13233f" stroke="#fb923c" stroke-width="1.4" rx="8"/><text x="236" y="122" fill="#fb923c" font-size="13" text-anchor="middle" font-weight="700">Duration</text><text x="236" y="143" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Short-term</text><text x="236" y="162" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Long-term</text><rect x="283" y="100" width="84" height="94" fill="#13233f" stroke="#c4b5fd" stroke-width="1.4" rx="8"/><text x="325" y="122" fill="#c4b5fd" font-size="13" text-anchor="middle" font-weight="700">Technique</text><text x="325" y="143" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Direct</text><text x="325" y="162" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Indirect</text><text x="325" y="181" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Combined</text><text x="192" y="224" fill="#fb923c" font-size="13.5" text-anchor="middle" font-weight="500">2 weeks divides short from long</text><text x="192" y="248" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">Preformed: single tooth only</text><text x="192" y="272" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="500">Long-term: usually cast metal</text>
+            </g>
+            <g transform="translate(20, 350)">
+            <rect x="0" y="0" width="780" height="138" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">REQUIREMENTS</text>
+            <rect x="14" y="42" width="244" height="86" fill="#13233f" stroke="#4ade80" stroke-width="1.4" rx="8"/><text x="136.0" y="64" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="700">BIOLOGIC</text><text x="136.0" y="84" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Pulp, periodontium,</text><text x="136.0" y="103" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">position, no fracture</text><rect x="268" y="42" width="244" height="86" fill="#13233f" stroke="#fbbf24" stroke-width="1.4" rx="8"/><text x="390.0" y="64" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">MECHANICAL</text><text x="390.0" y="84" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Function, retention, reuse</text><text x="390.0" y="103" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Connector larger than final</text><rect x="522" y="42" width="244" height="86" fill="#13233f" stroke="#c4b5fd" stroke-width="1.4" rx="8"/><text x="644.0" y="64" fill="#c4b5fd" font-size="13.5" text-anchor="middle" font-weight="700">AESTHETIC</text><text x="644.0" y="84" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Shape, size, colour, texture</text><text x="644.0" y="103" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Guide for the final crown</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch38_materials_preformed" in ch_id:
+        return '''<svg viewBox="0 0 820 588" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="588" fill="#0b1329" stroke="none" stroke-width="0" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">PROVISIONAL MATERIALS (TPR p2222-2231; TP2 p660-661)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="780" height="240" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">PREFORMED CROWNS</text>
+            <path d="M86 72 Q112 64 138 72 Q152 110 144 148 Q112 158 80 148 Q72 110 86 72 Z" fill="#fef3c7" stroke="#b45309" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M272 72 Q298 64 324 72 Q338 110 330 148 Q298 158 266 148 Q258 110 272 72 Z" fill="rgba(186,230,253,0.18)" stroke="#7dd3fc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3"/><path d="M444 148 Q434 104.80000000000001 450 76 Q464.0 66 484 84 Q504.0 66 518 76 Q534 104.80000000000001 524 148 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M630 148 Q620 104.80000000000001 636 76 Q650.0 66 670 84 Q690.0 66 704 76 Q720 104.80000000000001 710 148 Z" fill="#94a3b8" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M650 92 Q660 84 674 94" fill="none" stroke="#f8fafc" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><text x="112" y="182" fill="#fbbf24" font-size="13" text-anchor="middle" font-weight="700">POLYCARBONATE</text><text x="112" y="202" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Best aesthetics; bonds</text><text x="112" y="220" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">One shade; no molars</text><text x="298" y="182" fill="#7dd3fc" font-size="13" text-anchor="middle" font-weight="700">CELLULOSE ACETATE</text><text x="298" y="202" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Clear shell, peeled off</text><text x="298" y="220" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">All teeth; 0.2-0.3 mm</text><text x="484" y="182" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="700">TIN-SILVER, ALUMINIUM</text><text x="484" y="202" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Posterior; soft, stretches</text><text x="484" y="220" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Wears and perforates</text><text x="670" y="182" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="700">NICKEL-CHROMIUM</text><text x="670" y="202" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Primary teeth; very hard</text><text x="670" y="220" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Not relined; strong cement</text>
+            </g>
+            <g transform="translate(20, 298)">
+            <rect x="0" y="0" width="384" height="278" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">SHRINKAGE AND HEAT</text>
+            <rect x="40" y="76" width="76" height="130" fill="#ef4444" stroke="#cbd5e1" stroke-width="1.2" rx="4"/><text x="78" y="228" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="700">PMMA</text><rect x="152" y="124" width="76" height="82" fill="#fb923c" stroke="#cbd5e1" stroke-width="1.2" rx="4"/><text x="190" y="228" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="700">Poly-R'</text><rect x="264" y="166" width="76" height="40" fill="#4ade80" stroke="#cbd5e1" stroke-width="1.2" rx="4"/><text x="302" y="228" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="700">Bis-acryl</text><text x="78" y="70" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="500">About 8%</text><text x="192" y="252" fill="#94a3b8" font-size="13" text-anchor="middle" font-weight="500">Order only; bars are not to scale</text>
+            </g>
+            <g transform="translate(416, 298)">
+            <rect x="0" y="0" width="384" height="278" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">RESINS IN SHORT</text>
+            <text x="20" y="60" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="500">PMMA: stable colour, good wear, hot</text><text x="20" y="92" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">Poly-R': longer working time, poor wear</text><text x="20" y="124" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="500">Bis-acryl: brittle, costly, radiopaque</text><text x="20" y="156" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Acrylics: radiolucent, strong odour</text><text x="20" y="188" fill="#fbbf24" font-size="13.5" text-anchor="start" font-weight="500">Sticky layer: wipe with alcohol gauze</text><text x="20" y="220" fill="#7dd3fc" font-size="13.5" text-anchor="start" font-weight="500">CAD: more strength and fit, high cost</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch38_direct_technique" in ch_id:
+        return '''<svg viewBox="0 0 820 622" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="622" fill="#0b1329" stroke="none" stroke-width="0" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">DIRECT TECHNIQUE (TPR p2232-2243; TP2 p662-666)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="780" height="274" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">POLYCARBONATE CROWN</text>
+            <path d="M84 176 L92 106 H116 L124 176 H130 L124 212 H84 L78 176 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M74 88 V74 M134 88 V74 M74 80 H134" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><text x="104" y="66" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="500">Width</text><path d="M150 106 V176 M144 106 H156 M144 176 H156" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><text x="162" y="146" fill="#fbbf24" font-size="13.5" text-anchor="start" font-weight="500">Length</text><path d="M268 176 Q258 116 272 80 Q298 72 324 80 Q338 116 328 176 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M254 158 H342" fill="none" stroke="#ef4444" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/><path d="M362 190 L344.4 172.4" fill="none" stroke="#ef4444" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M338 166 L347.5 169.3 L341.3 175.5 Z" fill="#ef4444"/><text x="298" y="66" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="500">Incisal: never cut</text><path d="M456 184 Q446 124 460 88 Q486 80 512 88 Q526 124 516 184 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M462 184 L468 110 H504 L510 184 Z" fill="#fde68a" stroke="#b45309" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M466 184 L474 114 H498 L506 184 H512 L506 220 H466 L460 184 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M486 62 L486.0 71.0" fill="none" stroke="#4ade80" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M486 80 L481.6 71.0 L490.4 71.0 Z" fill="#4ade80"/><rect x="608" y="110" width="124" height="86" fill="#0b1329" stroke="#94a3b8" stroke-width="2" rx="6"/><path d="M613 130 Q640 122 670 130 Q700 138 727 130 V191 H613 Z" fill="#38bdf8" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M650 184 Q644 160 654 144 H686 Q696 160 690 184 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M196 206 L229.0 206.0" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M238 206 L229.0 210.4 L229.0 201.6 Z" fill="#38bdf8"/><path d="M380 206 L413.0 206.0" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M422 206 L413.0 210.4 L413.0 201.6 Z" fill="#38bdf8"/><path d="M556 206 L589.0 206.0" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M598 206 L589.0 210.4 L589.0 201.6 Z" fill="#38bdf8"/><text x="104" y="240" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="700">1 MEASURE</text><text x="104" y="260" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Choose slightly larger</text><text x="298" y="240" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="700">2 TRIM</text><text x="298" y="260" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Cervically only</text><text x="486" y="240" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="700">3 RELINE</text><text x="486" y="260" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Poly-R', off at 2 min</text><text x="670" y="240" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="700">4 SET</text><text x="670" y="260" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Warm water, 5 min</text>
+            </g>
+            <g transform="translate(20, 332)">
+            <rect x="0" y="0" width="384" height="278" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">RESIN IN A PUTTY INDEX</text>
+            <path d="M30 58 H354 V196 H300 V120 Q276 104 252 120 V196 H222 V120 Q192 104 162 120 V196 H132 V120 Q108 104 84 120 V196 H30 Z" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M84 196 V120 Q108 104 132 120 V138 H162 V120 Q192 104 222 120 V138 H252 V120 Q276 104 300 120 V196 L290 190 L284 140 H268 L262 190 L252 196 V178 H222 Q220 196 192 196 Q164 196 162 178 H132 V196 L122 190 L116 140 H100 L94 190 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M96 200 L102 146 H114 L120 200 L116 236 H100 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M264 200 L270 146 H282 L288 200 L284 236 H268 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M124 218 Q192 204 260 218 V236 H124 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/><text x="192" y="86" fill="#0f172a" font-size="13.5" text-anchor="middle" font-weight="700">Putty index</text><text x="192" y="162" fill="#0f172a" font-size="13.5" text-anchor="middle" font-weight="700">Pontic</text><text x="192" y="264" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="500">Take out before the heat; set in the index</text>
+            </g>
+            <g transform="translate(416, 332)">
+            <rect x="0" y="0" width="384" height="278" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">KEY POINTS</text>
+            <text x="20" y="60" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">Single tooth: build up with wax first</text><text x="20" y="89" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">FPD with an RPD: index over the RPD</text><text x="20" y="118" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">FPD without an RPD: wax up the cast</text><text x="20" y="147" fill="#fbbf24" font-size="13.5" text-anchor="start" font-weight="500">Lubricate teeth and gingiva</text><text x="20" y="176" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="500">Bis-acryl preferred for the index</text><text x="20" y="205" fill="#7dd3fc" font-size="13.5" text-anchor="start" font-weight="500">TP2: overimpression, 10 min in mouth</text><text x="20" y="234" fill="#fb923c" font-size="13.5" text-anchor="start" font-weight="500">Adjust the fit after shrinkage</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch38_indirect_direct_indirect" in ch_id:
+        return '''<svg viewBox="0 0 820 604" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="604" fill="#0b1329" stroke="none" stroke-width="0" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">INDIRECT AND DIRECT-INDIRECT (TPR p2243-2261; TP2 p667-670)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="780" height="284" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">DIRECT-INDIRECT: SHELL, THEN RELINE</text>
+            <path d="M74 190 Q66 130 82 86 Q128 70 174 86 Q190 130 182 190 H174 L165 98 H91 L82 190 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M82 190 L91 98 H165 L174 190 H182 L176 224 H80 L74 190 Z" fill="#86efac" stroke="#166534" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M356 190 L365 116 H411 L420 190 H428 L422 224 H354 L348 190 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M388 54 L388.0 67.0" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M388 76 L383.6 67.0 L392.4 67.0 Z" fill="#38bdf8"/><path d="M596 190 Q588 130 604 86 Q650 70 696 86 Q712 130 704 190 H696 L687 98 H613 L604 190 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M604 190 L613 98 H687 L696 190 Z" fill="#fde68a" stroke="#b45309" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M618 190 L627 116 H673 L682 190 H690 L684 224 H616 L610 190 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M226 140 L277.0 140.0" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M286 140 L277.0 144.4 L277.0 135.6 Z" fill="#38bdf8"/><path d="M490 140 L541.0 140.0" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M550 140 L541.0 144.4 L541.0 135.6 Z" fill="#38bdf8"/><text x="128" y="150" fill="#0f172a" font-size="13.5" text-anchor="middle" font-weight="700">Cast</text><text x="388" y="158" fill="#0f172a" font-size="13.5" text-anchor="middle" font-weight="700">Tooth</text><text x="650" y="158" fill="#0f172a" font-size="13.5" text-anchor="middle" font-weight="700">Tooth</text><path d="M730 118 L692 120" fill="none" stroke="#fbbf24" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="692" cy="120" r="2.6" fill="#fbbf24" stroke="none" stroke-width="0"/><text x="752" y="112" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="500">Reline</text><path d="M214 80 L176 92" fill="none" stroke="#f9a8d4" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="176" cy="92" r="2.6" fill="#f9a8d4" stroke="none" stroke-width="0"/><text x="226" y="72" fill="#f9a8d4" font-size="13.5" text-anchor="middle" font-weight="500">Shell</text><text x="128" y="250" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="700">1 Before the visit</text><text x="128" y="270" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Minimal cut on the cast</text><text x="388" y="250" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="700">2 In the mouth</text><text x="388" y="270" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Final, deeper preparation</text><text x="650" y="250" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="700">3 Reline</text><text x="650" y="270" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Same acrylic; off before the heat</text>
+            </g>
+            <g transform="translate(20, 342)">
+            <rect x="0" y="0" width="384" height="250" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">SEATING THE CAST</text>
+            <path d="M12 60 H128 V160 H110 V88 H30 V160 H12 Z" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M30 88 H110 V160 H30 Z" fill="#fde68a" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M44 172 L50 106 H90 L96 172 Z" fill="#f8fafc" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><text x="70" y="196" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="700">Correct</text><text x="70" y="215" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Even layer</text><path d="M134 60 H250 V160 H232 V88 H152 V160 H134 Z" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M152 88 H232 V160 H152 Z" fill="#fde68a" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M179 172 L185 106 H225 L231 172 Z" fill="#f8fafc" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><text x="192" y="196" fill="#fb923c" font-size="13.5" text-anchor="middle" font-weight="700">Shifted</text><text x="192" y="215" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">One side thin</text><path d="M256 60 H372 V160 H354 V88 H274 V160 H256 Z" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M274 88 H354 V160 H274 Z" fill="#fde68a" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/><path d="M288 172 L294 91 H334 L340 172 Z" fill="#f8fafc" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><text x="314" y="196" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="700">Overseated</text><text x="314" y="215" fill="#cbd5e1" font-size="13" text-anchor="middle" font-weight="500">Thin on top</text><text x="192" y="240" fill="#7dd3fc" font-size="13.5" text-anchor="middle" font-weight="500">Hold with a rubber band (TP2 p669)</text>
+            </g>
+            <g transform="translate(416, 342)">
+            <rect x="0" y="0" width="384" height="250" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">VACUUM-FORMED TEMPLATE</text>
+            <text x="20" y="58" fill="#ef4444" font-size="13.5" text-anchor="start" font-weight="500">1 Fix artificial teeth with putty, not wax</text><text x="20" y="86" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">2 Hole in the cast; heat until it sags</text><text x="20" y="114" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">3 Vacuum, cool, trim the sheet</text><text x="20" y="142" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">4 Quick setting plaster cast of the prep</text><text x="20" y="170" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">5 Acrylic in the template, rubber bands</text><text x="20" y="198" fill="#cbd5e1" font-size="13.5" text-anchor="start" font-weight="500">6 Trim, contour the pontic, cement</text><text x="20" y="226" fill="#4ade80" font-size="13.5" text-anchor="start" font-weight="500">Preferred method for FPDs</text>
+            </g>
+            </svg>'''
+
+    elif "fpd_ch38_cementation_removal_limitations" in ch_id:
+        return '''<svg viewBox="0 0 820 516" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
+            <rect x="0" y="0" width="820" height="516" fill="#0b1329" stroke="none" stroke-width="0" rx="12"/>
+            <text x="410" y="32" fill="#38bdf8" font-size="15" text-anchor="middle" font-weight="700">CEMENTATION AND REMOVAL (TPR p2263-2265)</text>
+            <g transform="translate(20, 46)">
+            <rect x="0" y="0" width="384" height="304" fill="#101a33" stroke="#38bdf8" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">WHERE THE CEMENT GOES</text>
+            <path d="M44 190 Q34 124 52 78 Q100 62 148 78 Q166 124 156 190 H146 L136 98 H64 L54 190 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M54 188 L57 160 H64 L61 188 Z M146 188 L143 160 H136 L139 188 Z" fill="#4ade80" stroke="#166534" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M64 196 L73 110 Q100 102 127 110 L136 196 H145 L140 240 H60 L55 196 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M228 190 Q218 124 236 78 Q284 62 332 78 Q350 124 340 190 H330 L320 98 H248 L238 190 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M238 190 L248 98 H320 L330 190 Z" fill="#ef4444" stroke="#7f1d1d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M220 196 Q212 210 224 216 M348 196 Q356 210 344 216" fill="none" stroke="#ef4444" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M248 196 L257 110 Q284 102 311 110 L320 196 H329 L324 240 H244 L239 196 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><text x="100" y="264" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="700">Thin ring only</text><text x="100" y="283" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">just occlusal to margin</text><text x="284" y="264" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="700">Do not fill</text><text x="284" y="283" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">debris in the sulcus</text>
+            </g>
+            <g transform="translate(416, 46)">
+            <rect x="0" y="0" width="384" height="304" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">REMOVING A PROVISIONAL FPD</text>
+            <path d="M40 176 Q30 123.2 46 88 Q61.0 78 82 96 Q103.0 78 118 88 Q134 123.2 124 176 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M150 176 Q140 123.2 156 88 Q171.0 78 192 96 Q213.0 78 228 88 Q244 123.2 234 176 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M260 176 Q250 123.2 266 88 Q281.0 78 302 96 Q323.0 78 338 88 Q354 123.2 344 176 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M118 118 H156 V146 H118 Z M228 118 H266 V146 H228 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M48 190 L57 189 Q82 181 107 189 L116 190 H125 L120 234 H44 L39 190 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M268 190 L277 189 Q302 181 327 189 L336 190 H345 L340 234 H264 L259 190 Z" fill="#e7d3b1" stroke="#92400e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M104 62 Q112 148 137 152 Q162 148 170 62" fill="none" stroke="#f8fafc" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M214 62 Q222 148 247 152 Q272 148 280 62" fill="none" stroke="#f8fafc" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M137 92 L137.0 67.0" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M137 58 L141.4 67.0 L132.6 67.0 Z" fill="#fbbf24"/><path d="M247 92 L247.0 67.0" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M247 58 L251.4 67.0 L242.6 67.0 Z" fill="#fbbf24"/><text x="192" y="144" fill="#0f172a" font-size="13.5" text-anchor="middle" font-weight="700">Pontic</text><text x="192" y="264" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="700">Floss under each connector</text><text x="192" y="283" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Single crown: artery forceps</text>
+            </g>
+            <g transform="translate(20, 362)">
+            <rect x="0" y="0" width="780" height="142" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
+            <text x="390.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">CHOICE OF CEMENT</text>
+            <rect x="14" y="42" width="244" height="86" fill="#13233f" stroke="#4ade80" stroke-width="1.4" rx="8"/><text x="136.0" y="64" fill="#4ade80" font-size="13.5" text-anchor="middle" font-weight="700">NONEUGENOL</text><text x="136.0" y="84" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Final cement is a resin</text><text x="136.0" y="103" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">No effect on acrylic</text><rect x="268" y="42" width="244" height="86" fill="#13233f" stroke="#fbbf24" stroke-width="1.4" rx="8"/><text x="390.0" y="64" fill="#fbbf24" font-size="13.5" text-anchor="middle" font-weight="700">REINFORCED ZOE</text><text x="390.0" y="84" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Sensitive tooth</text><text x="390.0" y="103" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Antimicrobial</text><rect x="522" y="42" width="244" height="86" fill="#13233f" stroke="#ef4444" stroke-width="1.4" rx="8"/><text x="644.0" y="64" fill="#ef4444" font-size="13.5" text-anchor="middle" font-weight="700">AVOID</text><text x="644.0" y="84" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">Zinc phosphate, GIC,</text><text x="644.0" y="103" fill="#cbd5e1" font-size="13.5" text-anchor="middle" font-weight="500">polycarboxylate: too strong</text>
+            </g>
+            </svg>'''
+
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
@@ -9115,6 +9220,26 @@ LAYMAN_ANALOGIES = {
     "fpd_ch37_special_techniques_disinfection": {
         "title": "Fixing One Bad Photo",
         "analogy": "If one face in a group photo is blurred, retake that face alone. The hard part is pasting it back in the right place."
+    },
+    "fpd_ch38_requirements_classification": {
+        "title": "A Tent While the House Is Built",
+        "analogy": "It keeps out the weather, holds the plot, and shows where the rooms will go. It is not built to last."
+    },
+    "fpd_ch38_materials_preformed": {
+        "title": "Two Kinds of Mould",
+        "analogy": "One mould becomes part of the wall and stays. The other is only a wrapper that you peel away."
+    },
+    "fpd_ch38_direct_technique": {
+        "title": "Jelly in a Mould",
+        "analogy": "Lift it out while it is firm but not hard. Wait too long and it grips the mould."
+    },
+    "fpd_ch38_indirect_direct_indirect": {
+        "title": "A Suit With a Final Fitting",
+        "analogy": "The tailor cuts the suit from an early measurement, a little loose. The last stitches are made on the person."
+    },
+    "fpd_ch38_cementation_removal_limitations": {
+        "title": "A Sticky Note, Not Glue",
+        "analogy": "It must hold for now and come off clean later. Strong glue tears the page."
     }
 }
 
@@ -11197,5 +11322,75 @@ FLASHCARDS = {
         {"q": "Silicone disinfectant?", "a": "2% glutaraldehyde, 10 min."},
         {"q": "Polyether disinfectant?", "a": "1:10 hypochlorite spray."},
         {"q": "Streaks mean?", "a": "Poor mixing."}
+    ],
+    "fpd_ch38_requirements_classification": [
+        {"q": "Three requirement groups?", "a": "Biologic, mechanical, aesthetic."},
+        {"q": "No opposing contact causes?", "a": "Supraeruption."},
+        {"q": "No proximal contact causes?", "a": "Horizontal movement."},
+        {"q": "Connector size?", "a": "Larger than final."},
+        {"q": "Embrasures?", "a": "Less deep, less sharp."},
+        {"q": "Bases of classification?", "a": "Method, material, duration, technique."},
+        {"q": "Short-term limit?", "a": "2 weeks."},
+        {"q": "Long-term material?", "a": "Cast metal."},
+        {"q": "Preformed crowns are for?", "a": "Single teeth."},
+        {"q": "Usual for FPD?", "a": "Custom-made."},
+        {"q": "Long-term use with TMJ?", "a": "TMD diagnosis."},
+        {"q": "Thin custom crown shows?", "a": "Too little tooth reduction."}
+    ],
+    "fpd_ch38_materials_preformed": [
+        {"q": "PMMA shrinkage?", "a": "About 8%."},
+        {"q": "R' groups?", "a": "Ethyl, vinyl, isobutyl."},
+        {"q": "Radiopaque resin?", "a": "Bis-acryl."},
+        {"q": "Sticky layer removed with?", "a": "Alcohol gauze."},
+        {"q": "Most brittle?", "a": "Bis-acryl."},
+        {"q": "Best preformed aesthetics?", "a": "Polycarbonate."},
+        {"q": "Its fibres?", "a": "Microglass."},
+        {"q": "Transparent shell?", "a": "Cellulose acetate."},
+        {"q": "Its thickness?", "a": "0.2-0.3 mm."},
+        {"q": "Bonds to resin?", "a": "Polycarbonate."},
+        {"q": "Posterior soft metal?", "a": "Aluminium, tin-silver."},
+        {"q": "Primary teeth?", "a": "Nickel-chromium."},
+        {"q": "Enlarges the margin?", "a": "Stretching block."}
+    ],
+    "fpd_ch38_direct_technique": [
+        {"q": "Made where?", "a": "In the mouth."},
+        {"q": "Limited to?", "a": "Single units, short spans."},
+        {"q": "Crown size chosen?", "a": "Slightly larger."},
+        {"q": "Trim which end?", "a": "Cervical."},
+        {"q": "Relining resin?", "a": "Poly-R' methacrylate."},
+        {"q": "Remove at?", "a": "Dough stage, 2 min."},
+        {"q": "Final set?", "a": "Warm water, 5 min."},
+        {"q": "Index material?", "a": "Putty or alginate."},
+        {"q": "Resin for the index?", "a": "Bis-acryl."},
+        {"q": "Index removed before?", "a": "Exothermic heat."},
+        {"q": "Bis-acryl in the mouth, TP2?", "a": "10 min."},
+        {"q": "Ridges unequal means?", "a": "Crown too long."}
+    ],
+    "fpd_ch38_indirect_direct_indirect": [
+        {"q": "Preferred for FPD?", "a": "Indirect."},
+        {"q": "Cast material?", "a": "Quick setting plaster."},
+        {"q": "Fix teeth with?", "a": "Putty, not wax."},
+        {"q": "Hole in the cast?", "a": "For vacuum forming."},
+        {"q": "Holds the template?", "a": "Rubber bands."},
+        {"q": "Missing cusp filled with?", "a": "Utility wax."},
+        {"q": "Overseated cast gives?", "a": "Thin occlusal surface."},
+        {"q": "Shell is made?", "a": "Before preparation."},
+        {"q": "Preparation on the cast?", "a": "Minimal."},
+        {"q": "Reline with?", "a": "The same acrylic."},
+        {"q": "Relined where?", "a": "In the mouth."},
+        {"q": "TP2 order?", "a": "Mouth first, then laboratory."}
+    ],
+    "fpd_ch38_cementation_removal_limitations": [
+        {"q": "Final resin cement: use?", "a": "Noneugenol."},
+        {"q": "Sensitive tooth: use?", "a": "Reinforced ZOE."},
+        {"q": "Too strong?", "a": "Zinc phosphate, polycarboxylate, GIC."},
+        {"q": "Cement goes?", "a": "Just occlusal to the margin."},
+        {"q": "Fill the crown?", "a": "No."},
+        {"q": "Outside coated with?", "a": "Petrolatum."},
+        {"q": "Remove a single crown?", "a": "Artery forceps."},
+        {"q": "Remove an FPD?", "a": "Floss under each connector."},
+        {"q": "Direction of force?", "a": "Along the long axis."},
+        {"q": "Fracture risks?", "a": "Long span, bruxism, low clearance."},
+        {"q": "Odour because?", "a": "Resin is porous."}
     ]
 }

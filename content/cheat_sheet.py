@@ -2,7 +2,7 @@
 """
 Prosthodontics Pro: Rapid Revision Master Cheat Sheet
 High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva Matrix
-(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests + Ch 21 Part 2 / TP2 Ch 18 Retainers, Denture Base and Artificial Teeth + Ch 22 / TP2 Ch 17 Diagnosis and Treatment Planning + Ch 23 / TP2 Ch 18 Surveying + Ch 24 / TP2 Ch 18 Principles and Design + Ch 25 / TP2 Ch 17 and Ch 19 Mouth Preparation + Ch 26 / TP2 Ch 20 Secondary Impressions and Master Cast + Ch 27 / TP2 Ch 21 Fabrication of Removable Partial Denture + Ch 28 / TP2 Ch 21 Denture Insertion + Ch 29 / TP2 Ch 23 Refitting and Repair + Ch 30 / TP2 Ch 22 Forms of Removable Partial Dentures + Fixed Partial Dentures Ch 31 / TP2 Ch 24 and Ch 30 Introduction + Ch 32 / TP2 Ch 25 Component Parts + Ch 33 / TP2 Ch 24, Ch 26 and Ch 28 Diagnosis and Treatment Planning + Ch 34 / TP2 Ch 27 Occlusion + Ch 35 / TP2 Ch 29 Tooth Preparation + Ch 36 / TP2 Ch 31 Fluid Control and Gingival Displacement + Ch 37 / TP2 Ch 31 Impression Making for FPD)
+(Current coverage: Complete Dentures Ch 2 Pilot + Ch 4 Part 1 / TP2 Ch 5-6 Impressions B1 + Ch 4 Part 2 / TP2 Ch 7-8 B2 + Ch 5 / TP2 Ch 8 Record Bases and Rims + Ch 6 / TP2 Ch 9 Maxillomandibular Relations + Ch 7 / TP2 Ch 10 Articulation + Ch 8 / TP2 Ch 10 Occlusion + Ch 9 / TP2 Ch 10 Selection of Artificial Teeth + Ch 10 / TP2 Ch 10 Teeth Arrangement and Wax-up + Ch 11 / TP2 Ch 11 Try-in + Ch 12 / TP2 Ch 12 Processing and Remounting + Ch 13 / TP2 Ch 13 Denture Insertion + Ch 14 / TP2 Ch 13 Postinsertion Problems + Ch 15 / TP2 Ch 14 Refitting and Repair + Ch 1 / TP2 Ch 1 Introduction + Ch 3 / TP2 Ch 4 and Ch 13 Mouth Preparation and Sequelae + Ch 16 / TP2 Ch 15 Single Complete Denture + Ch 17 / TP2 Ch 15 Immediate Dentures + Removable Partial Dentures Ch 18 / TP2 Ch 16 Introduction + Ch 19 Sequelae of Partial Edentulism + Ch 20 / TP2 Ch 16 Classification of Partially Edentulous Arches + Ch 21 Part 1 / TP2 Ch 18 Connectors and Rests + Ch 21 Part 2 / TP2 Ch 18 Retainers, Denture Base and Artificial Teeth + Ch 22 / TP2 Ch 17 Diagnosis and Treatment Planning + Ch 23 / TP2 Ch 18 Surveying + Ch 24 / TP2 Ch 18 Principles and Design + Ch 25 / TP2 Ch 17 and Ch 19 Mouth Preparation + Ch 26 / TP2 Ch 20 Secondary Impressions and Master Cast + Ch 27 / TP2 Ch 21 Fabrication of Removable Partial Denture + Ch 28 / TP2 Ch 21 Denture Insertion + Ch 29 / TP2 Ch 23 Refitting and Repair + Ch 30 / TP2 Ch 22 Forms of Removable Partial Dentures + Fixed Partial Dentures Ch 31 / TP2 Ch 24 and Ch 30 Introduction + Ch 32 / TP2 Ch 25 Component Parts + Ch 33 / TP2 Ch 24, Ch 26 and Ch 28 Diagnosis and Treatment Planning + Ch 34 / TP2 Ch 27 Occlusion + Ch 35 / TP2 Ch 29 Tooth Preparation + Ch 36 / TP2 Ch 31 Fluid Control and Gingival Displacement + Ch 37 / TP2 Ch 31 Impression Making for FPD + Ch 38 / TP2 Ch 32 Provisional Restorations)
 """
 
 CHAPTERS = [
@@ -595,6 +595,19 @@ CHAPTERS = [
 * **Copper band:** 1 mm beyond, one-third compound. **H and H:** Hoos. **Matrix:** Livaditis 1998.
 * **Pinhole:** lentulo slow and clockwise; wire or bristle.
 * **Disinfect:** silicone, polysulphide 2% glutaraldehyde 10 min; polyether, hydrocolloid 1:10 hypochlorite spray."""
+            },
+            {
+                "title": "41. Provisional Restorations (TPR Ch 38 p2212-2265 | TP2 Ch 32 p659-670)",
+                "content": """* **Needs:** biologic (pulp, periodontium, position, fracture), mechanical (function, retention, reuse), aesthetic. **Connector larger** than final.
+* **Classified by:** method, material, duration (2 weeks), technique.
+* **PMMA:** 8% shrinkage, heat, good colour. **Poly-R':** less heat, poor wear. **Bis-acryl:** least heat, brittle, radiopaque; wipe with alcohol.
+* **Polycarbonate:** best aesthetics, bonds, no molars. **Cellulose acetate:** peels off, 0.2-0.3 mm *(TP2)*.
+* **Tin-silver:** posterior, stretches, perforates. **Nickel-chromium:** primary teeth, strong cement.
+* **Direct:** single unit, short span; trim cervically; off at 2 min, warm water 5 min.
+* **Indirect:** best for FPD; putty not wax under the sheet; rubber bands.
+* **Direct-indirect:** shell on a minimally cut cast, relined in the mouth.
+* **Cement:** noneugenol before resin cement; reinforced ZOE for sensitivity; not GIC or phosphate.
+* **Removal:** forceps for a crown, floss under each connector for an FPD."""
             }
         ],
         "comparisons": [],

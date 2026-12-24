@@ -5207,6 +5207,145 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Wire stabilizes."
             }
         ]
+    },
+    "fpd_ch38_requirements_classification": {
+        "title": "Classification of Provisionals (TPR p2218-2221)",
+        "types": [
+            {
+                "name": "Method",
+                "badge": "Basis 1",
+                "hemodynamics": "Preformed or custom",
+                "summary": "Preformed: single tooth only."
+            },
+            {
+                "name": "Material",
+                "badge": "Basis 2",
+                "hemodynamics": "Resin or metal",
+                "summary": "Both can be preformed."
+            },
+            {
+                "name": "Duration",
+                "badge": "Basis 3",
+                "hemodynamics": "2 weeks divides",
+                "summary": "Long-term: cast metal."
+            },
+            {
+                "name": "Technique",
+                "badge": "Basis 4",
+                "hemodynamics": "Three types",
+                "summary": "Direct, indirect, direct-indirect."
+            }
+        ]
+    },
+    "fpd_ch38_materials_preformed": {
+        "title": "Preformed Crowns (TPR p2226-2230)",
+        "types": [
+            {
+                "name": "Polycarbonate",
+                "badge": "Best Aesthetics",
+                "hemodynamics": "Bonds to resin",
+                "summary": "Incisor, canine, premolar."
+            },
+            {
+                "name": "Cellulose Acetate",
+                "badge": "Transparent",
+                "hemodynamics": "Peeled off",
+                "summary": "All teeth."
+            },
+            {
+                "name": "Aluminium, Tin-Silver",
+                "badge": "Posterior",
+                "hemodynamics": "Soft, ductile",
+                "summary": "Can perforate."
+            },
+            {
+                "name": "Nickel-Chromium",
+                "badge": "Primary Teeth",
+                "hemodynamics": "Very hard",
+                "summary": "Not relined."
+            }
+        ]
+    },
+    "fpd_ch38_direct_technique": {
+        "title": "Direct Technique (TPR p2233-2243; TP2 p662)",
+        "types": [
+            {
+                "name": "Polycarbonate Crown",
+                "badge": "Preformed",
+                "hemodynamics": "2 min, then 5 min",
+                "summary": "Trim cervically."
+            },
+            {
+                "name": "Putty Index",
+                "badge": "Custom",
+                "hemodynamics": "Bis-acryl preferred",
+                "summary": "Out before the heat."
+            },
+            {
+                "name": "Overimpression",
+                "badge": "TP2",
+                "hemodynamics": "10 min in the mouth",
+                "summary": "Addition silicone."
+            }
+        ]
+    },
+    "fpd_ch38_indirect_direct_indirect": {
+        "title": "Indirect and Combined (TPR p2243-2261)",
+        "types": [
+            {
+                "name": "Nickel-Chromium",
+                "badge": "Preformed",
+                "hemodynamics": "On a cast",
+                "summary": "Stretch, trim, contour."
+            },
+            {
+                "name": "Vacuum Template",
+                "badge": "Custom",
+                "hemodynamics": "Thermoformed sheet",
+                "summary": "Putty, not wax."
+            },
+            {
+                "name": "Alginate Overimpression",
+                "badge": "TP2",
+                "hemodynamics": "Rubber band",
+                "summary": "Do not overseat."
+            },
+            {
+                "name": "Direct-Indirect",
+                "badge": "Shell and Reline",
+                "hemodynamics": "Same acrylic",
+                "summary": "Minimal cast preparation."
+            }
+        ]
+    },
+    "fpd_ch38_cementation_removal_limitations": {
+        "title": "Provisional Cements (TPR p2263-2264)",
+        "types": [
+            {
+                "name": "Zinc Oxide Eugenol",
+                "badge": "Obtundent",
+                "hemodynamics": "Antimicrobial",
+                "summary": "Not before resin cement."
+            },
+            {
+                "name": "Reinforced ZOE",
+                "badge": "Stronger",
+                "hemodynamics": "Keeps eugenol",
+                "summary": "For sensitive teeth."
+            },
+            {
+                "name": "Noneugenol",
+                "badge": "Resin Safe",
+                "hemodynamics": "No interference",
+                "summary": "Before a resin cement."
+            },
+            {
+                "name": "GIC, Phosphate",
+                "badge": "Avoid",
+                "hemodynamics": "Too strong",
+                "summary": "Hard to remove."
+            }
+        ]
     }
 }
 
@@ -7807,6 +7946,102 @@ COMPARISON_PAIRS = [
                 "Polyether, hydrocolloid"
             ]
         ]
+    },
+    {
+        "id": "comp_ch38_short_vs_long",
+        "title": "Short-Term vs Long-Term",
+        "table": [
+            [
+                "Short-term",
+                "Up to 2 weeks",
+                "Resin or preformed"
+            ],
+            [
+                "Long-term",
+                "A few months",
+                "Cast metal"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch38_preformed_vs_custom",
+        "title": "Preformed vs Custom-Made",
+        "table": [
+            [
+                "Preformed",
+                "Single tooth",
+                "Less time"
+            ],
+            [
+                "Custom-made",
+                "Any case, FPD",
+                "Better fit"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch38_pmma_vs_bisacryl",
+        "title": "PMMA vs Bis-Acryl",
+        "table": [
+            [
+                "PMMA",
+                "8% shrinkage | Heat",
+                "Radiolucent"
+            ],
+            [
+                "Bis-acryl",
+                "Little heat",
+                "Radiopaque | Brittle"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch38_polycarbonate_vs_cellulose",
+        "title": "Polycarbonate vs Cellulose Acetate",
+        "table": [
+            [
+                "Polycarbonate",
+                "Bonds to resin",
+                "One shade"
+            ],
+            [
+                "Cellulose acetate",
+                "Peels off",
+                "Shade from the resin"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch38_direct_vs_indirect",
+        "title": "Direct vs Indirect",
+        "table": [
+            [
+                "Direct",
+                "In the mouth",
+                "Heat and odour"
+            ],
+            [
+                "Indirect",
+                "On a cast",
+                "Preferred for FPD"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch38_eugenol_vs_noneugenol",
+        "title": "Eugenol vs Noneugenol",
+        "table": [
+            [
+                "Eugenol",
+                "Soothes the pulp",
+                "Disturbs resin"
+            ],
+            [
+                "Noneugenol",
+                "No interference",
+                "Before resin cement"
+            ]
+        ]
     }
 ]
 
@@ -8993,6 +9228,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "Bite registration shell over preparations, picked up in a full arch tray.",
         "diagnosis": "Matrix impression system.",
         "viva_pearl": "Livaditis, 1998 (TPR p2200)."
+    },
+    {
+        "id": "spot_ch38_polycarbonate",
+        "title": "White Crowns on Numbered Tabs",
+        "clue": "Hollow tooth-coloured crowns with small numbered handles.",
+        "diagnosis": "Polycarbonate crowns.",
+        "viva_pearl": "Trim cervically, never incisally (TPR p2236)."
+    },
+    {
+        "id": "spot_ch38_nicr",
+        "title": "Shiny Metal Crowns",
+        "clue": "Preformed silver molar crowns with anatomic occlusal surfaces.",
+        "diagnosis": "Nickel-chromium crowns.",
+        "viva_pearl": "For damaged primary teeth (TPR p2229)."
+    },
+    {
+        "id": "spot_ch38_vacuum",
+        "title": "Sheet Sagging Over a Cast",
+        "clue": "Plastic sheet in a frame hanging above a cast on a machine.",
+        "diagnosis": "Vacuum forming of a template.",
+        "viva_pearl": "Artificial teeth are held with putty (TPR p2247)."
+    },
+    {
+        "id": "spot_ch38_index",
+        "title": "Resin in a Blue Putty Mould",
+        "clue": "Tooth-coloured resin filling a few teeth of a putty impression.",
+        "diagnosis": "Putty index with provisional resin.",
+        "viva_pearl": "Remove from the mouth before the heat (TPR p2242)."
+    },
+    {
+        "id": "spot_ch38_band",
+        "title": "Rubber Band Round a Cast",
+        "clue": "Cast held in an impression by an elastic band.",
+        "diagnosis": "Indirect provisional setting in an overimpression.",
+        "viva_pearl": "Overseating thins the occlusal surface (TP2 p669)."
     }
 ]
 
