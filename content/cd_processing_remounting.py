@@ -36,7 +36,11 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3148; not a past university paper):
+
+* **Short Note:** Waxing and carving.
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the laboratory steps from the approved trial denture to the closed flask, including waxing, dearticulation, flasking and separating media.
 * **Short Notes (5 Marks each):** (a) Requirements of waxing; (b) Three-pour flasking technique; (c) Separating media; (d) Cold mould seal; (e) Festooning and stippling.
 * **Brief Answers (2 Marks each):** (1) Define flasking; (2) Name the parts of a flask; (3) Why is the trial denture sealed to the cast? (4) Composition of sodium alginate separating medium; (5) At what angle is the carver held?
@@ -300,7 +304,11 @@ Polishing is as for the maxillary trial denture."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3149; not a past university paper):
+
+* **Short Note:** Porosities in complete denture [Ch 14].
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the compression moulding technique from dewaxing to cooling of the flask.
 * **Short Notes (5 Marks each):** (a) Stages of polymerization of heat cure acrylic; (b) Trial closure; (c) Bench curing; (d) Curing cycles; (e) Dewaxing.
 * **Brief Answers (2 Marks each):** (1) Polymer-monomer ratio; (2) What are diatorics? (3) What is flash? (4) Boiling point of monomer; (5) Why is the flask cooled slowly?
@@ -445,7 +453,22 @@ Retentive holes in the **ridge lap** of the teeth that strengthen attachment to 
 | **Granular resin** | Too little monomer | Correct ratio |
 | **Excess shrinkage** | Too much monomer | Correct ratio |
 
-*(TPR p771-784; TP2 p232-236)*"""
+*(TPR p771-784; TP2 p232-236)*
+
+### Porosity in Complete Dentures
+> This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
+
+| Cause | Source | Prevention |
+| :--- | :--- | :--- |
+| **Underpacking** | TPR p774; TP2 p235 | Pack in slight excess, then trial closure |
+| **Packing too early** (sandy or stringy stage) | TP2 p235 | Pack in the dough stage |
+| **Boiling of monomer** (boiling point 100.8 deg C) from uncontrolled heating | TPR p784 | Follow a controlled curing cycle |
+| **Too little monomer** | TPR p774 | Polymer to monomer 3:1 by volume |
+| **Too much monomer** | TP2 p233 | Same |
+
+* The books differ on monomer: TPR blames **too little**, TP2 **too much**. Quote both.
+* **Effects:** porosity concentrates stress and speeds up **crack growth** *(TPR p919)*. Surface irregularities and microporosities favour **microbial colonization** *(TP2 p249)*.
+* Extra (not in the source): **gaseous porosity** is typical of thick parts, where the heat of reaction boils the monomer; **contraction porosity** comes from too little dough or pressure."""
             },
             {
                 "title": "9. High-Yield Viva Pearls & Rapid Review",
@@ -536,7 +559,12 @@ Retentive holes in the **ridge lap** of the teeth that strengthen attachment to 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3148-3149; not a past university paper):
+
+* **Long Essay:** Enumerate various postinsertion problems in complete denture wearers. Write in detail about their causes and management. Add a note on laboratory remounting. [Ch 14]
+* **Short Notes:** Remounting; Selective grinding.
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define remounting. Describe laboratory remounting and the correction of occlusal errors by selective grinding.
 * **Short Notes (5 Marks each):** (a) Laboratory remounting; (b) BULL rule; (c) Correction of centric errors; (d) Working side errors; (e) Deflasking.
 * **Brief Answers (2 Marks each):** (1) Define selective grinding; (2) How does a processing error show on the articulator? (3) Expand BULL; (4) Why is a second colour of articulating paper used? (5) Types of remounting.
@@ -724,7 +752,11 @@ Reduce the **distolingual inclines of the upper buccal** cusps and the **mesiobu
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3148; not a past university paper):
+
+* **Short Notes:** Abrasives and polishing agents for dental prosthesis; Finishing and polishing of resin prosthesis.
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe how the processed denture is recovered from the cast, finished and polished.
 * **Short Notes (5 Marks each):** (a) Finishing of a complete denture; (b) Polishing of a complete denture; (c) Shell blaster.
 * **Brief Answers (2 Marks each):** (1) Define finishing; (2) Define polishing; (3) How is denture thickness checked? (4) Bur used for frenal relief; (5) Why is the denture stored in water?
@@ -771,7 +803,21 @@ Hold the denture against the light. **Opaque or dark areas are too thick.** Main
 6. Wash with **soap** *(TPR p809)*. A toothbrush removes remaining plaster and pumice *(TP2 p237)*.
 7. **Store in water** until the insertion appointment *(TPR p809; TP2 p237)*.
 
-The sequence should be followed diligently: gross errors at this stage are expensive and time consuming to correct *(TPR p812)*."""
+The sequence should be followed diligently: gross errors at this stage are expensive and time consuming to correct *(TPR p812)*.
+
+### Abrasives & Polishing Agents
+> This is a question bank short note. The books name these agents in the steps of finishing and polishing *(TPR p805-811; TP2 p237)*; they do not classify them.
+
+| Order | Agent | Carrier | Use |
+| :--- | :--- | :--- | :--- |
+| 1 | **Arbor band, carbide burs** | Lathe or micromotor | Bulk trimming of the borders |
+| 2 | **Acrylic stones, rubber points** | Handpiece | Smoothing surfaces and borders |
+| 3 | **Sandpaper** (dry or wet) | Mandrel | Removes fine scratches |
+| 4 | **Pumice and water** | Rag wheel; prophy cup or brush for the palate | Polishing |
+| 5 | **Gold rouge** | Soft chamois wheel | High shine |
+
+* **Rule:** go from coarse to fine.
+* Extra (not in the source): an **abrasive** cuts and leaves finer scratches each time; a **polishing agent** is so fine that the surface becomes glossy. Wash the denture between grades so that coarse particles are not carried over."""
             },
             {
                 "title": "5. Errors: Effect & Prevention",

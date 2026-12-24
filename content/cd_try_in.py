@@ -34,7 +34,12 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3147-3148; not a past university paper):
+
+* **Long Essay:** Describe step-by-step procedures for try-in.
+* **Short Note:** Try-in.
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define try-in. Describe in detail the evaluation of the trial dentures in a complete denture patient.
 * **Short Notes (5 Marks each):** (a) Evaluation of the mandibular trial denture; (b) Tests for retention of the maxillary trial denture; (c) Lack of tongue space; (d) Verification of the occlusal plane.
 * **Brief Answers (2 Marks each):** (1) Define trial denture; (2) How is stability tested? (3) How is lingual overextension told from lack of tongue space? (4) How is the posterior palatal seal checked? (5) What is linea alba buccalis?
@@ -261,7 +266,12 @@ As for the lower denture *(TPR p724)*.
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Order of Evaluation",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3147-3148; not a past university paper):
+
+* **Long Essays:** (a) Define denture aesthetics. Give in detail the aesthetic requirements of complete denture. (b) Describe step-by-step procedures for try-in.
+* **Short Notes:** Phonetics in complete denture; Try-in.
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** How will you verify jaw relations, occlusion, aesthetics and phonetics at the try-in stage of complete dentures?
 * **Short Notes (5 Marks each):** (a) Verification of centric relation at try-in; (b) Evenness of occlusal contact; (c) Aesthetic evaluation at try-in; (d) Phonetics at try-in; (e) Verification of vertical dimension.
 * **Brief Answers (2 Marks each):** (1) Three signs of an error in centric relation; (2) Use of a Mylar strip; (3) Position of the incisors in f and v; (4) Causes of uneven contact; (5) Why is patient approval needed?
@@ -362,7 +372,12 @@ As for the lower denture *(TPR p724)*.
 1. Arch form with residual ridge form.
 2. Opposing inclines of the labial and lingual surfaces.
 3. Teeth with the profile.
-4. Maxillary incisal edges with the smiling line of the lower lip."""
+4. Maxillary incisal edges with the smiling line of the lower lip.
+
+### Denture Aesthetics: Definition
+> **Denture esthetics (glossary):** "the effect produced by a dental prosthesis that affects the beauty and attractiveness of the person" *(TP2 Reference, p790)*
+
+For the essay on aesthetic requirements, use the feature table above, then add tooth selection (Chapter 9) and the dentogenic concept (Chapters 9 and 10)."""
             },
             {
                 "title": "7. Phonetics & Patient Approval",

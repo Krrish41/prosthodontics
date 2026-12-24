@@ -37,7 +37,11 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Factors Influencing Arrangement",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3146-3147; not a past university paper):
+
+* **Short Notes:** Anatomical landmarks influencing teeth arrangement; Selection and arrangement of anterior teeth [Ch 9]; Incorporation of SPA factor in selection and positioning of artificial teeth [Ch 9].
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss the factors that guide the arrangement of artificial teeth in complete dentures.
 * **Short Notes (5 Marks each):** (a) Anatomical landmarks in teeth arrangement; (b) Incisive papilla as a guide; (c) Dentogenic concept in arrangement; (d) Arch form and anterior teeth arrangement.
 * **Brief Answers (2 Marks each):** (1) What is the Pound line? (2) Distance from the incisive papilla to the central incisor? (3) Relation of the canine to the rugae? (4) What are the effects of a high occlusal plane? (5) What is a soft lateral?
@@ -238,7 +242,11 @@ A mesiolabial rotation of the lateral is called a **soft lateral**: the tooth lo
         "sections": [
             {
                 "title": "1. Likely Exam Questions & General Method",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3146-3147; not a past university paper):
+
+* **Short Notes:** Vertical and horizontal overlaps; Key of occlusion; Setting principles of upper anterior teeth; Setting principles of lower anterior teeth; Selection and arrangement of anterior teeth [Ch 9].
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the principles of arrangement of anterior and posterior teeth in a Class I ridge relation.
 * **Short Notes (5 Marks each):** (a) Arrangement of maxillary anterior teeth; (b) Keys of occlusion; (c) Arrangement of maxillary posterior teeth; (d) Overjet and overbite.
 * **Brief Answers (2 Marks each):** (1) Which cusp of the maxillary first molar touches the occlusal plane? (2) Angulation of the maxillary lateral incisor? (3) What is the molar key of occlusion? (4) Which mandibular tooth is set last? (5) What is a glass plate used for?
@@ -289,7 +297,13 @@ A mesiolabial rotation of the lateral is called a **soft lateral**: the tooth lo
 | **Overjet:** horizontal distance between the upper and lower incisors | **1-2 mm** *(p675)* | At least **2 mm** *(p222)* |
 | **Overbite:** vertical overlap of the anterior teeth | **1-2 mm** *(p675)* | Usually **0.5 mm** *(p223)* |
 
-An increase in overjet or overbite can alter the **incisal guidance** *(TP2 p223)*."""
+An increase in overjet or overbite can alter the **incisal guidance** *(TP2 p223)*.
+
+> **Horizontal overlap (glossary):** "the projection of teeth beyond their antagonists in the horizontal plane" *(TP2 Reference, p804)*
+
+> **Vertical overlap (glossary):** "the distance teeth lap over their antagonists as measured vertically; especially the distance maxillary incisal edges extend below those of the mandibular teeth." *(TP2 Reference, p847)*
+
+If aesthetics needs a **steep vertical overlap**, give a **compensating horizontal overlap** to keep the incisal guide angle low *(TPR p578; TP2 p207)*."""
             },
             {
                 "title": "4. Maxillary Posterior Teeth",
@@ -442,7 +456,11 @@ This is the **Class I molar relationship**. Even with an abnormal jaw relation t
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Orientation",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3145; not a past university paper):
+
+* **Long Essay:** What is balanced occlusion. How do you establish it while fabricating a complete denture. [Ch 8]
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss teeth arrangement in Class II and Class III ridge relations and the development of balanced occlusion.
 * **Short Notes (5 Marks each):** (a) Teeth arrangement in Class II ridge relation; (b) Teeth arrangement in Class III ridge relation; (c) Developing protrusive balance; (d) Lateral balance contacts.
 * **Brief Answers (2 Marks each):** (1) Overjet in Class II? (2) Which premolar is removed in Class III? (3) Which factors of balance can be altered? (4) What does the compensating curve counteract? (5) Which articulator is needed?
@@ -592,7 +610,11 @@ The figure for protrusive balance in TPR shows an example with incisal guidance 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3147; not a past university paper):
+
+* **Short Note:** Neutral zone.
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define neutral zone. Describe the indications, the muscles involved and the clinical procedure of the neutral zone technique.
 * **Short Notes (5 Marks each):** (a) Neutral zone; (b) Muscles that influence mandibular denture stability; (c) Modiolus; (d) Recording the neutral zone.
 * **Brief Answers (2 Marks each):** (1) Define neutral zone; (2) Name four indications; (3) What is the modiolus? (4) Why is an index made? (5) What are the vertical projections for?
@@ -749,7 +771,11 @@ TP2 describes it as the zone where the forces of the buccal musculature are comp
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted -- No Past University Papers in Workspace)
+                "content": """**From the textbook's question bank** (TPR p3148; not a past university paper):
+
+* **Short Note:** Waxing and carving [Ch 12].
+
+### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Unlikely alone; usually part of teeth arrangement or try-in.
 * **Short Notes (5 Marks each):** (a) Wax-up of the trial denture; (b) Characterization of dentures.
 * **Brief Answers (2 Marks each):** (1) Define waxing up; (2) What is festooning? (3) How is stippling produced? (4) At what angle is the carver held? (5) Name four methods of characterization.

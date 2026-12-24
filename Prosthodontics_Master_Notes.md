@@ -9873,6 +9873,10 @@ Draw three teeth in a denture base: resin (chemical bond line), anterior porcela
 
 #### 1. Likely Exam Questions & Factors Influencing Arrangement
 
+**From the textbook's question bank** (TPR p3146-3147; not a past university paper):
+
+* **Short Notes:** Anatomical landmarks influencing teeth arrangement; Selection and arrangement of anterior teeth [Ch 9]; Incorporation of SPA factor in selection and positioning of artificial teeth [Ch 9].
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss the factors that guide the arrangement of artificial teeth in complete dentures.
 * **Short Notes (5 Marks each):** (a) Anatomical landmarks in teeth arrangement; (b) Incisive papilla as a guide; (c) Dentogenic concept in arrangement; (d) Arch form and anterior teeth arrangement.
@@ -10092,6 +10096,10 @@ Draw the maxillary cast from below: midline through the papilla, 8-10 mm to the 
 
 #### 1. Likely Exam Questions & General Method
 
+**From the textbook's question bank** (TPR p3146-3147; not a past university paper):
+
+* **Short Notes:** Vertical and horizontal overlaps; Key of occlusion; Setting principles of upper anterior teeth; Setting principles of lower anterior teeth; Selection and arrangement of anterior teeth [Ch 9].
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the principles of arrangement of anterior and posterior teeth in a Class I ridge relation.
 * **Short Notes (5 Marks each):** (a) Arrangement of maxillary anterior teeth; (b) Keys of occlusion; (c) Arrangement of maxillary posterior teeth; (d) Overjet and overbite.
@@ -10146,6 +10154,12 @@ Draw the maxillary cast from below: midline through the papilla, 8-10 mm to the 
 | **Overbite:** vertical overlap of the anterior teeth | **1-2 mm** *(p675)* | Usually **0.5 mm** *(p223)* |
 
 An increase in overjet or overbite can alter the **incisal guidance** *(TP2 p223)*.
+
+> **Horizontal overlap (glossary):** "the projection of teeth beyond their antagonists in the horizontal plane" *(TP2 Reference, p804)*
+
+> **Vertical overlap (glossary):** "the distance teeth lap over their antagonists as measured vertically; especially the distance maxillary incisal edges extend below those of the mandibular teeth." *(TP2 Reference, p847)*
+
+If aesthetics needs a **steep vertical overlap**, give a **compensating horizontal overlap** to keep the incisal guide angle low *(TPR p578; TP2 p207)*.
 
 
 #### 4. Maxillary Posterior Teeth
@@ -10314,6 +10328,10 @@ Draw the maxillary teeth from the side above a straight occlusal plane, marking 
 
 #### 1. Likely Exam Questions & Orientation
 
+**From the textbook's question bank** (TPR p3145; not a past university paper):
+
+* **Long Essay:** What is balanced occlusion. How do you establish it while fabricating a complete denture. [Ch 8]
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss teeth arrangement in Class II and Class III ridge relations and the development of balanced occlusion.
 * **Short Notes (5 Marks each):** (a) Teeth arrangement in Class II ridge relation; (b) Teeth arrangement in Class III ridge relation; (c) Developing protrusive balance; (d) Lateral balance contacts.
@@ -10480,6 +10498,10 @@ Draw three incisor pairs side by side for Class I (1-2 mm), Class II (5-6 mm) an
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions & Definitions
+
+**From the textbook's question bank** (TPR p3147; not a past university paper):
+
+* **Short Note:** Neutral zone.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define neutral zone. Describe the indications, the muscles involved and the clinical procedure of the neutral zone technique.
@@ -10656,6 +10678,10 @@ Draw a coronal section through the lower denture with the tongue on one side and
 
 #### 1. Likely Exam Questions & Definitions
 
+**From the textbook's question bank** (TPR p3148; not a past university paper):
+
+* **Short Note:** Waxing and carving [Ch 12].
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Unlikely alone; usually part of teeth arrangement or try-in.
 * **Short Notes (5 Marks each):** (a) Wax-up of the trial denture; (b) Characterization of dentures.
@@ -10810,6 +10836,11 @@ Draw a labial flange with teeth, marking the free gingiva, interdental depressio
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions & Definitions
+
+**From the textbook's question bank** (TPR p3147-3148; not a past university paper):
+
+* **Long Essay:** Describe step-by-step procedures for try-in.
+* **Short Note:** Try-in.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define try-in. Describe in detail the evaluation of the trial dentures in a complete denture patient.
@@ -11056,6 +11087,11 @@ Draw the maxillary denture from the side with three arrows: down at the incisors
 
 #### 1. Likely Exam Questions & Order of Evaluation
 
+**From the textbook's question bank** (TPR p3147-3148; not a past university paper):
+
+* **Long Essays:** (a) Define denture aesthetics. Give in detail the aesthetic requirements of complete denture. (b) Describe step-by-step procedures for try-in.
+* **Short Notes:** Phonetics in complete denture; Try-in.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** How will you verify jaw relations, occlusion, aesthetics and phonetics at the try-in stage of complete dentures?
 * **Short Notes (5 Marks each):** (a) Verification of centric relation at try-in; (b) Evenness of occlusal contact; (c) Aesthetic evaluation at try-in; (d) Phonetics at try-in; (e) Verification of vertical dimension.
@@ -11163,6 +11199,11 @@ Checked only **after** all of the above *(TPR p731)*.
 2. Opposing inclines of the labial and lingual surfaces.
 3. Teeth with the profile.
 4. Maxillary incisal edges with the smiling line of the lower lip.
+
+### Denture Aesthetics: Definition
+> **Denture esthetics (glossary):** "the effect produced by a dental prosthesis that affects the beauty and attractiveness of the person" *(TP2 Reference, p790)*
+
+For the essay on aesthetic requirements, use the feature table above, then add tooth selection (Chapter 9) and the dentogenic concept (Chapters 9 and 10).
 
 
 #### 7. Phonetics & Patient Approval
@@ -11283,6 +11324,10 @@ Draw three sagittal sketches of the lips and incisors: **s** with the teeth just
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions & Definitions
+
+**From the textbook's question bank** (TPR p3148; not a past university paper):
+
+* **Short Note:** Waxing and carving.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the laboratory steps from the approved trial denture to the closed flask, including waxing, dearticulation, flasking and separating media.
@@ -11568,6 +11613,10 @@ Draw a flask in section: base, body and lid. Show the cast and waxed denture wit
 
 #### 1. Likely Exam Questions & Definitions
 
+**From the textbook's question bank** (TPR p3149; not a past university paper):
+
+* **Short Note:** Porosities in complete denture [Ch 14].
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the compression moulding technique from dewaxing to cooling of the flask.
 * **Short Notes (5 Marks each):** (a) Stages of polymerization of heat cure acrylic; (b) Trial closure; (c) Bench curing; (d) Curing cycles; (e) Dewaxing.
@@ -11722,6 +11771,21 @@ TPR describes curing as the process by which the denture base materials are hard
 
 *(TPR p771-784; TP2 p232-236)*
 
+### Porosity in Complete Dentures
+> This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
+
+| Cause | Source | Prevention |
+| :--- | :--- | :--- |
+| **Underpacking** | TPR p774; TP2 p235 | Pack in slight excess, then trial closure |
+| **Packing too early** (sandy or stringy stage) | TP2 p235 | Pack in the dough stage |
+| **Boiling of monomer** (boiling point 100.8 deg C) from uncontrolled heating | TPR p784 | Follow a controlled curing cycle |
+| **Too little monomer** | TPR p774 | Polymer to monomer 3:1 by volume |
+| **Too much monomer** | TP2 p233 | Same |
+
+* The books differ on monomer: TPR blames **too little**, TP2 **too much**. Quote both.
+* **Effects:** porosity concentrates stress and speeds up **crack growth** *(TPR p919)*. Surface irregularities and microporosities favour **microbial colonization** *(TP2 p249)*.
+* Extra (not in the source): **gaseous porosity** is typical of thick parts, where the heat of reaction boils the monomer; **contraction porosity** comes from too little dough or pressure.
+
 
 #### 9. High-Yield Viva Pearls & Rapid Review
 
@@ -11822,6 +11886,11 @@ Draw the stages as a row of boxes from sandy to stiff, with the dough box marked
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions & Definitions
+
+**From the textbook's question bank** (TPR p3148-3149; not a past university paper):
+
+* **Long Essay:** Enumerate various postinsertion problems in complete denture wearers. Write in detail about their causes and management. Add a note on laboratory remounting. [Ch 14]
+* **Short Notes:** Remounting; Selective grinding.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define remounting. Describe laboratory remounting and the correction of occlusal errors by selective grinding.
@@ -12029,6 +12098,10 @@ Draw pairs of molars in frontal section. For centric show a high palatal cusp wi
 
 #### 1. Likely Exam Questions & Definitions
 
+**From the textbook's question bank** (TPR p3148; not a past university paper):
+
+* **Short Notes:** Abrasives and polishing agents for dental prosthesis; Finishing and polishing of resin prosthesis.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe how the processed denture is recovered from the cast, finished and polished.
 * **Short Notes (5 Marks each):** (a) Finishing of a complete denture; (b) Polishing of a complete denture; (c) Shell blaster.
@@ -12080,6 +12153,20 @@ Hold the denture against the light. **Opaque or dark areas are too thick.** Main
 7. **Store in water** until the insertion appointment *(TPR p809; TP2 p237)*.
 
 The sequence should be followed diligently: gross errors at this stage are expensive and time consuming to correct *(TPR p812)*.
+
+### Abrasives & Polishing Agents
+> This is a question bank short note. The books name these agents in the steps of finishing and polishing *(TPR p805-811; TP2 p237)*; they do not classify them.
+
+| Order | Agent | Carrier | Use |
+| :--- | :--- | :--- | :--- |
+| 1 | **Arbor band, carbide burs** | Lathe or micromotor | Bulk trimming of the borders |
+| 2 | **Acrylic stones, rubber points** | Handpiece | Smoothing surfaces and borders |
+| 3 | **Sandpaper** (dry or wet) | Mandrel | Removes fine scratches |
+| 4 | **Pumice and water** | Rag wheel; prophy cup or brush for the palate | Polishing |
+| 5 | **Gold rouge** | Soft chamois wheel | High shine |
+
+* **Rule:** go from coarse to fine.
+* Extra (not in the source): an **abrasive** cuts and leaves finer scratches each time; a **polishing agent** is so fine that the surface becomes glossy. Wash the denture between grades so that coarse particles are not carried over.
 
 
 #### 5. Errors: Effect & Prevention
@@ -12169,6 +12256,10 @@ Draw a flowchart: recover from the cast, remove flash, clean around the teeth, r
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions & Purpose of the Appointment
+
+**From the textbook's question bank** (TPR p3148; not a past university paper):
+
+* **Short Notes:** Pressure indicating paste; Phonetics in complete denture [Ch 11].
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the procedures carried out at the denture insertion appointment.
@@ -12390,6 +12481,10 @@ Draw three patches of denture base side by side: bare pink with the paste wiped 
 
 #### 1. Likely Exam Questions & Definition
 
+**From the textbook's question bank** (TPR p3147-3148; not a past university paper):
+
+* **Short Notes:** Remount cast; Realeff [Ch 9].
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss the causes and correction of occlusal discrepancies at denture insertion. Add a note on clinical remounting.
 * **Short Notes (5 Marks each):** (a) Clinical remounting; (b) Remount cast; (c) Disadvantages of intraoral occlusal correction; (d) Occlusal indicator wax; (e) Realeff.
@@ -12588,6 +12683,10 @@ Draw an articulator with both dentures on remount casts. Label the facebow trans
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions & Scope
+
+**From the textbook's question bank** (TPR p3148; not a past university paper):
+
+* **Short Notes:** Postinsertion instruction to the patients wearing dentures; Hygiene of complete denture; Denture cleansers.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss the instructions given to a complete denture patient at insertion, including denture care and recall.
@@ -12812,6 +12911,10 @@ Draw a circle with four stations: after meals rinse, night brush over water, ove
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions & Definition
+
+**From the textbook's question bank** (TPR p3148; not a past university paper):
+
+* **Short Note:** Denture adhesive.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss denture adhesives: composition, mechanism of action, indications, contraindications and method of use.
@@ -13072,6 +13175,11 @@ Draw the tissue surface of a maxillary denture with beads in the incisor, molar 
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions & Approach
+
+**From the textbook's question bank** (TPR p3149; not a past university paper):
+
+* **Long Essay:** Enumerate various postinsertion problems in complete denture wearers. Write in detail about their causes and management. Add a note on laboratory remounting.
+* **Short Note:** Problems associated with complete denture use.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Classify postinsertion complaints in complete denture patients. Discuss the causes and management of a loose denture.
@@ -13363,6 +13471,11 @@ Draw a coronal section of a ridge with a denture on it. On one side draw a borde
 
 #### 1. Likely Exam Questions
 
+**From the textbook's question bank** (TPR p3149; not a past university paper):
+
+* **Long Essay:** Enumerate various postinsertion problems in complete denture wearers. Write in detail about their causes and management. Add a note on laboratory remounting.
+* **Short Notes:** Problems associated with complete denture use; Speech problems.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** A patient returns with pain one week after complete denture insertion. Discuss the possible causes and their management.
 * **Short Notes (5 Marks each):** (a) Cheek, lip and tongue biting; (b) Gagging in denture patients; (c) Speech problems after denture insertion; (d) Clattering of dentures; (e) Poor appearance after insertion.
@@ -13595,6 +13708,10 @@ Draw a sagittal section through the lower anterior ridge with a denture on it. M
 
 #### 1. Likely Exam Questions & Rationale
 
+**From the textbook's question bank** (TPR p3149; not a past university paper):
+
+* **Short Notes:** Tissue conditioners; Treatment of abused tissues.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss tissue conditioners: composition, uses, procedure and maintenance.
 * **Short Notes (5 Marks each):** (a) Tissue conditioners; (b) Composition and gelation of tissue conditioners; (c) Uses of tissue conditioners; (d) Management of abused tissues in a denture wearer.
@@ -13808,6 +13925,10 @@ Draw a ridge in section with the mucosa, a denture base relieved by 1 mm, and th
 
 #### 1. Likely Exam Questions & Definition
 
+**From the textbook's question bank** (TPR p3149; not a past university paper):
+
+* **Short Notes:** Resilient liners; Soft liners.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss soft liners in complete dentures: definition, requirements, types, indications and limitations.
 * **Short Notes (5 Marks each):** (a) Resilient liners; (b) Requirements of a soft liner; (c) Limitations of permanent soft liners.
@@ -13943,6 +14064,10 @@ Draw a sharp lower ridge in section with a hard denture base, a soft layer 1.5-2
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions & Definitions
+
+**From the textbook's question bank** (TPR p3149; not a past university paper):
+
+* **Short Notes:** Indications for relining and rebasing; Relining and rebasing.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define relining and rebasing. Discuss the indications, contraindications and preparatory procedures.
@@ -14189,6 +14314,10 @@ Draw two sections of the same denture on a resorbed ridge. In the first, the old
 
 #### 1. Likely Exam Questions & Classification
 
+**From the textbook's question bank** (TPR p3149; not a past university paper):
+
+* **Short Note:** Relining and rebasing.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the impression techniques for relining a complete denture, with their advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Functional reline technique; (b) Open-mouth reline technique; (c) Closed-mouth techniques; (d) Chairside relining.
@@ -14418,6 +14547,10 @@ Draw the palatal view of an upper denture with an outlined palatal window, holes
 
 #### 1. Likely Exam Questions & Definition
 
+**From the textbook's question bank** (TPR p3149; not a past university paper):
+
+* **Short Notes:** Relining and rebasing; Reline jig.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the laboratory procedures for relining and rebasing complete dentures.
 * **Short Notes (5 Marks each):** (a) Hooper's duplicator (TP2 calls it a favourite university short note); (b) Jig method; (c) Flask method of relining; (d) Articulator method.
@@ -14625,6 +14758,10 @@ Draw a jig with an upper and a lower member joined by pillars. On the upper memb
 
 #### 1. Likely Exam Questions & Overview
 
+**From the textbook's question bank** (TPR p3149; not a past university paper):
+
+* **Short Note:** Causes of midline fracture of maxillary denture [Ch 14].
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss the causes of fracture of complete dentures and describe the repair of a midline fracture.
 * **Short Notes (5 Marks each):** (a) Midline fracture of the maxillary denture; (b) Repair of a fractured denture base; (c) Replacement of a debonded tooth; (d) Causes of tooth debonding.
@@ -14816,6 +14953,10 @@ Draw an upper denture from the palatal side with a midline fracture line. Cut gr
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions & Definition
+
+**From the textbook's question bank** (TPR p3150; not a past university paper):
+
+* **Short Notes:** Single complete dentures; Mouth preparation for single complete dentures.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define a single complete denture. Discuss its indications, its problems and the methods of correcting the occlusal plane of the opposing natural teeth.
@@ -15039,6 +15180,10 @@ Draw a row of lower natural teeth with one supraerupted premolar above the line 
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions & Clinical Records
+
+**From the textbook's question bank** (TPR p3150; not a past university paper):
+
+* **Short Note:** Single complete dentures.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss the selection of teeth and the methods of achieving balanced occlusion in a single complete denture.
@@ -15280,6 +15425,10 @@ Draw a maxillary rim in coronal section over a lower molar. Show the narrow comp
 
 #### 1. Likely Exam Questions & Definition
 
+**From the textbook's question bank** (TPR p3138, p3150; not a past university paper):
+
+* **Short Note:** Combination syndrome.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define combination syndrome. Discuss its features, pathogenesis, treatment planning and prevention.
 * **Short Notes (5 Marks each):** (a) Features of combination syndrome; (b) Pathogenesis of combination syndrome; (c) Prevention of combination syndrome; (d) Kelly's syndrome.
@@ -15490,6 +15639,11 @@ Draw a lateral view: a maxillary complete denture over natural lower incisors an
 
 #### 1. Likely Exam Questions & Definitions
 
+**From the textbook's question bank** (TPR p3150; not a past university paper):
+
+* **Long Essay:** Describe in detail the indications, contraindications and steps involved in fabrication of immediate dentures.
+* **Short Notes:** Immediate denture; Advantages and disadvantages of immediate denture.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define and classify immediate dentures. Discuss their advantages, disadvantages, indications and contraindications.
 * **Short Notes (5 Marks each):** (a) Advantages of immediate dentures; (b) Conventional versus interim immediate denture; (c) Contraindications of immediate dentures; (d) Interim denture.
@@ -15673,6 +15827,11 @@ Draw two horizontal timelines. Conventional: extract posterior teeth, heal 6-8 w
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions & Treatment Outline
+
+**From the textbook's question bank** (TPR p3150; not a past university paper):
+
+* **Long Essay:** Describe in detail the indications, contraindications and steps involved in fabrication of immediate dentures.
+* **Short Note:** Immediate denture.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the clinical and laboratory procedure for a conventional immediate complete denture.
@@ -15898,6 +16057,11 @@ Draw six small sections of the anterior ridge with a socket. Show the tooth cut 
 
 #### 1. Likely Exam Questions
 
+**From the textbook's question bank** (TPR p3150; not a past university paper):
+
+* **Long Essay:** Describe in detail the indications, contraindications and steps involved in fabrication of immediate dentures.
+* **Short Notes:** Surgical template for immediate dentures; Follow up care for immediate dentures; Instructions following insertion of immediate denture.
+
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the insertion of an immediate denture and the postinsertion care.
 * **Short Notes (5 Marks each):** (a) Surgical guide for immediate dentures; (b) Instructions to a patient with an immediate denture; (c) Recall schedule for immediate dentures; (d) Relining of an immediate denture.
@@ -16048,6 +16212,10 @@ Draw a ridge in section with a clear guide over it and one blanched area labelle
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Likely Exam Questions & Indication
+
+**From the textbook's question bank** (TPR p3150; not a past university paper):
+
+* **Short Note:** Interim immediate dentures.
 
 ### Likely Questions (Predicted -- No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define an interim immediate denture. Discuss its advantages and describe the procedure.
