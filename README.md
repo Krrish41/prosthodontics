@@ -1,85 +1,132 @@
-# Prosthodontics Pro — Master Study Suite & Monograph
+<p align="center"><img src="favicon.svg" width="88" alt="Prosthodontics Pro icon"></p>
 
-### Comprehensive 15-Mark University Examination Blueprints, Clinical Prosthodontic Procedures & Interactive Study Portal for Final-Year BDS Prosthodontics
+# Prosthodontics Pro
 
-[![GitHub Pages](https://img.shields.io/badge/Live%20Web%20App-GitHub%20Pages-0284c7?style=for-the-badge&logo=github)](https://krrish41.github.io/prosthodontics/)
-[![Exam Compendium PDF](https://img.shields.io/badge/Exam%20Compendium-Download%20PDF-0369a1?style=for-the-badge&logo=adobeacrobatreader)](https://krrish41.github.io/prosthodontics/Prosthodontics_Master_Notes.pdf)
-[![Answer Standard](https://img.shields.io/badge/Answer%20Standard-15--Mark%20Format-38bdf8?style=for-the-badge)](Prosthodontics_Master_Notes.md)
+**Year IV · Prosthodontics** in the [BDS Clinical Vault](https://krrish41.github.io/bds-vault/): Complete denture impressions and jaw relations, Kennedy classification and RPD design, crown and bridge preparation, implants, and maxillofacial prostheses.
 
----
+**[Open the website](https://krrish41.github.io/prosthodontics/)** · **[Download the notes as a PDF](https://krrish41.github.io/prosthodontics/Prosthodontics_Master_Notes.pdf)** · [Read them as Markdown](Prosthodontics_Master_Notes.md)
 
-## BDS Clinical Vault Multi-Portal Ecosystem
+If these notes help you, please [star the BDS Clinical Vault repository](https://github.com/Krrish41/bds-vault). It helps other students find it.
 
-This repository is the **Year IV · Prosthodontics** portal in the BDS Clinical Vault examination ecosystem:
+## What is inside
 
-| Portal | Subject / Domain | Live Web Application | Master Monograph PDF | GitHub Repository |
-| :--- | :--- | :--- | :--- | :--- |
-| **Central Hub** | **BDS Clinical Vault** (Master Directory & Cockpit) | [Launch Hub](https://krrish41.github.io/bds-vault/) | — | [Krrish41/bds-vault](https://github.com/Krrish41/bds-vault) |
-| **Paper I** | **General Surgery Pro** (Surgical Principles & Trauma) | [Launch Portal](https://krrish41.github.io/general-surgery/) | [Download PDF](https://krrish41.github.io/general-surgery/General_Surgery_Master_Notes.pdf) | [Krrish41/general-surgery](https://github.com/Krrish41/general-surgery) |
-| **Paper II** | **General Medicine Pro** (Internal Medicine & Therapeutics) | [Launch Portal](https://krrish41.github.io/General-Medicine/) | [Download PDF](https://krrish41.github.io/General-Medicine/General_Medicine_Master_Notes.pdf) | [Krrish41/General-Medicine](https://github.com/Krrish41/General-Medicine) |
-| **Paper III** | **Oral Pathology Pro** (Maxillofacial Pathology & Spotters) | [Launch Portal](https://krrish41.github.io/Oral-Pathology/) | [Download PDF](https://krrish41.github.io/Oral-Pathology/Oral_Pathology_Master_Notes.pdf) | [Krrish41/Oral-Pathology](https://github.com/Krrish41/Oral-Pathology) |
-| **Year IV** *(This)* | **Prosthodontics Pro** (Complete, Partial, Fixed & Maxillofacial Prosthodontics) | [Launch Portal](https://krrish41.github.io/prosthodontics/) | [Download PDF](https://krrish41.github.io/prosthodontics/Prosthodontics_Master_Notes.pdf) | [Krrish41/prosthodontics](https://github.com/Krrish41/prosthodontics) |
+- **266 topics**, each written as a 15-mark university answer.
+- A plain-language explanation, classifications, a labelled diagram, viva questions and flashcards for each topic.
+- A rapid revision cheat sheet with the definitions, classifications and numbers that examiners ask for.
+- **Voice Walk** (reads the notes aloud), **Exam Simulator** (25 minutes, marked part by part), **Spotters** and a focus timer.
+- Your progress and your own notes are saved in your browser only. There is no account.
+- Works on a phone, tablet or laptop, in dark or light mode.
 
----
+## Topics by section
 
-## Live Interactive Portal & Deliverables
+| Section | Topics |
+| :--- | ---: |
+| Complete Dentures: Introduction | 4 |
+| Complete Dentures: Diagnosis and Treatment Planning | 3 |
+| Complete Dentures: Mouth Preparation | 5 |
+| Complete Dentures: Impressions and Casts (Part 1) | 5 |
+| Complete Dentures: Impressions and Casts (Part 2) | 4 |
+| Complete Dentures: Record Bases and Occlusal Rims | 2 |
+| Complete Dentures: Maxillomandibular Relations | 6 |
+| Complete Dentures: Articulation | 2 |
+| Complete Dentures: Occlusion | 4 |
+| Complete Dentures: Selection of Artificial Teeth | 4 |
+| Complete Dentures: Teeth Arrangement | 5 |
+| Complete Dentures: Try-in | 2 |
+| Complete Dentures: Processing and Remounting | 4 |
+| Complete Dentures: Denture Insertion | 4 |
+| Complete Dentures: Postinsertion Problems | 2 |
+| Complete Dentures: Refitting and Repair | 6 |
+| Complete Dentures: Single Complete Denture | 3 |
+| Complete Dentures: Immediate Dentures | 4 |
+| Removable Partial Dentures: Introduction | 4 |
+| Removable Partial Dentures: Sequelae of Partial Edentulism | 2 |
+| Removable Partial Dentures: Classification of Partially Edentulous Arches | 5 |
+| Removable Partial Dentures: Component Parts | 14 |
+| Removable Partial Dentures: Diagnosis and Treatment Planning | 3 |
+| Removable Partial Dentures: Surveying | 6 |
+| Removable Partial Dentures: Principles and Design | 6 |
+| Removable Partial Dentures: Mouth Preparation | 5 |
+| Removable Partial Dentures: Secondary Impressions & Master Cast | 5 |
+| Removable Partial Dentures: Fabrication | 7 |
+| Removable Partial Dentures: Denture Insertion | 3 |
+| Removable Partial Dentures: Refitting and Repair | 3 |
+| Removable Partial Dentures: Forms of Partial Dentures | 10 |
+| Fixed Partial Dentures: Introduction | 6 |
+| Fixed Partial Dentures: Component Parts | 5 |
+| Fixed Partial Dentures: Diagnosis and Treatment Planning | 7 |
+| Fixed Partial Dentures: Occlusion | 6 |
+| Fixed Partial Dentures: Tooth Preparation | 12 |
+| Fixed Partial Dentures: Fluid Control and Gingival Displacement | 4 |
+| Fixed Partial Dentures: Impression Making | 5 |
+| Fixed Partial Dentures: Provisional Restorations | 5 |
+| Fixed Partial Dentures: Shade Selection and Lab Communication | 3 |
+| Fixed Partial Dentures: Lab Procedures | 10 |
+| Fixed Partial Dentures: Try-in and Cementation | 5 |
+| Fixed Partial Dentures: Failures in Fixed Partial Dentures | 5 |
+| Fixed Partial Dentures: Metal-Free Ceramic Restorations | 4 |
+| Fixed Partial Dentures: Resin-Bonded Fixed Partial Dentures | 4 |
+| Fixed Partial Dentures: Restoration of Endodontically Treated Teeth | 5 |
+| Miscellaneous: Ceramic Laminate Veneers | 4 |
+| Miscellaneous: Attachment-Retained Dentures | 2 |
+| Miscellaneous: Overdentures | 4 |
+| Miscellaneous: Oral Implantology | 14 |
+| Miscellaneous: Maxillofacial Prosthetics | 10 |
+| Miscellaneous: Smile Design | 3 |
+| Rapid Revision & Cheat Sheet | 1 |
 
-- **Live Study Dashboard & Web App**: [https://krrish41.github.io/prosthodontics/](https://krrish41.github.io/prosthodontics/)
-  - Real-time syllabus completion tracker with persistent checkmarks (`localStorage`).
-  - Interactive **Audio Walkthrough Player** with speed controls (1x, 1.25x, 1.5x, 2x) and docked mobile bottom sheet.
-  - Built-in **Pomodoro Focus Timer** (25m / 50m presets with audio chime).
-  - Instant **Command Palette (`Ctrl + K`)** for curriculum search.
-  - Timed **University Exam Simulator** with Prosthodontic 15-mark scoring rubric.
-  - Active recall viva pearls, classification explorers, comparison pairs, and original vector schematics.
-  - Dark Obsidian default (`#090a12`) with Precision Sky (`#38bdf8`) accents and Light mode toggle.
-- **Master Exam Monograph (Typeset PDF)**: [`Prosthodontics_Master_Notes.pdf`](https://krrish41.github.io/prosthodontics/Prosthodontics_Master_Notes.pdf)
-- **Master Markdown Notes**: [`Prosthodontics_Master_Notes.md`](Prosthodontics_Master_Notes.md)
+## How a 15-mark answer is marked here
 
----
+| Part | Marks | What to write |
+| :--- | ---: | :--- |
+| Definitions & Terminology | 2 | Textbook or GPT definitions word for word. |
+| Classifications | 3 | Each classification with its author and every class described. |
+| Anatomy & Governing Principles | 3 | Every landmark as what it is, then why it matters for support, retention, stability or seal. |
+| Clinical & Laboratory Steps, Materials | 3 | Steps in the correct order, with the material, its properties and any time or temperature. |
+| Comparisons, Errors & Numbers | 2 | Differences in a table, common faults with cause and correction, and exact values. |
+| Labelled Diagram | 2 | A neat, labelled line drawing of the main structure, step or component. |
 
-## Prosthodontics 10-Tier University Examination Blueprint
+## Books behind the notes
 
-Every topic adheres to the Prosthodontics adaptation of the 15-mark university exam matrix (`TPR Reference`):
-1. **Definitions and terminology** (verbatim with source tag)
-2. **Classification** (author names and complete class descriptions)
-3. **Applied anatomy, landmarks or governing principles**
-4. **Objectives, requirements, indications and contraindications**
-5. **Armamentarium and materials**
-6. **Step-by-step procedure** (clinical and laboratory)
-7. **Errors, failures and complications**
-8. **Comparison tables**
-9. **Viva pearls and rapid review**
-10. **Must-draw diagrams** (original labelled SVG schematics)
+The code after a fact names the book and the page, so you can open it and check. Where two books differ, the notes give the answer to write first and still cite both.
 
----
+| Code | Book | Authors | Page numbers |
+| :--- | :--- | :--- | :--- |
+| `TPR` | Textbook of Prosthodontics, 2nd edition | V Rangarajan, TV Padmanabhan | Pages are those of the e-book edition, so a printed copy will differ. Use the chapter name to find the place. |
+| `TP2` | Textbook of Prosthodontics | Deepak Nallaswamy | Printed page = page shown minus 20. |
 
-## Current Curriculum Coverage (Pilot)
+These are study notes, not clinical guidance. Check every drug dose in a current formulary before using it on a patient.
 
-- **Section 1 — Complete Dentures, Chapter 2: Diagnosis and Treatment Planning**
-  - Topic 1: Diagnosis, Patient Evaluation & Case History in Complete Dentures
-  - Topic 2: Clinical Examination: Extraoral & Intraoral Evaluation for Complete Dentures
-  - Topic 3: Radiographic Examination, Treatment Planning & Prosthodontic Diagnostic Index (PDI)
-  - Rapid Revision Master Cheat Sheet: Chapter 2 Numbers, Classifications & Chairside Protocols
+## The whole vault
 
----
+| Year | Subject | Topics | Website | Notes (PDF) | Repository |
+| :--- | :--- | ---: | :--- | :--- | :--- |
+| III | **General Surgery Pro** | 24 | [Open](https://krrish41.github.io/general-surgery/) | [Download](https://krrish41.github.io/general-surgery/General_Surgery_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/general-surgery) |
+| III | **General Medicine Pro** | 21 | [Open](https://krrish41.github.io/General-Medicine/) | [Download](https://krrish41.github.io/General-Medicine/General_Medicine_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/General-Medicine) |
+| III | **Oral Pathology Pro** | 21 | [Open](https://krrish41.github.io/Oral-Pathology/) | [Download](https://krrish41.github.io/Oral-Pathology/Oral_Pathology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/Oral-Pathology) |
+| IV | **Prosthodontics Pro (this one)** | 266 | [Open](https://krrish41.github.io/prosthodontics/) | [Download](https://krrish41.github.io/prosthodontics/Prosthodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/prosthodontics) |
+| IV | **Oral and Maxillofacial Surgery Pro** | 480 | [Open](https://krrish41.github.io/oral-surgery/) | [Download](https://krrish41.github.io/oral-surgery/Oral_Surgery_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/oral-surgery) |
+| IV | **Periodontology Pro** | 308 | [Open](https://krrish41.github.io/periodontology/) | [Download](https://krrish41.github.io/periodontology/Periodontology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/periodontology) |
+| IV | **Orthodontics Pro** | 115 | [Open](https://krrish41.github.io/orthodontics/) | [Download](https://krrish41.github.io/orthodontics/Orthodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/orthodontics) |
+| IV | **Oral Medicine and Radiology Pro** | 971 | [Open](https://krrish41.github.io/oral-medicine-radiology/) | [Download](https://krrish41.github.io/oral-medicine-radiology/Oral_Medicine_and_Radiology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/oral-medicine-radiology) |
+| IV | **Pedodontics Pro** | 450 | [Open](https://krrish41.github.io/pedodontics/) | [Download](https://krrish41.github.io/pedodontics/Pedodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/pedodontics) |
 
-## Repository Directory Structure
+## For developers
+
+The site is one static page built by a Python script. Nothing in `index.html` is edited by hand.
 
 ```text
-├── content/
-│   ├── cd_diagnosis_treatment_planning.py  # Complete Dentures Ch 2 topics
-│   ├── cheat_sheet.py                      # Rapid Revision Master Cheat Sheet
-│   ├── interactive_data.py                 # Classification presets, spotters, comparison pairs, rubric
-│   ├── diagrams_data.py                    # Original inline SVG schematics, analogies & flashcards
-│   └── formatter.py                        # Markdown/HTML parser, Precision Sky SVG icon library
-├── portal-core/                            # Ecosystem design tokens, core-shell CSS, and engine JS
-├── build_master_suite.py                   # Unified compilation script (MD + HTML + PDF + Web App)
-├── index.html                              # Interactive study dashboard (GitHub Pages)
-├── 404.html                                # Branded ecosystem routing fallback
-├── Prosthodontics_Master_Notes.pdf         # Typeset university compendium PDF
-├── Prosthodontics_Master_Notes.html        # Print-ready template
-├── Prosthodontics_Master_Notes.md          # Complete master markdown text
-├── topics.json                             # Topic index for hub aggregation
-├── favicon.svg                             # Precision Sky Prosthodontics emblem
-└── README.md                               # Repository documentation
+content/                 the notes, as Python modules (edit these)
+build_master_suite.py    builds the website, the Markdown and the PDF
+portal-core/             shared design and engine, copied from the bds-vault repository
+index.html, data/        the website; each topic loads when it is opened
+topics.json              the topic list, also used by the hub
 ```
+
+```bash
+python build_master_suite.py                     # website, Markdown and PDF (needs Chrome or Edge)
+VAULT_SKIP_PDF=1 python build_master_suite.py    # quick build without the PDF
+python -m http.server                            # then open http://localhost:8000
+```
+
+Every push to `main` publishes the site through GitHub Pages.

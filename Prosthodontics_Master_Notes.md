@@ -2,6 +2,13 @@
 
 *Comprehensive Clinical Prosthodontics Study Guide for Final-Year BDS (Year IV) Examinations based on TPR Reference & 10-Tier University Blueprints*
 
+**[Star BDS Clinical Vault on GitHub](https://github.com/Krrish41/bds-vault)** if these notes help you.
+
+**Books behind these notes**
+
+- **TPR** = Textbook of Prosthodontics, 2nd edition (V Rangarajan, TV Padmanabhan). Pages are those of the e-book edition, so a printed copy will differ. Use the chapter name to find the place.
+- **TP2** = Textbook of Prosthodontics (Deepak Nallaswamy). Printed page = page shown minus 20.
+
 ## Curriculum Table of Contents
 1. [Effects of Ageing & Nutrition in the Edentulous Patient](#cd_ch01_ageing_nutrition) - *Complete Dentures: Introduction*
 2. [Residual Ridge Resorption (RRR)](#cd_ch01_residual_ridge_resorption) - *Complete Dentures: Introduction*
@@ -302,7 +309,7 @@
 * **Long Essay:** Discuss in detail the effects of ageing in a completely edentulous patient.
 * **Short Note:** Nutrition guidelines for prosthetic patients.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the effects of ageing on the oral tissues and their significance in complete denture treatment.
 * **Short Notes (5 Marks each):** (a) Nutrition in the geriatric denture patient; (b) Dietary counselling; (c) Effect of dentures on dietary intake; (d) Changes in the facial skin with age and edentulousness.
 * **Brief Answers (2 Marks each):** (1) Causes of decreased bone in old age; (2) Which taste thresholds rise with age? (3) Daily fluid requirement of the elderly; (4) Four drugs that disturb nutrition; (5) Length of a diet record.
@@ -520,7 +527,7 @@ Draw a face in profile and label it from above downwards: sagging middle third, 
 * **Long Essay:** Describe aetiology, pathology and clinical manifestations of RRR and prosthetic management of same.
 * **Short Note:** Residual ridge resorption.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define residual ridge resorption. Discuss its classification, aetiology, consequences and management.
 * **Short Notes (5 Marks each):** (a) Atwood's classification; (b) Aetiology of RRR; (c) Consequences of RRR; (d) Pattern of resorption in the maxilla and mandible; (e) Mandibular rotation after resorption.
 * **Brief Answers (2 Marks each):** (1) Define RRR; (2) Rate of RRR in the first year; (3) What is a pseudo-class 3 relation? (4) Two bone-resorbing factors; (5) Best method to prevent RRR.
@@ -783,7 +790,7 @@ Draw the six Atwood ridge sections in two rows of three, labelled 1 to 6. Beneat
 
 * **Short Notes:** Surfaces of a complete denture; Component parts of a complete denture.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define a complete denture. Describe its surfaces and component parts with their functions.
 * **Short Notes (5 Marks each):** (a) Surfaces of a complete denture; (b) Denture flanges; (c) Denture base materials; (d) Objectives of complete denture treatment; (e) Denture border.
 * **Brief Answers (2 Marks each):** (1) Define complete denture prosthodontics; (2) Synonyms of the impression and polished surfaces; (3) Two effects of an overextended border; (4) Why is a V-shaped notch given? (5) Two disadvantages of a metal base.
@@ -1025,7 +1032,7 @@ Draw a coronal section of an upper denture. Colour the three surfaces differentl
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the clinical and laboratory steps in the fabrication of a complete denture.
 * **Short Notes (5 Marks each):** (a) Classification of denture teeth; (b) Anatomic versus non-anatomic teeth; (c) Acrylic versus porcelain teeth; (d) IPN resin teeth; (e) Metal insert teeth.
 * **Brief Answers (2 Marks each):** (1) Define cusp angle; (2) Who designed the channel tooth? (3) Define zero degree teeth; (4) What are amalgam stops? (5) List the laboratory steps.
@@ -1293,7 +1300,7 @@ Draw two columns, clinic and laboratory, and join the 16 TPR steps with arrows t
 * **Long Essay:** A patient forty-years-old suffering from diabetes comes to you for complete denture. Give your outline of the treatment with special reference to impression procedure.
 * **Short Notes:** Mental attitudes of patients; House’s classification; Importance of counselling for complete denture wearer; Psychological evaluation of edentulous patients; Pre-extraction records; Diagnostic casts.
 
-### Likely Questions (Predicted — No Past University Papers in Workspace)
+### Likely Questions (Predicted — No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify mental attitude of completely edentulous patients according to M.M. House and discuss in detail patient evaluation, systemic medical history, and dental history prior to complete denture fabrication.
 * **Short Notes (5 Marks each):** (a) House classification of mental attitude and its prosthodontic management; (b) Role of systemic medical diseases and medications in complete denture prognosis; (c) Value of pre-extraction records and mounted diagnostic casts.
 * **Brief Answers (2 Marks each):** (1) Define diagnosis; (2) What is the duration of a nutritional history food record? (3) How is the chief complaint recorded? (4) Name three skin complexions and their systemic significance; (5) Why are diagnostic casts mounted with a facebow?
@@ -1542,7 +1549,7 @@ In a 15-mark answer, draw a vertical decision flowchart linking **Chairside Obse
 * **Long Essays:** (a) What do you understand by the term ‘examination of the patient’? Name the objectives of examination of patient. Discuss in detail the clinical significance of anatomical landmarks of edentulous maxilla and mandible. (b) Role of saliva in success of complete denture prosthodontics.
 * **Short Notes:** Gagging; Maxillary torus; Classification of soft palate; Residual alveolar ridge; Saliva.
 
-### Likely Questions (Predicted — No Past University Papers in Workspace)
+### Likely Questions (Predicted — No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe in detail the systematic extraoral and intraoral clinical examination of a completely edentulous patient, citing all named classifications (Leon Williams, House, Atwood, Neil, Wright) and their prosthodontic significance.
 * **Short Notes (5 Marks each):** (a) Atwood's classification of residual alveolar ridges and resorption patterns; (b) Neil's lateral throat form and Wright's tongue position classification; (c) Evaluation of palatal morphology, soft palate flexure, and House's mucosal/muscular classifications; (d) Management of flabby tissue, hyperplastic tissue, bony undercuts, and tori.
 * **Brief Answers (2 Marks each):** (1) State the direction of resorption in maxilla and mandible; (2) What are the landmarks for Leon Williams face form? (3) Name the frena most frequently corrected surgically; (4) Define House Class 1 mucosal thickness; (5) Why is a Class III soft palate unfavourable?
@@ -1782,7 +1789,7 @@ All original labelled SVG panels for these seven diagrams are available interact
 
 * **Short Note:** Prosthodontic Diagnostic Index.
 
-### Likely Questions (Predicted — No Past University Papers in Workspace)
+### Likely Questions (Predicted — No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss radiographic evaluation of an edentulous patient (including Wical and Swoope's method), the sequence of treatment planning, and the American College of Prosthodontics Prosthodontic Diagnostic Index (PDI) for complete edentulism.
 * **Short Notes (5 Marks each):** (a) Wical and Swoope method of estimating mandibular ridge resorption; (b) Prosthodontic Diagnostic Index (PDI) Classes I to IV; (c) Mouth preparation phases and prosthodontic treatment options.
 * **Brief Answers (2 Marks each):** (1) Define treatment planning (Zarb and Bolender); (2) List the four criteria of the ACP PDI; (3) State the mandibular bone height cutoffs for PDI Classes I-IV; (4) List the five components of mouth preparation; (5) Name four radiographic findings screened on an edentulous OPG.
@@ -1947,7 +1954,7 @@ Draw a schematic mandible in lateral/OPG view showing the **inferior mandibular 
 * **Long Essay:** Discuss the sequelae of wearing complete dentures.
 * **Short Notes:** Denture stomatitis; Denture sore mouth; Angular cheilitis.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the sequelae of wearing complete dentures. Discuss the classification, aetiology and management of denture stomatitis.
 * **Short Notes (5 Marks each):** (a) Newton's classification; (b) Candida-associated denture stomatitis; (c) Angular cheilitis; (d) Denture hygiene in stomatitis; (e) Direct and indirect sequelae.
 * **Brief Answers (2 Marks each):** (1) Synonyms of denture stomatitis; (2) How is Candida confirmed? (3) Four local antifungal drugs; (4) Why avoid hypochlorite with a metal base? (5) What is perleche?
@@ -2062,7 +2069,7 @@ These factors do not directly produce the stomatitis; they favour its start or p
 
 **To prevent recurrence:** continue for **4 weeks**, with meticulous oral and denture hygiene.
 
-> **The books conflict on lozenges.** TPR: **remove** the dentures while sucking the lozenge *(p114)*. TP2: **retain** the dentures during its use *(p251)*. Quote the source if asked.
+> **Lozenges: take the dentures out**, so the drug reaches the mucosa. TPR: **remove** the dentures while sucking the lozenge *(p114)*. TP2: **retain** the dentures during its use *(p251)*.
 
 ### Step 4: Surgery
 * For **type 3**, to eliminate deep crypts and allow effective mucosal hygiene. **Cryosurgery** is preferred *(TPR p114; TP2 p251)*.
@@ -2160,7 +2167,7 @@ Draw three outlines of the palate. Mark a few red points in the first (type 1), 
 - When are antifungals indicated? (Answer: Mycological confirmation, burning sensation, spread, or risk of systemic infection [TPR p113].)
 - Which antifungals are preferred? (Answer: Local nystatin, amphotericin B, miconazole or clotrimazole, because of resistance to systemic drugs [TPR p113-114].)
 - How long is antifungal treatment given? (Answer: 4 weeks [TPR p114; TP2 p251].)
-- Are dentures worn while a lozenge is sucked? (Answer: The books differ: TPR says remove them [TPR p114]; TP2 says retain them [TP2 p251].)
+- Are dentures worn while a lozenge is sucked? (Answer: No, remove them so the drug reaches the mucosa [TPR p114]; TP2 says retain them [TP2 p251].)
 - Which type needs surgery? (Answer: Type 3, to eliminate crypts; cryosurgery is preferred [TPR p114].)
 - What is perleche? (Answer: Angular cheilitis associated with nutritional deficiency [TPR p128].)
 - Where do the fissures of angular cheilitis stop? (Answer: At the mucocutaneous junction [TPR p128].)
@@ -2199,7 +2206,7 @@ Draw three outlines of the palate. Mark a few red points in the first (type 1), 
 * **Long Essay:** Discuss the sequelae of wearing complete dentures.
 * **Short Notes:** Denture hyperplasia; Epulis fissuratum; Flabby ridge; Combination syndrome.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the soft tissue lesions caused by ill-fitting complete dentures and their management.
 * **Short Notes (5 Marks each):** (a) Epulis fissuratum; (b) Flabby ridge; (c) Combination syndrome; (d) Traumatic ulcers; (e) Oral cancer in denture wearers.
 * **Brief Answers (2 Marks each):** (1) Synonyms of epulis fissuratum; (2) What is a leaf-like denture fibroma? (3) Histology of a flabby ridge; (4) Features of a sore spot; (5) Recall interval for denture patients.
@@ -2435,7 +2442,7 @@ Draw a lateral view of an edentulous maxilla opposing natural lower anterior tee
 * **Long Essay:** Discuss the sequelae of wearing complete dentures.
 * **Short Notes:** Burning mouth syndrome; Gagging.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define burning mouth syndrome. Discuss its aetiology, clinical features and management in denture wearers.
 * **Short Notes (5 Marks each):** (a) Gagging; (b) Indirect sequelae of complete dentures; (c) Altered taste and speech; (d) Disuse atrophy of masticatory muscles; (e) Prevention of the sequelae of complete dentures; (f) Overdenture abutments: caries and periodontal disease.
 * **Brief Answers (2 Marks each):** (1) Synonyms of burning mouth syndrome; (2) Burning mouth syndrome versus burning mouth sensations; (3) What triggers the gag reflex? (4) Define masticatory ability and efficiency; (5) What is galvanism?
@@ -2705,7 +2712,7 @@ Draw a sagittal section of the mouth with an upper denture running on to the sof
 * **Long Essay:** Discuss in detail mouth preparation for complete denture patient.
 * **Short Note:** Preprosthetic surgery.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss mouth preparation for complete dentures.
 * **Short Notes (5 Marks each):** (a) Tissue conditioning before impressions; (b) Retained roots and unerupted teeth; (c) Hypertrophic frenum; (d) Hypermobile ridge tissue; (e) Classification of preprosthetic surgery.
 * **Brief Answers (2 Marks each):** (1) Define preprosthetic surgery; (2) Define mouth rehabilitation; (3) Tongue-tie test; (4) Why are buccal frena not excised? (5) How long should old dentures be left out?
@@ -2912,7 +2919,7 @@ Draw two front views of the upper ridge: a normal labial frenum attached well ab
 * **Long Essay:** Discuss in detail mouth preparation for complete denture patient.
 * **Short Notes:** Preprosthetic surgery; Tori; Vestibuloplasty; Ridge augmentation; Maxillary torus [Ch 2].
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify preprosthetic surgery. Discuss the management of bony abnormalities before complete denture treatment.
 * **Short Notes (5 Marks each):** (a) Tori; (b) Vestibuloplasty; (c) Ridge undercuts; (d) Knife-edge ridge; (e) Maxillary tuberosity reduction; (f) Ridge augmentation.
 * **Brief Answers (2 Marks each):** (1) Define vestibuloplasty; (2) Meyer's classification; (3) Indications for removal of a maxillary torus; (4) Why are mandibular tori removed? (5) Define alveoloplasty.
@@ -3154,7 +3161,7 @@ Draw coronal ridge sections with an undercut on one side and on both sides, mark
 * **Long Essays:** (a) Define impressions in complete dentures. Write in detail the principles, objectives and theories of impressions. (b) Define retention, stability and support. Write in detail about the factors influencing the retention, stability and support in complete denture. (c) Mention the objectives of impression making and discuss the procedures of merits and demerits of different impression techniques for complete denture patients. (d) Define and discuss various impression theories and techniques in complete denture fabrication. (e) Explain how impression surface and periphery of the maxillary complete denture contribute to retention of denture. (f) Define retention. Enumerate and discuss various factors responsible for retention in complete denture.
 * **Short Notes:** Mucostatic vs mucocompressive impression techniques; Interfacial surface tension; Retention and stability; Selective pressure impression technique in complete denture patients; Retention in complete dentures; Significance of peripheral seal in complete denture; Mucostatic impression; Mechanism of complete denture support; Pascal’s law.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define retention, stability, and support. Enumerate the principles and objectives of complete denture impression making and discuss in detail the physical, anatomical, physiological, mechanical, and muscular factors affecting retention.
 * **Short Notes (5 Marks each):** (a) Theories of impression making (mucostatic, mucocompressive, selective pressure); (b) Stephan's law / interfacial surface tension and why it acts mainly in the maxillary denture; (c) Rigid versus elastic impression materials used in complete dentures.
 * **Brief Answers (2 Marks each):** (1) Define complete denture impression (GPT); (2) State the maxillary and mandibular denture-bearing areas; (3) What is the snowshoe effect? (4) Quote Muller De Van's (1952) statement; (5) Why are suction chambers and discs avoided?
@@ -3444,7 +3451,7 @@ In a 15-mark answer, draw: (1) **Two-glass-slab meniscus** vs **immersed slabs**
 * **Long Essays:** (a) Write in detail about the anatomical landmarks of maxillary and mandibular edentulous arches in relation to complete denture construction. (b) Give a short summary of the applied anatomy regarding denture foundation area for complete denture. (c) Define posterior palatal seal and mention its importance. Discuss in detail, its boundaries and methods of recording it for complete denture patient. (d) What do you understand by the term ‘examination of the patient’? Name the objectives of examination of patient. Discuss in detail the clinical significance of anatomical landmarks of edentulous maxilla and mandible. [Ch 2]
 * **Short Notes:** Primary stress-bearing area in maxilla and mandible; Relief areas in complete denture; Stress-bearing areas; Significance of hamular notch; Clinical consideration of microscopic anatomy of complete denture foundation; Maxillary tuberosity; Macroscopic anatomy of supporting and limiting structures of maxilla; Muscles of soft palate; Vibrating line of palate and its importance (the printed line breaks off after "importance in"); Fluid wax impression; Posterior palatal seal; Functions of posterior palatal seal; Important anatomical landmarks in complete denture construction; Vibrating line.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify the anatomical landmarks of the edentulous maxilla into supporting, limiting, stress-bearing, and relief areas. Define Posterior Palatal Seal (PPS) and describe in detail its boundaries, functions, methods of recording, and errors.
 * **Short Notes (5 Marks each):** (a) Anterior vs posterior vibrating line and Valsalva manoeuvre; (b) Functional scraping vs fluid wax technique for recording PPS; (c) Relief areas in the edentulous maxilla (incisive papilla, midpalatine raphe, torus palatinus).
 * **Brief Answers (2 Marks each):** (1) What is the incidence of torus palatinus? (2) What is the pterygomaxillary seal length? (3) Give the head position for the fluid wax PPS technique; (4) How do you test for under-postdamming clinically? (5) What pressure and time are used when adding a PPS in a pressure pot?
@@ -3685,7 +3692,7 @@ In a 15-mark answer, draw: (1) **Edentulous maxillary arch** labelling primary/s
 * **Long Essays:** (a) Write in detail about the anatomical landmarks of maxillary and mandibular edentulous arches in relation to complete denture construction. (b) Give a short summary of the applied anatomy regarding denture foundation area for complete denture. (c) What do you understand by the term ‘examination of the patient’? Name the objectives of examination of patient. Discuss in detail the clinical significance of anatomical landmarks of edentulous maxilla and mandible. [Ch 2]
 * **Short Notes:** Primary stress-bearing area in maxilla and mandible; Buccal shelf area; Relief areas in complete denture; Stress-bearing areas; Retromolar pad; Alveolingual sulcus; Important anatomical landmarks in complete denture construction.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the supporting, limiting, stress-bearing, and relief areas of the edentulous mandible with their prosthodontic significance. Explain the three regions of the alveololingual sulcus and the boundaries of the retromylohyoid space.
 * **Short Notes (5 Marks each):** (a) Buccal shelf area -- boundaries and why it is the primary stress-bearing area; (b) Retromolar pad versus pear-shaped pad and retromolar papilla; (c) Alveololingual sulcus and the S-shape of the lingual flange.
 * **Brief Answers (2 Marks each):** (1) What forms the masseteric notch? (2) What is the extent of mandibular denture coverage over the retromolar pad? (3) Name the muscles attaching to the superior and inferior genial tubercles; (4) Why does the mental foramen need relief in severe resorption? (5) Contrast maxillary and mandibular resorption directions.
@@ -3722,7 +3729,7 @@ In a 15-mark answer, draw: (1) **Edentulous maxillary arch** labelling primary/s
 | **Labial vestibule** | Labial frenum to buccal frenum; limited by **orbicularis oris** & **incisivus labii inferioris** attached close to crest | Houses labial flange; length limited by muscle insertion, thickness restricted by orbicularis oris (stretch on wide opening). Crucial for lip support & retention. |
 | **Buccal frenum** | Overlies **depressor anguli oris** + **buccinator** fibers; moves vertically and horizontally | Needs **wide clearance** in flange to avoid dislodgement during function. |
 | **Buccal vestibule & masseteric notch** | Buccal frenum to retromolar pad; outer wall = **buccinator**; **masseter** anterior fibers pass outside buccinator | Distobuccal flange **converges rapidly** to form **masseteric notch** when masseter contracts & pushes buccinator inward. Overextension causes soreness & movement. |
-| **Retromolar pad / Pear-shaped pad / Retromolar papilla** | Triangular soft distal pad: thin nonkeratinized epithelium, loose areolar tissue, mucous glands, **buccinator** (buccally/laterally), **superior constrictor** (lingually/medially), **pterygomandibular raphe** (superoposteriorly), **temporalis tendon** (posteriorly). *TP2 distinction (p77-78):* **pear-shaped pad** (keratinized distal ridge pad); **retromolar pad** (nonkeratinized continuation -- note TP2 p78 later says stippled keratinized mucosa, internal source discrepancy); **retromolar papilla** (Craddock -- residual scar after 3rd molar extraction). | Forms posterior seal of mandibular denture. Extend **1/2 to 2/3 over retromolar pad** (TP2 p77); terminate at distal end of pear-shaped papilla (beading improves retention, TP2 p77). Do not apply excess pressure. |
+| **Retromolar pad / Pear-shaped pad / Retromolar papilla** | Triangular soft distal pad: thin nonkeratinized epithelium, loose areolar tissue, mucous glands, **buccinator** (buccally/laterally), **superior constrictor** (lingually/medially), **pterygomandibular raphe** (superoposteriorly), **temporalis tendon** (posteriorly). *TP2 distinction (p77-78):* **pear-shaped pad** (keratinized distal ridge pad); **retromolar pad** (nonkeratinized continuation -- note TP2 p78 later says stippled keratinized mucosa, the pear-shaped pad is the keratinized one); **retromolar papilla** (Craddock -- residual scar after 3rd molar extraction). | Forms posterior seal of mandibular denture. Extend **1/2 to 2/3 over retromolar pad** (TP2 p77); terminate at distal end of pear-shaped papilla (beading improves retention, TP2 p77). Do not apply excess pressure. |
 | **Lingual frenum** | Anterior tongue attachment; overlies **genioglossus**; extremely resistant, active, narrow single band; high attachment = **tongue tie** | Provide **notch** in anterior lingual flange; surgically correct tongue tie if destabilizing (TP2 p76). |
 | **Pterygomandibular raphe** *(TP2 p78)* | Tendinous band from hamular process of medial pterygoid plate to mylohyoid ridge (superior constrictor posteromedially + buccinator anterolaterally) | Most patients need **no clearance**; check visually & digitally on wide mouth opening; prominent band needs notch-like relief. |
 
@@ -3847,7 +3854,7 @@ In a 15-mark answer, draw: (1) **Edentulous mandibular arch** showing buccal she
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe stock tray selection, patient and operator positioning, material selection, and the step-by-step clinical procedure for making maxillary and mandibular preliminary impressions using impression compound and irreversible hydrocolloid. Add a note on pouring and trimming the primary cast.
 * **Short Notes (5 Marks each):** (a) Why is the mandibular preliminary impression made before the maxillary? (George Alexander Lamme); (b) Stock tray sizing and wax modifications; (c) Ideal dimensions of a trimmed preliminary cast.
 * **Brief Answers (2 Marks each):** (1) Define an impression tray (GPT); (2) What is the clearance required for alginate vs impression compound in a stock tray? (3) Within what time should an impression compound impression be poured? (4) How is a compound impression retrieved from the set plaster cast? (5) Why are elastic impressions removed in a snap?
@@ -4056,7 +4063,7 @@ In a 15-mark answer, draw a **cross-section of a trimmed primary cast** marking 
 
 * **Short Note:** Fabrication of custom tray for completely edentulous arches.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Short Essay / 10 Marks:** Enumerate the ideal requirements of a special tray. Describe the conditioning of the primary cast, spacer/stopper design, and fabrication of a cold-cure acrylic special tray by the dough technique.
 * **Short Notes (5 Marks each):** (a) Composition and mechanism of Cold Mould Seal; (b) Shellac composition, advantages, disadvantages, and handle fabrication; (c) Stages of acrylic polymerization and Dresen vs Merkerly handles.
 * **Brief Answers (2 Marks each):** (1) Define a special tray; (2) What is the powder-to-liquid ratio of cold-cure acrylic? (3) Give the dimensions of a special tray handle; (4) Why is non-asbestos liner used instead of wax for shellac/vinyl trays? (5) How are acrylic vs shellac trays stored?
@@ -4218,7 +4225,7 @@ In a short essay, draw a **cross-section of a maxillary cast with relief wax, 2 
 
 * **Short Notes:** Fabrication of custom tray for completely edentulous arches; Advantages of special trays for complete denture.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define custom tray. Describe the types of custom trays used for complete denture final impressions and the materials and methods used to fabricate them.
 * **Short Notes (5 Marks each):** (a) Spacer and tissue stops; (b) Custom tray with window for a flabby ridge; (c) Sprinkle-on versus dough method of autopolymerizing resin tray fabrication; (d) Light-polymerized and thermoplastic tray materials.
 * **Brief Answers (2 Marks each):** (1) What is a close fitting tray? (2) Give the dimensions of a maxillary tray handle; (3) How many handles does a mandibular custom tray need and why? (4) Why should a self-cure acrylic tray be used only 24 h after fabrication? (5) Where does the distal outline of the maxillary custom tray run?
@@ -4470,7 +4477,7 @@ Draw the **maxillary and mandibular casts in occlusal view with three concentric
 
 * **Long Essay:** Define and explain the need for border moulding procedure. Describe the various impression techniques in complete denture.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define border moulding. Describe the methods and techniques of border moulding and the sequence for the maxillary and mandibular custom trays with the muscles recorded in each area.
 * **Short Notes (5 Marks each):** (a) Sectional versus single-step border moulding; (b) Border moulding of the lingual flange of the mandibular tray; (c) Greenstick compound in border moulding; (d) Ideal requisites of a material for simultaneous border moulding.
 * **Brief Answers (2 Marks each):** (1) What is the purpose of border moulding? (2) How is the masseteric notch recorded? (3) Which muscles determine the retromylohyoid curtain? (4) Why is greenstick compound not used for single-step moulding? (5) How is retromolar pad extension verified?
@@ -4728,7 +4735,7 @@ Draw **maxillary and mandibular tray outlines** with the sections numbered in se
 * **Long Essays:** (a) Mention the objectives of impression making and discuss the procedures of merits and demerits of different impression techniques for complete denture patients. (b) Define posterior palatal seal and mention its importance. Discuss in detail, its boundaries and methods of recording it for complete denture patient. (c) Define and explain the need for border moulding procedure. Describe the various impression techniques in complete denture.
 * **Short Notes:** Fluid wax impression; Posterior palatal seal; Impression technique for flabby ridge; Mouth temperature fluid wax.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the steps in making the final (secondary) impression for a completely edentulous patient, including tray preparation, material selection and recording of the posterior palatal seal.
 * **Short Notes (5 Marks each):** (a) Final impression of a flabby ridge with a window tray; (b) Final impression with record bases and occlusal rims; (c) Fluid wax technique for the posterior palatal seal; (d) Causes for remaking an impression.
 * **Brief Answers (2 Marks each):** (1) Why is the PPS border material not trimmed? (2) Where are escape holes placed? (3) How is a final impression disinfected? (4) Name four fluid waxes and their proponents; (5) Why do old denture wearers leave their dentures out before the final impression?
@@ -5028,7 +5035,7 @@ Draw a **cross-section of a border-moulded tray** showing the 0.5-1 mm cut-back 
 
 * **Short Note:** Cast indexing.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define definitive cast. Describe beading and boxing of complete denture final impressions and the methods of indexing the master cast.
 * **Short Notes (5 Marks each):** (a) Wax beading and boxing; (b) Plaster-pumice boxing; (c) Split remounting plates; (d) Requirements of a cast index.
 * **Brief Answers (2 Marks each):** (1) Define beading and boxing; (2) Why is pumice added to plaster in boxing? (3) Give the height of boxing above the impression; (4) Why is stone preferred over plaster for the master cast? (5) Name the purposes of indexing.
@@ -5283,7 +5290,7 @@ Draw a **cross-section of a beaded and boxed impression** (beading 4 mm wide, 3-
 
 * **Short Notes:** Advantages of metallic denture bases; Chrome cobalt complete denture base.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define record base. Write the requirements of a record base and classify the materials used. Describe the fabrication of a record base with autopolymerizing acrylic resin.
 * **Short Notes (5 Marks each):** (a) Stabilized record bases; (b) Shellac base plate: fabrication, advantages and disadvantages; (c) Permanent (metal) denture bases; (d) Stone-mould and wax-confined dough methods.
 * **Brief Answers (2 Marks each):** (1) Give two synonyms of record base; (2) What is the maximum thickness of a record base? (3) Why is the finger-adapted dough method prone to distortion? (4) Where are reinforcing wires placed in shellac bases? (5) Name three materials used to stabilize a record base.
@@ -5350,7 +5357,7 @@ TP2 notes the resin base plate is made like a special tray but **without a space
 * The base plate should **not abrade the surface of the cast** during removal and placement.
 * It should **bond to the undercut blockout material**, so the blockout and base plate form one single temporary denture base.
 
-[NOTE] On colour the two books differ: TPR asks for a colour that **blends** with the mucosa; Elder (TP2) asks for one that **contrasts** enough to show the borders. Quote both with their source.
+[NOTE] On colour the two books differ: TPR asks for a colour that **blends** with the mucosa; Elder (TP2) asks for one that **contrasts** enough to show the borders. **Answer:** a tissue-like colour for the try-in, contrasting enough to see the borders.
 
 
 #### 4. Temporary Bases: Autopolymerizing Resin Techniques (Step by Step)
@@ -5600,7 +5607,7 @@ Draw a classification tree: **Record base -> Temporary (autopolymerizing resin [
 
 * **Short Notes:** Occlusal rims for construction of complete denture; Guidelines for occlusal rims.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define occlusal rim. Give the ideal dimensions of maxillary and mandibular occlusal rims and describe their fabrication and clinical contouring before recording jaw relations.
 * **Short Notes (5 Marks each):** (a) Lines marked on occlusal rims; (b) Effects of under- and over-extended maxillary rims on the face; (c) Orientation of the occlusal plane with the Fox plane; (d) Factors controlling the form of an occlusal rim.
 * **Brief Answers (2 Marks each):** (1) Define low lip line; (2) Define high lip line; (3) How is the cuspid line marked? (4) What is the height of the maxillary rim anteriorly? (5) Name the line the occlusal plane parallels in profile.
@@ -5675,7 +5682,7 @@ General rule: the rim is **parallel to the long axis of the tooth to be replaced
 | **Maxillary** | **22 mm** high from the depth of the sulcus at the canine eminence; anterior edge at the midline **about 8 mm** from the incisive papilla; **4-6 mm** wide anteriorly; occlusal table **10-12 mm** above the ridge crest anteriorly; **18 mm** from sulcus depth posteriorly; **5-7 mm** above the crest posteriorly; **8-12 mm** wide posteriorly |
 | **Mandibular** | **6-8 mm** above the crest anteriorly; **18 mm** from sulcus depth at the canine eminence; **3-6 mm** above the crest posteriorly; plane flush with **two-thirds the height of the retromolar pad**; width **4-6 mm** anterior, **8-12 mm** posterior |
 
-[NOTE] Where the books differ, keep both: posterior width **8-10 mm (TPR)** vs **8-12 mm (TP2)**; mandibular posterior height **up to the retromolar pad (TPR)** vs **two-thirds of the pad height (TP2)**. TP2's Fig. 8.32a labels the maxillary rim 6-8 mm and 3-6 mm above the crest, while its text says 10-12 mm and 5-7 mm; quote the text figures and mention the figure if asked.
+[NOTE] **Answers:** posterior width **8-10 mm**; mandibular height to **two-thirds of the retromolar pad**; maxillary rim **10-12 mm** and **5-7 mm** from the crest. The books: posterior width **8-10 mm (TPR)** vs **8-12 mm (TP2)**; mandibular posterior height **up to the retromolar pad (TPR)** vs **two-thirds of the pad height (TP2)**. TP2's Fig. 8.32a labels the maxillary rim 6-8 mm and 3-6 mm above the crest, while its text says 10-12 mm and 5-7 mm.
 
 
 #### 4. Fabrication of Occlusal Rims (Laboratory Steps)
@@ -5899,7 +5906,7 @@ Draw lateral views of the maxillary and mandibular rims on their casts: maxillar
 * **Long Essay:** Discuss in detail mandibular movements.
 * **Short Notes:** Hinge axis; Christensen’s phenomenon; Bennett movement.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the structure of the temporomandibular joint and the factors controlling mandibular movements. Classify and describe mandibular movements with their significance in complete denture construction.
 * **Short Notes (5 Marks each):** (a) Bennett movement and Bennett angle; (b) Christensen's phenomenon; (c) Condylar guidance and incisal guidance; (d) Working and nonworking condyle.
 * **Brief Answers (2 Marks each):** (1) Define envelope of motion; (2) In which joint compartment does rotation occur? (3) Give the Hanau formula for lateral condylar inclination; (4) Name the end-controlling factors; (5) Define translation.
@@ -6182,7 +6189,7 @@ Draw a sagittal section of the TMJ labelling glenoid fossa, articular eminence, 
 * **Long Essay:** Discuss in detail mandibular movements.
 * **Short Note:** Posselt’s envelope of motion.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the border movements of the mandible in the three planes and explain the envelope of motion. Add a note on functional movements and the chewing cycle.
 * **Short Notes (5 Marks each):** (a) Posselt's envelope of motion; (b) Chewing cycle (Murphy); (c) Parafunctional movements.
 * **Brief Answers (2 Marks each):** (1) Define border movement; (2) Shape of the chewing tracing in the sagittal plane; (3) Name the two commonest parafunctional activities; (4) What is the basis of gothic arch tracing? (5) Masticatory frequency?
@@ -6339,7 +6346,7 @@ Draw Posselt's sagittal border figure: CO/CR at the top, pure rotation down the 
 * **Long Essays:** (a) What are jaw relations? Discuss its biological significance during complete denture preparation. (b) Write about the maxillomandibular relations and concepts of occlusion for complete denture. (c) What is jaw relation? Classify jaw relations. Enumerate various methods of recording different jaw relations. Discuss in detail any one method of recording vertical jaw relation. (d) Mention the jaw relations to be transferred from patient to the articulator. Describe the methods to record vertical dimension of occlusion. (e) Define and classify facebows. Describe briefly a facebow used for complete denture.
 * **Short Notes:** Hinge axis; Arbitrary facebow; Parts of a facebow.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify maxillomandibular relations. Define facebow, give its types and parts, and describe the recording of the orientation jaw relation and its transfer to the articulator.
 * **Short Notes (5 Marks each):** (a) Arbitrary vs kinematic facebow; (b) Parts of a facebow; (c) Indications of facebow; (d) Earpiece vs facia type facebow.
 * **Brief Answers (2 Marks each):** (1) Where is the condylar point marked for a facia facebow? (2) What is the anterior reference point? (3) Within what distance does an arbitrary facebow locate the axis? (4) Define transverse horizontal axis; (5) At what settings is the articulator zeroed before mounting?
@@ -6622,7 +6629,7 @@ Draw a facebow on a profile face: U-frame, condylar rod on a point 13 mm in fron
 * **Long Essays:** (a) What is jaw relation? Classify jaw relations. Enumerate various methods of recording different jaw relations. Discuss in detail any one method of recording vertical jaw relation. (b) Define jaw relation. Mention the significance of physiological rest position. Discuss the effects of increased and decreased vertical jaw relation. (c) Mention the jaw relations to be transferred from patient to the articulator. Describe the methods to record vertical dimension of occlusion. (d) Define rest position of the mandible. Classify the methods of recording vertical relations for complete denture.
 * **Short Notes:** Physiological rest position; Vertical jaw relations; Niswonger’s method; Physiological methods of determining vertical dimension; Vertical jaw relation; Ill effects of altered vertical dimensions; Silverman’s speaking space; Freeway space; Significance of rest position of the mandible; Boos bimeter.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define vertical dimension of occlusion and rest. Describe the various methods of recording the vertical jaw relation and the effects of increased and decreased vertical dimension.
 * **Short Notes (5 Marks each):** (a) Freeway space; (b) Niswonger's method; (c) Closest speaking space; (d) Pre-extraction records; (e) Effects of decreased vertical dimension.
 * **Brief Answers (2 Marks each):** (1) Define physiologic rest position; (2) Normal freeway space? (3) What is the Willis guide? (4) What is the power point? (5) Distance from incisive papilla to lower incisors?
@@ -6774,7 +6781,7 @@ Old dentures in place, facial measurement taken; a guide only, because of ridge 
 | Stretching of facial muscles | Loss of lip fullness; obstruction of the **eustachian tube** opening (soft palate raised by the elevated tongue/mandible); loss of muscle tone; corners of the mouth turned down; thinning of the vermilion borders |
 | Increased volume (cubical space) of the oral cavity | Decreased volume of the oral cavity |
 
-[NOTE] The books differ on **cheek biting**: TPR lists it under **decreased** VD (flabby cheeks); TP2's table lists it under **increased** VD. Quote both with their source.
+[NOTE] The books differ on **cheek biting**: TPR lists it under **decreased** VD (flabby cheeks); TP2's table lists it under **increased** VD. **Answer: decreased VD**, where the cheeks collapse between the teeth.
 
 ### Final rule *(TPR p470)*
 There is no single method; all determinations are **tentative until the teeth are arranged**, and the vertical relation is reassessed at **try-in**.
@@ -6901,7 +6908,7 @@ Draw two profile faces with nose and chin dots: at rest (VDR) and in occlusion (
 * **Long Essays:** (a) Write the importance of centric relation in complete denture treatment. Write in brief the methods to record centric relation in complete dentures. (b) Define centric relation. Enumerate the various methods of recording centric jaw relation for a complete denture. Describe any one method in detail. Add a note on difficulties encountered while recording centric relation. (c) Define centric relation. Mention the various methods of recording centric relation. Describe in detail the extraoral method of gothic arch tracing.
 * **Short Notes:** Significance of centric relation; Needles–House chew-in technique; Nick and notch method; Centric relation and centric occlusion; Methods of retruding the mandible; Functional method of registering centric relation; Interocclusal check records.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define centric relation. Discuss its significance in complete dentures and describe the methods of recording it.
 * **Short Notes (5 Marks each):** (a) Methods of retruding the mandible; (b) Nick and notch method; (c) Interocclusal check record; (d) Functional (chew-in) methods.
 * **Brief Answers (2 Marks each):** (1) Differentiate CR and CO; (2) What is Dawson's bimanual palpation? (3) Requirements of a CR record; (4) Name three interocclusal recording materials; (5) What is a nick?
@@ -7095,7 +7102,7 @@ Used to **verify CR at try-in or insertion**, and to check occlusion of existing
 | **Patterson** (TPR p484-485; TP2 p165-166) | Wax rims (TP2: **modelling wax**); **trench / trough** along the lower rim filled with **equal parts (1:1) carborundum and plaster** | Functional movements generate **compensating curves** (lateral and anteroposterior) and reduce the height; at the right VD the patient retrudes and the rims are joined with **metal staples** | Retruded position at the end |
 | **Meyer** (TPR p485) | **Soft wax** | Generates the functional pathway and records CR | -- |
 
-[NOTE] TPR and TP2 differ on the Needle-House stylus positions (canine vs premolar) and on which point of the diamond marks CR (most anterior vs posterior-most); quote both.
+[NOTE] TPR and TP2 differ on the Needle-House stylus positions (canine vs premolar) and on which point of the diamond marks CR (most anterior vs posterior-most). **Answer: the most anterior point is CR**, because the upper stylus marks further back on the lower rim as the mandible protrudes.
 
 ### Common considerations (TP2) *(p164-165)*
 Tentative CR and VD are measured first; rims are reduced more than the tentative VD; the exact VDO is reached only when the patient closes on the rims and their attachments; bases must be very stable (a displaced base drives the mandible eccentric); unequal pressure causes error; good neuromuscular coordination needed.
@@ -7224,7 +7231,7 @@ Draw occlusal views of the maxillary rim (two V-notches in the molar region, a n
 * **Long Essays:** (a) Define centric relation. Enumerate the various methods of recording centric jaw relation for a complete denture. Describe any one method in detail. Add a note on difficulties encountered while recording centric relation. (b) Define centric relation. Mention the various methods of recording centric relation. Describe in detail the extraoral method of gothic arch tracing.
 * **Short Notes:** Christensen’s phenomenon; Gothic arch tracing.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the gothic arch tracing for recording centric relation: components, procedure, advantages, disadvantages, indications and errors. Add a note on eccentric records.
 * **Short Notes (5 Marks each):** (a) Central bearing device; (b) Intraoral vs extraoral tracers; (c) Protrusive record; (d) Pantograph.
 * **Brief Answers (2 Marks each):** (1) Who popularized the gothic arch tracing? (2) What does a double arrow point mean? (3) Hanau's formula; (4) How far forward is the protrusive record made? (5) Name an intraoral tracer.
@@ -7490,7 +7497,7 @@ Draw the arrow-point tracing with apex (CR), protrusive line and right and left 
 * **Long Essay:** Define and classify articulators. Add a note on the uses of an articulator.
 * **Short Notes:** Articulators and its uses; Arcon articulators; Requirements of articulators; Spherical theory; Bonwill theory; Conical theory.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define an articulator. Give its functions, requirements, advantages and limitations, and classify articulators in detail with examples.
 * **Short Notes (5 Marks each):** (a) Arcon and nonarcon articulators; (b) Requirements of an articulator; (c) Theories of occlusion used in articulator design; (d) Fully adjustable articulators.
 * **Brief Answers (2 Marks each):** (1) Define articulation; (2) What is the Bonwill triangle? (3) Who coined the term arcon? (4) Give two limitations of articulators; (5) What is a stereographic record?
@@ -7792,7 +7799,7 @@ Draw two side views of an articulator: in the arcon, the condylar ball sits on t
 * **Long Essay:** List the steps in the procedure for mounting upper and lower casts on mean value articulator.
 * **Short Notes:** Semi-adjustable articulators; Average movement articulators; Three point articulator.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the parts of a semi-adjustable articulator and the procedure of mounting casts and setting the condylar guidances on it.
 * **Short Notes (5 Marks each):** (a) Mean value articulator; (b) Zeroing of the articulator; (c) Setting the horizontal condylar guidance; (d) Incisal guide table and its programming.
 * **Brief Answers (2 Marks each):** (1) What is the intercondylar distance of a mean value articulator? (2) What is the midincisal pin for? (3) Why is the incisal pin of the Dentatus curved? (4) Define incisal guide table; (5) What is a centric stop?
@@ -8052,7 +8059,7 @@ Draw a side view of the mean value articulator: upper member, lower member, cond
 
 * **Long Essays:** (a) Classify various complete denture occlusions. Discuss in detail balanced occlusion. (b) Mention the importance of occlusion in complete dentures. Write in brief the factors governing balanced articulation. (c) Write about the maxillomandibular relations and concepts of occlusion for complete denture. [Ch 6]
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Compare natural and artificial occlusion. Describe the ideal requirements of complete denture occlusion and the concepts of occlusion.
 * **Short Notes (5 Marks each):** (a) Differences between natural and complete denture occlusion; (b) Sears' axioms; (c) Incisal, working and balancing units; (d) Neutrocentric concept of occlusion.
 * **Brief Answers (2 Marks each):** (1) Define occlusion; (2) What is lever balance? (3) What is group function? (4) Name the types of complete denture occlusion; (5) Why is the second molar not used for heavy chewing in dentures?
@@ -8248,7 +8255,7 @@ Draw the lower arch from above divided into the incisal unit (four incisors), th
 * **Long Essays:** (a) Classify various complete denture occlusions. Discuss in detail balanced occlusion. (b) What is balanced occlusion. How do you establish it while fabricating a complete denture. (c) Mention the importance of occlusion in complete dentures. Write in brief the factors governing balanced articulation. (d) Write about the maxillomandibular relations and concepts of occlusion for complete denture. [Ch 6]
 * **Short Notes:** Law of balanced occlusion; Advantages of balanced occlusion; Rationale of balanced occlusion; Balanced occlusion; Realeff [Ch 9].
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define balanced occlusion. Discuss its importance, types and the concepts proposed to attain it in complete dentures.
 * **Short Notes (5 Marks each):** (a) Enter bolus, exit balance; (b) Protrusive balance; (c) Trapozzano's triad and Boucher's concept; (d) Lott's laws of occlusion.
 * **Brief Answers (2 Marks each):** (1) Define balanced occlusion; (2) List Hanau's nine factors; (3) What is Levin's quad? (4) What is lever balance? (5) What is meant by realeff?
@@ -8495,7 +8502,7 @@ Draw three small sketches: centric (all posterior teeth in contact), lateral exc
 * **Long Essays:** (a) Define balanced occlusion. Explain in detail, the various factors of balanced occlusion. (b) Mention the importance of occlusion in complete dentures. Write in brief the factors governing balanced articulation. (c) Define balanced occlusion. Explain in detail, the importance of five cardinal factors while fabricating complete denture for an edentulous patient.
 * **Short Notes:** Law of balanced occlusion; Hanau’s quint; Compensating curves.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate and discuss the factors affecting balanced occlusion in complete dentures.
 * **Short Notes (5 Marks each):** (a) Hanau's quint; (b) Compensating curves; (c) Incisal guidance; (d) Curve of Spee, Wilson and Monson; (e) Pleasure curve.
 * **Brief Answers (2 Marks each):** (1) Write Thielman's formula; (2) Define compensating curve; (3) Which factor is not under the dentist's control? (4) Define cusp angle; (5) Define incisal guide angle.
@@ -8713,7 +8720,7 @@ Draw a see-saw: condylar and incisal guidance on one side, occlusal plane, cusp 
 - Define compensating curves. (Answer: The anteroposterior and lateral curvatures in the alignment of the occluding surfaces and incisal edges of the artificial teeth that are used to develop a balanced occlusion [TPR p580].)
 - Which curve gives protrusive balance? (Answer: The anteroposterior curve, or curve of Spee, described in 1890 [TPR p580].)
 - What is Monson's curve in relation to Spee and Wilson? (Answer: In three dimensions it combines both; sphere of 8 inch diameter centred at the glabella [TPR p582].)
-- How do the two books differ on Wilson's curve? (Answer: TPR convex downwards, for molars [p581]; TP2 convex upwards, same as anti-Monson [p215].)
+- Which way does Wilson's curve face? (Answer: Convex downwards, for the molars [TPR p581]; TP2 prints convex upwards, which is the anti-Monson curve [p215].)
 - What is the pleasure curve used for? (Answer: Arranging nonanatomic teeth in balance: premolars and first molar in reverse curve, second molar in Monson's curve [TPR p582-583].)
 - Why are mesiodistal cusps reduced? (Answer: They lock the occlusion and prevent repositioning as the base settles [TP2 p216].)
 - What cusps suit a deep bite? (Answer: High cuspal inclines, because separation in protrusion is greater [TP2 p216].)
@@ -8752,7 +8759,7 @@ Draw a see-saw: condylar and incisal guidance on one side, occlusal plane, cusp 
 * **Long Essay:** Classify various complete denture occlusions. Discuss in detail balanced occlusion.
 * **Short Notes:** Non balanced concept of occlusion; Monoplane occlusal scheme; Lingualized occlusion.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the types of complete denture occlusion. Add a note on the merits and demerits of balanced, monoplane and lingualized occlusion.
 * **Short Notes (5 Marks each):** (a) Monoplane occlusion; (b) Lingualized occlusion; (c) Concepts of nonbalanced occlusion; (d) Philip M. Jones scheme.
 * **Brief Answers (2 Marks each):** (1) Define monoplane occlusion; (2) What are balancing ramps? (3) What is MLI? (4) What is an occlusal pivot? (5) Overjet and overbite in monoplane occlusion?
@@ -8969,7 +8976,7 @@ Draw three coronal sections of an upper and lower first molar in centric: **bala
 * **Long Essay:** Discuss selection of teeth for a completely edentulous patient.
 * **Short Notes:** Leon William’s contribution to selection of teeth; Selection of anterior teeth for complete denture patient; Selection and arrangement of anterior teeth.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the selection of anterior teeth for a completely edentulous patient.
 * **Short Notes (5 Marks each):** (a) Anthropometric methods of selecting tooth size; (b) Anatomical landmarks used in anterior tooth selection; (c) Pre-extraction records; (d) Winkler's concept.
 * **Brief Answers (2 Marks each):** (1) State Berry's biometric index; (2) How much incisor shows at rest in a young woman? (3) State Pound's formula for length; (4) What is the neutral zone? (5) Which pre-extraction record is best for size?
@@ -9201,7 +9208,7 @@ Draw a front face with the bizygomatic width marked (divide by 16 for one inciso
 * **Long Essay:** Discuss selection of teeth for a completely edentulous patient.
 * **Short Notes:** Leon William’s contribution to selection of teeth; Selection of anterior teeth for complete denture patient; Colour of teeth in complete denture fabrication; Selection of teeth for geriatric patient; SPA factor in complete denture; Incorporation of SPA factor in selection and positioning of artificial teeth; Dentogenic concept.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the selection of form and colour of anterior teeth in complete dentures. Add a note on the dentogenic concept.
 * **Short Notes (5 Marks each):** (a) SPA factors; (b) Shade selection in the edentulous patient; (c) Leon Williams' classification; (d) Effect of age on teeth.
 * **Brief Answers (2 Marks each):** (1) Define colour; (2) Name the dimensions of colour; (3) What is the squint test? (4) Which tooth material suits a smoker? (5) Why are extracted teeth not used for shade?
@@ -9431,7 +9438,7 @@ Draw square, tapering and ovoid face outlines, each with the matching incisor be
 * **Long Essays:** (a) Discuss selection of teeth for a completely edentulous patient. (b) Describe in brief the various posterior tooth forms for denture.
 * **Short Notes:** Non-anatomic teeth; Non-anatomic posterior tooth form.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the selection of posterior teeth for complete dentures. Compare anatomic and nonanatomic teeth.
 * **Short Notes (5 Marks each):** (a) Buccolingual width of posterior teeth; (b) Nonanatomic teeth; (c) Semi-anatomic teeth; (d) Factors controlling posterior tooth form.
 * **Brief Answers (2 Marks each):** (1) Cusp angle of anatomic teeth; (2) Other names for cuspless teeth; (3) Why are teeth not set on the retromolar pad? (4) Cusp angle of anatoline teeth; (5) Name two indications for 0 deg teeth.
@@ -9554,7 +9561,7 @@ Also called modified cusp or low cusp teeth *(TP2 p200)*. Cusp angle **20 or 10 
 * **Advantages:** more stable lower denture, more vertical chewing stroke, more shear in the chewing stroke, more tongue room.
 * **Disadvantages:** less stable upper denture; no balance in excursions unless a pleasure curve is added.
 
-**The sources conflict on balance.** TPR says it is not possible with these teeth. TP2 p200 says cuspless teeth are easy to set in balanced occlusion, but TP2 p201 calls balance in excursions very difficult. In practice they need a compensating curve or ramp to be balanced.
+**Answer:** cuspless teeth balance only with a **compensating curve or ramp**. TPR says it is not possible with these teeth. TP2 p200 says cuspless teeth are easy to set in balanced occlusion, but TP2 p201 calls balance in excursions very difficult.
 
 
 #### 8. Errors in Posterior Selection: Effect & Correction
@@ -9655,7 +9662,7 @@ Draw a side view of the lower ridge from the canine to the ascending ramus with 
 * **Long Essay:** Describe in brief the various posterior tooth forms for denture.
 * **Short Note:** Hardy’s tooth form.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify the materials used for denture teeth. Compare acrylic resin and porcelain teeth and give the indications of each.
 * **Short Notes (5 Marks each):** (a) Resin versus porcelain teeth; (b) Historical development of posterior tooth forms; (c) Nonanatomic tooth designs; (d) Crossblade teeth.
 * **Brief Answers (2 Marks each):** (1) Define diatoric; (2) Expand IPN and VO; (3) How do porcelain teeth attach to the base? (4) Who designed channel teeth? (5) Give three indications for resin teeth.
@@ -9877,7 +9884,7 @@ Draw three teeth in a denture base: resin (chemical bond line), anterior porcela
 
 * **Short Notes:** Anatomical landmarks influencing teeth arrangement; Selection and arrangement of anterior teeth [Ch 9]; Incorporation of SPA factor in selection and positioning of artificial teeth [Ch 9].
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the factors that guide the arrangement of artificial teeth in complete dentures.
 * **Short Notes (5 Marks each):** (a) Anatomical landmarks in teeth arrangement; (b) Incisive papilla as a guide; (c) Dentogenic concept in arrangement; (d) Arch form and anterior teeth arrangement.
 * **Brief Answers (2 Marks each):** (1) What is the Pound line? (2) Distance from the incisive papilla to the central incisor? (3) Relation of the canine to the rugae? (4) What are the effects of a high occlusal plane? (5) What is a soft lateral?
@@ -10100,7 +10107,7 @@ Draw the maxillary cast from below: midline through the papilla, 8-10 mm to the 
 
 * **Short Notes:** Vertical and horizontal overlaps; Key of occlusion; Setting principles of upper anterior teeth; Setting principles of lower anterior teeth; Selection and arrangement of anterior teeth [Ch 9].
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the principles of arrangement of anterior and posterior teeth in a Class I ridge relation.
 * **Short Notes (5 Marks each):** (a) Arrangement of maxillary anterior teeth; (b) Keys of occlusion; (c) Arrangement of maxillary posterior teeth; (d) Overjet and overbite.
 * **Brief Answers (2 Marks each):** (1) Which cusp of the maxillary first molar touches the occlusal plane? (2) Angulation of the maxillary lateral incisor? (3) What is the molar key of occlusion? (4) Which mandibular tooth is set last? (5) What is a glass plate used for?
@@ -10332,7 +10339,7 @@ Draw the maxillary teeth from the side above a straight occlusal plane, marking 
 
 * **Long Essay:** What is balanced occlusion. How do you establish it while fabricating a complete denture. [Ch 8]
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss teeth arrangement in Class II and Class III ridge relations and the development of balanced occlusion.
 * **Short Notes (5 Marks each):** (a) Teeth arrangement in Class II ridge relation; (b) Teeth arrangement in Class III ridge relation; (c) Developing protrusive balance; (d) Lateral balance contacts.
 * **Brief Answers (2 Marks each):** (1) Overjet in Class II? (2) Which premolar is removed in Class III? (3) Which factors of balance can be altered? (4) What does the compensating curve counteract? (5) Which articulator is needed?
@@ -10503,7 +10510,7 @@ Draw three incisor pairs side by side for Class I (1-2 mm), Class II (5-6 mm) an
 
 * **Short Note:** Neutral zone.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define neutral zone. Describe the indications, the muscles involved and the clinical procedure of the neutral zone technique.
 * **Short Notes (5 Marks each):** (a) Neutral zone; (b) Muscles that influence mandibular denture stability; (c) Modiolus; (d) Recording the neutral zone.
 * **Brief Answers (2 Marks each):** (1) Define neutral zone; (2) Name four indications; (3) What is the modiolus? (4) Why is an index made? (5) What are the vertical projections for?
@@ -10682,7 +10689,7 @@ Draw a coronal section through the lower denture with the tongue on one side and
 
 * **Short Note:** Waxing and carving [Ch 12].
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Unlikely alone; usually part of teeth arrangement or try-in.
 * **Short Notes (5 Marks each):** (a) Wax-up of the trial denture; (b) Characterization of dentures.
 * **Brief Answers (2 Marks each):** (1) Define waxing up; (2) What is festooning? (3) How is stippling produced? (4) At what angle is the carver held? (5) Name four methods of characterization.
@@ -10842,7 +10849,7 @@ Draw a labial flange with teeth, marking the free gingiva, interdental depressio
 * **Long Essay:** Describe step-by-step procedures for try-in.
 * **Short Note:** Try-in.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define try-in. Describe in detail the evaluation of the trial dentures in a complete denture patient.
 * **Short Notes (5 Marks each):** (a) Evaluation of the mandibular trial denture; (b) Tests for retention of the maxillary trial denture; (c) Lack of tongue space; (d) Verification of the occlusal plane.
 * **Brief Answers (2 Marks each):** (1) Define trial denture; (2) How is stability tested? (3) How is lingual overextension told from lack of tongue space? (4) How is the posterior palatal seal checked? (5) What is linea alba buccalis?
@@ -10948,7 +10955,7 @@ The lower posterior teeth belong in the **neutral zone**. After inserting the de
 | **Linea alba buccalis** | Zone of hyperkeratinization at the level of occlusal interdigitation |
 | **Corners of the mouth** (extraoral) | Plane is kept lower, at the level of the corners |
 
-**Note:** TP2's arrangement chapter gives the junction of the **upper and middle thirds** of the pad *(TP2 p218)*, and TPR the **upper two-third** *(TPR p651)*. Quote the source with the answer.
+**Note:** TP2's arrangement chapter gives the junction of the **upper and middle thirds** of the pad *(TP2 p218)*, and TPR the **upper two-third** *(TPR p651)*. **Answer: two-thirds of the way up the pad**, which is what both describe.
 
 
 #### 6. Maxillary Trial Denture: Outline, Seal, Retention
@@ -11092,7 +11099,7 @@ Draw the maxillary denture from the side with three arrows: down at the incisors
 * **Long Essays:** (a) Define denture aesthetics. Give in detail the aesthetic requirements of complete denture. (b) Describe step-by-step procedures for try-in.
 * **Short Notes:** Phonetics in complete denture; Try-in.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** How will you verify jaw relations, occlusion, aesthetics and phonetics at the try-in stage of complete dentures?
 * **Short Notes (5 Marks each):** (a) Verification of centric relation at try-in; (b) Evenness of occlusal contact; (c) Aesthetic evaluation at try-in; (d) Phonetics at try-in; (e) Verification of vertical dimension.
 * **Brief Answers (2 Marks each):** (1) Three signs of an error in centric relation; (2) Use of a Mylar strip; (3) Position of the incisors in f and v; (4) Causes of uneven contact; (5) Why is patient approval needed?
@@ -11329,7 +11336,7 @@ Draw three sagittal sketches of the lips and incisors: **s** with the teeth just
 
 * **Short Note:** Waxing and carving.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the laboratory steps from the approved trial denture to the closed flask, including waxing, dearticulation, flasking and separating media.
 * **Short Notes (5 Marks each):** (a) Requirements of waxing; (b) Three-pour flasking technique; (c) Separating media; (d) Cold mould seal; (e) Festooning and stippling.
 * **Brief Answers (2 Marks each):** (1) Define flasking; (2) Name the parts of a flask; (3) Why is the trial denture sealed to the cast? (4) Composition of sodium alginate separating medium; (5) At what angle is the carver held?
@@ -11401,7 +11408,7 @@ Waxing develops the **polished surfaces**. These influence **retention, stabilit
 9. Festooning: **triangular markings** between the teeth. Root carving is less prominent for premolars and **least for molars**. Merge elevations and depressions.
 10. Stippling: periodontal brush or toothbrush on the attached gingival part, especially interdentally; less pronounced posteriorly. Flame to a gloss.
 
-**Discrepancy inside TPR:** the text gives 60 degrees for anterior teeth *(p746)*, but the caption of Fig 12.1D says 45 degrees anteriorly *(p753)*. The text agrees with TP2 *(TP2 p224)*.
+**Answer: 60 degrees.** The text gives 60 degrees for anterior teeth *(p746)*, but the caption of Fig 12.1D says 45 degrees anteriorly *(p753)*. The text agrees with TP2 *(TP2 p224)*.
 
 ### Palatal Surface *(TPR p753)*
 * Contour to accommodate the tongue, about **2.5 mm** thick. Excess thickness interferes with **speech**.
@@ -11617,7 +11624,7 @@ Draw a flask in section: base, body and lid. Show the cast and waxed denture wit
 
 * **Short Note:** Porosities in complete denture [Ch 14].
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the compression moulding technique from dewaxing to cooling of the flask.
 * **Short Notes (5 Marks each):** (a) Stages of polymerization of heat cure acrylic; (b) Trial closure; (c) Bench curing; (d) Curing cycles; (e) Dewaxing.
 * **Brief Answers (2 Marks each):** (1) Polymer-monomer ratio; (2) What are diatorics? (3) What is flash? (4) Boiling point of monomer; (5) Why is the flask cooled slowly?
@@ -11782,7 +11789,7 @@ TPR describes curing as the process by which the denture base materials are hard
 | **Too little monomer** | TPR p774 | Polymer to monomer 3:1 by volume |
 | **Too much monomer** | TP2 p233 | Same |
 
-* The books differ on monomer: TPR blames **too little**, TP2 **too much**. Quote both.
+* The books differ on monomer: TPR blames **too little**, TP2 **too much**. **Answer:** both cause porosity: too little gives granular porosity, too much gives shrinkage and gaseous porosity.
 * **Effects:** porosity concentrates stress and speeds up **crack growth** *(TPR p919)*. Surface irregularities and microporosities favour **microbial colonization** *(TP2 p249)*.
 * Extra (not in the source): **gaseous porosity** is typical of thick parts, where the heat of reaction boils the monomer; **contraction porosity** comes from too little dough or pressure.
 
@@ -11892,7 +11899,7 @@ Draw the stages as a row of boxes from sandy to stiff, with the dough box marked
 * **Long Essay:** Enumerate various postinsertion problems in complete denture wearers. Write in detail about their causes and management. Add a note on laboratory remounting. [Ch 14]
 * **Short Notes:** Remounting; Selective grinding.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define remounting. Describe laboratory remounting and the correction of occlusal errors by selective grinding.
 * **Short Notes (5 Marks each):** (a) Laboratory remounting; (b) BULL rule; (c) Correction of centric errors; (d) Working side errors; (e) Deflasking.
 * **Brief Answers (2 Marks each):** (1) Define selective grinding; (2) How does a processing error show on the articulator? (3) Expand BULL; (4) Why is a second colour of articulating paper used? (5) Types of remounting.
@@ -12102,7 +12109,7 @@ Draw pairs of molars in frontal section. For centric show a high palatal cusp wi
 
 * **Short Notes:** Abrasives and polishing agents for dental prosthesis; Finishing and polishing of resin prosthesis.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe how the processed denture is recovered from the cast, finished and polished.
 * **Short Notes (5 Marks each):** (a) Finishing of a complete denture; (b) Polishing of a complete denture; (c) Shell blaster.
 * **Brief Answers (2 Marks each):** (1) Define finishing; (2) Define polishing; (3) How is denture thickness checked? (4) Bur used for frenal relief; (5) Why is the denture stored in water?
@@ -12261,7 +12268,7 @@ Draw a flowchart: recover from the cast, remove flash, clean around the teeth, r
 
 * **Short Notes:** Pressure indicating paste; Phonetics in complete denture [Ch 11].
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the procedures carried out at the denture insertion appointment.
 * **Short Notes (5 Marks each):** (a) Pressure indicating paste; (b) Inspection of a processed denture; (c) Speech in complete dentures; (d) Frenal relief.
 * **Brief Answers (2 Marks each):** (1) What do brush streaks in PIP mean? (2) How is the posterior seal tested? (3) Why does the labial frenum need a deep notch? (4) When does f sound like v? (5) What is a palatograph?
@@ -12485,7 +12492,7 @@ Draw three patches of denture base side by side: bare pink with the paste wiped 
 
 * **Short Notes:** Remount cast; Realeff [Ch 9].
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the causes and correction of occlusal discrepancies at denture insertion. Add a note on clinical remounting.
 * **Short Notes (5 Marks each):** (a) Clinical remounting; (b) Remount cast; (c) Disadvantages of intraoral occlusal correction; (d) Occlusal indicator wax; (e) Realeff.
 * **Brief Answers (2 Marks each):** (1) Define remount cast; (2) Why place articulating paper bilaterally? (3) What is Realeff? (4) Two disadvantages of articulating paper; (5) How is the lower cast mounted in a clinical remount?
@@ -12688,7 +12695,7 @@ Draw an articulator with both dentures on remount casts. Label the facebow trans
 
 * **Short Notes:** Postinsertion instruction to the patients wearing dentures; Hygiene of complete denture; Denture cleansers.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the instructions given to a complete denture patient at insertion, including denture care and recall.
 * **Short Notes (5 Marks each):** (a) Instructions to a new denture wearer; (b) Denture cleansers; (c) Night wear of dentures; (d) Recall schedule.
 * **Brief Answers (2 Marks each):** (1) Which denture is inserted first and why? (2) Time needed to learn chewing; (3) Composition of a home-made cleanser; (4) Two situations in which night wear is allowed; (5) How is calculus removed from a denture?
@@ -12899,7 +12906,7 @@ Draw a circle with four stations: after meals rinse, night brush over water, ove
 - Creams last longer; powders are cleaner and act sooner (TPR p844).
 - A rising quantity of adhesive means that the patient needs professional help (TPR p844).
 - About 0.5 to 1.5 g is enough; the material swells by 50 to 150 per cent in water (TP2 p247).
-- The books differ on xerostomia: TPR lists it as an indication; TP2 also does, but contraindicates adhesives in medication-induced xerostomia (TPR p842; TP2 p247).
+- Xerostomia is an indication for adhesive, with saliva substitutes; TP2 warns against it when the dryness is caused by medicines (TPR p842; TP2 p247).
 
 > [!TIP]
 > **Clinical Pearl:** Ask how long a tube of adhesive lasts. A patient who needs more each month is telling you that the ridge or the denture has changed, and that is a reason to examine the fit, not to recommend a stronger product.
@@ -12916,7 +12923,7 @@ Draw a circle with four stations: after meals rinse, night brush over water, ove
 
 * **Short Note:** Denture adhesive.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss denture adhesives: composition, mechanism of action, indications, contraindications and method of use.
 * **Short Notes (5 Marks each):** (a) Denture adhesives; (b) Indications and contraindications of denture adhesives; (c) Powder and cream adhesives.
 * **Brief Answers (2 Marks each):** (1) Define denture adhesive; (2) Main ingredient of present adhesives; (3) Two contraindications; (4) Function of silicon dioxide; (5) What does an increasing need for adhesive suggest? (6) Four ADA requirements of a denture adhesive.
@@ -13181,7 +13188,7 @@ Draw the tissue surface of a maxillary denture with beads in the incisor, molar 
 * **Long Essay:** Enumerate various postinsertion problems in complete denture wearers. Write in detail about their causes and management. Add a note on laboratory remounting.
 * **Short Note:** Problems associated with complete denture use.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify postinsertion complaints in complete denture patients. Discuss the causes and management of a loose denture.
 * **Short Notes (5 Marks each):** (a) Lack of seal; (b) Xerostomia and complete dentures; (c) Increased displacing forces; (d) Support problems in complete dentures.
 * **Brief Answers (2 Marks each):** (1) Four symptoms of a loose denture; (2) Effect of an overextended posterior palatal seal; (3) How does trapped air break the seal? (4) Four drugs that cause xerostomia; (5) How is a unilateral undercut managed without trimming the denture?
@@ -13476,7 +13483,7 @@ Draw a coronal section of a ridge with a denture on it. On one side draw a borde
 * **Long Essay:** Enumerate various postinsertion problems in complete denture wearers. Write in detail about their causes and management. Add a note on laboratory remounting.
 * **Short Notes:** Problems associated with complete denture use; Speech problems.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** A patient returns with pain one week after complete denture insertion. Discuss the possible causes and their management.
 * **Short Notes (5 Marks each):** (a) Cheek, lip and tongue biting; (b) Gagging in denture patients; (c) Speech problems after denture insertion; (d) Clattering of dentures; (e) Poor appearance after insertion.
 * **Brief Answers (2 Marks each):** (1) Effect of a deep postdam; (2) Structure that strikes a thick distobuccal flange; (3) Two causes of cheek biting; (4) Why is taste altered? (5) Drug combination for gagging.
@@ -13712,7 +13719,7 @@ Draw a sagittal section through the lower anterior ridge with a denture on it. M
 
 * **Short Notes:** Tissue conditioners; Treatment of abused tissues.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss tissue conditioners: composition, uses, procedure and maintenance.
 * **Short Notes (5 Marks each):** (a) Tissue conditioners; (b) Composition and gelation of tissue conditioners; (c) Uses of tissue conditioners; (d) Management of abused tissues in a denture wearer.
 * **Brief Answers (2 Marks each):** (1) Composition of the liquid; (2) Two tissue changes that conditioners cannot treat; (3) How long does the patient close in centric? (4) How is the material cleaned? (5) Why must it be changed?
@@ -13929,7 +13936,7 @@ Draw a ridge in section with the mucosa, a denture base relieved by 1 mm, and th
 
 * **Short Notes:** Resilient liners; Soft liners.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss soft liners in complete dentures: definition, requirements, types, indications and limitations.
 * **Short Notes (5 Marks each):** (a) Resilient liners; (b) Requirements of a soft liner; (c) Limitations of permanent soft liners.
 * **Brief Answers (2 Marks each):** (1) Define resilient liner; (2) Minimum thickness; (3) Two categories of materials; (4) Name one silicone liner; (5) Why is it not used in the upper denture?
@@ -14069,7 +14076,7 @@ Draw a sharp lower ridge in section with a hard denture base, a soft layer 1.5-2
 
 * **Short Notes:** Indications for relining and rebasing; Relining and rebasing.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define relining and rebasing. Discuss the indications, contraindications and preparatory procedures.
 * **Short Notes (5 Marks each):** (a) Relining versus rebasing; (b) Contraindications of relining; (c) Tissue changes under complete dentures; (d) Preparation of dentures for relining.
 * **Brief Answers (2 Marks each):** (1) Define reline; (2) Define rebase; (3) When is an immediate denture relined? (4) How long are dentures left out before the impression? (5) Two disadvantages of relining.
@@ -14318,7 +14325,7 @@ Draw two sections of the same denture on a resorbed ridge. In the first, the old
 
 * **Short Note:** Relining and rebasing.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the impression techniques for relining a complete denture, with their advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Functional reline technique; (b) Open-mouth reline technique; (c) Closed-mouth techniques; (d) Chairside relining.
 * **Brief Answers (2 Marks each):** (1) Who proposed the open-mouth technique? (2) Purpose of tissue stops; (3) How is hydrostatic pressure reduced? (4) Wax used in technique B; (5) Two disadvantages of chairside relining.
@@ -14551,7 +14558,7 @@ Draw the palatal view of an upper denture with an outlined palatal window, holes
 
 * **Short Notes:** Relining and rebasing; Reline jig.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the laboratory procedures for relining and rebasing complete dentures.
 * **Short Notes (5 Marks each):** (a) Hooper's duplicator (TP2 calls it a favourite university short note); (b) Jig method; (c) Flask method of relining; (d) Articulator method.
 * **Brief Answers (2 Marks each):** (1) Define jig; (2) Depth of the tooth index; (3) Difference between Hooper's duplicator and the Jectron jig; (4) How much base is left in rebasing? (5) Two causes of occlusal error after relining.
@@ -14762,7 +14769,7 @@ Draw a jig with an upper and a lower member joined by pillars. On the upper memb
 
 * **Short Note:** Causes of midline fracture of maxillary denture [Ch 14].
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the causes of fracture of complete dentures and describe the repair of a midline fracture.
 * **Short Notes (5 Marks each):** (a) Midline fracture of the maxillary denture; (b) Repair of a fractured denture base; (c) Replacement of a debonded tooth; (d) Causes of tooth debonding.
 * **Brief Answers (2 Marks each):** (1) Most common cause of denture fracture; (2) Why are dovetails cut? (3) Curing time for a repair; (4) Role of a high labial frenum; (5) Two ways to prevent midline fracture.
@@ -14958,7 +14965,7 @@ Draw an upper denture from the palatal side with a midline fracture line. Cut gr
 
 * **Short Notes:** Single complete dentures; Mouth preparation for single complete dentures.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define a single complete denture. Discuss its indications, its problems and the methods of correcting the occlusal plane of the opposing natural teeth.
 * **Short Notes (5 Marks each):** (a) Occlusal plane correction for a single complete denture; (b) Indications for a single complete denture; (c) Yurkstas and Bruce techniques; (d) Boucher's technique of occlusal modification.
 * **Brief Answers (2 Marks each):** (1) Define single complete denture; (2) Which natural teeth are retained the longest? (3) Shape of the Yurkstas template; (4) Why are porcelain teeth used in Boucher's technique? (5) Three adverse changes in the denture foundation.
@@ -15185,7 +15192,7 @@ Draw a row of lower natural teeth with one supraerupted premolar above the line 
 
 * **Short Note:** Single complete dentures.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the selection of teeth and the methods of achieving balanced occlusion in a single complete denture.
 * **Short Notes (5 Marks each):** (a) Functional chew-in technique; (b) Tooth materials to oppose natural teeth; (c) Acrylic resin teeth with amalgam stops; (d) Mandibular single complete denture; (e) Fracture of a single complete denture.
 * **Brief Answers (2 Marks each):** (1) Who described the first chew-in technique? (2) Best material to oppose natural teeth; (3) What is IPN resin? (4) Vig's modification; (5) When is articulator equilibration preferred?
@@ -15429,7 +15436,7 @@ Draw a maxillary rim in coronal section over a lower molar. Show the narrow comp
 
 * **Short Note:** Combination syndrome.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define combination syndrome. Discuss its features, pathogenesis, treatment planning and prevention.
 * **Short Notes (5 Marks each):** (a) Features of combination syndrome; (b) Pathogenesis of combination syndrome; (c) Prevention of combination syndrome; (d) Kelly's syndrome.
 * **Brief Answers (2 Marks each):** (1) Who described it and when? (2) Give its synonym; (3) What did Saunders et al. add? (4) Where is the fulcrum of rotation? (5) How far is the lower base extended?
@@ -15644,7 +15651,7 @@ Draw a lateral view: a maxillary complete denture over natural lower incisors an
 * **Long Essay:** Describe in detail the indications, contraindications and steps involved in fabrication of immediate dentures.
 * **Short Notes:** Immediate denture; Advantages and disadvantages of immediate denture.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify immediate dentures. Discuss their advantages, disadvantages, indications and contraindications.
 * **Short Notes (5 Marks each):** (a) Advantages of immediate dentures; (b) Conventional versus interim immediate denture; (c) Contraindications of immediate dentures; (d) Interim denture.
 * **Brief Answers (2 Marks each):** (1) Define immediate denture; (2) Define interim denture; (3) Why is it called a splint? (4) Why is no anterior try-in possible? (5) Which type is relined and which is replaced?
@@ -15715,7 +15722,7 @@ It is **more challenging** than a conventional denture, because a try-in cannot 
 | **Anterior undercut** | Common when only anterior teeth remain; may give an inaccurate impression *(TPR p967)* |
 | **Speech and mastication** | Temporary impairment *(TPR p967; TP2 p278)* |
 
-**A contradiction inside TP2:** it lists an **easy** centric jaw relation record as an advantage *(TP2 p277)*, and then says that centric relation and centric occlusion are **difficult** to record because of the different positions of the teeth *(TP2 p278)*. TPR supports the second statement *(TPR p966)*.
+**Answer: the centric record is difficult** when natural teeth remain. TP2 lists an **easy** centric jaw relation record as an advantage *(TP2 p277)*, and then says that centric relation and centric occlusion are **difficult** to record because of the different positions of the teeth *(TP2 p278)*. TPR supports the second statement *(TPR p966)*.
 
 
 #### 6. Indications & Contraindications
@@ -15833,7 +15840,7 @@ Draw two horizontal timelines. Conventional: extract posterior teeth, heal 6-8 w
 * **Long Essay:** Describe in detail the indications, contraindications and steps involved in fabrication of immediate dentures.
 * **Short Note:** Immediate denture.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical and laboratory procedure for a conventional immediate complete denture.
 * **Short Notes (5 Marks each):** (a) Impression techniques for immediate dentures; (b) Dual impression technique; (c) Trimming of the cast for an immediate denture; (d) Arrangement of anterior teeth in an immediate denture.
 * **Brief Answers (2 Marks each):** (1) Spacer thickness over the teeth; (2) Position of the three stops; (3) Why are alternate teeth removed? (4) Why acrylic teeth? (5) What can be verified at the try-in?
@@ -16062,7 +16069,7 @@ Draw six small sections of the anterior ridge with a socket. Show the tooth cut 
 * **Long Essay:** Describe in detail the indications, contraindications and steps involved in fabrication of immediate dentures.
 * **Short Notes:** Surgical template for immediate dentures; Follow up care for immediate dentures; Instructions following insertion of immediate denture.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the insertion of an immediate denture and the postinsertion care.
 * **Short Notes (5 Marks each):** (a) Surgical guide for immediate dentures; (b) Instructions to a patient with an immediate denture; (c) Recall schedule for immediate dentures; (d) Relining of an immediate denture.
 * **Brief Answers (2 Marks each):** (1) Why is the denture not removed for 24 hours? (2) What does blanching under the guide mean? (3) How long is night wear advised? (4) When is complete healing expected? (5) Which technique is used for the definitive reline?
@@ -16217,7 +16224,7 @@ Draw a ridge in section with a clear guide over it and one blanched area labelle
 
 * **Short Note:** Interim immediate dentures.
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 * **Long Essay (15 Marks):** Define an interim immediate denture. Discuss its advantages and describe the procedure.
 * **Short Notes (5 Marks each):** (a) Interim immediate denture; (b) Two-cast technique; (c) Processing of an interim immediate denture; (d) Advantages of an interim denture.
 * **Brief Answers (2 Marks each):** (1) Why is wax poured into the impression? (2) Use of the second cast; (3) Why are the denture teeth removed from the mould? (4) When are new dentures made? (5) What is the sprinkle-on method used for?
@@ -16388,7 +16395,7 @@ Draw an impression with wax filling the tooth spaces and stone above it. Beside 
 
 #### 1. Likely Exam Questions & Core Definitions
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 
 * **Long Essay (15 Marks):** Define removable partial denture. Classify removable partial dentures and describe the types of temporary partial dentures.
 * **Short Notes (5 Marks each):** (a) Temporary removable partial dentures; (b) Acrylic versus cast partial dentures; (c) Distal extension partial denture; (d) Retention, support and stability.
@@ -16498,7 +16505,7 @@ A treatment denture may also be used after surgery to **protect a surgical site*
 
 > **Model:** "It is the reproduction for demonstration or display purposes, accuracy is not implied." *(TPR Reference, p1007)*
 
-**The books differ on abutment:** TP2 includes the **implant**; TPR's wording does not. A fixed partial denture is **cemented** over the abutments, while an RPD is attached by the **clasp assembly** (direct retainers) *(TPR p1006)*.
+**Answer: a tooth, root or implant can be an abutment.** TP2 includes the **implant**; TPR's wording does not. A fixed partial denture is **cemented** over the abutments, while an RPD is attached by the **clasp assembly** (direct retainers) *(TPR p1006)*.
 
 ### Jaw Relation Terms Repeated in TP2 *(p287)*
 > **Centric relation:** "It is the most posterior relation of mandible to the maxilla at the established vertical dimension from which lateral movements could be made." *(TP2 Reference, p287)*
@@ -16614,7 +16621,7 @@ Draw a tree: RPD divides into acrylic (without clasps, with wrought wire clasps)
 
 * **Short Note:** Indications of removable partial dentures.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the indications and contraindications of removable partial dentures. When is an RPD preferred to a fixed partial denture?
 * **Short Notes (5 Marks each):** (a) Intraoral factors indicating an RPD; (b) Contraindications of RPD; (c) Ante's law and its bearing on the choice of prosthesis.
@@ -16818,7 +16825,7 @@ Draw two boxes headed Extraoral (age, sex, health, occupation, desires, time) an
 
 * **Short Note:** Steps in the fabrication of a cast removable partial denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Enumerate and describe the clinical and laboratory steps in the fabrication of a clasp-retained cast partial denture.
 * **Short Notes (5 Marks each):** (a) Refractory cast; (b) Diagnostic casts for RPD; (c) Mouth preparation for RPD; (d) Framework try-in.
@@ -16882,7 +16889,7 @@ The stages resemble a complete denture, with a few additional procedures *(TP2 p
 7. **Duplication of the master cast:** **reversible hydrocolloid** (agar), the material of choice.
 8. **Refractory cast:** usually an **investment material**, which withstands the high heat of casting.
 
-**The books differ on the secondary impression:**
+**The secondary impression: alginate in a stock or custom tray for a tooth-borne case; a custom tray functional impression for a distal extension.**
 
 | Point | TPR *(p1014)* | TP2 *(p309)* |
 | :--- | :--- | :--- |
@@ -17015,7 +17022,7 @@ Draw a flowchart with two colours: clinical steps (examination, mouth preparatio
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted -- No Past University Papers in Workspace)
+### Likely Questions (Predicted -- No Past University Papers Available)
 
 * **Long Essay (15 Marks):** Enumerate the component parts of a cast removable partial denture and give the function of each.
 * **Short Notes (5 Marks each):** (a) Functions of the components of an RPD; (b) Types of minor connector; (c) Rest and rest seat.
@@ -17193,7 +17200,7 @@ Draw an upper arch with a free-end space on one side. Label: major connector, mi
 * **Long Essay:** Discuss in detail the sequelae of tooth loss or partial edentulism.
 * **Short Note:** Classify supraerupted teeth (see the next topic).
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Effect of tooth loss on speech; (b) Loss of masticatory efficiency; (c) Loss of vertical dimension after loss of posterior teeth; (d) Mandibular deviation.
 * **Brief Answers (2 Marks each):** (1) Define edentulism; (2) Which sounds are affected by anterior tooth loss? (3) What is masticatory efficiency? (4) What is combination syndrome? (5) Why is the ridge uneven in a partially edentulous arch?
@@ -17387,7 +17394,7 @@ Draw a side view of both arches with a lower first molar missing. Show the secon
 
 * **Short Note:** Classify supraerupted teeth.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Tipped molars and their effect on RPD design; (b) Management of supraerupted teeth.
 * **Brief Answers (2 Marks each):** (1) Direction of tilt of upper and lower molars; (2) What is Class IV(E)? (3) What is Class IV(O)? (4) What is enameloplasty used for? (5) Which major connector is obstructed by a tipped lower molar?
@@ -17548,7 +17555,7 @@ Draw four upper molars against a line for the occlusal plane, each lower than th
 * **Long Essay:** Explain the modes of classification of removable partial denture with diagram. Discuss the importance of such classification.
 * **Short Notes:** Kennedy's classification; Need for classification of partial edentulous system; Demerits of Kennedy's classification. (Applegate's rules, the Applegate-Kennedy classification and the ACP classification are in the next topics.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Year and author of the most used classification; (2) Which Kennedy class is most common? (3) Which class has no modification? (4) Two requirements of a classification; (5) Which Kennedy class is fully tooth supported?
 
@@ -17743,7 +17750,7 @@ Draw four horseshoe arches. Shade both posterior ends (Class I), one posterior e
 
 * **Short Notes:** Applegate's rules for Kennedy's classification; Applegate-Kennedy classification.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe Kennedy's classification with Applegate's rules and modifications. Add a note on its merits and demerits.
 * **Short Notes (5 Marks each):** (a) Modification spaces; (b) Class V and Class VI; (c) Swenson's classification.
@@ -17954,7 +17961,7 @@ Draw arches for: Class I mod 1 (both ends and the front), Class II mod 1, Class 
 
 * **Long Essay:** Explain the modes of classification of removable partial denture with diagram. (This topic supplies the systems based on support.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Bailyn's classification; (b) Neurohr's classification; (c) Beckett's classification; (d) Godfrey's classification.
 * **Brief Answers (2 Marks each):** (1) What does Bailyn's P II mean? (2) Year of Bailyn's system; (3) Four factors of Beckett; (4) Godfrey's Class D; (5) Why is Neurohr's system unpopular?
@@ -18134,7 +18141,7 @@ Draw three arches: P I (short bounded space), P II (free end), P III (long bound
 - Skinner stated that 131,072 combinations are possible (TPR p1105; TP2 p301).
 - Skinner's Class III, all abutments anterior to the base, makes up about 72 per cent (TPR p1106).
 - Austin and Lidge (1957) stated 65,000 combinations (TP2 p302).
-- The books differ on the year of Skinner's system: 1957 in TPR, 1959 in TP2 (TPR p1105; TP2 p301).
+- Skinner's system: 1959 (TP2 p301), the year of his paper (extra); TPR prints 1957 (p1105).
 
 > [!TIP]
 > **Clinical Pearl:** Skinner's largest group has all abutments in front of the denture base. In Kennedy's words these are the free-end cases, Classes I and II, so the two systems agree that free-end arches are the commonest.
@@ -18151,7 +18158,7 @@ Draw three arches: P I (short bounded space), P II (free end), P III (long bound
 
 * **Long Essay:** Explain the modes of classification of removable partial denture with diagram. (This topic supplies the systems based on position.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Cummer's classification; (b) Mauk's classification; (c) Skinner's classification; (d) Friedman's ABC classification.
 * **Brief Answers (2 Marks each):** (1) First recognised classification; (2) Number of possible combinations by Skinner; (3) What is C in Friedman's system? (4) What is Mauk's Class VI? (5) Diagonal versus diametric.
@@ -18343,7 +18350,7 @@ Draw four arches for Cummer and join the retainers with a line: diagonal, diamet
 
 * **Short Note:** ACP classification.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the ACP classification of partial edentulism and compare it with Kennedy's classification.
 * **Brief Answers (2 Marks each):** (1) Year of the ACP classification; (2) Four diagnostic criteria; (3) Residual bone height in Class III; (4) Which class changes the vertical dimension? (5) Type of maxilla in Class IV.
@@ -18522,7 +18529,7 @@ Draw four mandibular bars of falling height labelled 21, 16-20, 11-15 and 10 mm.
 * **Long Essays:** (a) What is a major connector? Describe the different types of maxillary and mandibular major connectors. (b) Write the components of removable partial dentures and discuss major connectors. (c) Discuss the requirement of major connectors, explain the indication, contraindication, advantages, disadvantages and design features of mandibular major connectors.
 * **Short Note:** Requirements of major connector.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define major connector; (2) What is beading? (3) Minimum distance from the gingival margin in each jaw; (4) Why must a major connector be rigid? (5) Blatterfein's five steps.
 
@@ -18741,7 +18748,7 @@ Draw four small figures: the 6 mm clearance on the palate, a mandibular section 
 
 * **Long Essays:** (a) Enumerate the various component of a removable partial denture and discuss in detail about maxillary major connectors. (b) What is a major connector? Describe the different types of maxillary and mandibular major connectors.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Palatal strap; (b) Horseshoe connector; (c) Complete palate.
 * **Brief Answers (2 Marks each):** (1) Name the maxillary major connectors; (2) Most versatile maxillary connector; (3) Minimum width of a palatal strap; (4) Connector for a large inoperable torus; (5) Why is a horseshoe not used in a distal extension?
@@ -19059,7 +19066,7 @@ Draw the same upper arch several times and shade the metal: a thin bar, a wide s
 * **Long Essays:** (a) Define major connectors in removable partial denture. Discuss with diagrams different mandibular major connectors. (b) Discuss the requirement of major connectors, explain the indication, contraindication, advantages, disadvantages and design features of mandibular major connectors.
 * **Short Notes:** Kennedy's bar; Linguoplate; Lingual bar; Selection of mandibular major connector.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Space needed for a lingual bar; (2) Step-back design; (3) Size of the upper bar of a Kennedy bar; (4) Two indications for a labial bar; (5) Shape of a sublingual bar.
 
@@ -19326,7 +19333,7 @@ Draw the same lower incisor and lingual tissue in section six times and add the 
 * **Long Essay:** Write an essay on minor connector.
 * **Short Notes:** Form and location of minor connector; Minor connector.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Finish lines; (b) Latticework versus meshwork.
 * **Brief Answers (2 Marks each):** (1) Define minor connector; (2) What is a tissue stop? (3) Which minor connector is flexible? (4) Which attachment cannot be relined? (5) Define finish line.
@@ -19590,7 +19597,7 @@ Draw four figures: a latticework over a ridge with a tissue stop, a mesh, a sect
 * **Long Essay:** Classify 'rests' in removable partial denture. Describe the function and topography of occlusal rest, illustrating with diagram the occlusal rest seat.
 * **Short Notes:** Functions of occlusal rest; Rest and rest seat; Occlusal rest.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define rest and rest seat; (2) Primary and secondary rests; (3) Dimensions of an occlusal rest seat; (4) Why less than 90 degrees? (5) Can a rest seat be cut in amalgam?
 
@@ -19800,7 +19807,7 @@ Draw the occlusal view of a premolar or molar with a rounded triangular seat and
 
 * **Short Notes:** Canine rests; Rest and rest seat.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Cingulum rest; (b) Incisal rest.
 * **Brief Answers (2 Marks each):** (1) Why is a lingual rest preferred to an incisal rest? (2) Dimensions of an incisal rest seat; (3) Which canine suits a cingulum rest? (4) Which angle of the tooth is used with a bar clasp? (5) When are rests put on incisors?
@@ -19998,7 +20005,7 @@ Draw a canine from the lingual side with an inverted V above the cingulum, a pro
 * **Long Essays:** (a) Define a clasp. Describe the parts of clasps. Illustrate with diagram about the various configurations of clasps and their relevance to survey lines. (b) Write the components of cast partial denture and write in detail about direct retainers. (c) Define and classify direct retainers. List the differences between occlusal approaching and gingival approaching clasps. Explain in detail combination clasps.
 * **Short Notes:** Clasp assembly; Reciprocal arm; Compare retentive and reciprocal arm in removable partial dentures; Direct retainers.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define direct retainer; (2) Define clasp assembly; (3) What is the height of contour? (4) State Prothero's cone theory; (5) Functions of the reciprocal arm.
 
@@ -20046,7 +20053,7 @@ Draw a canine from the lingual side with an inverted V above the cingulum, a pro
 | **Extracoronal (clasps)** | **Manufactured** retainers (Dalbo); **custom-made** retainers: occlusally approaching (circumferential, or Aker's) and gingivally approaching (bar, or Roach's) |
 | **Intracoronal (attachments)** | Internal, external, stud, bar and special attachments |
 
-**Where the books differ:** TPR puts prefabricated external attachments in the **extracoronal** group. TP2 lists external, stud and bar attachments under **intracoronal**, although it also names Dalbo as an extracoronal manufactured retainer.
+**Answer:** external, stud and bar attachments are **extracoronal**. TPR puts prefabricated external attachments in the **extracoronal** group. TP2 lists external, stud and bar attachments under **intracoronal**, although it also names Dalbo as an extracoronal manufactured retainer.
 
 A denture held by clasps is a **clasp retained partial denture**. This separates it from an **attachment retained partial denture** *(TPR p1209)*. The clasp is the **most commonly used** extracoronal direct retainer.
 
@@ -20281,7 +20288,7 @@ Draw an occlusal view of a clasp with its rest, retentive arm (terminal, shoulde
 * **Long Essay:** Define, classify and describe the commonly used clasps in RPD. *(Use this topic for the requirements.)*
 * **Short Notes:** Direct retainers; Cast clasp vs wrought clasp.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Functional requirements of a clasp; (b) Factors affecting the retention of a clasp; (c) Reciprocation and encirclement.
 * **Brief Answers (2 Marks each):** (1) Define passivity; (2) Undercut for a chrome alloy clasp; (3) Angle of gingival convergence; (4) Broken contact; (5) Why is a round clasp more flexible?
@@ -20536,7 +20543,7 @@ Draw a tooth in proximal view with the height of contour, the vertical plane, th
 * **Long Essays:** (a) Write in detail about various modifications of circumferential clasps and add a note on intracoronal direct retainers. (b) Define, classify and describe the commonly used clasps in RPD.
 * **Short Notes:** Embrasure clasps; Rules for using ring clasp; Akers' clasp with diagram; Occlusally approaching clasp.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Why is a simple circlet not used in a distal extension? (2) Indication for a ring clasp; (3) Two disadvantages of a reverse circlet; (4) What is an onlay clasp? (5) Name the types of cast circumferential clasps.
 
@@ -20823,7 +20830,7 @@ Draw the simple circlet, reverse circlet, embrasure, ring and hairpin clasps as 
 * **Long Essay:** Define and classify direct retainers. List the differences between occlusal approaching and gingival approaching clasps. Explain in detail combination clasps.
 * **Short Notes:** Bar clasp/gingivally approaching clasp; Combination clasps; I-bar clasps; Types of bar clasps; Occlusally approaching clasp.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define combination clasp; (2) Contraindications of a bar clasp; (3) What is clasping for convenience? (4) When is a Y clasp used? (5) Push and pull type retention.
 
@@ -20866,7 +20873,7 @@ TP2 adds use on **maxillary canines and premolars** for aesthetics, and in **dee
 2. Easily **distorted** by careless handling. TP2: also breaks easily.
 3. Poor **horizontal stabilization**.
 
-**Source conflict:** TP2 *(p382)* says a cast circumferential clasp cannot be used when the undercut is **adjacent** to the edentulous space, and uses a combination clasp there. TPR says the combination clasp is for the **mesiobuccal** undercut, which is **away** from a distal space. TP2 agrees with TPR elsewhere: only a round clasp can engage an undercut away from the base *(p377)*, and a cast clasp must never engage the mesiobuccal undercut of a distal extension abutment *(p379)*. Answer **mesiobuccal**.
+**Answer: the mesiobuccal undercut.** TP2 *(p382)* says a cast circumferential clasp cannot be used when the undercut is **adjacent** to the edentulous space, and uses a combination clasp there. TPR says the combination clasp is for the **mesiobuccal** undercut, which is **away** from a distal space. TP2 agrees with TPR elsewhere: only a round clasp can engage an undercut away from the base *(p377)*, and a cast clasp must never engage the mesiobuccal undercut of a distal extension abutment *(p379)*.
 
 
 #### 3. Bar Clasp: Form & Retention
@@ -21105,7 +21112,7 @@ Draw the T, modified T, Y and I clasps on a buccal view with the approach arm cr
 
 * **Long Essay:** Write in detail about various modifications of circumferential clasps and add a note on intracoronal direct retainers.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Precision attachments; (b) Contraindications of intracoronal retainers; (c) Stud attachments.
 * **Brief Answers (2 Marks each):** (1) Matrix and patrix; (2) Who developed the internal attachment? (3) Two examples of internal attachments; (4) Zest anchor; (5) Dolder and Hader are examples of what?
@@ -21350,7 +21357,7 @@ Draw the slot (matrix) in the proximal surface of an abutment crown and the matc
 
 * **Short Notes:** Role of indirect retainers and types used; Indirect retainer.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define indirect retainer. Discuss its principle, the factors that influence its effectiveness, its functions and types.
 * **Brief Answers (2 Marks each):** (1) Define fulcrum line; (2) Position in Class I; (3) What is a lug seat? (4) How does an indirect retainer show the need for relining? (5) Rugae support.
@@ -21478,7 +21485,7 @@ In a distal extension denture, an occlusal rest placed in front is the second su
 ### Continuous bar retainer and linguoplate *(TPR p1267-1268; TP2 p395)*
 
 * The **terminal rests** at each end are the indirect retainers. The connector itself is not, because it lies on **unprepared lingual inclines**.
-* **Height in a distal extension:** TPR says **never above the middle third** of the anterior teeth, to avoid orthodontic movement. TP2's text says **just above the middle third**, for the same reason, and its Fig 18.217 says **more than two-thirds** of the tooth surface. The books conflict. TPR's limit is the safer answer, and matches the aim both books give.
+* **Height in a distal extension:** TPR says **never above the middle third** of the anterior teeth, to avoid orthodontic movement. TP2's text says **just above the middle third**, for the same reason, and its Fig 18.217 says **more than two-thirds** of the tooth surface. **Answer: not above the middle third**, which meets the aim both books give.
 
 ### Modification areas *(TPR p1268-1269; TP2 p395-396)*
 
@@ -21615,7 +21622,7 @@ Draw the beam in three steps: no retainer, direct retainer only, and direct with
 
 * **Short Note:** Types of dentures bases for removable partial dentures.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Ideal requirements of a denture base; (b) Metal denture base.
 * **Brief Answers (2 Marks each):** (1) Define denture base; (2) Functions of the denture base; (3) Why acrylic for a distal extension? (4) Two disadvantages of a metal base; (5) Least thickness of acrylic.
@@ -21715,7 +21722,7 @@ Classified by the **material that contacts the tissue** *(TPR p1271)*.
 4. **Less aesthetic.**
 5. Cannot support the lips and cheeks or replace lost bone *(TPR)*.
 
-**The books conflict on two points.** TP2 lists **restoration of facial contours** as an advantage of the metal base. TPR says it **cannot** support lips and cheeks. TP2 also gives **thinner metal bases** for severe ridge resorption, while TPR says metal cannot make up for lost bone.
+**Answers: metal bases cannot restore facial contour, and severe resorption needs acrylic.** TP2 lists **restoration of facial contours** as an advantage of the metal base. TPR says it **cannot** support lips and cheeks. TP2 also gives **thinner metal bases** for severe ridge resorption, while TPR says metal cannot make up for lost bone.
 
 
 #### 6. Acrylic vs Metal, and Errors
@@ -21820,7 +21827,7 @@ Draw three ridge sections: acrylic only, acrylic locked round a metal lattice, a
 
 * **Short Notes:** Artificial teeth for removable partial dentures; Tube teeth.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** (a) Reinforced acrylic pontics; (b) Facings; (c) Metal pontics.
 * **Brief Answers (2 Marks each):** (1) Define tube teeth; (2) What are diatoric holes? (3) When are porcelain teeth used? (4) Expand RAP; (5) Metal pontic with acrylic window.
@@ -21887,7 +21894,7 @@ The acrylic base itself is held to the metal connector by **nail heads, diagonal
 3. Difficult for **single tooth** replacement.
 4. Needs **bulk** for strength *(TP2)*.
 
-**Conflict inside TP2** *(p398)*: under "Acrylic teeth" it says they **cannot be rebased**; under "Plastic teeth" it says they are **easy to reline**. It also says they need bulk, and that they are strong in small dimensions. TPR supports relining, since the acrylic base that carries them can be relined *(p1272)*.
+**Answer: acrylic teeth on an acrylic base can be relined.** In TP2 *(p398)*, under "Acrylic teeth" it says they **cannot be rebased**; under "Plastic teeth" it says they are **easy to reline**. It also says they need bulk, and that they are strong in small dimensions. TPR supports relining, since the acrylic base that carries them can be relined *(p1272)*.
 
 
 #### 4. Facings
@@ -22126,7 +22133,7 @@ Draw five labelled sections: denture tooth on acrylic, facing on a metal backing
 * **Long Essay:** Discuss diagnosis and treatment planning for cast removable partial dentures.
 * **Short Note:** Treatment planning of removable partial denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes:** Systemic diseases that affect partial denture treatment; Evaluation of abutment teeth; Radiographic examination.
 * **Brief Answers (2 Marks each):** (1) Why should partial denture materials be radiopaque in an epileptic patient? (2) Define clinical diagnosis and derived diagnosis; (3) Two drugs that affect prosthodontic treatment; (4) Objectives of radiographs; (5) Signs of trauma from occlusion.
@@ -22438,7 +22445,7 @@ Draw a flowchart: history (general, medical, dental), then examination (prelimin
 
 **From the textbook's question bank** (TPR p3154-3155; not a past university paper): this topic is part of the long essay "Discuss diagnosis and treatment planning for cast removable partial dentures".
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay:** Describe how diagnostic impressions and diagnostic casts are made for a partially edentulous patient. Add a note on the uses of a diagnostic cast.
 * **Short Notes:** Uses of diagnostic casts; Composition of alginate; Trimming of a dentulous cast.
@@ -22738,7 +22745,7 @@ Draw a cross-section of a cast with the 10 mm base and the 3 mm land area. Besid
 * **Long Essay:** Discuss diagnosis and treatment planning for cast removable partial dentures.
 * **Short Note:** Treatment planning of removable partial denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes:** Mock surgery; Uses of mounted diagnostic casts; Phases of treatment planning.
 * **Brief Answers (2 Marks each):** (1) What is a primary cast? (2) When is a complete denture chosen for a patient with few teeth? (3) In which jaw position is the denture made when natural centric stops are missing? (4) Limit of tilting the cast; (5) Two advantages of a treatment plan.
@@ -22835,7 +22842,7 @@ The outline is framed **before** treatment starts *(TP2 p319)*.
 | **V** | **Insertion**; postinsertion instructions | **Fabrication** |
 | **VI** | **Maintenance and recall** | **Insertion**; postinsertion management; recall and review |
 
-**Where the books differ:** TPR designs in **Phase I** and gives maintenance its own phase. TP2 gives the design its own **Phase III**. So insertion is **Phase V** in TPR and **Phase VI** in TP2.
+**Answer: use the TPR phases**, and name the design step inside Phase I. TPR designs in **Phase I** and gives maintenance its own phase. TP2 gives the design its own **Phase III**. So insertion is **Phase V** in TPR and **Phase VI** in TP2.
 
 ### Using the plan *(TP2 p320)*
 
@@ -22984,7 +22991,7 @@ Draw six boxes in a row for each book: TPR (data and design, mouth, abutments, f
 * **Long Essays:** (a) Define surveyor. What are the principles of surveying. Draw the diagram of surveyor and list out its uses. (b) Define surveyor. Write parts and explain the uses of surveyor. (c) Write in brief the importance of dental cast surveyor in designing biologically acceptable removable partial denture.
 * **Short Notes:** Surveyor; Surveyor draw figure and mark parts; Undercut gauge and their application in surveying.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define surveying; (2) Name three types of surveyor; (3) What is the analysing rod? (4) Sizes of undercut gauge; (5) Who first used a surveyor?
 
@@ -23235,7 +23242,7 @@ Draw the platform, the table with a cast on its ball and socket joint, the verti
 * **Long Essays:** (a) What is a surveyor? Mention its uses and describe step-by-step procedure of surveying a diagnostic cast. (b) Discuss in detail how surveyor is utilized in selecting the path of insertion and removable of RPD. Add a note on tripoding.
 * **Short Note:** Tripodisation.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define tripoding; (2) What is zero tilt? (3) What is an anterior tilt? (4) Name the two methods of tripoding; (5) Landmarks used to transfer tripod marks.
 
@@ -23486,7 +23493,7 @@ Draw a cast at zero, anterior and lateral tilt under a vertical rod. Below, draw
 * **Long Essay:** Discuss in detail how surveyor is utilized in selecting the path of insertion and removable of RPD. Add a note on tripoding.
 * **Short Notes:** Path of insertion in RPD; Factors influencing the path of insertion on removable prosthesis.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define path of insertion; (2) Why does Class I have multiple paths? (3) Name the factors; (4) What is a gum fit denture? (5) Interferences in the mandible.
 
@@ -23721,7 +23728,7 @@ Draw a bounded space with one vertical arrow and a free end with several arrows.
 
 * **Short Note:** Guide planes.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define guiding planes; (2) Dimensions of a guiding plane; (3) What is a proximal plate? (4) Four functions of guiding planes; (5) Advantages of guiding planes on anterior teeth.
 
@@ -23900,7 +23907,7 @@ Draw two abutments beside a bounded space with flat, parallel proximal planes 2-
 
 * **Short Notes:** Survey lines; Near zone and far zone.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay:** Define survey line. Describe Blatterfein's classification and the clasps used for each.
 * **Brief Answers (2 Marks each):** (1) Define survey line; (2) Define height of contour; (3) What is the near zone? (4) Clasp for a high survey line; (5) Which survey line is most desirable?
@@ -23956,7 +23963,7 @@ TP2 applies this to both the **buccal and lingual** surfaces. It also calls the 
 | **High** | **Occlusal** third in both | **Occlusal** third in both |
 | **Low** | **Gingival** third in both | Closer to the **cervical** third in both |
 
-**The books differ only on the medium line.** TPR's line is one third lower than TP2's. Give the version of the book you quote.
+**The books differ only on the medium line.** TPR's line is one third lower than TP2's. **Answer: from the occlusal third near the rest to the middle third**, the usual medium line.
 
 
 #### 5. Each Line: Where It Occurs & Its Clasp
@@ -24112,7 +24119,7 @@ Draw five teeth: one with near and far zones, and one each for the medium, diago
 * **Short Note:** Block out.
 * This topic also completes the long essays on the **uses of a surveyor**.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes:** Survey of the master cast; Relief; Internal rest; Placing an internal attachment.
 * **Brief Answers (2 Marks each):** (1) Define block out; (2) Define relief; (3) Types of block out; (4) Areas of parallel block out; (5) Two differences between block out and relief.
@@ -24360,7 +24367,7 @@ Draw a tooth with wax below the guiding plane trimmed by a vertical blade. Besid
 - Distal extension denture: class I lever. Indirect retention: class II lever. Class III lever: not seen (TPR p1390-1391; TP2 p402-403).
 - Three fulcrum lines: horizontal, sagittal and vertical (TPR p1392-1396).
 - Rotation is greatest around the horizontal line (TPR p1393).
-- TPR calls that movement not the most damaging; TP2 calls it the most deleterious. Quote both (TPR p1393; TP2 p403).
+- That movement is the greatest; it harms most when the ridge is poorly supported (TPR p1393; TP2 p403).
 - Periodontal fibres resist vertical forces better than horizontal ones (TPR p1393).
 - Class III dentures rarely receive rotational stress, because there is no fulcrum line (TP2 p401).
 
@@ -24380,7 +24387,7 @@ Draw a tooth with wax below the guiding plane trimmed by a vertical blade. Besid
 * **Long Essay:** Discuss the various biomechanical considerations in designing a RPD.
 * **Short Notes:** Fulcrum axis and its importance in RPD design; Problems of Kennedy class I and class II partial dentures.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define lever; (2) Name six simple machines; (3) Which lever is a distal extension denture? (4) Name three fulcrum lines; (5) What is the neutral zone?
 
@@ -24502,7 +24509,9 @@ A tooth-supported denture rarely rotates. A distal extension denture rotates aro
 
 TP2 runs the sagittal line back to the **retromolar pad**, and says it also has severe effects on the soft tissues.
 
-### Where the two books differ
+### How damaging is it?
+
+**Answer:** it is the **greatest** movement; it damages most when the base is poorly supported and the clasp grips rigidly.
 
 * **TPR** *(p1393)*: movement around the horizontal line is the **greatest but not the most damaging**, because it loads the abutments vertically.
 * **TP2** *(p403)*: forces across this line produce the **most deleterious effect** on the tissues and abutments.
@@ -24640,7 +24649,7 @@ Draw the three levers with F, R and E. Then draw a Class I arch three times, wit
 * **Long Essay (part of):** Discuss the various biomechanical considerations in designing a RPD.
 * **Short Notes:** Factors affecting support in distal extension situation; Requirements of clasp design.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Discuss the factors that influence the magnitude of stress transmitted to the abutment teeth.
 * **Brief Answers (2 Marks each):** (1) Effect of clasp length; (2) Ideal area for occlusal load; (3) Chrome vs gold clasp; (4) Support from a flabby ridge; (5) Ideal thickness of mucosa.
@@ -24870,7 +24879,7 @@ Draw the ridge forms in section with their support and stability. Beside them dr
 
 The definition of **direct retainer**, the clasp assembly and the types of clasp are in the **Direct Retainers** topics (Chapter 21). This topic adds how the clasp is used to control stress.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Quadrilateral configuration; (2) Why avoid a simple circlet in distal extension? (3) Fixed splinting; (4) Adhesion vs cohesion; (5) Disadvantage of a mesial rest.
 
@@ -25142,7 +25151,7 @@ Draw three arches: Class III with four clasps, Class II with three, Class I with
 * **Long Essay:** Discuss direct and indirect retention in RPD.
 * **Short Note:** Principles of indirect retention.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** How is stress on the abutment controlled by the design of the components?
 * **Brief Answers (2 Marks each):** (1) L-beam principle; (2) Indirect retainer in Class IV; (3) Extent of a distal extension base; (4) Shape of the rest seat in Class I; (5) Role of a lingual plate.
@@ -25382,7 +25391,7 @@ Draw Class I, II and IV arches with the fulcrum line and the indirect retainer. 
 
 For essay (b), the indications are in the topic **Removable Partial Dentures II: Indications & Contraindications** (Chapter 18).
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Who gave the principles of design? (2) Two types of stress breaker; (3) Two hinge attachments; (4) What is physiologic basing? (5) Broad stress distribution.
 
@@ -25647,7 +25656,7 @@ Draw four small sections of a terminal abutment with its base: rigid, hinged, fu
 * **Long Essay (part of):** Discuss in detail the principles and philosophies of designing a cast partial denture.
 * **Short Note:** Problems of Kennedy class I and class II partial dentures.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essays (15 Marks):** (a) Discuss the design considerations for each Kennedy class. (b) Describe the step-by-step procedure of designing a cast partial denture on the diagnostic cast.
 * **Short Notes (5 Marks each):** Colour coding; Design of Kennedy Class IV.
@@ -25677,7 +25686,9 @@ Draw four small sections of a terminal abutment with its base: rigid, hinged, fu
 
 **Connectors** must meet all their requirements. TP2: a **lingual plate** may be given.
 
-### Where the two books differ
+### Retention in perspective
+
+**Answer:** support and stability first, then just enough retention; **one clasp assembly on each side**.
 
 * **TPR**: "Retention should not be the prime objective." **TP2** calls direct retention "very important", because the undercut decides the clasp.
 * **TP2** prints "two clasps on each terminal abutment" for Class I. TPR gives **one** assembly on each. The bilateral configuration in TP2 itself *(p407)* has **two clasps in all**, so take one on each side.
@@ -25913,7 +25924,7 @@ Draw a Class II arch and mark the design in four colours: red rest seats, black 
 * **Long Essays:** (a) Discuss mouth preparation in removable partial denture. (b) Describe the importance of mouth preparation in designing of partial dentures.
 * **Short Notes:** Mouth preparation prior to RPD surveying; Importance of mouth preparation in partial denture treatment.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define mouth preparation; (2) Objectives of mouth preparation; (3) Healing time after surgery; (4) Uses of a tissue conditioner; (5) Aims of orthodontic preparation.
 
@@ -26171,7 +26182,7 @@ Draw a flowchart: mouth preparation divides into preparation of the mouth (nonpr
 
 * **Long Essay (part of):** Discuss mouth preparation in removable partial denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Discuss the methods of correcting the occlusal plane before a removable partial denture.
 * **Short Notes (5 Marks each):** Enameloplasty; Correction of malalignment; Overdenture abutments in partial dentures.
@@ -26422,7 +26433,7 @@ Draw an uneven occlusal plane, then the same teeth after enameloplasty, onlay, c
 * **Long Essay (part of):** Discuss mouth preparation in removable partial denture.
 * **Short Note:** Importance of mouth preparation in partial denture treatment.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Describe the preparation of guiding planes and retentive undercuts on abutment teeth.
 * **Short Notes (5 Marks each):** Dimpling; Preparation of guiding planes.
@@ -26655,7 +26666,7 @@ Draw two abutments: one with a 2 to 4 mm plane, one with a 1.5 to 2 mm plane bes
 
 The definition, functions, types and dimensions of rests are in **Rests & Rest Seats I** (Chapter 21).
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Rest seat for an embrasure clasp; Rest seat on an amalgam restoration.
 * **Brief Answers (2 Marks each):** (1) Outline of an occlusal rest seat; (2) How do you check its depth? (3) Bur for a rest seat in amalgam; (4) Why an extra depression in a crown preparation? (5) Test for clearance of an embrasure clasp.
@@ -26870,7 +26881,7 @@ Draw the occlusal view with the triangular outline and the island. Then draw a m
 
 The forms and choice of canine rests are in **Rests & Rest Seats II** (Chapter 21).
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Cingulum rest seat; Incisal rest seat; Cast restorations on abutments.
 * **Brief Answers (2 Marks each):** (1) Dimensions of an incisal rest seat; (2) Bur for a cingulum seat; (3) Ideal crown for an abutment; (4) Metal between rest and inlay margin; (5) Why resurvey after veneering?
@@ -27070,7 +27081,7 @@ Draw a canine from the lingual side with a half-moon cingulum seat, and in secti
 * **Long Essay (part of):** Classify impression techniques. Describe the impression technique for distal extended RPD.
 * **Short Notes:** Impression procedure in cast RPD; Impression in distal extension partial denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Anatomic impression; Functional impression; Dual impression technique.
 * **Brief Answers (2 Marks each):** (1) Define anatomic form; (2) Define functional form; (3) Indications of a functional impression; (4) What is a dual impression? (5) Material of choice for a tooth-supported partial denture.
@@ -27115,7 +27126,9 @@ Draw a canine from the lingual side with a half-moon cingulum seat, and in secti
 | **Most class IV** | **Long-span anterior** ridge (class IV) |
 | **Most maxillary** distal extension bases *(TPR p1492)* | All tooth and tissue-supported dentures *(TP2 p430, p432)* |
 
-### Where the books differ: the maxillary distal extension
+### The maxillary distal extension
+
+**Answer:** make a functional impression for every **mandibular** distal extension; in the maxilla it is needed only when the ridge tissue is displaceable.
 
 * **TPR** *(p1492, p1497)*: a functional impression **may not be needed**. The mucosa is firm, and the crest and slopes of the ridge bear the stress.
 * **TP2** *(p429, p432)*: anatomic impressions are **contraindicated** for distal extension cases. Dual impressions are indicated for **all** class I and II.
@@ -27293,7 +27306,7 @@ Draw a distal extension base from the side: at rest, then under load with the di
 
 * **Long Essay:** Describe the impression methods of registering support in distal extension base prosthesis. *(This topic covers support. The methods are in topics III to V.)*
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Discuss the factors influencing support of a distal extension denture base.
 * **Short Notes (5 Marks each):** Stress-bearing areas in partial dentures; Buccal shelf; Role of occlusal load in support.
@@ -27328,7 +27341,7 @@ The factors below decide **how far the ridge is displaced**, and so how much sup
 
 The crest of both ridges is **mainly cancellous**, so TPR says it should not be considered a prime source of support *(p1498)*.
 
-**Note a conflict inside both books:** they also name the **maxillary crest** as the area of maximum support *(TPR p1499; TP2 p431)*. In the exam, say that the maxillary crest is the primary stress-bearing area, and that the mandibular crest is relieved.
+**Answer: maxillary crest, primary support; mandibular crest, relieved.** Both books also name the **maxillary crest** as the area of maximum support *(TPR p1499; TP2 p431)*.
 
 
 #### 4. Factors 3 to 5: Design, Coverage and Load
@@ -27482,7 +27495,7 @@ Draw a cross-section of the lower ridge with the buccal shelf shaded and the cre
 * **Long Essays:** (a) Describe the impression methods of registering support in distal extension base prosthesis. (b) Classify impression techniques. Describe the impression technique for distal extended RPD.
 * **Short Notes:** Pick-up impressions; Mclean's physiological impression; Comparison of McLean and Hindels' impression technique; Classification of RPD impression techniques.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) What is a pick-up impression? (2) Disadvantage of McLean's technique; (3) What is special about Hindels' tray? (4) Define physiologic impression; (5) Why does bone resorb under these dentures?
 
@@ -27701,7 +27714,7 @@ Draw four steps: (1) the patient biting on the rim of a small tray, (2) finger p
 * **Long Essay (part of):** Describe the impression methods of registering support in distal extension base prosthesis.
 * **Short Notes:** Functional relining technique; Ridge correction technique; Fluid wax impression technique.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define fluid wax; (2) Name two fluid waxes; (3) Why is the mouth kept half open? (4) Disadvantages of functional reline; (5) Appearance of wax in contact with tissue.
 
@@ -27946,7 +27959,7 @@ Draw the ridge in cross-section with the spacer, then the compound relieved over
 * **Long Essay (part of):** Describe the impression methods of registering support in distal extension base prosthesis.
 * **Short Notes:** Altered cast technique; Impression in distal extension partial denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Selective pressure impression in partial dentures; Master cast for a removable partial denture.
 * **Brief Answers (2 Marks each):** (1) Which area is relieved in the mandible? (2) Indications of the altered cast technique; (3) Position of the two saw cuts; (4) Why are grooves cut? (5) Number of sides on upper and lower cast bases.
@@ -28184,7 +28197,7 @@ Draw the lower cast from above with the two cuts on each side, then the cast wit
 
 **From the textbook's question bank** (TPR p3158; not a past university paper): Chapter 27 has five short notes. They are answered in topics V and VI of this chapter. None is set on this topic.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Describe the steps in fabrication of a cast partial denture framework.
 * **Short Notes (5 Marks each):** Duplication of the master cast; Refractory cast; Beading; Block out.
@@ -28438,7 +28451,7 @@ Draw the duplicator (reservoir, nozzle, flask, perforated table, fan) and a ridg
 
 #### 1. Likely Exam Questions & Definitions
 
-**Predicted** (no past university papers in workspace; the textbook's question bank sets nothing on this topic):
+**Predicted** (no past university papers available; the textbook's question bank sets nothing on this topic):
 
 * **Long Essay (part of):** Describe the steps in fabrication of a cast partial denture framework.
 * **Short Notes (5 Marks each):** Waxing of the framework; Spruing of a partial denture framework.
@@ -28643,7 +28656,7 @@ Draw a section of the mandibular refractory cast with the wax roll through the h
 
 #### 1. Likely Exam Questions & Definitions
 
-**Predicted** (no past university papers in workspace; the textbook's question bank sets nothing on this topic):
+**Predicted** (no past university papers available; the textbook's question bank sets nothing on this topic):
 
 * **Long Essay (part of):** Describe the steps in fabrication of a cast partial denture framework.
 * **Short Notes (5 Marks each):** Investing the framework; Burnout; Induction casting; Recovery and finishing of a casting.
@@ -28864,7 +28877,7 @@ Draw a casting ring in section with the liner, refractory cast, pattern near the
 
 #### 1. Likely Exam Questions
 
-**Predicted** (no past university papers in workspace; the textbook's question bank sets nothing on this topic):
+**Predicted** (no past university papers available; the textbook's question bank sets nothing on this topic):
 
 * **Long Essay (10 Marks):** Discuss the try-in of a cast partial denture framework.
 * **Short Notes (5 Marks each):** Framework fits the cast but not the mouth; Fitting the framework; Correcting occlusion of the framework.
@@ -29035,7 +29048,7 @@ Draw a rest lifted off its seat, the paste rubbed away at the binding spot, and 
 
 * **Short Note:** Occlusal registration in removable partial denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Describe the methods of recording jaw relations for a removable partial denture.
 * **Short Notes (5 Marks each):** Functionally generated path technique; Static method; Record base for a partial denture.
@@ -29233,7 +29246,7 @@ Draw a rim cut by an opposing cusp with its pathway for the functional method, a
 
 * **Short Notes:** Distal extension denture base in removable partial denture construction; Denture base materials for RPD; Selection of prosthetic replacement teeth for RPD; Denture base for cast RPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Discuss the selection of artificial teeth for a removable partial denture.
 * **Brief Answers (2 Marks each):** (1) Ideal requirements of a denture base; (2) Indications of a metal base; (3) Factors in shade selection; (4) Advantage of gold occlusals; (5) How is posterior tooth size chosen?
@@ -29269,7 +29282,7 @@ Definitions of the denture base and the full account of each type of base and to
 
 **Most commonly used:** the **combination** of metal and acrylic *(TPR p1575)*.
 
-### Where the books conflict
+### Can it be relined?
 
 * **TPR** *(p1272)*: the combination base **can be relined**, and is the usual choice for distal extension.
 * **TP2** *(p459)*: the combination base **cannot be relined**; acrylic is chosen for a distal extension.
@@ -29450,7 +29463,7 @@ Draw a decision chart: from the clinical situation to the denture base, and from
 
 #### 1. Likely Exam Questions
 
-**Predicted** (no past university papers in workspace; the textbook's question bank sets its short note on tooth selection, which is topic VI):
+**Predicted** (no past university papers available; the textbook's question bank sets its short note on tooth selection, which is topic VI):
 
 * **Long Essay (10 Marks):** Discuss arrangement of teeth and occlusion in removable partial dentures.
 * **Short Notes (5 Marks each):** Occlusion for different classes of partial denture; Positioning the tooth next to the clasp; Aesthetic try-in; Processing the partial denture base.
@@ -29681,7 +29694,7 @@ Draw the 2 mm space between the first artificial tooth and the abutment, with th
 
 **From the textbook's question bank** (TPR p3159; not a past university paper): Chapter 28 has two short notes, "Postinsertion problems in cast RPDs" and "Adjusting clasps in RPD". They are answered in topics III and II of this chapter.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Describe the procedure for insertion of a removable partial denture.
 * **Short Notes (5 Marks each):** Objectives of the insertion appointment; Pressure indicating paste; Checking border extension of a partial denture.
@@ -29889,7 +29902,7 @@ Draw a maxillary and a mandibular distal extension denture and shade the common 
 
 * **Short Note:** Adjusting clasps in RPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Discuss occlusal correction during insertion of a removable partial denture.
 * **Short Notes (5 Marks each):** Remount procedure for a partial denture; Occlusal indicator wax; Criteria for choosing the intact arch.
@@ -30108,7 +30121,7 @@ Draw the Mylar strip between natural teeth, the bull's eye beside the solid mark
 
 * **Short Note:** Postinsertion problems in cast RPDs.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Discuss postinsertion problems of removable partial dentures and their management.
 * **Short Notes (5 Marks each):** Instructions to a partial denture patient; Cheek and tongue biting; Gagging with a partial denture; Recall and maintenance.
@@ -30347,7 +30360,7 @@ Draw the three clasps with an arrow showing where the patient applies force, and
 
 **From the textbook's question bank** (TPR p3159; not a past university paper): Chapter 29 has two short notes, "Rebasing of removal partial denture" and "Repair of RPD" (printed so). They are answered in topics II and III of this chapter.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Discuss relining of a removable partial denture.
 * **Short Notes (5 Marks each):** Assessing the need to reline; Chairside reline; Laboratory reline; Choice of impression material for a reline.
@@ -30579,7 +30592,7 @@ Draw a mandibular distal extension denture in side view twice: once with alginat
 
 * **Short Note:** Rebasing of removal partial denture (printed so).
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Reconstruction of a partial denture; Differentiate relining, rebasing and reconstruction.
 * **Brief Answers (2 Marks each):** (1) Define rebasing; (2) Three indications for rebasing; (3) Why a butt joint? (4) Indications for reconstruction; (5) How is resin removed from the framework?
@@ -30763,7 +30776,7 @@ Draw the same denture section three times. Shade what is new: a thin tissue laye
 
 * **Short Note:** Repair of RPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify repairs of a removable partial denture. Describe the repair of the denture base, teeth and metal parts.
 * **Short Notes (5 Marks each):** Repair of a fractured base; Repair of a clasp; Adding teeth to a partial denture; Crown under an existing partial denture.
@@ -31007,7 +31020,7 @@ Draw a fractured base with dovetailed edges on a stone cast, and a lingual plate
 
 * **Short Note:** Interim RPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Classify temporary partial dentures and describe the fabrication of an interim partial denture.
 * **Short Notes (5 Marks each):** Forms of removable partial dentures; Gum fit denture; Stone matrix technique; Natural retentive factors.
@@ -31235,7 +31248,7 @@ Draw a section of the cast with its V-notch, stone matrix and tooth with diatori
 
 * **Short Note:** Transitional RPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Addition of teeth to a transitional denture; Differentiate interim and transitional dentures.
 * **Brief Answers (2 Marks each):** (1) Define transitional denture; (2) Connector of choice in the mandible; (3) How is a tooth attached to a metal base? (4) Recall interval; (5) Depth of the depression cut in the cast.
@@ -31389,7 +31402,7 @@ Draw a mandibular arch with a lingual plate in three stages: teeth present, one 
 
 **From the textbook's question bank** (TPR p3159-3160): Chapter 30 has twelve short notes. None is set on this topic.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Discuss the uses of a treatment partial denture.
 * **Short Notes (5 Marks each):** Tissue conditioning with a partial denture; Surgical splint; Establishing a new vertical dimension; Night guard.
@@ -31580,7 +31593,7 @@ Draw a saddle section with a 2 mm layer of conditioner over inflamed tissue, and
 
 **From the textbook's question bank** (TPR p3159-3160): Chapter 30 has twelve short notes. None is set on this topic.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Describe the types and fabrication of immediate partial dentures.
 * **Short Notes (5 Marks each):** Advantages of an immediate partial denture; Preparation of the master cast; Definitive versus temporary types.
@@ -31748,7 +31761,7 @@ Draw three sections of the cast: tooth present, tooth cut to the gingiva, and ce
 
 * **Short Notes:** Indication, advantages, disadvantages of Swing-Lock denture; Guide plane dentures.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss removable partial dentures for a patient with periodontally weak teeth.
 * **Short Notes (5 Marks each):** Lingual plate in a guide plane denture; Fabrication of a swing-lock denture.
@@ -31973,7 +31986,7 @@ Draw the mandibular arch from above with a lingual plate and a labial bar, open 
 
 * **Short Note:** I-bar RPDs.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the design philosophy and components of the I-bar removable partial denture.
 * **Short Notes (5 Marks each):** Mesial rest and its advantages; Proximal plate; I-bar retainer; Design variations for tipped abutments.
@@ -32177,7 +32190,7 @@ Draw a lower premolar abutment with a distal extension base twice: distal rest a
 
 * **Short Notes:** RPI denture; RPA denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Modifications of the proximal plate; Differentiate the I-bar and RPI systems.
 * **Brief Answers (2 Marks each):** (1) Expand RPI and RPA; (2) Who developed RPI? (3) Principle of RPI; (4) Shape of the I-bar tip in RPI; (5) Indications for RPA.
@@ -32235,7 +32248,7 @@ There is **no separate reciprocal arm** *(TPR p1678)*.
 * It **does not release** in function. Its **flexibility** gives a **stress-breaking** effect.
 * The rest closes the space at the occlusal end, so the **gingival part of the plate can be relieved** without food packing.
 
-**Where is the rest? The sources conflict.** TPR's text *(p1680)* calls it a **distal rest**. TPR's own Fig 30.30 and TP2's Fig 22.41 *(p481)* both **draw it on the mesial side**, as in RPI. In an answer, draw the mesial rest and mention TPR's wording if asked.
+**Where is the rest? On the mesial side.** TPR's text *(p1680)* calls it a **distal rest**. TPR's own Fig 30.30 and TP2's Fig 22.41 *(p481)* both **draw it on the mesial side**, as in RPI.
 
 
 #### 6. High-Yield Viva Pearls & Rapid Review
@@ -32325,7 +32338,7 @@ Draw a premolar abutment from the buccal side for each system, with R, P and I o
 
 **From the textbook's question bank** (TPR p3159-3160): Chapter 30 has twelve short notes. None is set on this topic.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss removable partial overdentures: advantages, abutment selection and preparation.
 * **Short Notes (5 Marks each):** Criteria for overdenture abutments; Preparation of an overdenture abutment; Implant-supported partial denture.
@@ -32534,7 +32547,7 @@ Draw a prepared root stump with its tapers and height, three base contacts, and 
 
 * **Short Notes:** Unilateral dentures; Sectional dentures.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Claspless dentures; ZA anchor; Use of proximal undercuts in partial dentures.
 * **Brief Answers (2 Marks each):** (1) Define unilateral denture; (2) Why is it not recommended? (3) Who described the two-part denture? (4) What locks its parts? (5) Materials of the ZA nipple.
@@ -32705,7 +32718,7 @@ Draw a bounded saddle with the two parts entering from opposite directions and a
 
 * **Short Notes:** Every denture; Spoon denture; Disjunct denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Design principles of the Every denture; Stress breaking in a disjunct denture.
 * **Brief Answers (2 Marks each):** (1) Gingival clearance in a spoon denture; (2) Other name for the Every denture; (3) Purpose of the wire stops; (4) What is a disjunct bar? (5) Main disadvantage of a spoon denture.
@@ -32871,7 +32884,7 @@ Draw the palate twice, for the spoon and Every dentures, showing gingival cleara
 * **Short Notes:** Contraindication for FPDs; Indications for FPDs.
 * **Essay, listed under Chapter 33:** Define fixed partial denture. Enumerate the indications and contraindications for its use and give an account of the factors affecting the selection of abutment teeth. This topic answers the first two parts. Abutment selection belongs to Chapter 33.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define fixed partial denture. Discuss its indications, contraindications, advantages and disadvantages.
 * **Short Notes (5 Marks each):** Crown; Laminate veneer; Inlay and onlay.
@@ -33103,7 +33116,7 @@ Draw a three-unit posterior FPD in side view. Label the two abutments, two retai
 * **Essay, Chapter 32 list:** Describe the method of classifying fixed bridge. Explain the various design of pontics and their indications in bridges. (Pontics are in the Chapter 32 topics.)
 * **Essay, Chapter 32 list:** Name various types of bridges. Diagrammatically name the parts of bridge. Classify retainers. Discuss in detail about radicular retainers. (The first part is answered here.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify fixed partial dentures and describe each type with examples.
 * **Brief Answers (2 Marks each):** (1) Short-span and long-span FPD; (2) What is Division III? (3) Requirements of an ideal classification; (4) Microretention; (5) Combination-supported FPD.
@@ -33224,7 +33237,7 @@ Criteria 2 and 3 are described in the topics on designs, criterion 4 in the topi
 | **Torque** | Minimal, so it is the ideal FPD *(TP2)* | High; the **weaker abutment** suffers most *(TP2)* |
 | **Example** | First molar replacement | Canine-to-canine |
 
-**The books differ:** a bridge replacing two teeth is short span in TPR, but may be called long span in TP2.
+**Answer:** judge the span by Ante's law and the length, not only the count. A bridge replacing two teeth is short span in TPR, but may be called long span in TP2.
 
 ### Reducing torque in a long span *(TP2 p628)*
 
@@ -33354,7 +33367,7 @@ Draw a flowchart with three rows: Class (I to III), Division (I to III) and Sub-
 * **Short Note:** Spring cantilever bridges.
 * **Essay, Chapter 32 list:** Name various types of bridges.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify fixed partial dentures by type of connector. Compare fixed-fixed and fixed-movable designs.
 * **Short Notes (5 Marks each):** Cantilever FPD; Fixed-movable FPD; Fixed-fixed FPD.
@@ -33388,7 +33401,9 @@ Selection of cantilever cases is discussed in Chapter 33.
 
 **Definition:** the abutment is **not adjacent** to the space, and the pontic is supported from one side only *(TPR p1715)*. A posterior abutment replaces an **anterior** tooth, and a **bar (loop connector)** joins the two.
 
-### Where the books differ
+### The two descriptions side by side
+
+**Answer:** a long **resilient** palatal bar carries **one** pontic from a pair of splinted premolars or a single molar.
 
 | Point | TPR *(p1715)* | TP2 *(p623-624)* |
 | :--- | :--- | :--- |
@@ -33566,7 +33581,7 @@ Draw side views of the conventional (fixed-fixed), cantilever and fixed-movable 
 
 * **Short Note:** Fixed removable bridges.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Describe the Andrews bridge system: components, indications, biomechanics and advantages.
 * **Brief Answers (2 Marks each):** (1) Who developed the Andrews bridge? (2) Shape of the bar and why; (3) Why is a conventional FPD poor in severe ridge loss? (4) How is a removable bridge taken out by the dentist? (5) Other methods to hide a ridge defect.
@@ -33723,7 +33738,7 @@ Draw two cemented retainers joined by a bar, and above it the removable part wit
 * **Short Note:** Classifications of FPDs (the material group is given here).
 * **Essay, Chapter 32 list:** Name various types of bridges.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify fixed partial dentures by material and discuss the advantages and disadvantages of each.
 * **Short Notes (5 Marks each):** Metal-ceramic FPD; All-ceramic FPD; Resin facings; Fibre-reinforced composite bridge.
@@ -33859,7 +33874,7 @@ Laminate veneers are described in Chapter 46.
 5. Finish and polish.
 6. Cement. The fibre projects and **fits into the grooves** of the prepared teeth.
 
-**The books differ on use:** TPR *(p1722)* treats FRC as provisional only. TP2 *(p631)* describes it as a bridge in its own right and lists it as a permanent splint *(p630)*.
+**Answer:** mainly **provisional or long-term temporary**. TPR *(p1722)* treats FRC as provisional only. TP2 *(p631)* describes it as a bridge in its own right and lists it as a permanent splint *(p630)*.
 
 
 #### 9. High-Yield Viva Pearls & Rapid Review
@@ -33951,7 +33966,7 @@ Draw four anterior crowns in labiolingual section: metal with complete ceramic c
 
 **From the textbook's question bank** (TPR p3160; not a past university paper): only "Classifications of FPDs" touches this topic; the duration group is given here.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (10 Marks):** Discuss fixed splints: principle, purposes, classification and telescopic copings.
 * **Short Notes (5 Marks each):** Long-term temporary FPD; Cross-arch splinting; Telescopic copings in splints; Temporary splints.
@@ -34138,7 +34153,7 @@ Draw an arch with a unilateral splint and an arch with a cross-arch splint, with
 
 For an essay on all component parts, use sections 2 to 7 here with the topics on pontics and connectors.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Telescopic retainers; Conservative retainers; Full versus partial veneer retainers.
 * **Brief Answers (2 Marks each):** (1) Define retainer; (2) Major and minor retainers; (3) Name five partial veneer retainers; (4) Which retainer needs the most tooth reduction? (5) Why are acrylic retainers not definitive?
@@ -34385,7 +34400,7 @@ Draw three abutments in section with an extracoronal retainer (crown), an intrac
 * **Essays:** Define pontic. Explain various types of pontic used in FPD. Describe the method of classifying fixed bridge. Explain the various design of pontics and their indications in bridges.
 * **Short Notes:** Hygienic pontic; Sanitary pontic; Ovate pontic; Ridge lap pontics; Pontic in fixed partial denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Modified ridge lap pontic; Conical pontic; Perel pontic.
 * **Brief Answers (2 Marks each):** (1) Origin of the word pontic; (2) What is a fish belly pontic? (3) T-shaped contact; (4) Minimum thickness of a sanitary pontic; (5) Pontic for a knife-edged ridge.
@@ -34664,7 +34679,7 @@ Draw six ridges in buccolingual section with the saddle, modified ridge lap, ova
 * **Essays:** Define pontic. Explain various types of pontic used in FPD. (The material and fabrication groups are answered here.)
 * **Short Note:** Pontic in fixed partial denture.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify pontics by material. Give the indications, advantages and disadvantages of each.
 * **Short Notes (5 Marks each):** Metal-ceramic pontic; Prefabricated pontic facings; Custom-made pontic.
@@ -34734,7 +34749,7 @@ A **metal substructure** with ceramic built over it, fully or partially *(TPR p1
 
 *(TPR p1759; TP2 p532)*
 
-**The books differ:** TPR lists fairly good aesthetics as an advantage; TP2 lists this pontic as **unaesthetic**.
+**Answer:** acceptable at first, but it stains because it is porous. TPR lists fairly good aesthetics as an advantage; TP2 lists this pontic as **unaesthetic**.
 
 
 #### 6. Fibre-Reinforced Composite Pontic
@@ -34794,7 +34809,7 @@ Materials and fabrication are in the Chapter 31 topic on types by material. TP2 
 
 **Rule for every facing:** tissue contact is made by the **backing** (or by glazed porcelain alone), **never by the junction** *(TP2 p533-534)*.
 
-**Unclear in TP2:** for the trupontic, p533 says it is indicated with limited **inter-arch** distance, and that it cannot be used with reduced **inter-occlusal** distance because of its gingival bulk. The two statements conflict. The second one fits the design *(extra explanation)*.
+**Answer: it cannot be used where the inter-occlusal space is reduced.** In TP2, for the trupontic, p533 says it is indicated with limited **inter-arch** distance, and that it cannot be used with reduced **inter-occlusal** distance because of its gingival bulk. The two statements conflict. The second one fits the design *(extra explanation)*.
 
 
 #### 10. High-Yield Viva Pearls & Rapid Review
@@ -34900,7 +34915,7 @@ Draw side views of the trupontic, interchangeable, pin, reverse pin and harmony 
 * **Essay:** Classify bridge pontics. Give the biomechanical requirements in design and fabrication of pontic. (The classification is in the topic on mucosal contact.)
 * **Short Notes:** Pontic design; Residual ridge in partially edentulous patient.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the factors that influence pontic design and the design of each pontic surface.
 * **Short Notes (5 Marks each):** Siebert's classification; Black triangles; Gingival surface of the pontic.
@@ -35022,7 +35037,7 @@ In a heavily resorbed ridge, **large open gingival embrasures** between pontics 
 * Lingual embrasures are **wider** than facial ones *(both)*.
 * A **pinpoint** contact on a resorbed ridge may leave **black spaces**, so a larger contact is given for a natural look *(TP2 p529)*.
 
-**The books differ:** below the height of contour the lingual surface recedes "smoothly and **convexly**" in TPR *(p1769)*, but "sharply and **concavely**" in TP2 *(p529)*. A convex surface is easier to clean *(extra explanation)*.
+**Answer: smooth and convex**, which is easier to clean. The books: below the height of contour the lingual surface recedes "smoothly and **convexly**" in TPR *(p1769)*, but "sharply and **concavely**" in TP2 *(p529)*. A convex surface is easier to clean *(extra explanation)*.
 
 
 #### 9. A Correct Posterior & Anterior Pontic (TP2)
@@ -35136,7 +35151,7 @@ Draw ridge outlines for Siebert classes I, II and III with the lost part dotted.
 * **Essay:** Describe the component parts of FPD.
 * **Short Notes:** Non-rigid connectors; Semi-rigid connector; Connectors in FPD; Types of connectors used in FPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define and classify connectors. Describe nonrigid connectors and their indications.
 * **Short Notes (5 Marks each):** Tenon-mortise connector; Split pontic connector; Cross-pin and wing connector; Loop connector.
@@ -35154,7 +35169,7 @@ Draw ridge outlines for Siebert classes I, II and III with the lost part dotted.
 | **Rigid** | Cast; soldered; **loop** | Rigid (cast or soldered) |
 | **Nonrigid** | Tenon-mortise; split pontic; cross-pin and wing | Tenon-mortise; **loop**; split pontic; cross-pin and wing |
 
-**The books differ on the loop connector:** rigid in TPR, nonrigid in TP2.
+**Answer: the loop connector is rigid**, a cast bar that keeps a diastema: rigid in TPR, nonrigid in TP2.
 
 
 #### 3. Rigid Connectors: Cast & Soldered
@@ -35364,7 +35379,7 @@ Draw the tenon-mortise, split pontic, and cross-pin and wing connectors in side 
 
 * **Short Notes:** Importance of radiographs in FPD; Diagnostic cast and its importance in FPDs.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the diagnosis of a patient for a fixed partial denture.
 * **Short Notes (5 Marks each):** Medical history in fixed prosthodontics; Chief complaint; Intraoral examination for an FPD.
@@ -35584,7 +35599,7 @@ Draw a flow chart: history, examination, radiographs, mounted casts, abutment ev
 
 * **Short Note:** Interocclusal check records.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the mounting of diagnostic casts for a fixed partial denture.
 * **Short Notes (5 Marks each):** Materials for interocclusal records; Anterior deprogramming jig; Custom anterior guidance; Selection of an articulator for FPD.
@@ -35866,7 +35881,7 @@ Draw the anterior jig on the upper incisor in section with the 1 mm posterior sp
 
 The question bank has no separate question on this part. It supports the essay on indications and contraindications of an FPD *(TPR p3162)*.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss treatment planning for a fixed partial denture.
 * **Short Notes (5 Marks each):** Indications of implant-supported FPD; Selection of material for FPD; Treatment of ridge defects; Sequence of mouth preparation; Occlusal correction before FPD.
@@ -36121,7 +36136,7 @@ Draw a decision tree from the edentulous space to the five options, and the elev
 
 The definition, indications and contraindications of an FPD are in the Chapter 31 topic *(TPR p1704, p1710-1712)*.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Crown-root ratio; Mobility of an abutment; Johnston's factors.
 * **Brief Answers (2 Marks each):** (1) Ideal crown-root ratio; (2) Who gave root surface area values? (3) Why not a pulp-capped tooth? (4) Best root form; (5) Tylman's statement.
@@ -36392,7 +36407,7 @@ Draw two teeth in bone with ratios 2:3 and 1:1. Below them draw three spans, wit
 
 * **Short Note:** Double abutments.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the biomechanical considerations in the design of an FPD.
 * **Short Notes (5 Marks each):** Span length and flexure; Canine replacement FPD; Arch form in FPD; Secondary abutment.
@@ -36598,7 +36613,7 @@ Draw one, two and three pontic beams with increasing bend, marked 1, 8 and 27. B
 
 * **Short Notes:** Pier abutment and its significance; Cantilever bridge.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the special abutment problems in FPD and their management.
 * **Short Notes (5 Marks each):** Nonrigid connector in a pier abutment; Requirements of a cantilever abutment.
@@ -36801,7 +36816,7 @@ Draw a five-unit FPD twice: first rigid, with the pier as fulcrum and the anteri
 
 * **Short Notes:** Tilted molar abutment; Telescopic crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the management of a tilted molar abutment.
 * **Short Notes (5 Marks each):** Proximal half crown; Pin-retained restorations; Central core; Extensively damaged abutments.
@@ -37019,7 +37034,7 @@ Draw the tilted second and third molar with the path of insertion blocked. Then 
 
 * **Essay:** Discuss in detail mandibular movements and occlusal contact in natural dentition.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Envelope of motion; Laterotrusive contacts; Bruxism; Protrusive contacts.
 * **Brief Answers (2 Marks each):** (1) Define centric occlusion; (2) Occlusion versus articulation; (3) What is mandibular side shift? (4) Mediotrusive contact; (5) Bruxism versus clenching.
@@ -37240,7 +37255,7 @@ Draw opposing molars on the working and nonworking sides in frontal section, and
 
 The question bank has no separate question on this part. It supports the essay on mandibular movements *(TPR p3163)*.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the determinants of mandibular movement and their effect on occlusal morphology.
 * **Short Notes (5 Marks each):** Vertical determinants; Horizontal determinants; Cusp-fossa and cusp-marginal ridge; Ligaments of the TMJ.
@@ -37335,7 +37350,7 @@ The scheme is built into the **wax pattern** *(TP2 p554)*. It is classified by w
 | **Disadvantage** | Only when several contacting teeth and their opponents are restored | Functional cusp may wedge into an embrasure: **food impaction**, displaced teeth |
 | **Use** | **Full mouth reconstruction** | Most **daily cast restorations** |
 
-**Functional cusps.** TP2 *(p554)* gives maxillary palatal cusps as functional, but prints **mandibular buccal** cusps as **nonfunctional (guiding)**. This conflicts with TPR *(p1767)*, where the functional cusps are **maxillary palatal and mandibular buccal**. Answer with the TPR version; the guiding cusps are maxillary buccal and mandibular lingual *(extra explanation)*.
+**Functional cusps.** TP2 *(p554)* gives maxillary palatal cusps as functional, but prints **mandibular buccal** cusps as **nonfunctional (guiding)**. This conflicts with TPR *(p1767)*, where the functional cusps are **maxillary palatal and mandibular buccal**. **Answer: maxillary palatal and mandibular buccal**; the guiding cusps are maxillary buccal and mandibular lingual *(extra explanation)*.
 
 
 #### 7. Errors & Results
@@ -37436,7 +37451,7 @@ Draw a steep and a shallow eminence, each with a tall and a short cusp. Beside t
 
 * **Short Notes:** Concepts of occlusion in FPDs; Mutually protected occlusion; Unilateral balanced occlusion; Canine guided occlusion; Ideal occlusion.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the concepts of occlusion in fixed prosthodontics.
 * **Short Notes (5 Marks each):** Long centric; Gnathology; Biological occlusion; Pankey-Mann-Schuyler system.
@@ -37671,7 +37686,7 @@ Draw the arch three times for a right lateral movement and mark the touching tee
 
 * **Short Notes:** Pathogenic occlusion; Interferences and correction.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify occlusal interferences. Describe pathogenic occlusion and its treatment.
 * **Short Notes (5 Marks each):** Nonworking interference; Occlusal splints.
@@ -37841,7 +37856,7 @@ Draw four pairs of molars: centric and protrusive from the side, working and non
 
 The question bank has no question on this part. TPR refers to it only as an indication for a fully adjustable articulator *(p1812)*; the account here is from TP2.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe full mouth rehabilitation: indications and procedure.
 * **Short Notes (5 Marks each):** Kinematic facebow; Pantograph; True hinge axis; Uses of a pantograph.
@@ -38040,7 +38055,7 @@ Draw a grid twice: the stylus drawing an arc off the axis, then rotating on one 
 
 * **Short Notes:** Interocclusal check records; Interferences and correction. The types of record are in the Chapter 33 topic on records, and the types of interference in topic IV of this chapter. This topic gives the check record and grinding for a denture against an FPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Clinical remounting; Selective grinding of anatomic teeth; BULL rule.
 * **Brief Answers (2 Marks each):** (1) Define selective grinding; (2) Define remount procedure; (3) Why is laboratory remounting preferred? (4) Hanau formula; (5) Why no carborundum paste on anatomic teeth?
@@ -38249,7 +38264,7 @@ Draw opposing molars in frontal section three times: centric (fossa shaded), wor
 
 The second half of that essay, evaluation of the abutment, is in the Chapter 33 topic on abutment selection.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define tooth preparation; (2) Two ways to protect the adjacent tooth; (3) Two causes of pulpal damage; (4) What did De Van state? (5) How far should the finish line be from the alveolar crest?
 
@@ -38456,7 +38471,7 @@ Draw two teeth in contact, with a thin tapering diamond passing inside the ename
 * **Essay:** Discuss various marginal preparations on abutments in crown and bridge restoration. Give the indication, significance, merits and demerits of each.
 * **Short Notes:** Finishing lines of prepared teeth; Marginal integrity; Gingival finish lines; Cervical finish lines in tooth preparation.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Margin versus finish line; (2) Four indications of a subgingival margin; (3) What is lipping? (4) Acceptable marginal gap; (5) Advantages of a bevel.
 
@@ -38717,7 +38732,7 @@ Draw a row of tooth margins in section: chamfer, heavy chamfer, shoulder, radial
 
 For the essays, begin with the table of principles in the first topic, and add structural durability from the next topic.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define retention form; (2) Define resistance form; (3) Primary and secondary retention; (4) Optimum taper; (5) How is an undercut seen in the mouth?
 
@@ -38977,7 +38992,7 @@ Draw the falling curve of retention against taper. Beside it, draw a long and a 
 
 Structural durability is also the third part of the essays on biomechanical principles *(TPR p3164)*.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Rotary instruments used in tooth preparation; Occlusal reduction.
 * **Brief Answers (2 Marks each):** (1) Occlusal clearance for metal-ceramic; (2) Which are the functional cusps? (3) Name the five instruments of a standard kit; (4) Uses of an end-cutting diamond; (5) Results of inadequate axial reduction.
@@ -39203,7 +39218,7 @@ Draw a lower molar in buccolingual section with 1.5 mm removed from the buccal c
 
 The question bank has no separate question on the all-metal crown. It supports the short notes on **depth orienting groove**, **functional cusp bevel** and **comparison between full veneer and partial veneer crown** *(TPR p3166)*. The metal-ceramic molar question uses the same occlusal and lingual steps.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Give the indications and contraindications of complete crowns. Describe the preparation of a mandibular molar for an all-metal crown.
 * **Short Notes (5 Marks each):** Seating groove; Putty index; Proximal reduction.
@@ -39433,7 +39448,7 @@ Draw a prepared lower molar in buccal view with planar occlusal reduction, funct
 * **Essay:** Describe in detail the procedure of preparing vital teeth to receive a metal ceramic retainer.
 * **Short Notes:** Facial veneers in full crown; Advantages of porcelain fused to metal crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Wing preparation; Two-plane labial reduction; Putty index.
 * **Brief Answers (2 Marks each):** (1) Depth of incisal reduction; (2) Diamond used on the labial surface; (3) Finish lines used; (4) Why is a wing formed? (5) Which wax checks the lingual clearance?
@@ -39634,7 +39649,7 @@ Draw a maxillary central incisor in labiolingual section inside its original out
 
 The books describe the steps on a **maxillary premolar**. Section 8 shows how to apply them to a molar.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Shoulder with bevel; Two-plane facial reduction.
 * **Brief Answers (2 Marks each):** (1) Teeth on which it is used; (2) Facial depth for base and noble metal; (3) Width of the gingival bevel; (4) When is no wing made? (5) Two disadvantages.
@@ -39842,7 +39857,7 @@ Draw a maxillary premolar in buccolingual section with occlusal reduction, palat
 
 The classification of retainers is in the Chapter 32 topic on retainers.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Half-moon fracture; Radial shoulder.
 * **Brief Answers (2 Marks each):** (1) Labial depth; (2) Finish lines for all-ceramic crowns; (3) Two contraindications; (4) Use of a No. 6 round bur; (5) Wax thickness for the clearance check.
@@ -40048,7 +40063,7 @@ Draw a maxillary central incisor in labiolingual section with 2 mm incisal and 1
 
 The comparison with full veneer crowns is in the next topic.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Define partial veneer crown; (2) Three-quarter versus four-fifth crown; (3) Purpose of a flare; (4) Which groove is cut first? (5) Width of the buccal bevel.
 
@@ -40274,7 +40289,7 @@ Draw a prepared maxillary premolar in proximal view and occlusal view. Label the
 * **Short Notes:** Comparison between full veneer and partial veneer crown; Types of partial crowns.
 * This topic also completes the essay on partial veneer crowns and their advantages and disadvantages **over other types of retainers**.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Seven-eighths crown; Reverse three-quarter crown; Proximal half crown.
 * **Brief Answers (2 Marks each):** (1) When are boxes preferred to grooves? (2) Which surface does a reverse three-quarter crown leave? (3) Function of a countersink; (4) Where are the grooves of a seven-eighths crown? (5) Contraindication of a proximal half crown.
@@ -40461,7 +40476,7 @@ Draw five occlusal outlines and shade the covered surfaces: three-quarter, rever
 
 * **Essay:** Define partial veneer crown. Write in detail step-by-step preparation of maxillary canine to receive 3/4 crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Path of insertion of an anterior three-quarter crown; Incisal offset; Avoiding metal display.
 * **Brief Answers (2 Marks each):** (1) Depth of incisal reduction; (2) Offset in canine and incisor; (3) What breaks the contact? (4) Use of a contrabevel; (5) Two ways to gain retention with a short lingual wall.
@@ -40674,7 +40689,7 @@ Draw a prepared maxillary canine in lingual view with two lingual planes, groove
 
 The question bank has no separate question on pinledges. It supports the short note on **types of partial crowns** and the essays on partial veneer crowns *(TPR p3164-3166)*.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define pinledge. Give its indications, contraindications and designs, and describe the conventional preparation on a maxillary central incisor.
 * **Short Notes (5 Marks each):** Pin-modified three-quarter crown; Preparation of pinholes; Pinledge with proximal groove.
@@ -40919,7 +40934,7 @@ Draw the lingual view of a maxillary central incisor with the incisal and cervic
 * **Essays:** Describe the methods to control saliva and soft tissue management for fixed partial denture procedure. Describe in detail the various isolation and gingival retraction techniques in FPD impression making.
 * **Short notes:** Fluid control; Tissue management in FPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Svedopter; Antisialogogues; Rubber dam in FPD.
 * **Brief Answers (2 Marks each):** (1) Two uses of high vacuum suction; (2) Dose of atropine as an antisialogogue; (3) Why is rubber dam avoided with addition silicone? (4) Contraindications of anticholinergics; (5) How does local anaesthesia reduce saliva?
@@ -41122,7 +41137,7 @@ Draw a prepared mandibular tooth in buccolingual section with a cotton roll on e
 * **Essay:** Define gingival retraction. What are the various methods of gingival retraction followed in fixed partial denture work.
 * **Short notes:** Chemical methods of gingival retraction; Gingival sulcus dilatation; Gingival retraction techniques.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Copper band; Magic foam cord; Expasyl; Importance of finish line exposure.
 * **Brief Answers (2 Marks each):** (1) Define gingival displacement; (2) Four groups of methods; (3) What is a Comprecap? (4) Active agent in Expasyl; (5) Two objectives of gingival displacement.
@@ -41312,7 +41327,7 @@ Draw a copper band over a prepared tooth with the plug, vent and floss, and the 
 * **Essay:** Define gingival retraction. What are the various methods of gingival retraction followed in fixed partial denture work.
 * **Short notes:** Retraction cords; Chemical methods of gingival retraction; Gingival retraction techniques.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Double-cord technique; Chemicals used with retraction cord; Contraindications of epinephrine cord.
 * **Brief Answers (2 Marks each):** (1) Ideal requirements of a cord; (2) Fischer's cord packer; (3) Concentration of aluminium chloride; (4) Why is a cord never red? (5) Why is the cord moistened before removal?
@@ -41542,7 +41557,7 @@ Draw a prepared tooth and gingiva in section twice. In the first, show one cord 
 * **Essay:** Describe in detail the various isolation and gingival retraction techniques in FPD impression making.
 * **Short notes:** Gingettage; Electrosurgery and gingival retraction; Tissue management in FPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Types of electrosurgical current; Contraindications of electrosurgery; Removal of an edentulous cuff.
 * **Brief Answers (2 Marks each):** (1) Three criteria for gingettage; (2) Who described rotary curettage? (3) Purpose of the grounding plate; (4) Speed of the electrode; (5) Sequence of strokes around a tooth.
@@ -41779,7 +41794,7 @@ Draw a torpedo diamond cutting a chamfer and a trough together, and an electrode
 * **Essay:** What are the objectives of impression and classify and discuss the technique of recording impression of fixed partial denture.
 * **Short notes:** Agar agar.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Ideal requirements of an FPD impression material; Water cooled trays; Why alginate is not used for FPD impressions.
 * **Brief Answers (2 Marks each):** (1) Define impression; (2) Three baths of agar; (3) Syneresis and imbibition; (4) Three requirements of an impression for a cast restoration; (5) Direction of gelation in agar.
@@ -41975,7 +41990,7 @@ Draw the three agar baths in a row with their temperatures and an arrow to a wat
 
 * **Short notes:** Rubber base impression materials.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify elastomeric impression materials. Compare their properties, advantages and disadvantages in fixed prosthodontics.
 * **Short Notes (5 Marks each):** Addition silicone; Polyether; Consistencies of elastomers; Automixing.
@@ -42171,7 +42186,7 @@ Draw a scale from putty to light body, with detail rising and filler falling. Be
 
 * **Short notes:** Triple trays; Impression techniques for FPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Custom tray versus stock tray; Tray adhesives; Closed-mouth impression; Making a cast from a triple tray impression.
 * **Brief Answers (2 Marks each):** (1) Why the name triple tray? (2) Two disadvantages of a triple tray; (3) Composition of tray adhesive; (4) Retention features of a stock tray; (5) Position of the crossbar.
@@ -42349,7 +42364,7 @@ Draw upper and lower teeth closed on a thin mesh, with putty on both sides, ligh
 * **Essay:** What are the objectives of impression and classify and discuss the technique of recording impression of fixed partial denture.
 * **Short notes:** Impression techniques for FPD; Double mix double impression technique in crown and bridge.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Putty-wash technique; Custom tray for FPD impressions; Single mix technique.
 * **Brief Answers (2 Marks each):** (1) Single impression versus double impression; (2) Purpose of the polyethylene sheet; (3) Why seat the tray from the back? (4) Storage time of a resin tray; (5) Duration of putty in the mouth.
@@ -42566,7 +42581,7 @@ Draw three sections of a tray over a prepared tooth: putty with the sheet; putty
 
 * **Short notes:** Disinfection of impressions; Impression techniques for FPD.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Copper band impression; Matrix impression system; Hydraulic and hydrophobic technique; Impressions for pin retained restorations.
 * **Brief Answers (2 Marks each):** (1) Who developed the H and H technique? (2) Who described the matrix system? (3) Disinfectant for polyether; (4) Use of a lentulo spiral; (5) Five points checked in a set impression.
@@ -42785,7 +42800,7 @@ Draw a copper band on a prepared tooth with compound above and elastomer below, 
 * **Essay:** What is a provisional restoration? What are the requirements of provisional restoration? Write an account on various types of provisional restoration.
 * **Short notes:** Classification of provisional restorations; Temporary protection of prepared abutment; Need for provisional restoration.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Biologic requirements of a provisional restoration; Long-term temporary restorations; Preformed versus custom-made provisionals.
 * **Brief Answers (2 Marks each):** (1) Define provisional restoration; (2) Four bases of classification; (3) Duration of a short-term temporary; (4) Why are connectors made larger? (5) Two indications of a long-term temporary.
@@ -42990,7 +43005,7 @@ Draw a prepared tooth under a provisional crown between its neighbours and an op
 * **Essay:** What is a provisional restoration? What are the requirements of provisional restoration? Write an account on various types of provisional restoration.
 * **Short notes:** Material for provisional restoration; Preformed crowns; Temporary crowns/provisional crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Bis-acryl composites; Polycarbonate crowns; Cellulose acetate crowns; Ideal requirements of a provisional material.
 * **Brief Answers (2 Marks each):** (1) Shrinkage of PMMA; (2) What is the R' group? (3) How is the oxygen-inhibited layer removed? (4) Thickness of a cellulose acetate crown; (5) Use of a stretching block.
@@ -43199,7 +43214,7 @@ Draw the four preformed crowns in a row (polycarbonate, cellulose acetate, tin-s
 
 * **Short notes:** Temporary crowns/provisional crown; Temporary protection of prepared abutment; Preformed crowns.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify the techniques of making provisional restorations and describe the direct technique.
 * **Short Notes (5 Marks each):** Direct technique with a polycarbonate crown; Putty index technique; Overimpression.
@@ -43392,7 +43407,7 @@ Draw the polycarbonate crown in four steps: measure, trim cervically, reline on 
 
 * **Short notes:** Direct-indirect technique; Temporary crowns/provisional crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the indirect technique of making a provisional FPD and compare it with the direct technique.
 * **Short Notes (5 Marks each):** Vacuum-formed template; Nickel-chromium crown as a provisional; Errors in seating the cast in an overimpression.
@@ -43592,7 +43607,7 @@ Draw the shell on a minimally prepared cast, then the same shell over the final 
 
 * **Short notes:** Temporary protection of prepared abutment; Temporary crowns/provisional crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Temporary cements; Limitations of provisional restorations; Removal of a provisional restoration.
 * **Brief Answers (2 Marks each):** (1) Why noneugenol cement? (2) Why not glass ionomer? (3) Where is the cement placed? (4) How is a provisional FPD removed? (5) Two causes of fracture of a provisional.
@@ -43740,7 +43755,7 @@ Draw a provisional crown in section with a thin ring of cement just occlusal to 
 
 **From the textbook's question bank** (TPR p3168; not a past university paper): the bank has no question on colour science alone. Its short notes on shade guides, shade selection guidelines and metamerism are in the next two topics, and this topic is their base.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the dimensions of colour. Discuss the systems used to describe colour and their importance in shade selection.
 * **Short Notes (5 Marks each):** Munsell colour order system; CIELAB system; Additive and subtractive colour mixing.
@@ -43941,7 +43956,7 @@ Draw a vertical value axis from black 0 to white 10, a ring round it for hue, an
 
 * **Short notes:** Shade guides; Metamerism.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the factors that affect colour perception. Describe the shade guides used in fixed prosthodontics.
 * **Short Notes (5 Marks each):** Light sources for shade selection; Vita 3D-Master; Electronic shade taking devices.
@@ -44130,7 +44145,7 @@ Draw a shade tab on its handle and label incisal, body, neck and opaque backing.
 
 * **Short notes:** Shade selection guidelines for FPDs.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the procedure of shade selection for a metal-ceramic fixed partial denture and how the shade is communicated to the laboratory.
 * **Short Notes (5 Marks each):** Shade distribution chart; Laboratory prescription form; Changes in tooth colour and surface with age.
@@ -44323,7 +44338,7 @@ Draw a labial view of an incisor divided into cervical, middle and incisal third
 * **Essay:** Define 'die'. Describe any one technique of making separable dies for fixed partial prosthesis. *(definition here; techniques in the next topic)*
 * **Short notes:** Die materials; Die spacer; Divestment; Electroformed dies; Foundation restoration.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Requirements of a die; Working cast with separate dies; Accutrac system.
 * **Brief Answers (2 Marks each):** (1) Define die; (2) Thickness of die spacer; (3) Shape of the die handle; (4) Two gypsum hardeners; (5) Why is divestment not used for base metal alloys?
@@ -44532,7 +44547,7 @@ Draw a die with a prepared crown, a clear finish line, a root-like neck and an o
 * **Essay:** Define 'die'. Describe any one technique of making separable dies for fixed partial prosthesis.
 * **Short notes:** Die lock trays; Dowel pin; Pindex; Separable die.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Prepour versus postpour technique; Curved dowel pins; Advantages of removable dies.
 * **Brief Answers (2 Marks each):** (1) Define dowel pin; (2) Use of a bobby pin; (3) Why is a groove cut in the base of the cast? (4) What fixes the pin in the postpour technique? (5) Purpose of the red light in the Pindex.
@@ -44730,7 +44745,7 @@ Draw a cast in cross-section: first pour with the prepared tooth, dowel pin alon
 
 **From the textbook's question bank** (TPR p3169-3170): no question is set on wax patterns.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the fabrication of a wax pattern for a posterior full crown.
 * **Short Notes (5 Marks each):** Inlay casting wax; Wax distortion; PKT instruments; Emergence profile.
@@ -44952,7 +44967,7 @@ Draw a maxillary and a mandibular molar from the side with the height of contour
 
 **From the textbook's question bank** (TPR p3169-3170): no question is set on occlusal waxing.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the wax-adding technique for the occlusal surface of a posterior retainer. Compare cusp-fossa and cusp-marginal ridge schemes.
 * **Short Notes (5 Marks each):** Cusp-fossa occlusion; Remargination; Marginal discrepancies in a wax pattern.
@@ -45156,7 +45171,7 @@ Draw four occlusal views of a molar: cones, ridges, triangular ridges, completed
 
 **From the textbook's question bank** (TPR p3169-3170): no question is set on these points.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Wax cutback; Wax pattern for a pontic; Wax pattern of an anterior crown.
 * **Brief Answers (2 Marks each):** (1) Advantages of a full contour wax pattern; (2) Number of cones for a canine; (3) Instrument for depth grooves; (4) How is a pontic pattern sectioned? (5) Why is ceramic placed on the gingival surface of a pontic?
@@ -45334,7 +45349,7 @@ Draw three sections of an anterior crown: ceramic facing, complete ceramic cover
 
 * **Short notes:** Sprue; Crucible former; Ring liners; Casting rings.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define sprue. Discuss the materials, requirements and placement of a sprue former.
 * **Short Notes (5 Marks each):** Spruing of multiple units; Ringless casting; Reservoir.
@@ -45535,7 +45550,7 @@ Draw a casting ring in section with liner, crucible former, sprue former and pat
 
 * **Short notes:** Investment material; Casting machines.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe investing, burnout and casting of a wax pattern for a fixed partial denture.
 * **Short Notes (5 Marks each):** Gypsum-bonded investment; Burnout; Centrifugal casting machine; Heat sources for casting.
@@ -45739,7 +45754,7 @@ Draw a flame with mixing, combustion, reducing and oxidizing zones. Draw the bro
 
 * **Short notes:** Casting defects; Casting failures; Gold alloys in FPDs.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the recovery, finishing and polishing of a casting. Add a note on casting defects.
 * **Short Notes (5 Marks each):** Pickling; Finishing of metal for ceramic application; Porosity in castings.
@@ -45945,7 +45960,7 @@ Draw a crown casting with its sprue and label the site of shrinkage porosity, ro
 
 * **Short notes:** Bonding between metal and porcelain.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the laboratory procedure of ceramic veneering of a metal framework.
 * **Short Notes (5 Marks each):** Opaque porcelain; Resin veneering; Ceramic versus resin veneer.
@@ -46158,7 +46173,7 @@ Draw a section of an anterior metal-ceramic crown: metal, oxide layer, opaque, d
 
 * **Short notes:** Soldering techniques; Soldering index.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define soldering. Discuss the materials and technique of soldering a fixed partial denture.
 * **Short Notes (5 Marks each):** Flux and antiflux; Preceramic and postceramic soldering; Laser welding.
@@ -46373,7 +46388,7 @@ Draw a retainer and a pontic in investment with a 0.2 mm gap. Mark flux in the j
 - Try in without local anaesthesia if possible, so that the patient's tactile sense helps (TPR p2454).
 - Four causes of incomplete seating: tight contact, binding, blebs, distorted impression or die (TPR p2455).
 - A proper contact lets floss snap through with resistance, without tearing (TPR p2459).
-- Acceptable marginal discrepancy: about 50 microns (TPR p2459); around 30 micrometres (TP2 p696).
+- Acceptable marginal discrepancy: up to about 50 microns (TPR p2459); aim for 30 micrometres (TP2 p696).
 - Overextended margins can be trimmed; underextended margins mean a remake (TPR p2459-2460).
 
 > [!TIP]
@@ -46391,7 +46406,7 @@ Draw a retainer and a pontic in investment with a 0.2 mm gap. Mark flux in the j
 
 * **Essay:** Discuss in detail the steps involved in try-in of a fixed partial denture. (This topic and the next one.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Evaluation of a prosthesis on the cast; Correction of tight proximal contact; Evaluation of marginal integrity.
 * **Brief Answers (2 Marks each):** (1) Causes of incomplete seating; (2) What does a white spot in a retainer mean? (3) What is Fit Checker? (4) Effects of an open contact; (5) Acceptable marginal gap.
@@ -46567,7 +46582,7 @@ Draw four crown edges on a shoulder: overhang (too deep), positive ledge (too wi
 - Which detection material is the most reliable? (Answer: Elastomeric detection paste [TP2 p696].)
 - Describe a proper proximal contact. (Answer: Floss snaps through with resistance, without tearing [TPR p2459].)
 - What does an open contact cause? (Answer: Food impaction, then secondary caries, caries of the adjacent tooth, gingivitis and bone loss [TPR p2459].)
-- What marginal discrepancy is acceptable? (Answer: About 50 microns in TPR; TP2 p696 says around 30 micrometres [TPR p2459].)
+- What marginal discrepancy is acceptable? (Answer: Up to about 50 microns [TPR p2459]; aim for 30 micrometres [TP2 p696].)
 - How is the explorer used at the margin? (Answer: Tip perpendicular to the margin, moved occlusocervically, round the whole tooth, with finger pressure on the crown [TPR p2459].)
 - What are positive and negative ledges? (Answer: Margins overextended and underextended in width [TPR p2459-2460].)
 - Which margin faults need a remake? (Answer: Negative ledges and open margins [TPR p2460].)
@@ -46605,7 +46620,7 @@ Draw four crown edges on a shoulder: overhang (too deep), positive ledge (too wi
 
 * **Essay:** Discuss in detail the steps involved in try-in of a fixed partial denture. (Second half of the answer; the first half is in the previous topic.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Occlusal correction of an FPD at try-in; Evaluation of aesthetics at try-in; Finishing and polishing of porcelain.
 * **Brief Answers (2 Marks each):** (1) What is shim stock? (2) Why two colours of paper? (3) Effect of undercontouring in a metal-ceramic crown; (4) What is the Beilby layer? (5) Best way to finish porcelain.
@@ -46804,7 +46819,7 @@ Draw two views of the arch from the side. Without the crown, the strip is held b
 * **Essay:** Discuss various luting agents used in crown and bridge cementing. Describe the procedure and care to be taken to cement metal-ceramic crown. (Agents: this topic and the next. Procedure: the last topic of this chapter.)
 * **Short notes:** Cements used in crown and bridge.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Mechanisms of cementation; Ideal requirements of a luting agent; Zinc phosphate cement; Zinc polycarboxylate cement.
 * **Brief Answers (2 Marks each):** (1) Define cementation; (2) Why a cool glass slab? (3) Why use polycarboxylate while glossy? (4) What is EBA cement? (5) Two disadvantages of zinc phosphate.
@@ -47049,7 +47064,7 @@ Draw three tooth-cement-crown sandwiches. First: coarse irregularities (20-100 m
 * **Essay:** Discuss various luting agents used in crown and bridge cementing. Describe the procedure and care to be taken to cement metal-ceramic crown. (Second half of the agents.)
 * **Short notes:** Resin cements; Cements used in crown and bridge.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Glass ionomer as a luting agent; Resin-modified glass ionomer; Compare luting cements.
 * **Brief Answers (2 Marks each):** (1) P/L ratio of type I GIC; (2) Why a plastic spatula? (3) Why is RMGIC not used under all-ceramic crowns? (4) What is a dual cure cement? (5) What are HEMA and 4-META?
@@ -47275,7 +47290,7 @@ Draw a flow chart that starts with the restoration. All-ceramic, veneer or resin
 
 * **Essay:** Discuss various luting agents used in crown and bridge cementing. Describe the **procedure and care** to be taken to cement metal-ceramic crown. (The procedure is here; the agents are in the two topics before.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Cementation of a metal-ceramic crown; Postcementation instructions.
 * **Brief Answers (2 Marks each):** (1) Which cement needs a varnish? (2) How is the casting cleaned? (3) Why a dynamic seating force? (4) How is excess cement removed? (5) When may the patient floss?
@@ -47452,7 +47467,7 @@ Draw five boxes in order: clean and isolate; sandblast and coat; seat with a roc
 * **Essay:** Classify and discuss in detail the fixed partial denture failures. (Start here; the details run through all five topics of this chapter.)
 * **Short notes:** Abutment failures; Biologic failures in FPDs.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Secondary caries under a retainer; Pulpal degeneration of an abutment; Periodontal failure of an FPD.
 * **Brief Answers (2 Marks each):** (1) Classes of FPD failure; (2) Cause of root caries; (3) Why is vitality testing difficult? (4) Karlsson's finding; (5) Order of materials for facial caries repair.
@@ -47664,7 +47679,7 @@ Draw a tree with four branches: biologic (nine items), mechanical (five), aesthe
 * **Essay:** Classify and discuss in detail the fixed partial denture failures. (Second part of the biologic failures.)
 * **Short notes:** Biologic failures in FPDs; Abutment failures.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Tooth perforation and its management; Subpontic inflammation; Occlusal problems after FPD cementation; Maintenance failure.
 * **Brief Answers (2 Marks each):** (1) How is a perforation located? (2) What is superfloss? (3) Treatment of mobility from interference; (4) Symptoms of occlusal problems; (5) Four causes of maintenance failure.
@@ -47838,7 +47853,7 @@ Draw a rooted abutment with the alveolar crest marked. Show one perforation abov
 * **Essay:** Classify and discuss in detail the fixed partial denture failures. (First part of the mechanical failures.)
 * **Short notes:** Mechanical failures in FPDs; Abutment failures.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Loss of retention; Connector failure; Fracture of the abutment tooth; Retrofit technique.
 * **Brief Answers (2 Marks each):** (1) How is a loose retainer detected? (2) Causes of occlusal wear; (3) Two causes of connector failure; (4) Define retrofit; (5) Treatment of root fracture.
@@ -48049,7 +48064,7 @@ Draw a two-retainer bridge with one loose retainer. Show an explorer lifting und
 * **Essay:** Classify and discuss in detail the fixed partial denture failures. (Second part of the mechanical failures.)
 * **Short notes:** Mechanical failures in FPDs; All ceramic failure.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Causes of porcelain fracture in metal-ceramic restorations; Intraoral repair of fractured porcelain; Facing repair.
 * **Brief Answers (2 Marks each):** (1) Minimum angle between veneer surface and metal; (2) Harm of ultrasonic cleaning; (3) Time of hydrofluoric acid etching; (4) Is silane light cured? (5) Types of all-ceramic crown fracture.
@@ -48236,7 +48251,7 @@ Draw a metal-ceramic incisor in section with the lower incisor touching the junc
 * **Essay:** Classify and discuss in detail the fixed partial denture failures. (Last part: aesthetic and psychogenic failures, and removal.)
 * **Short notes:** Aesthetic failures of FPDs; Crown removers.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Methods of removing a failed FPD; Delayed aesthetic failure; Psychogenic failure.
 * **Brief Answers (2 Marks each):** (1) Types of crown remover; (2) Safest way to remove a crown; (3) Why a lingual slot in front? (4) Two causes of gingival recession round a crown; (5) Role of counselling.
@@ -48423,7 +48438,7 @@ Draw a back action remover hooked under a retainer margin with its sliding weigh
 
 * **Short notes:** Metal free ceramic; Indications for all ceramic crown. (Indications by material are in the next topic.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define metal-free ceramics. Trace their development and classify them. Add a note on advantages and contraindications.
 * **Short Notes (5 Marks each):** Classification of dental ceramics; Advantages of all-ceramic over metal-ceramic restorations.
@@ -48629,7 +48644,7 @@ Draw a ladder from feldspathic porcelain at the top to zirconia at the bottom. P
 
 * **Short notes:** Mechanisms of strengthening ceramics; Zirconia; Indications for all ceramic crown; Metal free ceramic.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the mechanisms of strengthening dental ceramics and describe the materials used.
 * **Short Notes (5 Marks each):** Transformation toughening; Lithium disilicate; Alumina-based ceramics.
@@ -48811,7 +48826,7 @@ Draw a crack meeting crystals and bending round them; a crack tip surrounded by 
 
 * **Short notes:** Metal free ceramic. (Fabrication part.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the methods of fabrication of all-ceramic restorations.
 * **Short Notes (5 Marks each):** CAD-CAM in fixed prosthodontics; Slip-casting; Pressable ceramics; Castable ceramic.
@@ -49000,7 +49015,7 @@ Draw four short flow lines: slip-cast (slip, sinter, glass, veneer), heat-presse
 * **Essay:** Discuss various luting agents used in crown and bridge cementing. Describe the procedure and care to be taken to cement all-ceramic crown. (Agents: **Luting Agents I and II**. Procedure: here.)
 * **Short notes:** Adhesive cementation; All ceramic bridges; Preparation for anterior all-ceramic crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Connector design in all-ceramic FPDs; Silane coupling agent; Self-etch resin cement.
 * **Brief Answers (2 Marks each):** (1) Minimum zirconia connector; (2) Acid for etching ceramic; (3) Why not etch zirconia? (4) Why not RMGIC? (5) When is occlusion checked?
@@ -49188,7 +49203,7 @@ Draw a three-unit all-ceramic FPD from the side and mark the connector 3 mm high
 
 * **Short notes:** Resin bonded fixed partial dentures; Advantages and disadvantages; Indications and contraindications; Adhesive bridge; Acid-etch bridge.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define resin-bonded fixed partial denture. Discuss its indications, contraindications, advantages and disadvantages.
 * **Short Notes (5 Marks each):** Development of the resin-bonded bridge; Case selection.
@@ -49384,7 +49399,7 @@ Draw the palatal view of a missing lateral incisor: pontic in the middle, metal 
 * **Essay:** Classify resin-bonded bridges. Discuss in detail the tooth preparation for an anterior bridge. (Classification here; preparation in the next topic.)
 * **Short notes:** Maryland bridge; Rochette bridge; Virginia bridge; Adhesive bridge; Acid-etch bridge.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Etching of the metal retainer; Lost salt technique; Chemical bonding of resin to metal.
 * **Brief Answers (2 Marks each):** (1) Two limits of the Rochette bridge; (2) Etching solution for non-beryllium alloys; (3) What is 4-META? (4) Size of salt crystals; (5) What is Rocatec?
@@ -49623,7 +49638,7 @@ Draw four sections side by side, tooth below and metal above: funnel holes with 
 
 * **Essay:** Classify resin-bonded bridges. Discuss in detail the tooth preparation for an anterior bridge.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the principles and steps of tooth preparation for resin-bonded FPDs.
 * **Short Notes (5 Marks each):** Posterior preparation for a Maryland bridge; Rests in RBFPD; 180 degree wrap.
@@ -49812,7 +49827,7 @@ Draw the lingual surface of a maxillary central: reduced area stopping 1.5-2 mm 
 
 * **Short notes:** Resin bonded fixed partial dentures; Adhesive bridge; Acid-etch bridge. (Clinical part.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the clinical procedure for bonding a resin-bonded FPD. Add a note on causes of failure.
 * **Short Notes (5 Marks each):** Causes of failure of RBFPDs; Anaerobic resin cements; Recall of RBFPDs.
@@ -49981,7 +49996,7 @@ Draw eight boxes from pumice to polishing. Beside them, draw a retainer margin w
 
 * **Short notes:** Management of mutilated teeth; Rationale for use of posts; Post and core crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the principles and treatment options for restoring endodontically treated teeth.
 * **Short Notes (5 Marks each):** Why root-treated teeth fracture; Ideal requirements of a post.
@@ -50173,7 +50188,7 @@ Draw a root in section with crown, core, ferrule, post and apical seal labelled.
 
 For the classification of retainers (extracoronal, intracoronal, radicular), see the Chapter 32 topic on retainers. For radicular retainers, use this topic with the next three.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Fibre posts; Parallel versus tapered posts; Cast post versus prefabricated post.
 * **Brief Answers (2 Marks each):** (1) Active and passive posts; (2) Stiffest post material; (3) What is FRC? (4) Define cast post and core; (5) Two aesthetic posts.
@@ -50374,7 +50389,7 @@ Draw the flowchart: posts, rigid and nonrigid, then metal, zirconia, carbon and 
 
 * **Short notes:** Ferrule; Retention form for post-retained crown; Radicular retainers.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the factors in post selection and the preparation of the tooth to receive a post.
 * **Short Notes (5 Marks each):** Length of post; Antirotational features; Peeso reamers and Gates Glidden drills.
@@ -50607,7 +50622,7 @@ Draw a root in section with the post: mark two-thirds of the root, 4 mm of gutta
 
 * **Short notes:** Post and core crown; Richmond crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the fabrication of a custom cast post and core for a maxillary central incisor.
 * **Short Notes (5 Marks each):** Direct versus indirect technique; Cast post for a molar with divergent canals.
@@ -50813,7 +50828,7 @@ Draw four small roots in a row: notched sprue in the canal, sprue with resin, co
 
 * **Short notes:** Cementation of posts; Cores; Post and core crown.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the placement of a prefabricated post and core. Add a note on core materials.
 * **Short Notes (5 Marks each):** Placement of a fibre post; Threaded posts; Retention of the post to the core.
@@ -51033,7 +51048,7 @@ Draw three roots side by side: a tapered threaded post with a split head and no 
 
 * **Short notes:** Indications, contraindications of ceramic laminate veneers.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define ceramic laminate veneer. Discuss its indications, contraindications, advantages and disadvantages.
 * **Short Notes (5 Marks each):** History of laminate veneers; Shade selection for veneers.
@@ -51100,7 +51115,7 @@ It is also called **"bonded artificial enamel"** *(TPR p2747)*.
 | **Crowding** | Poor space and path (extra) |
 | **Endodontically treated** teeth | **Poor surface for bonding**; full coverage indicated |
 
-**Note:** devitalized **discoloured** teeth are listed as an indication *(p2702)* and root-treated teeth as a contraindication *(p2703)* in the same chapter. State both; the second is the safer rule for a badly restored root-treated tooth.
+**Note:** devitalized **discoloured** teeth are listed as an indication *(p2702)* and root-treated teeth as a contraindication *(p2703)* in the same chapter. **Answer:** a sound discoloured root-treated tooth can be veneered; a badly restored one needs a crown.
 
 
 #### 7. Advantages & Disadvantages
@@ -51216,7 +51231,7 @@ Draw a tooth in section with a thin facial veneer and label veneer, resin and en
 
 **Question bank** (TPR p3173): no question on preparation is listed for this chapter.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the tooth preparation for a ceramic laminate veneer.
 * **Short Notes (5 Marks each):** Types of veneer preparation; Depth cutters; Incisal coverage; Preserving the contact area.
@@ -51422,7 +51437,7 @@ Draw three incisors in section with the veneer ending at the edge, over the edge
 
 * **Short notes:** Cementation of ceramic laminate veneer. (Inspection and try-in here; bonding in the next topic.)
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Provisional restorations for veneers; Try-in of laminate veneers; Factors influencing veneer colour.
 * **Brief Answers (2 Marks each):** (1) What is spot etching? (2) Why is a spacer impression avoided? (3) Which ceramics are preferred? (4) What are try-in pastes? (5) Share of ceramic in the final colour.
@@ -51599,7 +51614,7 @@ Draw two bars, one 80-10-10 and one 70-10-20, for ceramic, cement and tooth. Bes
 
 * **Short notes:** Cementation of ceramic laminate veneer.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the cementation of ceramic laminate veneers. Add a note on failures.
 * **Short Notes (5 Marks each):** Failures of laminate veneers; Maintenance of veneers; Luting cement for veneers.
@@ -51783,7 +51798,7 @@ Draw the layers from tooth to ceramic: etched enamel, bond, resin cement, bond, 
 * Precision attachments
 * Semi-precision attachments
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define attachment. Classify attachments used in prosthodontics and describe each class with examples.
 * **Short Notes (5 Marks each):** Resilient attachments; Retention in attachments; Precision versus semiprecision attachments.
@@ -51985,7 +52000,7 @@ Draw a slot in an abutment crown (matrix) with the denture insert (patrix) besid
 * Extracoronal attachment
 * Advantages of attachment retained partial dentures
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe intracoronal and extracoronal attachments. Discuss the merits and demerits of attachment-retained partial dentures.
 * **Short Notes (5 Marks each):** Connecting units; Auxiliary attachments; Intracoronal versus extracoronal attachments.
@@ -52244,7 +52259,7 @@ Draw two abutment crowns. In one, a box within the contour, labelled 5 mm each w
 * **Essay:** Define overdentures. Describe advantages, disadvantages and treatment planning of tooth supported overdenture. *(Treatment planning is in the second topic.)*
 * **Short notes:** Tooth supported over dentures; Overdentures; Rationale for overdenture; Proprioception
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Short Notes (5 Marks each):** Indications and contraindications of overdentures; Overdenture as preventive prosthodontics.
 * **Brief Answers (2 Marks each):** (1) Define overdenture; (2) Synonyms; (3) Why is it reversible? (4) Why does it need more space? (5) Two requirements of an overdenture.
@@ -52479,7 +52494,7 @@ Draw a root-treated tooth cut to 2-3 mm above the gingiva with a domed top, and 
 * **Essay (planning part):** Describe the treatment planning of tooth supported overdenture.
 * **Short note:** Abutment selection for tooth-supported overdentures
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss selection and preparation of abutments for a tooth-supported overdenture. Outline the clinical steps.
 * **Short Notes (5 Marks each):** Immediate overdenture; Periodontal requirements of overdenture abutments; Maintenance of overdenture abutments.
@@ -52699,7 +52714,7 @@ Draw two lower arches. In one, join both canines with a straight line at right a
 * Classification of tooth supported overdentures
 * Stud attachments
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify tooth-supported overdentures. Describe copings and stud attachments.
 * **Short Notes (5 Marks each):** Telescopic crown; Dome-shaped coping; Intraradicular attachments; Bare root overdenture.
@@ -52934,7 +52949,7 @@ Draw four roots side by side: bare domed root with a filled entrance, short copi
 * Hader bar
 * Dolder bar
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe bar and magnetic attachments used with overdentures.
 * **Short Notes (5 Marks each):** Magnets in prosthodontics; Bar joint versus bar unit; Resiliency of a bar.
@@ -53166,7 +53181,7 @@ Draw cross-sections of the Hader (keyhole), Dolder (pear) and Ackermann (round) 
 
 * **Short note:** Indication, contraindication and advantages of dental implants
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define dental implant. Discuss the history, indications, contraindications, advantages and disadvantages of implants.
 * **Short Notes (5 Marks each):** History of implants; Absolute and relative contraindications; Implant-supported prosthesis versus conventional complete denture.
@@ -53265,7 +53280,7 @@ Draw cross-sections of the Hader (keyhole), Dolder (pear) and Ackermann (round) 
 7. Lack of operator experience
 8. Inability to restore with a prosthesis
 
-**The books differ on expectations:** TPR lists unrealistic expectations of a *conventional* denture as an indication *(p2853)*; TP2 lists unrealistic expectations of the *implant* as a contraindication *(p580)*.
+**Answer: unrealistic expectations of the implant are a contraindication.** TPR lists unrealistic expectations of a *conventional* denture as an indication *(p2853)*; TP2 lists unrealistic expectations of the *implant* as a contraindication *(p580)*.
 
 
 #### 6. Advantages
@@ -53381,7 +53396,7 @@ Draw a natural tooth beside an implant. Match the crown to the crown, and the ro
 
 * **Short notes:** Classification of dental implants; Endosseous implant system; Indications for subperiosteal implants
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify dental implants. Describe endosteal implants in detail.
 * **Short Notes (5 Marks each):** Root form implants; Blade implants; Submerged versus nonsubmerged implants.
@@ -53629,7 +53644,7 @@ Draw four cross-sections of a mandible: a screw inside the bone, a pin through b
 
 * **Short note:** Osseointegration
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define osseointegration. Discuss the theories of implant-bone integration, the factors that affect it and the criteria for success.
 * **Short Notes (5 Marks each):** Fibro-osseous integration; Biointegration; Criteria for success of implants; Primary stability.
@@ -53862,7 +53877,7 @@ Draw two implants in bone. In one, bone touches the metal. In the other, a layer
 
 * **Short notes:** Component parts of implant restoration *(abutment, superstructure and accessories are in the next topic)*; Implant fixture; Fixture design
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Enumerate the component parts of an implant restoration and describe the fixture in detail.
 * **Short Notes (5 Marks each):** Implant threads; Surface treatment of implants; External versus internal connection.
@@ -54068,7 +54083,7 @@ Draw a threaded fixture and label body, crest module and collar. Beside it draw 
 
 * **Short notes:** Component parts of implant restoration *(fixture is in the previous topic)*; Implant denture *(planning is in the topic on the completely edentulous patient)*
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify implant abutments. Describe the types of superstructure and Misch's prosthetic options.
 * **Short Notes (5 Marks each):** Implant abutments; Overdenture attachments on implants; Misch classification of prosthetic options; Gingival former; Implant analogue and impression coping.
@@ -54302,7 +54317,7 @@ Draw the parts from below upwards: fixture, cover screw or gingival former, abut
 
 #### 1. Likely Exam Questions
 
-**Predicted** (no past university papers in workspace; the question bank has no separate question on diagnosis):
+**Predicted** (no past university papers available; the question bank has no separate question on diagnosis):
 
 * **Long Essay (15 Marks):** Discuss diagnosis for implant treatment, with the classification of available bone and bone density.
 * **Short Notes (5 Marks each):** Misch and Judy classification of available bone; Misch classification of bone density; Radiographs in implant dentistry; Treatment planning in poor quality bone.
@@ -54538,7 +54553,7 @@ Draw four blocks from D1 to D4 with the cortex thinning and the trabeculae becom
 
 #### 1. Likely Exam Questions
 
-**Predicted** (no past university papers in workspace; the question bank has no separate question on this part):
+**Predicted** (no past university papers available; the question bank has no separate question on this part):
 
 * **Long Essay (15 Marks):** Enumerate the factors in preimplant assessment. Discuss implant stents and guides.
 * **Short Notes (5 Marks each):** Surgical guide; Radiographic stent; Bone mapping; A-P spread and cantilever; Interarch space in implant planning; Mandibular flexure.
@@ -54791,7 +54806,7 @@ Draw an arch with five implants, mark x between the anterior implant and the dis
 
 #### 1. Likely Exam Questions
 
-**Predicted** (no past university papers in workspace; the question bank has no separate question on this part):
+**Predicted** (no past university papers available; the question bank has no separate question on this part):
 
 * **Long Essay (15 Marks):** Discuss treatment planning for single-tooth implant replacement in the aesthetic and nonaesthetic zones.
 * **Short Notes (5 Marks each):** Emergence profile; Sinus lift; Immediate implantation; Preserving the gingival papilla; Ridge augmentation.
@@ -54967,7 +54982,7 @@ Draw four sections of the posterior maxilla with falling bone height. Add a plai
 - Division A: implants wider than 4 mm, separate crowns, or a bridge on two implants (TPR p2963).
 - Division B: narrower implants, one for each missing root, splinted, no cantilever (TPR p2965).
 - Division C: subperiosteal implant, or nerve repositioning and augmentation; division D: graft first (TPR p2966).
-- The books disagree on joining implants to teeth: TPR allows it with conditions, TP2 says ideally never (TPR p2967; TP2 p584).
+- Joining implants to teeth is best avoided, because only the tooth moves in its ligament (TP2 p584); TPR allows it with conditions (p2967).
 - Cement-retained restorations are the most common; screw-retained ones are retrievable (TPR p2968-2969).
 
 > [!TIP]
@@ -54981,7 +54996,7 @@ Draw four sections of the posterior maxilla with falling bone height. Add a plai
 
 #### 1. Likely Exam Questions
 
-**Predicted** (no past university papers in workspace; the question bank has no separate question on this part):
+**Predicted** (no past university papers available; the question bank has no separate question on this part):
 
 * **Long Essay (15 Marks):** Discuss implant treatment planning for the partially edentulous patient.
 * **Short Notes (5 Marks each):** Connecting implants to natural teeth; Cement-retained versus screw-retained restorations; Implant planning by bone division.
@@ -55190,7 +55205,7 @@ Draw a posterior mandible with the canal. Show three separate implants, two impl
 
 * **Short note:** Implant denture
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss implant treatment options for the completely edentulous patient.
 * **Short Notes (5 Marks each):** Implant-supported overdentures; Prosthesis movement; Mandibular overdenture options OD-1 to OD-5; Misch classification of edentulous arches.
@@ -55407,7 +55422,7 @@ Draw the anterior mandible from above, with both mental foramina and sites A to 
 
 #### 1. Likely Exam Questions
 
-**Predicted** (no past university papers in workspace; the question bank has no separate question on surgery):
+**Predicted** (no past university papers available; the question bank has no separate question on surgery):
 
 * **Long Essay (15 Marks):** Describe the surgical placement of a two-stage endosteal root form implant.
 * **Short Notes (5 Marks each):** Implant kit; Physiodispenser; Flap designs for implant surgery; Second-stage surgery; One-stage versus two-stage surgery.
@@ -55648,7 +55663,7 @@ Draw the ridge in five boxes: round bur mark, 2 mm pilot hole, widened site, imp
 
 #### 1. Likely Exam Questions
 
-**Predicted** (no past university papers in workspace; the question bank has no separate question on this part):
+**Predicted** (no past university papers available; the question bank has no separate question on this part):
 
 * **Long Essay (15 Marks):** Describe impression procedures for implant prostheses.
 * **Short Notes (5 Marks each):** Open tray impression; Closed tray impression; Loading of implants; Implant occlusion; Progressive bone loading.
@@ -55855,7 +55870,7 @@ Draw two trays over an implant. In the open tray show the long screw through the
 
 * **Short note:** Implant failures
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify implant failures. Discuss their causes and management.
 * **Short Notes (5 Marks each):** Maintenance of implants; Implant Quality Scale; Screw loosening; Causes of peri-implant bone loss.
@@ -56061,7 +56076,7 @@ Draw a timeline with marks at placement, stage II, 1, 5 and 10 years, and name t
 
 * **Short note:** Implant biomaterials
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify implant materials. Discuss titanium and hydroxyapatite in detail.
 * **Short Notes (5 Marks each):** Titanium as an implant material; Hydroxyapatite; Bioactive materials; Plasma spray coating; Polymers in implantology.
@@ -56081,7 +56096,7 @@ Draw a timeline with marks at placement, stage II, 1, 5 and 10 years, and name t
 * Bioactive and bioinert materials are **osteoconductive** *(TPR p3016)*.
 * The most used nonmetallic implants are oxidic, carbonitic or graphitic oxide-like materials *(TPR p3016)*.
 
-The books differ on bonding: TPR gives bioinert metals a chemical bond *(p3016)*; TP2 says metals have **no chemical bonding**, only mechanical retention *(p747)*.
+**Answer:** titanium holds by **osseointegration and mechanical interlock**; true chemical bonding belongs to bioactive ceramics. TPR gives bioinert metals a chemical bond *(p3016)*; TP2 says metals have **no chemical bonding**, only mechanical retention *(p747)*.
 
 
 #### 3. Classification by Material
@@ -56307,7 +56322,7 @@ Draw a flowchart from implant materials to biotolerant, bioinert and bioactive. 
 
 **Question bank** (TPR p3175-3176): no question on this part alone. Its questions are answered in the next topics.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define maxillofacial prosthetics. Classify maxillofacial defects and prostheses.
 * **Short Notes (5 Marks each):** Objectives of maxillofacial rehabilitation; Management of a maxillofacial trauma patient; Classification of maxillofacial prostheses.
@@ -56508,7 +56523,7 @@ Draw a tree: defects split into intraoral and extraoral, then congenital and acq
 
 * Cleft palate prosthesis
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify cleft palate. Discuss the role of the prosthodontist in cleft lip and palate rehabilitation.
 * **Short Notes (5 Marks each):** Veau's classification; Feeding plate; Complete denture for a cleft palate patient; Cleft palate team.
@@ -56781,7 +56796,7 @@ Draw four palates from below. Shade the cleft: soft palate; hard and soft palate
 
 * Write in brief the treatment planning for maxillary obturator prosthesis *(surgical planning and classification here; types and design in the next topics)*
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the surgical considerations that improve the prognosis of an obturator. Describe Aramany's classification.
 * **Short Notes (5 Marks each):** Aramany's classification; Skin graft in maxillectomy; Terminology of maxillectomy.
@@ -56964,7 +56979,7 @@ Draw six palatal outlines with the remaining teeth and shade the defect in each.
 
 * Palatal speech prosthesis
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify velopharyngeal defects and discuss their prosthetic management.
 * **Short Notes (5 Marks each):** Palatal lift prosthesis; Speech bulb; Meatal obturator; Passavant's ridge.
@@ -57176,7 +57191,7 @@ Draw two sagittal sections. In one, a plate with a posterior extension lifts an 
 * Surgical obturator
 * Write in brief the treatment planning for maxillary obturator prosthesis
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Define and classify obturators. Describe the surgical, interim and definitive obturators.
 * **Brief Answers (2 Marks each):** (1) Define obturator; (2) Thickness of a surgical obturator; (3) Why no posterior teeth on an interim obturator? (4) Open and closed bulbs; (5) Retention of a surgical obturator in an edentulous patient.
@@ -57432,7 +57447,7 @@ Draw a time line: surgery, 3-4 weeks, healed. Under each draw a plate alone, a p
 
 * Write in brief the treatment planning for maxillary obturator prosthesis *(design part)*
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the design of a definitive obturator for partially edentulous maxillectomy patients.
 * **Short Notes (5 Marks each):** Design for Aramany class I; Attachment-retained obturator; Complete denture for a maxillectomy patient; Impression for a definitive obturator.
@@ -57699,7 +57714,7 @@ Draw a class I arch with rests, fulcrum line, indirect retainer and a retainer n
 
 * Mandibular resection devices
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify mandibular defects. Discuss prosthetic rehabilitation after mandibulectomy.
 * **Short Notes (5 Marks each):** Cantor and Curtis classification; Mandibular guidance flange; Palatal ramp; Complete denture in a discontinuity defect.
@@ -57951,7 +57966,7 @@ Draw a mandible with a marginal defect and one with a segment missing and deviat
 
 * Retention in maxillofacial prosthodontics
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss retention in intraoral and extraoral maxillofacial prostheses.
 * **Short Notes (5 Marks each):** Magnets in maxillofacial prosthetics; Craniofacial implants; Adhesive retention; Extracoronal retainers in obturators.
@@ -58140,7 +58155,7 @@ Draw a two-branch chart: intraoral and extraoral, with their methods. Add a shor
 
 **Question bank** (TPR p3175-3176): no question on this part is listed.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Describe the fabrication of an ocular prosthesis. Add a note on ear and nose prostheses.
 * **Short Notes (5 Marks each):** Radiation carriers; Radiation shields; Positioning stents; Nasal stent; Auricular prosthesis.
@@ -58172,7 +58187,7 @@ Draw a two-branch chart: intraoral and extraoral, with their methods. Add a shor
 | **Evisceration** | Eyeball and extraocular muscles removed | Eyeball removed, **sclera preserved** |
 | **Exenteration** | **Entire orbital content** removed | Named only (printed "excentration") |
 
-**The books differ on evisceration.** Standard surgical use agrees with TP2: the contents are removed and the sclera is kept (extra).
+**Answer for evisceration:** the contents are removed and the sclera is kept (extra).
 
 | Prosthesis *(TPR p3092)* | Replaces |
 | :--- | :--- |
@@ -58361,7 +58376,7 @@ Draw an ocular prosthesis with sclera, limbus, iris, collarette and pupil. Besid
 
 **Question bank** (TPR p3175-3176): no question on materials is listed.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Classify materials used in maxillofacial prosthetics. Discuss silicones.
 * **Short Notes (5 Marks each):** Ideal requirements of facial materials; HTV and RTV silicones; Adhesives; Polyurethane elastomers.
@@ -58499,7 +58514,7 @@ Copolymers of **vinyl chloride and vinyl acetate** *(TPR p3101)*.
 | **Colouring** | Hard to colour outside; mill pigments into the gum *(TPR p3104)* | **Difficult** *(TPR p3105)*; allows **intrinsic** colour *(TP2 p735)* |
 | **Stability** *(TPR p3104)* | Colour stable, inert, excellent thermal stability | Colour stable, inert, wide temperature range |
 
-**The books differ** on colouring RTV; both views are in the table.
+**Answer:** RTV can be coloured intrinsically, but matching is difficult.
 
 **Foaming silicone** *(TP2 p735)*: an RTV type. An additive releases **gas** when the catalyst is added, giving a foamy consistency.
 
@@ -58618,7 +58633,7 @@ Draw a face prosthesis in section: silicone bulk, acrylic base for strength, pol
 
 **Question bank** (TPR p3176): the only question listed for this chapter is **Golden proportion**, answered in the third topic.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Enumerate the components of smile aesthetics. Discuss facial and gingival aesthetics.
 * **Short Notes (5 Marks each):** Appearance zone; Gingival zenith; Planning of a smile design.
@@ -58788,7 +58803,7 @@ Draw the six maxillary anteriors with a horizontal line at the gingival margins 
 
 **Question bank** (TPR p3176): no question on macroaesthetics is listed.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss macroaesthetics in smile design.
 * **Short Notes (5 Marks each):** Smile line; Buccal corridor; Incisal embrasures; Phonetics in deciding incisor length.
@@ -58991,7 +59006,7 @@ Draw a smile with the interpupillary line above, facial midline, incisal curve p
 
 * **Short notes:** Golden proportion.
 
-**Predicted** (no past university papers in workspace):
+**Predicted** (no past university papers available):
 
 * **Long Essay (15 Marks):** Discuss the role of proportion in smile design.
 * **Short Notes (5 Marks each):** Golden percentage; Microaesthetics; Absolute and conversational aesthetics.
