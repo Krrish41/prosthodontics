@@ -5074,6 +5074,139 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Excellent cutting."
             }
         ]
+    },
+    "fpd_ch37_objectives_agar": {
+        "title": "Agar Conditioning (TPR p2155)",
+        "types": [
+            {
+                "name": "Liquefying Bath",
+                "badge": "Bath 1",
+                "hemodynamics": "Boiling water",
+                "summary": "Gel to sol at 99 degrees C."
+            },
+            {
+                "name": "Storage Bath",
+                "badge": "Bath 2",
+                "hemodynamics": "63-66 degrees C",
+                "summary": "Holds the sol."
+            },
+            {
+                "name": "Tempering Bath",
+                "badge": "Bath 3",
+                "hemodynamics": "44-46 degrees C",
+                "summary": "Safe for the mouth."
+            },
+            {
+                "name": "Water Cooled Tray",
+                "badge": "Mouth",
+                "hemodynamics": "Gelation",
+                "summary": "Sets from tray to tissue."
+            }
+        ]
+    },
+    "fpd_ch37_elastomers": {
+        "title": "Elastomers (TPR p2157-2162)",
+        "types": [
+            {
+                "name": "Polysulphide",
+                "badge": "1950s",
+                "hemodynamics": "Almost 10 min",
+                "summary": "Odour; pour in 1 hour."
+            },
+            {
+                "name": "Condensation Silicone",
+                "badge": "Alcohol",
+                "hemodynamics": "6-8 min",
+                "summary": "Low stability."
+            },
+            {
+                "name": "Polyether",
+                "badge": "1960s",
+                "hemodynamics": "5 min",
+                "summary": "Very stiff; stable."
+            },
+            {
+                "name": "Addition Silicone",
+                "badge": "1970s",
+                "hemodynamics": "Short",
+                "summary": "Most stable; latex inhibits."
+            }
+        ]
+    },
+    "fpd_ch37_trays_triple_tray": {
+        "title": "Impression Trays (TPR p2166-2168)",
+        "types": [
+            {
+                "name": "Stock",
+                "badge": "Ready-Made",
+                "hemodynamics": "Uneven thickness",
+                "summary": "Metal is rigid."
+            },
+            {
+                "name": "Custom",
+                "badge": "Made for One",
+                "hemodynamics": "Uniform thickness",
+                "summary": "Less distortion."
+            },
+            {
+                "name": "Triple",
+                "badge": "Closed Mouth",
+                "hemodynamics": "Three records",
+                "summary": "One unit only."
+            }
+        ]
+    },
+    "fpd_ch37_single_double_techniques": {
+        "title": "Impression Techniques (TPR p2170)",
+        "types": [
+            {
+                "name": "Single, Single Mix",
+                "badge": "One Trip",
+                "hemodynamics": "Monophase",
+                "summary": "Custom tray compulsory."
+            },
+            {
+                "name": "Single, Double Mix",
+                "badge": "One Trip",
+                "hemodynamics": "Heavy with light",
+                "summary": "Custom or triple tray."
+            },
+            {
+                "name": "Double Impression",
+                "badge": "Two Trips",
+                "hemodynamics": "Putty, then wash",
+                "summary": "Sheet or scraping."
+            }
+        ]
+    },
+    "fpd_ch37_special_techniques_disinfection": {
+        "title": "Special Techniques (TPR p2196-2209)",
+        "types": [
+            {
+                "name": "Copper Band",
+                "badge": "Rescue",
+                "hemodynamics": "One abutment",
+                "summary": "Die is hard to orient."
+            },
+            {
+                "name": "H and H",
+                "badge": "Hoos",
+                "hemodynamics": "Closed mouth",
+                "summary": "No cord."
+            },
+            {
+                "name": "Matrix",
+                "badge": "Livaditis 1998",
+                "hemodynamics": "Three layers",
+                "summary": "Controls the sulcus."
+            },
+            {
+                "name": "Pin",
+                "badge": "Lentulo or Bristle",
+                "hemodynamics": "Pinhole",
+                "summary": "Wire stabilizes."
+            }
+        ]
     }
 }
 
@@ -7562,6 +7695,118 @@ COMPARISON_PAIRS = [
                 "Not with a pacemaker"
             ]
         ]
+    },
+    {
+        "id": "comp_ch37_syneresis_vs_imbibition",
+        "title": "Syneresis vs Imbibition",
+        "table": [
+            [
+                "Syneresis",
+                "Water lost",
+                "Shrinks"
+            ],
+            [
+                "Imbibition",
+                "Water absorbed",
+                "Swells"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch37_condensation_vs_addition",
+        "title": "Condensation vs Addition Silicone",
+        "table": [
+            [
+                "Condensation",
+                "Ethyl alcohol",
+                "Low stability"
+            ],
+            [
+                "Addition",
+                "Hydrogen in some",
+                "Excellent stability"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch37_polyether_vs_addition",
+        "title": "Polyether vs Addition Silicone",
+        "table": [
+            [
+                "Polyether",
+                "Very stiff",
+                "Imbibes water"
+            ],
+            [
+                "Addition silicone",
+                "Less rigid",
+                "Hydrophobic"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch37_stock_vs_custom",
+        "title": "Stock vs Custom Tray",
+        "table": [
+            [
+                "Stock",
+                "Reusable",
+                "Uneven thickness"
+            ],
+            [
+                "Custom",
+                "One patient",
+                "Uniform thickness"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch37_single_vs_double",
+        "title": "Single vs Double Impression",
+        "table": [
+            [
+                "Single",
+                "Tray in once",
+                "Custom or triple tray"
+            ],
+            [
+                "Double",
+                "Tray in twice",
+                "Stock tray, putty-wash"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch37_hh_vs_matrix",
+        "title": "H and H vs Matrix",
+        "table": [
+            [
+                "H and H",
+                "Hoos | Closed mouth",
+                "No cord"
+            ],
+            [
+                "Matrix",
+                "Livaditis 1998",
+                "Medium body inside"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch37_soak_vs_spray",
+        "title": "Soak vs Spray",
+        "table": [
+            [
+                "Soak",
+                "2% glutaraldehyde",
+                "Silicone, polysulphide"
+            ],
+            [
+                "Spray",
+                "1:10 hypochlorite",
+                "Polyether, hydrocolloid"
+            ]
+        ]
     }
 ]
 
@@ -8706,6 +8951,48 @@ SPOTTER_HOTSPOTS = [
         "clue": "Box with a handpiece, a set of probes and a flat plate.",
         "diagnosis": "Electrosurgical unit with grounding plate.",
         "viva_pearl": "The plate completes the circuit (TPR p2142)."
+    },
+    {
+        "id": "spot_ch37_agar_bath",
+        "title": "Box With Three Lids",
+        "clue": "Bench unit with three small tanks and separate temperature displays.",
+        "diagnosis": "Agar conditioning unit.",
+        "viva_pearl": "Liquefying, storage and tempering baths (TPR p2156)."
+    },
+    {
+        "id": "spot_ch37_water_tray",
+        "title": "Metal Tray With Two Pipes",
+        "clue": "Shiny metal impression tray with twin tubes at the handle.",
+        "diagnosis": "Water cooled tray.",
+        "viva_pearl": "Speeds gelation of agar (TPR p2155)."
+    },
+    {
+        "id": "spot_ch37_automix",
+        "title": "Gun With a Spiral Tip",
+        "clue": "Trigger gun holding a double cartridge and a clear twisted nozzle.",
+        "diagnosis": "Automix gun.",
+        "viva_pearl": "Not for polysulphide (TPR p2165)."
+    },
+    {
+        "id": "spot_ch37_triple",
+        "title": "Plastic Frame With Mesh",
+        "clue": "Small handled frame with a thin gauze between two rims.",
+        "diagnosis": "Triple tray.",
+        "viva_pearl": "Crossbar goes distal to the last tooth (TP2 p655)."
+    },
+    {
+        "id": "spot_ch37_scraped",
+        "title": "Grooved Putty Impression",
+        "clue": "Set putty with channels cut across the palate and between teeth.",
+        "diagnosis": "Putty relieved by scraping.",
+        "viva_pearl": "Channels let excess light body escape (TPR p2185)."
+    },
+    {
+        "id": "spot_ch37_matrix",
+        "title": "Impression Inside an Impression",
+        "clue": "Bite registration shell over preparations, picked up in a full arch tray.",
+        "diagnosis": "Matrix impression system.",
+        "viva_pearl": "Livaditis, 1998 (TPR p2200)."
     }
 ]
 
