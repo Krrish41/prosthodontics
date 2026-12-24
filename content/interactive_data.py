@@ -5415,6 +5415,248 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Lost with wear."
             }
         ]
+    },
+    "fpd_ch40_casts_die_materials": {
+        "title": "Die Materials (TPR p2303-2305)",
+        "types": [
+            {
+                "name": "Gypsum",
+                "badge": "Type IV",
+                "hemodynamics": "Type V expands more",
+                "summary": "Poor abrasion resistance."
+            },
+            {
+                "name": "Resin",
+                "badge": "Epoxy, Urethane",
+                "hemodynamics": "High strength",
+                "summary": "Shrinks; costly."
+            },
+            {
+                "name": "Electroformed",
+                "badge": "Silver, Copper",
+                "hemodynamics": "Plated impression",
+                "summary": "Cyanide with silver."
+            },
+            {
+                "name": "Divestment",
+                "badge": "Two in One",
+                "hemodynamics": "Gypsum-bonded",
+                "summary": "Conventional gold only."
+            }
+        ]
+    },
+    "fpd_ch40_removable_dies": {
+        "title": "Removable Die Systems (TPR p2310-2331)",
+        "types": [
+            {
+                "name": "Prepour",
+                "badge": "Before Pouring",
+                "hemodynamics": "Bobby pin",
+                "summary": "Pins may move."
+            },
+            {
+                "name": "Postpour",
+                "badge": "After Pouring",
+                "hemodynamics": "Cemented pins",
+                "summary": "Pour at once."
+            },
+            {
+                "name": "Pindex",
+                "badge": "Machine",
+                "hemodynamics": "Parallel holes",
+                "summary": "Red light guide."
+            },
+            {
+                "name": "Di-Lok",
+                "badge": "Tray",
+                "hemodynamics": "No pins",
+                "summary": "Grooves hold the cast."
+            }
+        ]
+    },
+    "fpd_ch40_wax_coping_axial": {
+        "title": "Waxing Instruments (TPR p2338-2339)",
+        "types": [
+            {
+                "name": "PKT 1 and 2",
+                "badge": "Add",
+                "hemodynamics": "Wax adding",
+                "summary": "Cones and pits."
+            },
+            {
+                "name": "PKT 3",
+                "badge": "Burnish",
+                "hemodynamics": "Grooves",
+                "summary": "Secondary grooves."
+            },
+            {
+                "name": "PKT 4 and 5",
+                "badge": "Carve",
+                "hemodynamics": "Axial, margin",
+                "summary": "Not sharp at the margin."
+            },
+            {
+                "name": "No. 7 Spatula",
+                "badge": "Bulk",
+                "hemodynamics": "Large amounts",
+                "summary": "Coping."
+            }
+        ]
+    },
+    "fpd_ch40_occlusal_waxing_margins": {
+        "title": "Occlusal Schemes (TPR p2360-2361)",
+        "types": [
+            {
+                "name": "Cusp-Marginal Ridge",
+                "badge": "Payne",
+                "hemodynamics": "One to two teeth",
+                "summary": "95% of adults."
+            },
+            {
+                "name": "Cusp-Fossa",
+                "badge": "Thomas",
+                "hemodynamics": "One to one tooth",
+                "summary": "Full mouth reconstruction."
+            }
+        ]
+    },
+    "fpd_ch40_anterior_cutback_pontic": {
+        "title": "Cutback Designs (TPR p2375)",
+        "types": [
+            {
+                "name": "Ceramic Facing",
+                "badge": "Partial",
+                "hemodynamics": "Visible area",
+                "summary": "Metal lingual."
+            },
+            {
+                "name": "Complete Ceramic",
+                "badge": "Full",
+                "hemodynamics": "All surfaces",
+                "summary": "Metal coping only."
+            },
+            {
+                "name": "Resin Facing",
+                "badge": "Labial",
+                "hemodynamics": "Undercut",
+                "summary": "Metal incisal edge."
+            }
+        ]
+    },
+    "fpd_ch40_spruing_rings": {
+        "title": "Sprue Formers (TPR p2379-2380)",
+        "types": [
+            {
+                "name": "Wax",
+                "badge": "Preferred",
+                "hemodynamics": "Melts with the pattern",
+                "summary": "Easy escape."
+            },
+            {
+                "name": "Plastic",
+                "badge": "Rigid",
+                "hemodynamics": "Use hollow form",
+                "summary": "Solid blocks wax."
+            },
+            {
+                "name": "Metal",
+                "badge": "Hollow",
+                "hemodynamics": "Noncorroding",
+                "summary": "Remove before casting."
+            }
+        ]
+    },
+    "fpd_ch40_investing_burnout_casting": {
+        "title": "Investments (TPR p2397)",
+        "types": [
+            {
+                "name": "Gypsum-Bonded",
+                "badge": "Noble",
+                "hemodynamics": "480 or 650 degrees C",
+                "summary": "Limit 700 degrees C."
+            },
+            {
+                "name": "Phosphate-Bonded",
+                "badge": "Base Metal",
+                "hemodynamics": "815 degrees C",
+                "summary": "Also metal-ceramic."
+            },
+            {
+                "name": "Silica-Bonded",
+                "badge": "Cast RPD",
+                "hemodynamics": "High heat",
+                "summary": "High heat alloys."
+            }
+        ]
+    },
+    "fpd_ch40_recovery_finishing_defects": {
+        "title": "Porosity in Castings (TPR p2380-2385; TP2 p684)",
+        "types": [
+            {
+                "name": "Shrinkage",
+                "badge": "Thin or Long Sprue",
+                "hemodynamics": "No feeding metal",
+                "summary": "Reservoir."
+            },
+            {
+                "name": "Back Pressure",
+                "badge": "Short Sprue",
+                "hemodynamics": "Gas trapped",
+                "summary": "6 mm, vent."
+            },
+            {
+                "name": "Suck Back",
+                "badge": "Wrong Angle",
+                "hemodynamics": "Hot metal at one spot (extra)",
+                "summary": "45 degrees."
+            }
+        ]
+    },
+    "fpd_ch40_veneering": {
+        "title": "Veneering Materials (TPR p2426-2432)",
+        "types": [
+            {
+                "name": "Ceramic",
+                "badge": "Chemical Bond",
+                "hemodynamics": "Oxide layer",
+                "summary": "Wears opposing tooth."
+            },
+            {
+                "name": "Resin",
+                "badge": "Mechanical",
+                "hemodynamics": "Loops, beads",
+                "summary": "Labial only."
+            }
+        ]
+    },
+    "fpd_ch40_soldering": {
+        "title": "Types of Soldering (TPR p2435; TP2 p687-688)",
+        "types": [
+            {
+                "name": "Torch",
+                "badge": "Most Common",
+                "hemodynamics": "Reducing flame",
+                "summary": "Keep it moving."
+            },
+            {
+                "name": "Oven",
+                "badge": "Strong Joint",
+                "hemodynamics": "Vacuum or air",
+                "summary": "Solder not seen."
+            },
+            {
+                "name": "Infrared",
+                "badge": "Accurate",
+                "hemodynamics": "Low-fusing joints",
+                "summary": "Eyewear."
+            },
+            {
+                "name": "Laser",
+                "badge": "Titanium",
+                "hemodynamics": "Low heat",
+                "summary": "2.5 mm deep."
+            }
+        ]
     }
 }
 
@@ -8191,6 +8433,166 @@ COMPARISON_PAIRS = [
                 "Smooth surface"
             ]
         ]
+    },
+    {
+        "id": "comp_ch40_separate_vs_removable",
+        "title": "Separate vs Removable Die",
+        "table": [
+            [
+                "Separate",
+                "Poured twice",
+                "Gingiva intact"
+            ],
+            [
+                "Removable",
+                "One cast, sectioned",
+                "Pattern stays on the die"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch40_prepour_vs_postpour",
+        "title": "Prepour vs Postpour",
+        "table": [
+            [
+                "Prepour",
+                "Bobby pin",
+                "Pins may move"
+            ],
+            [
+                "Postpour",
+                "Drilled, cemented",
+                "Pour at once"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch40_type1_vs_type2_wax",
+        "title": "Type I vs Type II Wax",
+        "table": [
+            [
+                "Type I",
+                "Direct | Mouth",
+                "1% at 37 degrees C"
+            ],
+            [
+                "Type II",
+                "Indirect | Die",
+                "1% at 30 degrees C"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch40_ridge_vs_fossa",
+        "title": "Cusp-Marginal Ridge vs Cusp-Fossa",
+        "table": [
+            [
+                "Cusp-marginal ridge",
+                "One to two teeth",
+                "Payne"
+            ],
+            [
+                "Cusp-fossa",
+                "One to one tooth",
+                "Thomas"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch40_short_vs_long_sprue",
+        "title": "Short vs Long Sprue",
+        "table": [
+            [
+                "Short",
+                "Gas trapped",
+                "Back pressure porosity"
+            ],
+            [
+                "Long",
+                "Metal not fed",
+                "Shrinkage porosity"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch40_gypsum_vs_phosphate",
+        "title": "Gypsum vs Phosphate Investment",
+        "table": [
+            [
+                "Gypsum-bonded",
+                "Noble alloys | 480-650 degrees C",
+                "Breaks up in water"
+            ],
+            [
+                "Phosphate-bonded",
+                "Base metal | 815 degrees C",
+                "Broken away"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch40_gold_vs_base_finish",
+        "title": "Gold vs Base Metal Finishing",
+        "table": [
+            [
+                "Gold",
+                "Pickled | 0.3 mm",
+                "Oxidized"
+            ],
+            [
+                "Base metal",
+                "Sandblasted | 0.2 mm",
+                "No oxidizing step"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch40_ceramic_vs_resin",
+        "title": "Ceramic vs Resin Veneer",
+        "table": [
+            [
+                "Ceramic",
+                "Chemical bond",
+                "Durable, costly"
+            ],
+            [
+                "Resin",
+                "Mechanical hold",
+                "Cheap, wears"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch40_flux_vs_antiflux",
+        "title": "Flux vs Antiflux",
+        "table": [
+            [
+                "Flux",
+                "Borax, boric acid, silica",
+                "Solder flows"
+            ],
+            [
+                "Antiflux",
+                "Graphite, rouge",
+                "Solder stops"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch40_pre_vs_postceramic",
+        "title": "Preceramic vs Postceramic",
+        "table": [
+            [
+                "Preceramic",
+                "1075-1120 degrees C",
+                "Unglazed try-in"
+            ],
+            [
+                "Postceramic",
+                "920 degrees C",
+                "Good proximal form"
+            ]
+        ]
     }
 ]
 
@@ -9447,6 +9849,69 @@ SPOTTER_HOTSPOTS = [
         "clue": "Outline of an incisor with B2, B3 and B4 in different areas.",
         "diagnosis": "Shade distribution chart.",
         "viva_pearl": "Each region is matched independently (TPR p2288)."
+    },
+    {
+        "id": "spot_ch40_dowel",
+        "title": "Brass Pin Under a Stone Tooth",
+        "clue": "Single stone die with metal pins projecting from its base.",
+        "diagnosis": "Removable die with dowel pins.",
+        "viva_pearl": "Flat sides or two pins stop rotation (TPR p2310)."
+    },
+    {
+        "id": "spot_ch40_pindex",
+        "title": "Table With a Red Dot",
+        "clue": "Small platform with a tower above that throws a red point on a cast.",
+        "diagnosis": "Pindex machine.",
+        "viva_pearl": "The drill comes up directly below the light (TPR p2328)."
+    },
+    {
+        "id": "spot_ch40_dilok",
+        "title": "U-Shaped Plastic Tray With Arms",
+        "clue": "Clear sectional tray with grooves inside and two side locks.",
+        "diagnosis": "Di-Lok tray.",
+        "viva_pearl": "Holds a sectioned cast without pins (TPR p2330)."
+    },
+    {
+        "id": "spot_ch40_cones",
+        "title": "Cones on a Wax Coping",
+        "clue": "Small wax peaks placed on the occlusal surface of a pattern.",
+        "diagnosis": "Cusp cones of the wax-adding technique.",
+        "viva_pearl": "PKT No. 1; ridges come next (TPR p2361)."
+    },
+    {
+        "id": "spot_ch40_runner",
+        "title": "Three Patterns on One Bar",
+        "clue": "Wax units joined to a transverse bar with two legs to a cone.",
+        "diagnosis": "Multiple unit spruing with a runner bar.",
+        "viva_pearl": "12, 10 and 8 gauge from pattern to base (TPR p2387)."
+    },
+    {
+        "id": "spot_ch40_liner",
+        "title": "White Lining in a Metal Ring",
+        "clue": "Paper-like strip on the inner wall, ending short of the rim.",
+        "diagnosis": "Casting ring with liner.",
+        "viva_pearl": "Ends 2 mm short; allows expansion (TPR p2390)."
+    },
+    {
+        "id": "spot_ch40_centrifugal",
+        "title": "Spring Arm on a Post",
+        "clue": "Arm with a counterweight at one end and a crucible and cradle at the other.",
+        "diagnosis": "Broken arm centrifugal casting machine.",
+        "viva_pearl": "Three turns; four for base metal (TPR p2405)."
+    },
+    {
+        "id": "spot_ch40_caliper",
+        "title": "Curved Gauge on a Coping",
+        "clue": "Metal instrument with two tips and a curved scale.",
+        "diagnosis": "Metal caliper.",
+        "viva_pearl": "0.2 mm base metal, 0.3 mm gold (TPR p2422)."
+    },
+    {
+        "id": "spot_ch40_solder",
+        "title": "Pencil on a Joint",
+        "clue": "Castings in an investment block with a line drawn round the joint.",
+        "diagnosis": "Graphite antiflux before soldering.",
+        "viva_pearl": "Limits the flow of solder (TPR p2441)."
     }
 ]
 
