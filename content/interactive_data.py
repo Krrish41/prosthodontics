@@ -6161,6 +6161,157 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Prolonged mixing."
             }
         ]
+    },
+    "fpd_ch45_principles_rationale": {
+        "title": "Restoration by Damage (TPR p2620-2621)",
+        "types": [
+            {
+                "name": "Anterior, access only",
+                "badge": "Composite",
+                "hemodynamics": "No discolouration",
+                "summary": "Fill the access."
+            },
+            {
+                "name": "Anterior, under 25%",
+                "badge": "Crown",
+                "hemodynamics": "Small loss",
+                "summary": "No post."
+            },
+            {
+                "name": "Anterior, over 25%",
+                "badge": "Post",
+                "hemodynamics": "Large loss",
+                "summary": "Post, core and crown."
+            },
+            {
+                "name": "Posterior, under 50%",
+                "badge": "Core",
+                "hemodynamics": "Half remains",
+                "summary": "Core and crown."
+            },
+            {
+                "name": "Posterior, over 50%",
+                "badge": "Post",
+                "hemodynamics": "Large loss",
+                "summary": "Post, core and crown."
+            }
+        ]
+    },
+    "fpd_ch45_post_classification": {
+        "title": "Classification of Posts (TPR p2625-2630)",
+        "types": [
+            {
+                "name": "Rigid metal",
+                "badge": "Steel, titanium, cast",
+                "hemodynamics": "Tapered or parallel",
+                "summary": "Smooth, serrated or threaded."
+            },
+            {
+                "name": "Rigid ceramic",
+                "badge": "Zirconia",
+                "hemodynamics": "Stiffest",
+                "summary": "Aesthetic."
+            },
+            {
+                "name": "Nonrigid carbon",
+                "badge": "FRC",
+                "hemodynamics": "Posterior",
+                "summary": "Bonded."
+            },
+            {
+                "name": "Nonrigid glass",
+                "badge": "FRC",
+                "hemodynamics": "Smooth or serrated",
+                "summary": "Under all-ceramic crowns."
+            }
+        ]
+    },
+    "fpd_ch45_selection_preparation": {
+        "title": "Best Root for a Post (TPR p2635)",
+        "types": [
+            {
+                "name": "Anterior tooth",
+                "badge": "Single root",
+                "hemodynamics": "Circular section",
+                "summary": "Round, straight, long."
+            },
+            {
+                "name": "Maxillary premolar",
+                "badge": "Palatal",
+                "hemodynamics": "Proximal concavities",
+                "summary": "Beware perforation."
+            },
+            {
+                "name": "Maxillary molar",
+                "badge": "Palatal",
+                "hemodynamics": "Longest straight root",
+                "summary": "One main post."
+            },
+            {
+                "name": "Mandibular molar",
+                "badge": "Distal",
+                "hemodynamics": "Wide canal",
+                "summary": "One main post."
+            }
+        ]
+    },
+    "fpd_ch45_cast_post_richmond": {
+        "title": "Custom Cast Posts (TPR p2644-2654, p2712)",
+        "types": [
+            {
+                "name": "Direct",
+                "badge": "In the mouth",
+                "hemodynamics": "14-gauge sprue and resin",
+                "summary": "More chair time."
+            },
+            {
+                "name": "Indirect",
+                "badge": "On a cast",
+                "hemodynamics": "Putty and light body",
+                "summary": "Multirooted teeth."
+            },
+            {
+                "name": "Two-piece",
+                "badge": "Divergent canals",
+                "hemodynamics": "Distal post separate",
+                "summary": "Seated last."
+            },
+            {
+                "name": "Richmond crown",
+                "badge": "Post crown",
+                "hemodynamics": "Deep overbite",
+                "summary": "One piece."
+            }
+        ]
+    },
+    "fpd_ch45_prefabricated_cementation_cores": {
+        "title": "Core Materials (TPR p2689-2690)",
+        "types": [
+            {
+                "name": "Cast",
+                "badge": "One piece",
+                "hemodynamics": "Never separates",
+                "summary": "Not under all-ceramic."
+            },
+            {
+                "name": "Amalgam",
+                "badge": "Strong",
+                "hemodynamics": "Corrodes",
+                "summary": "Use declining."
+            },
+            {
+                "name": "Glass ionomer",
+                "badge": "Weak",
+                "hemodynamics": "Fluoride",
+                "summary": "Small build-ups."
+            },
+            {
+                "name": "Composite",
+                "badge": "Bonded",
+                "hemodynamics": "Good strength",
+                "summary": "Most popular (TP2)."
+            }
+        ]
     }
 }
 
@@ -9449,6 +9600,102 @@ COMPARISON_PAIRS = [
                 "Corrects alignment"
             ]
         ]
+    },
+    {
+        "id": "comp_ch45_parallel_vs_tapered",
+        "title": "Parallel vs Tapered Post",
+        "table": [
+            [
+                "Parallel",
+                "Force to the apex",
+                "More retentive"
+            ],
+            [
+                "Tapered",
+                "Wedges sideways",
+                "Saves tooth"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch45_cast_vs_prefabricated",
+        "title": "Cast vs Prefabricated Post",
+        "table": [
+            [
+                "Cast",
+                "Two visits | One piece",
+                "Tapered, rigid"
+            ],
+            [
+                "Prefabricated",
+                "One visit | Two parts",
+                "Fits the drill"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch45_rigid_vs_nonrigid",
+        "title": "Rigid vs Nonrigid Post",
+        "table": [
+            [
+                "Rigid",
+                "Metal, zirconia",
+                "Under 25% of tooth left"
+            ],
+            [
+                "Nonrigid",
+                "Fibre in resin",
+                "Over 25% left, flared canals"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch45_pins_vs_keyway",
+        "title": "Pins vs Key-way",
+        "table": [
+            [
+                "Pins",
+                "Prefabricated post",
+                "0.6 mm wide, 2 mm deep"
+            ],
+            [
+                "Key-way",
+                "Cast post",
+                "0.6 mm deep, 4 mm long"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch45_direct_vs_indirect",
+        "title": "Direct vs Indirect Pattern",
+        "table": [
+            [
+                "Direct",
+                "In the mouth",
+                "Repeat in the mouth"
+            ],
+            [
+                "Indirect",
+                "On a cast",
+                "Easily repeated"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch45_amalgam_vs_composite_core",
+        "title": "Amalgam vs Composite Core",
+        "table": [
+            [
+                "Amalgam",
+                "Strong, corrodes",
+                "Use declining"
+            ],
+            [
+                "Composite",
+                "Bonds to tooth",
+                "Good with metal posts"
+            ]
+        ]
     }
 ]
 
@@ -10922,6 +11169,48 @@ SPOTTER_HOTSPOTS = [
         "clue": "Incisor with three small ledges and a proximal groove.",
         "diagnosis": "Anterior preparation with countersinks.",
         "viva_pearl": "Vertical stops, flat-end tapering diamond (TPR p2609)."
+    },
+    {
+        "id": "spot_ch45_peeso",
+        "title": "Drill With a Long Fluted Head",
+        "clue": "Slow-speed reamer with parallel flutes and a blunt tip.",
+        "diagnosis": "Peeso reamer.",
+        "viva_pearl": "Safe-ended; sizes 1-6 are 0.7 to 1.7 mm (TPR p2638-2640)."
+    },
+    {
+        "id": "spot_ch45_gates",
+        "title": "Drill With a Small Flame Head",
+        "clue": "Long thin shank with a short bud-shaped cutting head.",
+        "diagnosis": "Gates Glidden drill.",
+        "viva_pearl": "Sizes 1-6 are 0.6 to 1.5 mm (TPR p2640)."
+    },
+    {
+        "id": "spot_ch45_dentatus",
+        "title": "Screw With a Split Head",
+        "clue": "Tapered threaded metal post in a kit with drivers.",
+        "diagnosis": "Dentatus threaded post.",
+        "viva_pearl": "Active; screwed in without cement (TPR p2667-2668)."
+    },
+    {
+        "id": "spot_ch45_parapost",
+        "title": "Straight Post With Fine Grooves",
+        "clue": "Parallel metal post beside a drill of the same width.",
+        "diagnosis": "ParaPost, parallel serrated.",
+        "viva_pearl": "Passive; cut at the apical end (TPR p2673)."
+    },
+    {
+        "id": "spot_ch45_richmond",
+        "title": "Crown With a Post Attached",
+        "clue": "A crown and post in one piece.",
+        "diagnosis": "Post crown or Richmond crown.",
+        "viva_pearl": "Deep incisal overbite (TPR p2712)."
+    },
+    {
+        "id": "spot_ch45_keyway",
+        "title": "Notch at the Canal Orifice",
+        "clue": "Groove cut in the thickest wall of a prepared root canal.",
+        "diagnosis": "Key-way.",
+        "viva_pearl": "Stops rotation of a cast post; 4 mm long (TPR p2642)."
     }
 ]
 
