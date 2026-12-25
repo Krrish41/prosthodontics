@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro: Section 1: Complete Dentures
+Prosthodontics: Section 1: Complete Dentures
 Chapter 6: Maxillomandibular Relations
 Sources merged:
 - TPR Reference (Textbook of Prosthodontics, 2nd edn), Ch 6, PDF pages 385-516

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro: Section 1: Complete Dentures
+Prosthodontics: Section 1: Complete Dentures
 Chapter 1: Introduction
 Sources merged:
 

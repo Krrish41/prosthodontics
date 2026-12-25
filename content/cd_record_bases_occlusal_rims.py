@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro: Section 1: Complete Dentures
+Prosthodontics: Section 1: Complete Dentures
 Chapter 5: Record Bases and Occlusal Rims
 Sources merged:
 - TPR Reference (Textbook of Prosthodontics, 2nd edn), Ch 5, PDF pages 337-384

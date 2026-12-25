@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro: Section 4: Miscellaneous
+Prosthodontics: Section 4: Miscellaneous
 Chapter 51: Smile Design
 Source:
 

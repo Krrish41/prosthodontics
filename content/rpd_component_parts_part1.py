@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro: Section 2: Removable Partial Dentures
+Prosthodontics: Section 2: Removable Partial Dentures
 Chapter 21: Component Parts, Part 1 (Major Connectors, Minor Connectors, Rests and Rest Seats)
 Sources merged:
 

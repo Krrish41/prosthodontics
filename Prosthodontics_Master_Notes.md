@@ -1,4 +1,4 @@
-# Prosthodontics Pro: Master Notes
+# Prosthodontics: Master Notes
 
 All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds-vault/)
 
@@ -6,8 +6,8 @@ All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds
 
 **Books behind these notes**
 
-- **TPR** = Textbook of Prosthodontics, 2nd edition (V Rangarajan, TV Padmanabhan). Pages are those of the e-book edition, so a printed copy will differ. Use the chapter name to find the place.
-- **TP2** = Textbook of Prosthodontics (Deepak Nallaswamy). Printed page = page shown minus 20.
+- **Textbook of Prosthodontics, 2nd edition** (TPR), V Rangarajan, TV Padmanabhan. Pages are those of the e-book edition, so a printed copy will differ. Use the chapter name to find the place.
+- **Textbook of Prosthodontics** (TP2), Deepak Nallaswamy. Printed page = page shown minus 20.
 
 ## Contents
 

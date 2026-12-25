@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Interactive data presets, comparison pairs, spotters, and 15-mark exam rubric
-for Prosthodontics Pro.
+for Prosthodontics.
 """
 
 CLASSIFICATION_PRESETS = {

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro: Section 2: Removable Partial Dentures
+Prosthodontics: Section 2: Removable Partial Dentures
 Chapter 29: Refitting and Repair
 Sources merged:
 

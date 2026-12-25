@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro: Section 2: Removable Partial Dentures
+Prosthodontics: Section 2: Removable Partial Dentures
 Chapter 26: Secondary Impressions and Master Cast
 Sources merged:
 

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro: Section 2: Removable Partial Dentures
+Prosthodontics: Section 2: Removable Partial Dentures
 Chapter 19: Sequelae of Partial Edentulism
 Source:
 

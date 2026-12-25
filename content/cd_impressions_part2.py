@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro: Section 1: Complete Dentures
+Prosthodontics: Section 1: Complete Dentures
 Chapter 4 (Part 2): Impressions and Casts: Custom Trays, Border Moulding, Final Impressions & Definitive Cast
 Sources merged:
 - TPR Reference (Textbook of Prosthodontics, 2nd edn), Ch 4 Part 2, PDF pages 257-336

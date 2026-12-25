@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro: Section 1: Complete Dentures
+Prosthodontics: Section 1: Complete Dentures
 Chapter 2: Diagnosis and Treatment Planning (TPR Reference, PDF pages 66-105)
 
 Essay topics:

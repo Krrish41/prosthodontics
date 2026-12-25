@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro: Section 3: Fixed Partial Dentures
+Prosthodontics: Section 3: Fixed Partial Dentures
 Chapter 44: Resin-Bonded Fixed Partial Dentures
 Sources merged:
 
