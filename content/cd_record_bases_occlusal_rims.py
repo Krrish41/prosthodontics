@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro -- Section 1: Complete Dentures
+Prosthodontics Pro: Section 1: Complete Dentures
 Chapter 5: Record Bases and Occlusal Rims
 Sources merged:
 - TPR Reference (Textbook of Prosthodontics, 2nd edn), Ch 5, PDF pages 337-384
@@ -37,7 +37,7 @@ CHAPTERS = [
 
 * **Short Notes:** Advantages of metallic denture bases; Chrome cobalt complete denture base.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Define record base. Write the requirements of a record base and classify the materials used. Describe the fabrication of a record base with autopolymerizing acrylic resin.
 * **Short Notes (5 Marks each):** (a) Stabilized record bases; (b) Shellac base plate: fabrication, advantages and disadvantages; (c) Permanent (metal) denture bases; (d) Stone-mould and wax-confined dough methods.
 * **Brief Answers (2 Marks each):** (1) Give two synonyms of record base; (2) What is the maximum thickness of a record base? (3) Why is the finger-adapted dough method prone to distortion? (4) Where are reinforcing wires placed in shellac bases? (5) Name three materials used to stabilize a record base.
@@ -335,7 +335,7 @@ Shellac and wax bases are commonly stabilized, at the cost of extra time. Method
 
 * **Short Notes:** Occlusal rims for construction of complete denture; Guidelines for occlusal rims.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Define occlusal rim. Give the ideal dimensions of maxillary and mandibular occlusal rims and describe their fabrication and clinical contouring before recording jaw relations.
 * **Short Notes (5 Marks each):** (a) Lines marked on occlusal rims; (b) Effects of under- and over-extended maxillary rims on the face; (c) Orientation of the occlusal plane with the Fox plane; (d) Factors controlling the form of an occlusal rim.
 * **Brief Answers (2 Marks each):** (1) Define low lip line; (2) Define high lip line; (3) How is the cuspid line marked? (4) What is the height of the maxillary rim anteriorly? (5) Name the line the occlusal plane parallels in profile.

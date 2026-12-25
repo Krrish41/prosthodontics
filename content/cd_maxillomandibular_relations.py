@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro -- Section 1: Complete Dentures
+Prosthodontics Pro: Section 1: Complete Dentures
 Chapter 6: Maxillomandibular Relations
 Sources merged:
 - TPR Reference (Textbook of Prosthodontics, 2nd edn), Ch 6, PDF pages 385-516
@@ -41,7 +41,7 @@ CHAPTERS = [
 * **Long Essay:** Discuss in detail mandibular movements.
 * **Short Notes:** Hinge axis; Christensen’s phenomenon; Bennett movement.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the structure of the temporomandibular joint and the factors controlling mandibular movements. Classify and describe mandibular movements with their significance in complete denture construction.
 * **Short Notes (5 Marks each):** (a) Bennett movement and Bennett angle; (b) Christensen's phenomenon; (c) Condylar guidance and incisal guidance; (d) Working and nonworking condyle.
 * **Brief Answers (2 Marks each):** (1) Define envelope of motion; (2) In which joint compartment does rotation occur? (3) Give the Hanau formula for lateral condylar inclination; (4) Name the end-controlling factors; (5) Define translation.
@@ -306,7 +306,7 @@ Recording jaw relations; designing, selecting and adjusting the articulator; dev
 * **Long Essay:** Discuss in detail mandibular movements.
 * **Short Note:** Posselt’s envelope of motion.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the border movements of the mandible in the three planes and explain the envelope of motion. Add a note on functional movements and the chewing cycle.
 * **Short Notes (5 Marks each):** (a) Posselt's envelope of motion; (b) Chewing cycle (Murphy); (c) Parafunctional movements.
 * **Brief Answers (2 Marks each):** (1) Define border movement; (2) Shape of the chewing tracing in the sagittal plane; (3) Name the two commonest parafunctional activities; (4) What is the basis of gothic arch tracing? (5) Masticatory frequency?
@@ -448,7 +448,7 @@ Divided into opening and closing phases; closing is subdivided into **crushing**
 * **Long Essays:** (a) What are jaw relations? Discuss its biological significance during complete denture preparation. (b) Write about the maxillomandibular relations and concepts of occlusion for complete denture. (c) What is jaw relation? Classify jaw relations. Enumerate various methods of recording different jaw relations. Discuss in detail any one method of recording vertical jaw relation. (d) Mention the jaw relations to be transferred from patient to the articulator. Describe the methods to record vertical dimension of occlusion. (e) Define and classify facebows. Describe briefly a facebow used for complete denture.
 * **Short Notes:** Hinge axis; Arbitrary facebow; Parts of a facebow.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify maxillomandibular relations. Define facebow, give its types and parts, and describe the recording of the orientation jaw relation and its transfer to the articulator.
 * **Short Notes (5 Marks each):** (a) Arbitrary vs kinematic facebow; (b) Parts of a facebow; (c) Indications of facebow; (d) Earpiece vs facia type facebow.
 * **Brief Answers (2 Marks each):** (1) Where is the condylar point marked for a facia facebow? (2) What is the anterior reference point? (3) Within what distance does an arbitrary facebow locate the axis? (4) Define transverse horizontal axis; (5) At what settings is the articulator zeroed before mounting?
@@ -713,7 +713,7 @@ The effects are set out in full in the topics on vertical jaw relation and centr
 * **Long Essays:** (a) What is jaw relation? Classify jaw relations. Enumerate various methods of recording different jaw relations. Discuss in detail any one method of recording vertical jaw relation. (b) Define jaw relation. Mention the significance of physiological rest position. Discuss the effects of increased and decreased vertical jaw relation. (c) Mention the jaw relations to be transferred from patient to the articulator. Describe the methods to record vertical dimension of occlusion. (d) Define rest position of the mandible. Classify the methods of recording vertical relations for complete denture.
 * **Short Notes:** Physiological rest position; Vertical jaw relations; Niswonger’s method; Physiological methods of determining vertical dimension; Vertical jaw relation; Ill effects of altered vertical dimensions; Silverman’s speaking space; Freeway space; Significance of rest position of the mandible; Boos bimeter.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Define vertical dimension of occlusion and rest. Describe the various methods of recording the vertical jaw relation and the effects of increased and decreased vertical dimension.
 * **Short Notes (5 Marks each):** (a) Freeway space; (b) Niswonger's method; (c) Closest speaking space; (d) Pre-extraction records; (e) Effects of decreased vertical dimension.
 * **Brief Answers (2 Marks each):** (1) Define physiologic rest position; (2) Normal freeway space? (3) What is the Willis guide? (4) What is the power point? (5) Distance from incisive papilla to lower incisors?
@@ -975,7 +975,7 @@ There is no single method; all determinations are **tentative until the teeth ar
 * **Long Essays:** (a) Write the importance of centric relation in complete denture treatment. Write in brief the methods to record centric relation in complete dentures. (b) Define centric relation. Enumerate the various methods of recording centric jaw relation for a complete denture. Describe any one method in detail. Add a note on difficulties encountered while recording centric relation. (c) Define centric relation. Mention the various methods of recording centric relation. Describe in detail the extraoral method of gothic arch tracing.
 * **Short Notes:** Significance of centric relation; Needles–House chew-in technique; Nick and notch method; Centric relation and centric occlusion; Methods of retruding the mandible; Functional method of registering centric relation; Interocclusal check records.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Define centric relation. Discuss its significance in complete dentures and describe the methods of recording it.
 * **Short Notes (5 Marks each):** (a) Methods of retruding the mandible; (b) Nick and notch method; (c) Interocclusal check record; (d) Functional (chew-in) methods.
 * **Brief Answers (2 Marks each):** (1) Differentiate CR and CO; (2) What is Dawson's bimanual palpation? (3) Requirements of a CR record; (4) Name three interocclusal recording materials; (5) What is a nick?
@@ -1279,7 +1279,7 @@ Tentative CR and VD are measured first; rims are reduced more than the tentative
 * **Long Essays:** (a) Define centric relation. Enumerate the various methods of recording centric jaw relation for a complete denture. Describe any one method in detail. Add a note on difficulties encountered while recording centric relation. (b) Define centric relation. Mention the various methods of recording centric relation. Describe in detail the extraoral method of gothic arch tracing.
 * **Short Notes:** Christensen’s phenomenon; Gothic arch tracing.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the gothic arch tracing for recording centric relation: components, procedure, advantages, disadvantages, indications and errors. Add a note on eccentric records.
 * **Short Notes (5 Marks each):** (a) Central bearing device; (b) Intraoral vs extraoral tracers; (c) Protrusive record; (d) Pantograph.
 * **Brief Answers (2 Marks each):** (1) Who popularized the gothic arch tracing? (2) What does a double arrow point mean? (3) Hanau's formula; (4) How far forward is the protrusive record made? (5) Name an intraoral tracer.

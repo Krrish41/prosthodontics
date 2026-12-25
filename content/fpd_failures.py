@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro -- Section 3: Fixed Partial Dentures
+Prosthodontics Pro: Section 3: Fixed Partial Dentures
 Chapter 42: Failures in Fixed Partial Dentures
 Sources merged:
 
@@ -9,11 +9,11 @@ Sources merged:
 
 Batch F6 Scope, Chapter 42 (5 Essay Topics):
 
-1. Classification; Biologic Failure: Caries, Pulp, Endodontic & Periodontal (TPR p2489-2505 | TP2 p699-700)
+1. Classification; Biologic Failure: Caries, Pulp, Endodontic & Periodontal (TPR p2489-2505; TP2 p699-700)
 2. Biologic Failure: Perforation, Subpontic Inflammation, Occlusion, Pathosis, Maintenance (TPR p2505-2513)
 3. Mechanical Failure: Retention, Connector, Wear, Tooth Fracture & Retrofit (TPR p2513-2526)
 4. Mechanical Failure: Porcelain Fracture & Repair (TPR p2526-2538)
-5. Aesthetic & Psychogenic Failure; Removal of a Failed FPD (TPR p2538-2545 | TP2 p700)
+5. Aesthetic & Psychogenic Failure; Removal of a Failed FPD (TPR p2538-2545; TP2 p700)
 """
 
 CHAPTERS = [

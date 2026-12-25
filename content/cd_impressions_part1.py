@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro -- Section 1: Complete Dentures
-Chapter 4 (Part 1): Impressions and Casts -- Preliminary Phase & Pre-Master Prep
+Prosthodontics Pro: Section 1: Complete Dentures
+Chapter 4 (Part 1): Impressions and Casts: Preliminary Phase & Pre-Master Prep
 Sources merged:
 - TPR Reference (Textbook of Prosthodontics, 2nd edn), Ch 4 Part 1, PDF pages 145-256
 - TP2 Reference (Textbook of Prosthodontics, Second Source), Ch 5-6, PDF pages 65-99
@@ -27,7 +27,7 @@ CHAPTERS = [
             "The 5 objectives of complete denture impressions are Retention, Stability, Support, Preservation of residual structures, and Aesthetics (TPR p151-152; TP2 p80).",
             "Average denture-bearing area: Maxilla = 24 cm2, Mandible = 14 cm2 (TPR p152; TP2 p78, p80).",
             "Stephan's / Stefan's formula for interfacial surface tension: F = (4.7 x k r^4 / h^3) x v (TPR p157) = ((3/2 x 3.14 x K r^4) / H^3) x v (TP2 p82); interfacial surface tension plays a major role mainly in the maxillary denture because mandibular borders remain immersed in saliva (loss of liquid-air interface).",
-            "Impression theories: Mucostatic (Richardson / Henry Page), Mucocompressive (Carole Jones), and Selective pressure (Boucher) -- TPR and TP2 authorship differences are both preserved below (TPR p168-170; TP2 p65-66).",
+            "Impression theories: Mucostatic (Richardson / Henry Page), Mucocompressive (Carole Jones), and Selective pressure (Boucher): TPR and TP2 authorship differences are both preserved below (TPR p168-170; TP2 p65-66).",
             "Muller De Van's (1952) dictum: preservation of that which remains is of utmost importance and not the meticulous replacement of that which has been lost (TP2 p85)."
         ],
         "clinical_pearl": "If a complete denture drops while speaking or opening wide at rest, suspect rebound from a mucocompressive impression or lost border seal. If it tilts during chewing on one side, suspect poor stability (occlusal plane, flabby ridge, or teeth outside the neutral zone). Remember the three forces by direction: Retention resists vertical pull AWAY, Support resists vertical load TOWARDS the ridge, Stability resists HORIZONTAL/rotational forces.",
@@ -39,7 +39,7 @@ CHAPTERS = [
 * **Long Essays:** (a) Define impressions in complete dentures. Write in detail the principles, objectives and theories of impressions. (b) Define retention, stability and support. Write in detail about the factors influencing the retention, stability and support in complete denture. (c) Mention the objectives of impression making and discuss the procedures of merits and demerits of different impression techniques for complete denture patients. (d) Define and discuss various impression theories and techniques in complete denture fabrication. (e) Explain how impression surface and periphery of the maxillary complete denture contribute to retention of denture. (f) Define retention. Enumerate and discuss various factors responsible for retention in complete denture.
 * **Short Notes:** Mucostatic vs mucocompressive impression techniques; Interfacial surface tension; Retention and stability; Selective pressure impression technique in complete denture patients; Retention in complete dentures; Significance of peripheral seal in complete denture; Mucostatic impression; Mechanism of complete denture support; Pascal’s law.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Define retention, stability, and support. Enumerate the principles and objectives of complete denture impression making and discuss in detail the physical, anatomical, physiological, mechanical, and muscular factors affecting retention.
 * **Short Notes (5 Marks each):** (a) Theories of impression making (mucostatic, mucocompressive, selective pressure); (b) Stephan's law / interfacial surface tension and why it acts mainly in the maxillary denture; (c) Rigid versus elastic impression materials used in complete dentures.
 * **Brief Answers (2 Marks each):** (1) Define complete denture impression (GPT); (2) State the maxillary and mandibular denture-bearing areas; (3) What is the snowshoe effect? (4) Quote Muller De Van's (1952) statement; (5) Why are suction chambers and discs avoided?
@@ -100,7 +100,7 @@ CHAPTERS = [
 | Classification Basis | Subtypes & Key Details | Authors / Source Note |
 | :--- | :--- | :--- |
 | **1. Purpose of Impression** | **Diagnostic** (diagnostic cast: survey undercuts, mock surgery, tentative mounting/interarch space, occlusal balance); **Preliminary / Primary** (primary cast for special tray); **Final / Secondary / Master / Wash** (master cast for denture). | TPR p167; TP2 p65, p67 |
-| **2. Theory of Impression Making** | **(a) Mucostatic / Passive / Nonpressure / Minimal pressure:** mucosa recorded in resting state; oversized tray with spacer, no border moulding (short flanges); impression plaster of choice; good stability, poor retention. **(b) Mucocompressive / Pressure / Functional:** tissues recorded compressed; compound/waxes/soft liners or closed mouth; tissue rebound dislodges denture at rest and increases resorption. **(c) Selective pressure:** combines both -- pressure on stress-bearing areas, relief on non-stress-bearing areas via custom tray design; maximum physiologic coverage. | Mucostatic: **Henry Page** (TPR p168), **first proposed by Richardson, later popularised by Henry Page** (TP2 p65). Mucocompressive: **Carole Jones** (TP2 p66; unnamed in TPR p168). Selective pressure: **Boucher** (TP2 p66; unnamed in TPR p169). |
+| **2. Theory of Impression Making** | **(a) Mucostatic / Passive / Nonpressure / Minimal pressure:** mucosa recorded in resting state; oversized tray with spacer, no border moulding (short flanges); impression plaster of choice; good stability, poor retention. **(b) Mucocompressive / Pressure / Functional:** tissues recorded compressed; compound/waxes/soft liners or closed mouth; tissue rebound dislodges denture at rest and increases resorption. **(c) Selective pressure:** combines both: pressure on stress-bearing areas, relief on non-stress-bearing areas via custom tray design; maximum physiologic coverage. | Mucostatic: **Henry Page** (TPR p168), **first proposed by Richardson, later popularised by Henry Page** (TP2 p65). Mucocompressive: **Carole Jones** (TP2 p66; unnamed in TPR p168). Selective pressure: **Boucher** (TP2 p66; unnamed in TPR p169). |
 | **3. Technique (Mouth Position)** | **Open mouth:** static state with controlled operator pressure (TPR notes static with displacement; TP2 notes undisplaced, pressure or pressureless possible); tissues not recorded in function. **Closed mouth:** functional compressed form using occlusal rims/teeth on trays while patient swallows, grins, purses lips (waxes/soft liners; TPR adds compound in TP2); indicated for atrophic ridges; hard to control pressure, needs even occlusion, distortion risk. | TPR p170-171; TP2 p65-66 |
 | **4. Dynamic / Hand Manipulation** | **Border moulding / Peripheral tracing / Muscle trimming:** mucofunctional technique shaping tray borders to vestibular & border seal areas using passive lip/cheek manipulation, tongue movements, and jaw opening/closing. | TP2 p65-66 |
 | **5. Type of Tray** | **Stock tray impression** (prefabricated); **Custom tray impression** (special/individualized tray). | TP2 p65 |
@@ -110,7 +110,7 @@ CHAPTERS = [
                 "title": "3. Governing Principles: Factors Affecting Retention, Stability & Support",
                 "content": """### A. Retention: Five Categories of Factors *(TPR p152-163; TP2 p80-83)*
 1. **Anatomical Factors:**
-   * **Size of denture-bearing area:** Retention rises with area -- **Maxilla = ~24 cm2**, **Mandible = ~14 cm2** (TPR p152; TP2 p78, p80).
+   * **Size of denture-bearing area:** Retention rises with area: **Maxilla = ~24 cm2**, **Mandible = ~14 cm2** (TPR p152; TP2 p78, p80).
    * **Tissue displaceability / quality:** Tissues displaced during impression making rebound during function and dislodge the denture (TPR p153; TP2 p80).
 2. **Physiological Factors (Saliva):**
    * **Source contrast:** TPR p154 states **thin, watery saliva affords the best retention**, whereas thick ropy saliva accumulates beneath the palate and breaks retention. TP2 p80 states **both** thick ropy saliva *and* thin watery saliva can compromise retention, while TP2 p81 adds that watery serous saliva forms a thinner film and is more cohesive than thick mucous saliva.
@@ -118,10 +118,10 @@ CHAPTERS = [
 3. **Physical Factors:**
    * **Adhesion:** Ionic attraction between salivary glycoproteins and oral epithelium or acrylic resin; depends on close adaptation, area, and saliva type. In xerostomia, direct base-mucosa adhesion causes abrasion/ulceration (TPR p154).
    * **Cohesion:** Attraction among saliva molecules within the thin salivary film. Normal saliva is not highly cohesive, so mucosa-interface retention relies more on adhesion and surface tension (TPR p155). Thick mucous saliva increases cohesion slightly but physically pushes the denture out.
-   * **Interfacial Surface Tension:** Requires a **liquid-air interface** at the denture border (glass-slab analogy). Because mandibular denture borders are constantly immersed in saliva, the liquid-air interface is lost -- hence interfacial surface tension plays a significant role mainly in the **maxillary denture** (TPR p157; TP2 p81). Heat-cured resin wets better than autopolymerized resin; salivary pellicle further lowers surface tension and boosts wetting (TPR p156).
+   * **Interfacial Surface Tension:** Requires a **liquid-air interface** at the denture border (glass-slab analogy). Because mandibular denture borders are constantly immersed in saliva, the liquid-air interface is lost, hence interfacial surface tension plays a significant role mainly in the **maxillary denture** (TPR p157; TP2 p81). Heat-cured resin wets better than autopolymerized resin; salivary pellicle further lowers surface tension and boosts wetting (TPR p156).
    * **Stephan's / Stefan's Formula:**
-     * *TPR Reference (p157):* **F = (4.7 x k x r^4 / h^3) x v** -- where `F` = surface tension, `k` = viscosity of liquid, `r` = **radius of contacting surfaces**, `v` = velocity of displacing force, `h` = space between surfaces.
-     * *TP2 Reference (p82):* **F = [(3/2) x 3.14 x K x r^4 / H^3] x v** *(note 1.5 x 3.14 = 4.71)* -- where TP2 describes `r` as **"denture surface area"**.
+     * *TPR Reference (p157):* **F = (4.7 x k x r^4 / h^3) x v**, where `F` = surface tension, `k` = viscosity of liquid, `r` = **radius of contacting surfaces**, `v` = velocity of displacing force, `h` = space between surfaces.
+     * *TP2 Reference (p82):* **F = [(3/2) x 3.14 x K x r^4 / H^3] x v** *(note 1.5 x 3.14 = 4.71)*, where TP2 describes `r` as **"denture surface area"**.
      * *Clinical implications:* Doubling space `h` cuts `F` by 8-fold (`h^3`); maximizing coverage `r` sharply increases `F` (`r^4`); rapid displacing force meets greater resistance than slow steady pull (`v`).
    * **Capillarity:** Saliva rises in the narrow space between closely adapted denture base and mucosa, enlarging contact area.
    * **Atmospheric Pressure & Peripheral Seal:** Also termed **natural suction**, **emergency-retentive force**, or **temporary restraining force** (TP2 p82). When perpendicular dislodging force acts on a well-sealed denture, pressure drops below ambient pressure. Proportional to denture base area; requires borders resting on soft, resilient tissues that move with the base (border moulding essential).
@@ -143,7 +143,7 @@ CHAPTERS = [
 6. **Contour of polished surface:** Harmonious with surrounding oral musculature (lips, cheeks, tongue).
 
 ### C. Support & Snowshoe Effect *(TPR p165-166; TP2 p85)*
-Maximizing denture-bearing coverage distributes vertical occlusal forces over the widest possible area, reducing force per unit area -- known as the **snowshoe effect**. Confine loads to stress-bearing areas and relieve non-stress-bearing areas.
+Maximizing denture-bearing coverage distributes vertical occlusal forces over the widest possible area, reducing force per unit area, known as the **snowshoe effect**. Confine loads to stress-bearing areas and relieve non-stress-bearing areas.
 
 ### How the Impression Surface & the Periphery Retain a Maxillary Denture
 > This is a question bank essay. Neither book answers it in one place, so the points are collected from the pages shown.
@@ -173,14 +173,14 @@ The two work together: without the seal, air enters and the forces of the impres
 6. **Physiologic border moulding** performed in harmony with anatomical and physiological limitations of oral structures *(TPR, TP2)*.
 7. **Atraumatic removal** without damaging oral mucosa/structures *(TPR, TP2)*.
 8. **Tissue surface of the impression must coincide with the intaglio surface of the denture** *(TPR)*; **External shape of impression should resemble external form of the complete denture** *(TP2)*.
-9. **Selective pressure** should be applied on the basal seat during impression making *(TP2 explicitly lists this as a principle; TPR places it under Objectives -- Preservation)*.
+9. **Selective pressure** should be applied on the basal seat during impression making *(TP2 explicitly lists this as a principle; TPR places it under Objectives: Preservation)*.
 
 ### Five Objectives of Impression Making *(TPR p151-152; TP2 p80, p85)*
-1. **Retention** -- resistance to dislodging forces along path of withdrawal.
-2. **Stability** -- resistance to horizontal and rotational stresses.
-3. **Support** -- resistance to vertical masticatory loads towards the basal seat (snowshoe effect).
-4. **Preservation of residual structures** -- selective pressure technique loads stress-bearing zones and relieves weak/fragile zones; avoids overextension (De Van 1952 dictum).
-5. **Aesthetics** -- proper flange thickness and full sulcus reproduction supply lip/cheek fullness tailored to residual ridge loss (thicker flanges in long-term edentulous patients, TP2 p85)."""
+1. **Retention**: resistance to dislodging forces along path of withdrawal.
+2. **Stability**: resistance to horizontal and rotational stresses.
+3. **Support**: resistance to vertical masticatory loads towards the basal seat (snowshoe effect).
+4. **Preservation of residual structures**: selective pressure technique loads stress-bearing zones and relieves weak/fragile zones; avoids overextension (De Van 1952 dictum).
+5. **Aesthetics**: proper flange thickness and full sulcus reproduction supply lip/cheek fullness tailored to residual ridge loss (thicker flanges in long-term edentulous patients, TP2 p85)."""
             },
             {
                 "title": "5. Armamentarium & Complete Denture Impression Materials",
@@ -196,7 +196,7 @@ The two work together: without the seal, air enters and the forces of the impres
 | **Alginate (Irreversible Hydrocolloid)** | Elastic hydrocolloid; powder + water | Spatulated to homogeneous mix; perforated stock tray (2-3 mm clearance) | Diagnostic & preliminary impressions | Good peripheral seal (TP2 p67), economical, single-use (prevents cross-infection), records undercuts | Poor dimensional stability (syneresis & imbibition); **must pour immediately**; poor tear strength |
 | **Condensation Silicone** | Elastic elastomer; reactor + activator pastes | Mixed in recommended ratio | Secondary / final impressions (TP2 p68) | Elastic; records undercuts | Dimensional instability due to formation and evaporation of **ethyl alcohol** (TP2 p68) |
 | **Addition Silicone (PVS)** | Elastic elastomer; tubes, dispenser-gun cartridges, or putty jars | Mixed/dispensed cleanly; putty needs tray adhesive | Putty for preliminary; medium/light body for final impressions | **No dimensional change**; cast pouring can be **delayed up to a week** (TP2 p68) | More expensive; putty hard to refine (TPR p233) |
-| **Thiokol Rubber (Polysulfide)** | Elastic elastomer; base + accelerator pastes | Mixed on pad; custom tray with adhesive | Secondary / final impressions (TP2 p68) | Elastic, good detail | **Hydrophobic** -- keep tissue surface dry (TP2 p68) |"""
+| **Thiokol Rubber (Polysulfide)** | Elastic elastomer; base + accelerator pastes | Mixed on pad; custom tray with adhesive | Secondary / final impressions (TP2 p68) | Elastic, good detail | **Hydrophobic**: keep tissue surface dry (TP2 p68) |"""
             },
             {
                 "title": "6. Practical Rules: Translating Objectives into Clinical Steps",
@@ -249,7 +249,7 @@ The two work together: without the seal, air enters and the forces of the impres
 * **Addition silicone cast delay:** Up to **1 week** without dimensional change (TP2 p68).
 * **Condensation silicone byproduct:** **Ethyl alcohol** evaporation causes shrinkage (TP2 p68).
 * **Potato starch in impression plaster:** Swells in hot water for easy cast separation (TPR p172; TP2 p68).
-* **De Van's year & rule:** **1952** -- preserve what remains rather than meticulously replace what is lost (TP2 p85)."""
+* **De Van's year & rule:** **1952**: preserve what remains rather than meticulously replace what is lost (TP2 p85)."""
             },
             {
                 "title": "10. Must-Draw Diagram: Physical Forces of Retention & Theories Matrix",
@@ -293,7 +293,7 @@ The two work together: without the seal, air enters and the forces of the impres
         "category": "Complete Dentures: Impressions and Casts (Part 1)",
         "reading_time": "15 min read",
         "key_points": [
-            "Oral mucous membrane has mucosa (epithelium + lamina propria) and submucosa (thickness determines support/cushion); denture wear reduces keratinization -- 6-8 h daily denture rest and toothbrush massage restore keratinization (TPR p177-178; TP2 p68-69).",
+            "Oral mucous membrane has mucosa (epithelium + lamina propria) and submucosa (thickness determines support/cushion); denture wear reduces keratinization: 6-8 h daily denture rest and toothbrush massage restore keratinization (TPR p177-178; TP2 p68-69).",
             "Primary maxillary stress-bearing area: horizontal slopes of hard palate lateral to median suture (TPR p179) / hard palate (Jacobson & Krol) & posterolateral slopes of residual ridge (TP2 p70, p73-74). Note TP2 cites the old rejected concept where crest was primary.",
             "Posterior palatal seal (PPS) lies between the anterior vibrating line (Cupid's bow; Valsalva / vigorous 'ah') and posterior vibrating line (tensor veli palatini aponeurosis; normal 'ah') (TPR p187-188; TP2 p71-73).",
             "PPS has two confluent parts: postpalatal seal (between tuberosities) and pterygomaxillary seal (through hamular notch, 3-4 mm anterolaterally to mucogingival junction) (TPR p189; TP2 p71-72).",
@@ -301,7 +301,7 @@ The two work together: without the seal, air enters and the forces of the impres
             "Functional cast scraping depths: 1-1.5 mm deepest (one-third anterior to PVL, either side of midline), 0.5-1 mm at midpalatine raphe, tapering to hamular notches and AVL/PVL (TPR p192-193).",
             "Fluid wax PPS technique: Frankfort horizontal 30 degrees below horizontal, tongue against mandibular anteriors, 4-6 min intraorally (glossy = contact, dull = no contact) (TPR p197)."
         ],
-        "clinical_pearl": "Never use the fovea palatinae blindly as the posterior denture border -- that is a leading cause of underextension and lost retention (TPR p198). Always palpate the hamular notches with a T-burnisher and trace the anterior and posterior vibrating lines directly in the mouth. In thick ropy saliva, however, TP2 specifically warns to leave the fovea uncovered so hydrostatic mucous pressure does not displace the denture.",
+        "clinical_pearl": "Never use the fovea palatinae blindly as the posterior denture border: that is a leading cause of underextension and lost retention (TPR p198). Always palpate the hamular notches with a T-burnisher and trace the anterior and posterior vibrating lines directly in the mouth. In thick ropy saliva, however, TP2 specifically warns to leave the fovea uncovered so hydrostatic mucous pressure does not displace the denture.",
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
@@ -310,7 +310,7 @@ The two work together: without the seal, air enters and the forces of the impres
 * **Long Essays:** (a) Write in detail about the anatomical landmarks of maxillary and mandibular edentulous arches in relation to complete denture construction. (b) Give a short summary of the applied anatomy regarding denture foundation area for complete denture. (c) Define posterior palatal seal and mention its importance. Discuss in detail, its boundaries and methods of recording it for complete denture patient. (d) What do you understand by the term ‘examination of the patient’? Name the objectives of examination of patient. Discuss in detail the clinical significance of anatomical landmarks of edentulous maxilla and mandible. [Ch 2]
 * **Short Notes:** Primary stress-bearing area in maxilla and mandible; Relief areas in complete denture; Stress-bearing areas; Significance of hamular notch; Clinical consideration of microscopic anatomy of complete denture foundation; Maxillary tuberosity; Macroscopic anatomy of supporting and limiting structures of maxilla; Muscles of soft palate; Vibrating line of palate and its importance (the printed line breaks off after "importance in"); Fluid wax impression; Posterior palatal seal; Functions of posterior palatal seal; Important anatomical landmarks in complete denture construction; Vibrating line.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify the anatomical landmarks of the edentulous maxilla into supporting, limiting, stress-bearing, and relief areas. Define Posterior Palatal Seal (PPS) and describe in detail its boundaries, functions, methods of recording, and errors.
 * **Short Notes (5 Marks each):** (a) Anterior vs posterior vibrating line and Valsalva manoeuvre; (b) Functional scraping vs fluid wax technique for recording PPS; (c) Relief areas in the edentulous maxilla (incisive papilla, midpalatine raphe, torus palatinus).
 * **Brief Answers (2 Marks each):** (1) What is the incidence of torus palatinus? (2) What is the pterygomaxillary seal length? (3) Give the head position for the fluid wax PPS technique; (4) How do you test for under-postdamming clinically? (5) What pressure and time are used when adding a PPS in a pressure pot?
@@ -340,7 +340,7 @@ The two work together: without the seal, air enters and the forces of the impres
 * **Specialized mucosa:** Keratinized; covers dorsum of tongue.
 * **Submucosa:** Connective tissue forming the bulk of the mucous membrane; dense, firmly attached submucosa withstands pressure (anterolateral hard palate = adipose; posterolateral = glandular tissue, TP2 p69). Thin submucosa traumatizes easily (midpalatine suture); loose/edematous submucosa displaces easily.
 
-### B. Maxillary Landmark Grouping -- TPR vs TP2 Comparison
+### B. Maxillary Landmark Grouping: TPR vs TP2 Comparison
 | Category | TPR Reference (p178-179) | TP2 Reference (p70, p73-75) |
 | :--- | :--- | :--- |
 | **Primary Stress-Bearing** | Horizontal slopes of hard palate lateral to median suture | Hard palate (**Jacobson & Krol**) + posterolateral slopes of residual alveolar ridge |
@@ -356,7 +356,7 @@ The two work together: without the seal, air enters and the forces of the impres
 | **Hard palate** | Two palatine processes of maxillae (anterior) + horizontal plates of palatine bones (posterior); midline median suture; keratinized mucosa; posterolateral glandular & anterolateral adipose submucosa | Horizontal portion lateral to midline is **primary stress-bearing area**; bone trabeculae lie perpendicular to force and resist resorption (TP2 p73). |
 | **Rugae** | Raised dense connective tissue mucosal folds in anterior one-third of palate angled to ridge | **Secondary stress-bearing area** resisting anterior denture displacement; aids **speech** (metal bases reproduce contour comfortably, TP2 p74). Do **not distort** during impression making. |
 | **Residual alveolar ridge** | Remnant alveolar bone + soft tissue after tooth loss; rapid post-extraction resorption slowing later | Crest = secondary stress-bearing (TPR p183; TP2 p74); posterolateral slopes = primary (TP2 p74). Loose tissue on slopes cannot withstand heavy load. |
-| **Maxillary tuberosity & alveolar tubercle** | Bulbous posterior extension of ridge in 2nd-3rd molar region; alveolar tubercle = rough prominence behind last tooth (TP2 p74) | Posterior tuberosity rarely resorbs -- **most important support area** in maxilla (TPR p183; TP2 p74). Cover completely up to hamular notch. |
+| **Maxillary tuberosity & alveolar tubercle** | Bulbous posterior extension of ridge in 2nd-3rd molar region; alveolar tubercle = rough prominence behind last tooth (TP2 p74) | Posterior tuberosity rarely resorbs, **most important support area** in maxilla (TPR p183; TP2 p74). Cover completely up to hamular notch. |
 
 ### Limiting Structures *(TPR p183-187; TP2 p70-72)*
 | Landmark | What It Is | Prosthodontic Significance |
@@ -415,7 +415,7 @@ The two work together: without the seal, air enters and the forces of the impres
 4. Insert trial denture base to transfer border line; trim base to posterior border and reseat on master cast to transfer.
 5. Mark **anterior vibrating line (AVL)** intraorally via **Valsalva manoeuvre**; transfer to cast.
 6. **Scrape the master cast functionally:**
-   * **Deepest zone:** On either side of midline, **one-third distance anterior to PVL** -- scrape **1-1.5 mm deep**.
+   * **Deepest zone:** On either side of midline, **one-third distance anterior to PVL**: scrape **1-1.5 mm deep**.
    * **Midpalatine raphe:** Scrape only **0.5-1 mm deep**.
    * **Taper:** Minimally toward **hamular notches** and **AVL**; blend smoothly toward **PVL**.
 7. Readapt shellac or add autopolymerizing resin into scraped zone of record base.
@@ -426,7 +426,7 @@ The two work together: without the seal, air enters and the forces of the impres
 * Technician cuts an arbitrary **notched ledge** along imaginary PVL between hamular notches without clinical delineation. **Strongly discouraged.**
 
 ### Method 3: Fluid Wax Technique *(TPR p196-198)*
-* Performed **after final impression** (ZOE or impression plaster -- wax adheres well) and **before pouring master cast**.
+* Performed **after final impression** (ZOE or impression plaster: wax adheres well) and **before pouring master cast**.
 1. Transfer AVL and PVL markings onto final impression.
 2. Paint **fluid wax** (flows at mouth temperature) in excess within seal zone; cool below mouth temperature so it resists initial flow.
 3. Position patient's head with **Frankfort horizontal plane 30 degrees below horizontal** (puts soft palate in maximal downward/forward functional position and prevents excess material/saliva going down throat).
@@ -518,7 +518,7 @@ The two work together: without the seal, air enters and the forces of the impres
         "key_points": [
             "Edentulous mandible offers only ~14 cm2 bearing area (vs ~24 cm2 maxilla), making mandibular dentures inherently harder to support and retain (TPR p152; TP2 p78).",
             "Buccal shelf area is the PRIMARY stress-bearing area of the mandible: dense smooth cortical bone at right angles to vertical occlusal forces, and it gets WIDER as alveolar resorption progresses (TPR p207; TP2 p78).",
-            "Unlike the maxilla, the mandibular residual ridge crest is cancellous/spongy without a good cortical plate -- NOT suitable as a primary stress-bearing area (slopes provide better support) (TPR p207-208).",
+            "Unlike the maxilla, the mandibular residual ridge crest is cancellous/spongy without a good cortical plate, NOT suitable as a primary stress-bearing area (slopes provide better support) (TPR p207-208).",
             "Masseteric notch: distobuccal flange converges rapidly to clear anterior masseter fibres pushing inward against buccinator during masseter contraction (TPR p209; TP2 p76).",
             "Retromolar pad contains buccinator (buccally), superior constrictor (lingually), pterygomandibular raphe (superoposteriorly), and temporalis tendon (posteriorly); TP2 recommends covering 1/2 to 2/3 (p77). TP2 also differentiates pear-shaped pad and retromolar papilla (Craddock).",
             "Alveololingual sulcus has 3 regions creating the lingual flange's characteristic S-shape: Anterior (sublingual crescent), Middle (slopes medially over mylohyoid; 4-5 mm thick on flat ridge), and Distolingual (turns laterally into retromylohyoid fossa / lateral throat form) (TPR p210-214; TP2 p76-77).",
@@ -533,15 +533,15 @@ The two work together: without the seal, air enters and the forces of the impres
 * **Long Essays:** (a) Write in detail about the anatomical landmarks of maxillary and mandibular edentulous arches in relation to complete denture construction. (b) Give a short summary of the applied anatomy regarding denture foundation area for complete denture. (c) What do you understand by the term ‘examination of the patient’? Name the objectives of examination of patient. Discuss in detail the clinical significance of anatomical landmarks of edentulous maxilla and mandible. [Ch 2]
 * **Short Notes:** Primary stress-bearing area in maxilla and mandible; Buccal shelf area; Relief areas in complete denture; Stress-bearing areas; Retromolar pad; Alveolingual sulcus; Important anatomical landmarks in complete denture construction.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the supporting, limiting, stress-bearing, and relief areas of the edentulous mandible with their prosthodontic significance. Explain the three regions of the alveololingual sulcus and the boundaries of the retromylohyoid space.
-* **Short Notes (5 Marks each):** (a) Buccal shelf area -- boundaries and why it is the primary stress-bearing area; (b) Retromolar pad versus pear-shaped pad and retromolar papilla; (c) Alveololingual sulcus and the S-shape of the lingual flange.
+* **Short Notes (5 Marks each):** (a) Buccal shelf area: boundaries and why it is the primary stress-bearing area; (b) Retromolar pad versus pear-shaped pad and retromolar papilla; (c) Alveololingual sulcus and the S-shape of the lingual flange.
 * **Brief Answers (2 Marks each):** (1) What forms the masseteric notch? (2) What is the extent of mandibular denture coverage over the retromolar pad? (3) Name the muscles attaching to the superior and inferior genial tubercles; (4) Why does the mental foramen need relief in severe resorption? (5) Contrast maxillary and mandibular resorption directions.
 
 ### Formal Verbatim Definitions (TPR Reference & TP2 Reference)
 > **Retromylohyoid Space (TPR Reference, GPT8, p213-214):** "An anatomic area in the alveololingual sulcus just lingual to the retromolar pad bounded anteriorly by the mylohyoid ridge, posteriorly by the retromylohyoid curtain, inferiorly by the floor of the alveololingual sulcus, and lingually by the anterior tonsillar pillar when the tongue is in a relaxed position (GPT8)."
 
-> **Retromolar Pad -- Sicher's Description (cited in TP2 Reference, p77):** "a triangular soft elevation of mucosa that lies distal to the third molar. It is nothing but a collection of loose connective tissues with an aggregate of mucosal glands."
+> **Retromolar Pad, Sicher's Description (cited in TP2 Reference, p77):** "a triangular soft elevation of mucosa that lies distal to the third molar. It is nothing but a collection of loose connective tissues with an aggregate of mucosal glands."
 
 > **Pterygomandibular Raphe (TP2 Reference, p78):** "A raphe is a tendinous insertion of two muscles. In this case, the superior constrictor is inserted posteromedially and the buccinator is inserted anterolaterally." """
             },
@@ -568,7 +568,7 @@ The two work together: without the seal, air enters and the forces of the impres
 | **Labial vestibule** | Labial frenum to buccal frenum; limited by **orbicularis oris** & **incisivus labii inferioris** attached close to crest | Houses labial flange; length limited by muscle insertion, thickness restricted by orbicularis oris (stretch on wide opening). Crucial for lip support & retention. |
 | **Buccal frenum** | Overlies **depressor anguli oris** + **buccinator** fibers; moves vertically and horizontally | Needs **wide clearance** in flange to avoid dislodgement during function. |
 | **Buccal vestibule & masseteric notch** | Buccal frenum to retromolar pad; outer wall = **buccinator**; **masseter** anterior fibers pass outside buccinator | Distobuccal flange **converges rapidly** to form **masseteric notch** when masseter contracts & pushes buccinator inward. Overextension causes soreness & movement. |
-| **Retromolar pad / Pear-shaped pad / Retromolar papilla** | Triangular soft distal pad: thin nonkeratinized epithelium, loose areolar tissue, mucous glands, **buccinator** (buccally/laterally), **superior constrictor** (lingually/medially), **pterygomandibular raphe** (superoposteriorly), **temporalis tendon** (posteriorly). *TP2 distinction (p77-78):* **pear-shaped pad** (keratinized distal ridge pad); **retromolar pad** (nonkeratinized continuation -- note TP2 p78 later says stippled keratinized mucosa, the pear-shaped pad is the keratinized one); **retromolar papilla** (Craddock -- residual scar after 3rd molar extraction). | Forms posterior seal of mandibular denture. Extend **1/2 to 2/3 over retromolar pad** (TP2 p77); terminate at distal end of pear-shaped papilla (beading improves retention, TP2 p77). Do not apply excess pressure. |
+| **Retromolar pad / Pear-shaped pad / Retromolar papilla** | Triangular soft distal pad: thin nonkeratinized epithelium, loose areolar tissue, mucous glands, **buccinator** (buccally/laterally), **superior constrictor** (lingually/medially), **pterygomandibular raphe** (superoposteriorly), **temporalis tendon** (posteriorly). *TP2 distinction (p77-78):* **pear-shaped pad** (keratinized distal ridge pad); **retromolar pad** (nonkeratinized continuation: note TP2 p78 later says stippled keratinized mucosa, the pear-shaped pad is the keratinized one); **retromolar papilla** (Craddock: residual scar after 3rd molar extraction). | Forms posterior seal of mandibular denture. Extend **1/2 to 2/3 over retromolar pad** (TP2 p77); terminate at distal end of pear-shaped papilla (beading improves retention, TP2 p77). Do not apply excess pressure. |
 | **Lingual frenum** | Anterior tongue attachment; overlies **genioglossus**; extremely resistant, active, narrow single band; high attachment = **tongue tie** | Provide **notch** in anterior lingual flange; surgically correct tongue tie if destabilizing (TP2 p76). |
 | **Pterygomandibular raphe** *(TP2 p78)* | Tendinous band from hamular process of medial pterygoid plate to mylohyoid ridge (superior constrictor posteromedially + buccinator anterolaterally) | Most patients need **no clearance**; check visually & digitally on wide mouth opening; prominent band needs notch-like relief. |
 
@@ -679,7 +679,7 @@ The two work together: without the seal, air enters and the forces of the impres
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted -- No Past University Papers Available)
+                "content": """### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe stock tray selection, patient and operator positioning, material selection, and the step-by-step clinical procedure for making maxillary and mandibular preliminary impressions using impression compound and irreversible hydrocolloid. Add a note on pouring and trimming the primary cast.
 * **Short Notes (5 Marks each):** (a) Why is the mandibular preliminary impression made before the maxillary? (George Alexander Lamme); (b) Stock tray sizing and wax modifications; (c) Ideal dimensions of a trimmed preliminary cast.
 * **Brief Answers (2 Marks each):** (1) Define an impression tray (GPT); (2) What is the clearance required for alginate vs impression compound in a stock tray? (3) Within what time should an impression compound impression be poured? (4) How is a compound impression retrieved from the set plaster cast? (5) Why are elastic impressions removed in a snap?
@@ -719,7 +719,7 @@ The two work together: without the seal, air enters and the forces of the impres
 | **Operator Position** | **Right rear / rear** *(TP2 p87: side and rear)* | **Right front** |
 | **Chair Height** | Patient's mouth at **operator's elbow level** | Patient's mouth at **operator's shoulder level** |
 
-### Why Mandibular Preliminary Impression Is Made FIRST -- George Alexander Lamme *(TPR p224-225)*
+### Why Mandibular Preliminary Impression Is Made FIRST: George Alexander Lamme *(TPR p224-225)*
 1. **Gagging susceptibility:** Gagging is more likely during the maxillary impression; once triggered, the patient becomes apprehensive and less cooperative for a subsequent mandibular impression.
 2. **Cumulative reflex salivation:** Inserting a tray triggers cumulative reflex salivation that pools in the floor of the mouth over time, impairing a later lower impression.
 3. **Detached material fragments:** Fragments from an upper impression can drop onto the lower ridge and escape mouth-rinsing, especially beneath tenacious mucous layers."""
@@ -742,7 +742,7 @@ The two work together: without the seal, air enters and the forces of the impres
 12. **Pour window:** Within **1 hour** (TPR p227) / **30 minutes** (TP2 p88).
 
 **With Alginate (Irreversible Hydrocolloid):**
-* Use perforated stock tray (2-3 mm clearance; extend with wax if short). Mix slightly thicker; pre-place small amount in **retromylohyoid area & labial vestibules** (TPR) / **retromolar pads** (TP2) to prevent air pockets. Insert, seat, mould; remove **in a snap**. Rinse, dry, inspect (**remake** if deficient -- cannot refine). **Pour immediately.**
+* Use perforated stock tray (2-3 mm clearance; extend with wax if short). Mix slightly thicker; pre-place small amount in **retromylohyoid area & labial vestibules** (TPR) / **retromolar pads** (TP2) to prevent air pockets. Insert, seat, mould; remove **in a snap**. Rinse, dry, inspect (**remake** if deficient, cannot refine). **Pour immediately.**
 
 **With Silicone Putty:**
 * Equal base + catalyst kneaded; **nonperforated stock tray with tray adhesive**. Remove **in a snap**. Hard to refine, but **pouring can be delayed** (TPR p233).
@@ -807,7 +807,7 @@ The two work together: without the seal, air enters and the forces of the impres
                 "title": "8. High-Yield Viva Pearls & Rapid Review",
                 "content": """* **Stock tray clearance:** **5 mm** overall larger than ridge (TPR p219; TP2 p67); **2-3 mm** alginate; **5-6 mm** compound.
 * **Operator position:** Maxilla = **right rear, mouth at elbow**; Mandible = **right front, mouth at shoulder** (TPR p222-224).
-* **Mandible first:** **George Alexander Lamme** -- gagging, cumulative salivation, falling fragments (TPR p224-225).
+* **Mandible first:** **George Alexander Lamme**: gagging, cumulative salivation, falling fragments (TPR p224-225).
 * **Compound cylinder diameter (lower):** **1.5 cm**; trough deeper posteriorly (TPR p225-226).
 * **Compound pouring time:** **1 hour** (TPR p227, p236) vs **30 min** (TP2 p88).
 * **Compound cast separation:** **65 deg C slurry water for 5 min** (TPR p245).
@@ -858,9 +858,9 @@ The two work together: without the seal, air enters and the forces of the impres
             "Cold Mould Seal (most common separating medium) = **2% aqueous sodium alginate** + glycerin + alcohol + sodium phosphate + preservatives; reacts with cast calcium to form **insoluble calcium alginate** (p92).",
             "Shellac composition: **90.9% resin, 4% wax, 2.8% glutin, 1.8% moisture, 0.5% colour**; fabricate **6 h prior** to impression; use **non-asbestos casting liner** (NOT modelling wax) as spacer (p93, p95).",
             "Cold-cure acrylic: **3:1 powder:liquid by volume**; **6 stages** (wet sandy, early stringy, late stringy, dough, rubbery, stiff); manipulate in **late stringy / dough stages**; store **in water** (shellac in **cool dry place**) (p96, p98).",
-            "Handle dimensions: **3-4 mm wide/thick, 8 mm long, 8 mm high**, parallel to long axis of teeth (**Dresen**: 1 anterior handle; **Merkerly**: 3 handles -- 1 anterior + 2 posterior) (p95, p97)."
+            "Handle dimensions: **3-4 mm wide/thick, 8 mm long, 8 mm high**, parallel to long axis of teeth (**Dresen**: 1 anterior handle; **Merkerly**: 3 handles: 1 anterior + 2 posterior) (p95, p97)."
         ],
-        "clinical_pearl": "Never use modelling wax as a spacer under **shellac** or **vacuum-formed vinyl/polystyrene** special trays -- the heat melts it! Use **non-asbestos casting liner** instead. Also remember storage opposites: **acrylic trays in water**, **shellac trays in a cool dry place**.",
+        "clinical_pearl": "Never use modelling wax as a spacer under **shellac** or **vacuum-formed vinyl/polystyrene** special trays, the heat melts it! Use **non-asbestos casting liner** instead. Also remember storage opposites: **acrylic trays in water**, **shellac trays in a cool dry place**.",
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Scope Note",
@@ -870,7 +870,7 @@ The two work together: without the seal, air enters and the forces of the impres
 
 * **Short Note:** Fabrication of custom tray for completely edentulous arches.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Short Essay / 10 Marks:** Enumerate the ideal requirements of a special tray. Describe the conditioning of the primary cast, spacer/stopper design, and fabrication of a cold-cure acrylic special tray by the dough technique.
 * **Short Notes (5 Marks each):** (a) Composition and mechanism of Cold Mould Seal; (b) Shellac composition, advantages, disadvantages, and handle fabrication; (c) Stages of acrylic polymerization and Dresen vs Merkerly handles.
 * **Brief Answers (2 Marks each):** (1) Define a special tray; (2) What is the powder-to-liquid ratio of cold-cure acrylic? (3) Give the dimensions of a special tray handle; (4) Why is non-asbestos liner used instead of wax for shellac/vinyl trays? (5) How are acrylic vs shellac trays stored?
@@ -901,7 +901,7 @@ The two work together: without the seal, air enters and the forces of the impres
 * **Spacer:** **~2 mm thick** across tray extent. Usually **not required for ZOE wash**; **mandatory for medium-bodied elastomers** (need >= 2 mm bulk for elastic properties).
 * **Stoppers:** Cut **2-4 cutouts** (typically **4**: two canine eminences + two posterior ridges) so tray contacts cast to stabilize seating. Dimensions: **2 mm square**, **2 x 4 mm rectangle**, or 2 mm mesiodistally across crest half-way into sulcus.
 
-### Separating Medium -- Cold Mould Seal *(TP2 p92-93)*
+### Separating Medium: Cold Mould Seal *(TP2 p92-93)*
 * Other options: tin foil, starch, Vaseline (petrolatum), cellulose acetate.
 * **Cold Mould Seal composition:** **2% sodium alginate** in water + glycerin + alcohol + sodium phosphate + preservatives.
 * **Mechanism:** Soluble sodium alginate reacts with **calcium in plaster cast** to form **insoluble calcium alginate**. Remove remaining waxes/oils first; cast should be **warm, not hot** (heat breaks film continuity). Brush in **single-sided strokes** (coat spacer too after repositioning)."""
@@ -928,12 +928,12 @@ The two work together: without the seal, air enters and the forces of the impres
 ### B. Cold-Cure Acrylic Special Tray *(TP2 p95-97)*
 * **Sprinkle-on technique:** Alternate powder and monomer drops over cast. Easy, minimal waste. *Drawbacks:* uneven thickness, excessive porosity, time-consuming.
 * **Dough technique (preferred):** Mix powder:liquid **3:1 by volume** *(too little monomer -> shrinkage, porosity, granularity)*.
-  * **6 Polymerization Stages:** (1) **Wet sandy** -> (2) **Early stringy** (fine filaments) -> (3) **Late stringy** (long strings -- **begin manipulation**) -> (4) **Dough stage** (most workable) -> (5) **Rubbery** (do NOT manipulate -> severe warpage) -> (6) **Stiff** (almost complete).
+  * **6 Polymerization Stages:** (1) **Wet sandy** -> (2) **Early stringy** (fine filaments) -> (3) **Late stringy** (long strings: **begin manipulation**) -> (4) **Dough stage** (most workable) -> (5) **Rubbery** (do NOT manipulate -> severe warpage) -> (6) **Stiff** (almost complete).
   * Roll homogeneous dough into **2 mm sheet** between lubricated glass slabs or roller. Adapt **centre to periphery** (no wrinkles, avoid thinning on crest). Trim excess with **BP blade** before set; **hold in place** during polymerization to curb warpage. Trim to carved cast groove.
 
 ### C. Handle Fabrication & Placement *(TP2 p95, p97)*
 * **Dimensions:** **3-4 mm wide/thick**, **8 mm long**, **8 mm high**.
-* **Orientation:** Parallel to **long axis of future teeth** (never horizontal -- interferes with lip movements).
+* **Orientation:** Parallel to **long axis of future teeth** (never horizontal: interferes with lip movements).
 * **Bonding (acrylic):** Cut retention grooves, wet with **monomer drops**, press excess dough handle into grooves, fill junction with sprinkle-on.
 * **Number & arrangement:** **Dresen** = **1 anterior handle**; **Merkerly** = **3 handles** (1 anterior + 2 posterior)."""
             },

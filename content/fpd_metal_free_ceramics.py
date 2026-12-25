@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro -- Section 3: Fixed Partial Dentures
+Prosthodontics Pro: Section 3: Fixed Partial Dentures
 Chapter 43: Metal-Free Ceramic Restorations
 Sources merged:
 
@@ -9,10 +9,10 @@ Sources merged:
 
 Batch F6 Scope, Chapter 43 (4 Essay Topics):
 
-1. History, Advantages, Contraindications & Classification (TPR p2549-2551, p2558-2563 | TP2 p627)
+1. History, Advantages, Contraindications & Classification (TPR p2549-2551, p2558-2563; TP2 p627)
 2. Strengthening Mechanisms & Reinforcing Materials, Zirconia (TPR p2552-2557)
 3. Methods of Fabrication: Slurry, Castable, Slip-cast, Pressed, CAD-CAM (TPR p2564-2583)
-4. All-Ceramic FPDs, Clinical Procedures & Adhesive Cementation (TPR p2584-2593 | TP2 p627)
+4. All-Ceramic FPDs, Clinical Procedures & Adhesive Cementation (TPR p2584-2593; TP2 p627)
 """
 
 CHAPTERS = [
@@ -257,7 +257,7 @@ CHAPTERS = [
 *(TPR p2553-2554)*"""
             },
             {
-                "title": "5. Reinforcing Materials: Master Table",
+                "title": "5. Reinforcing Materials",
                 "content": """| Material | Strength (MPa) | Look | Made by | Role | Cementation | Example |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Leucite** (potassium aluminium tectosilicate) | **150** | **Highly translucent** | Heat press, CAD-CAM | Core **or** single | **Must** be adhesive | IPS **Empress** |

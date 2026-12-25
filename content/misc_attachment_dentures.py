@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro -- Section 4: Miscellaneous
+Prosthodontics Pro: Section 4: Miscellaneous
 Chapter 47: Attachment-Retained Dentures
 Source:
 

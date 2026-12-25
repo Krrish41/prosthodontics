@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro -- Section 2: Removable Partial Dentures
+Prosthodontics Pro: Section 2: Removable Partial Dentures
 Chapter 18: Introduction
 Sources merged:
 
@@ -36,7 +36,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Core Definitions",
-                "content": """### Likely Questions (Predicted -- No Past University Papers Available)
+                "content": """### Likely Questions (Predicted, No Past University Papers Available)
 
 * **Long Essay (15 Marks):** Define removable partial denture. Classify removable partial dentures and describe the types of temporary partial dentures.
 * **Short Notes (5 Marks each):** (a) Temporary removable partial dentures; (b) Acrylic versus cast partial dentures; (c) Distal extension partial denture; (d) Retention, support and stability.
@@ -49,7 +49,7 @@ The textbook's question bank asks indications and steps in fabrication from this
 
 > **Removable prosthodontics:** "The replacement of missing teeth and supporting tissues with a prosthesis designed to be removed by the wearer" - GPT. *(TP2 Reference, p286)*
 
-> **Removable partial denture (RPD):** "It is defined as any prosthesis that replaces some teeth in a partially dentate arch. It can be removed from the mouth and replaced at will -- also called partial removable dental prosthesis (GPT8)." *(TPR Reference, p999)*
+> **Removable partial denture (RPD):** "It is defined as any prosthesis that replaces some teeth in a partially dentate arch. It can be removed from the mouth and replaced at will, also called partial removable dental prosthesis (GPT8)." *(TPR Reference, p999)*
 
 The aim is wider than filling a gap: promote oral health, preserve the remaining oral structures, and restore function with a pleasing appearance *(TPR p998)*."""
             },
@@ -251,7 +251,7 @@ The latest term for centric occlusion is **intercuspal position (ICP)** or **max
 * **Brief Answers (2 Marks each):** (1) De Van's statement; (2) Why no fixed partial denture below 17 years? (3) Ante's law; (4) Why is an RPD avoided in epilepsy? (5) How is vertical dimension altered?
 
 ### The Statement to Quote First
-> "The preservation of that which remains is of utmost importance and not the meticulous replacement of that which has been lost." -- Muller De Van (1952) *(TP2 Reference, p287)*
+> "The preservation of that which remains is of utmost importance and not the meticulous replacement of that which has been lost.": Muller De Van (1952) *(TP2 Reference, p287)*
 
 When all factors are favourable, the choice is a **fixed partial denture (FPD)**. With dental implants and the success and comfort of fixed restorations, RPDs may not be the first line of treatment *(TPR p1008)*. The conditions below make an RPD necessary."""
             },
@@ -609,7 +609,7 @@ The stages resemble a complete denture, with a few additional procedures *(TP2 p
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted -- No Past University Papers Available)
+                "content": """### Likely Questions (Predicted, No Past University Papers Available)
 
 * **Long Essay (15 Marks):** Enumerate the component parts of a cast removable partial denture and give the function of each.
 * **Short Notes (5 Marks each):** (a) Functions of the components of an RPD; (b) Types of minor connector; (c) Rest and rest seat.

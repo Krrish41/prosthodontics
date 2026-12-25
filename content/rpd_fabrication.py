@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro -- Section 2: Removable Partial Dentures
+Prosthodontics Pro: Section 2: Removable Partial Dentures
 Chapter 27: Fabrication of Removable Partial Denture
 Sources merged:
 

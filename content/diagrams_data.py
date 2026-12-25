@@ -381,7 +381,7 @@ def generate_svg_schematic(ch_id, title):
         <!-- Panel 1: Face Forms (Leon Williams) & Facial Profiles -->
         <svg viewBox="0 0 820 300" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="300" fill="#0b1329" rx="12"/>
-            <text x="235" y="30" fill="#38bdf8" font-size="13.5" font-weight="700" text-anchor="middle">1. FACE FORMS (LEON WILLIAMS) — Temporal / Zygomatic / Angle</text>
+            <text x="235" y="30" fill="#38bdf8" font-size="13.5" font-weight="700" text-anchor="middle">1. FACE FORMS (LEON WILLIAMS): Temporal / Zygomatic / Angle</text>
             <line x1="470" y1="20" x2="470" y2="280" stroke="#1e293b" stroke-width="2"/>
             <text x="645" y="30" fill="#38bdf8" font-size="13.5" font-weight="700" text-anchor="middle">2. FACIAL PROFILES (Forehead / Nose / Chin)</text>
 
@@ -1071,7 +1071,7 @@ def generate_svg_schematic(ch_id, title):
             <g transform="translate(548, 246)">
                 <rect width="236" height="158" fill="#101a33" stroke="#10b981" stroke-width="1.6" rx="8"/>
                 <text x="118" y="24" fill="#34d399" font-size="11.5" font-weight="700" text-anchor="middle">SELECTIVE PRESSURE</text>
-                <text x="118" y="40" fill="#94a3b8" font-size="9.5" text-anchor="middle">Boucher (TP2) — Preferred</text>
+                <text x="118" y="40" fill="#94a3b8" font-size="9.5" text-anchor="middle">Boucher (TP2): Preferred</text>
                 <path d="M35 92 Q118 52 201 92" fill="none" stroke="#fca5a5" stroke-width="3"/>
                 <path d="M25 89 L68 78 Q118 44 168 78 L211 89" fill="none" stroke="#10b981" stroke-width="2.5"/>
                 <text x="118" y="114" fill="#cbd5e1" font-size="9.8" text-anchor="middle">Load stress zones | Relieve weak</text>
@@ -9574,11 +9574,11 @@ LAYMAN_ANALOGIES = {
     },
     "cd_ch02_clinical_examination": {
         "title": "Reading the Foundation, Curbs, and Anchor Walls",
-        "analogy": "Think of the edentulous mouth as a harbour dock. The residual ridge and U-shaped palate are the foundation piers; a knife-edge ridge is a razor rail that hurts under load. The soft palate curtain, lateral throat pocket, and Wright's tongue position act like harbour floodgates — if they stay high and sealed (Class I), the denture stays locked in place; if they drop away (Class III), the seal leaks."
+        "analogy": "Think of the edentulous mouth as a harbour dock. The residual ridge and U-shaped palate are the foundation piers; a knife-edge ridge is a razor rail that hurts under load. The soft palate curtain, lateral throat pocket, and Wright's tongue position act like harbour floodgates: if they stay high and sealed (Class I), the denture stays locked in place; if they drop away (Class III), the seal leaks."
     },
     "cd_ch02_radiographic_treatment_planning_pdi": {
         "title": "Measuring How Much Pier Remains Below the Waterline",
-        "analogy": "On a panoramic radiograph, the mental foramen acts like a fixed benchmark painted on a harbour wall. Even after decades of ridge resorption erase the upper crest, multiplying the distance from the mandible's lower edge to that benchmark by three (Wical and Swoope) tells you the original height of the wall — and the ACP PDI scores how much structural support remains."
+        "analogy": "On a panoramic radiograph, the mental foramen acts like a fixed benchmark painted on a harbour wall. Even after decades of ridge resorption erase the upper crest, multiplying the distance from the mandible's lower edge to that benchmark by three (Wical and Swoope) tells you the original height of the wall, and the ACP PDI scores how much structural support remains."
     },
     "chap_rapid_revision_cheat_sheet": {
         "title": "The Pre-Flight Checklist for Complete Dentures",
@@ -9606,7 +9606,7 @@ LAYMAN_ANALOGIES = {
     },
     "cd_ch04_principles_objectives_classifications": {
         "title": "Two Wet Glass Slabs vs Submerged Glass Slabs",
-        "analogy": "Picture two glass panes sandwiching a thin film of water: they slide easily sideways yet resist being pulled straight apart -- that is interfacial surface tension (Stephan's law). Drop both panes into a bucket of water and they float apart instantly because the air-water edge vanished -- just like the mandibular denture sitting in a pool of saliva."
+        "analogy": "Picture two glass panes sandwiching a thin film of water: they slide easily sideways yet resist being pulled straight apart: that is interfacial surface tension (Stephan's law). Drop both panes into a bucket of water and they float apart instantly because the air-water edge vanished, just like the mandibular denture sitting in a pool of saliva."
     },
     "cd_ch04_maxillary_landmarks_pps": {
         "title": "The Suction Cup Gasket at the Back of the Palate",
@@ -9614,7 +9614,7 @@ LAYMAN_ANALOGIES = {
     },
     "cd_ch04_mandibular_landmarks": {
         "title": "The Bicycle Saddle & the S-Curved Harbour Wall",
-        "analogy": "In the lower jaw, the narrow ridge crest is too spongy to carry heavy weight, so the broad cortical buccal shelf carries the load like a sturdy saddle. On the inside, the lingual flange curves in an S-shape -- tucking beneath the mylohyoid shelf so the tongue holds it down instead of flicking it up."
+        "analogy": "In the lower jaw, the narrow ridge crest is too spongy to carry heavy weight, so the broad cortical buccal shelf carries the load like a sturdy saddle. On the inside, the lingual flange curves in an S-shape, tucking beneath the mylohyoid shelf so the tongue holds it down instead of flicking it up."
     },
     "cd_ch04_preliminary_impressions_primary_cast": {
         "title": "The Blueprint Cast Before the Custom Suit",

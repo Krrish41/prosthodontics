@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro -- Section 3: Fixed Partial Dentures
+Prosthodontics Pro: Section 3: Fixed Partial Dentures
 Chapter 45: Restoration of Endodontically Treated Teeth
 Sources merged:
 
@@ -9,11 +9,11 @@ Sources merged:
 
 Batch F7 Scope, Chapter 45 (5 Essay Topics):
 
-1. Principles, Treatment Options, Mutilated Teeth & Rationale for Posts (TPR p2620-2625 | TP2 p575-576)
-2. Classification of Posts; Cast vs Prefabricated (TPR p2625-2631 | TP2 p576-577)
-3. Post Selection & Tooth Preparation: Length, Diameter, Ferrule, Key-way (TPR p2631-2644 | TP2 p575-578)
-4. Cast Post and Core, Molar Posts & Richmond Crown (TPR p2644-2662, p2692-2694 | TP2 p577-580)
-5. Prefabricated Posts, Cementation & Cores (TPR p2662-2691 | TP2 p576-577)
+1. Principles, Treatment Options, Mutilated Teeth & Rationale for Posts (TPR p2620-2625; TP2 p575-576)
+2. Classification of Posts; Cast vs Prefabricated (TPR p2625-2631; TP2 p576-577)
+3. Post Selection & Tooth Preparation: Length, Diameter, Ferrule, Key-way (TPR p2631-2644; TP2 p575-578)
+4. Cast Post and Core, Molar Posts & Richmond Crown (TPR p2644-2662, p2692-2694; TP2 p577-580)
+5. Prefabricated Posts, Cementation & Cores (TPR p2662-2691; TP2 p576-577)
 """
 
 CHAPTERS = [

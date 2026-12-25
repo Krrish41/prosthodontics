@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro -- Section 1: Complete Dentures
+Prosthodontics Pro: Section 1: Complete Dentures
 Chapter 17: Immediate Dentures
 Sources merged:
 
@@ -41,7 +41,7 @@ CHAPTERS = [
 * **Long Essay:** Describe in detail the indications, contraindications and steps involved in fabrication of immediate dentures.
 * **Short Notes:** Immediate denture; Advantages and disadvantages of immediate denture.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify immediate dentures. Discuss their advantages, disadvantages, indications and contraindications.
 * **Short Notes (5 Marks each):** (a) Advantages of immediate dentures; (b) Conventional versus interim immediate denture; (c) Contraindications of immediate dentures; (d) Interim denture.
 * **Brief Answers (2 Marks each):** (1) Define immediate denture; (2) Define interim denture; (3) Why is it called a splint? (4) Why is no anterior try-in possible? (5) Which type is relined and which is replaced?
@@ -212,7 +212,7 @@ It is **more challenging** than a conventional denture, because a try-in cannot 
 * **Long Essay:** Describe in detail the indications, contraindications and steps involved in fabrication of immediate dentures.
 * **Short Note:** Immediate denture.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical and laboratory procedure for a conventional immediate complete denture.
 * **Short Notes (5 Marks each):** (a) Impression techniques for immediate dentures; (b) Dual impression technique; (c) Trimming of the cast for an immediate denture; (d) Arrangement of anterior teeth in an immediate denture.
 * **Brief Answers (2 Marks each):** (1) Spacer thickness over the teeth; (2) Position of the three stops; (3) Why are alternate teeth removed? (4) Why acrylic teeth? (5) What can be verified at the try-in?
@@ -421,7 +421,7 @@ The anterior teeth are broken away, trimmed up to the **cervical margin** and sm
 * **Long Essay:** Describe in detail the indications, contraindications and steps involved in fabrication of immediate dentures.
 * **Short Notes:** Surgical template for immediate dentures; Follow up care for immediate dentures; Instructions following insertion of immediate denture.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the insertion of an immediate denture and the postinsertion care.
 * **Short Notes (5 Marks each):** (a) Surgical guide for immediate dentures; (b) Instructions to a patient with an immediate denture; (c) Recall schedule for immediate dentures; (d) Relining of an immediate denture.
 * **Brief Answers (2 Marks each):** (1) Why is the denture not removed for 24 hours? (2) What does blanching under the guide mean? (3) How long is night wear advised? (4) When is complete healing expected? (5) Which technique is used for the definitive reline?"""
@@ -559,7 +559,7 @@ The anterior teeth are broken away, trimmed up to the **cervical margin** and sm
 
 * **Short Note:** Interim immediate dentures.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Define an interim immediate denture. Discuss its advantages and describe the procedure.
 * **Short Notes (5 Marks each):** (a) Interim immediate denture; (b) Two-cast technique; (c) Processing of an interim immediate denture; (d) Advantages of an interim denture.
 * **Brief Answers (2 Marks each):** (1) Why is wax poured into the impression? (2) Use of the second cast; (3) Why are the denture teeth removed from the mould? (4) When are new dentures made? (5) What is the sprinkle-on method used for?

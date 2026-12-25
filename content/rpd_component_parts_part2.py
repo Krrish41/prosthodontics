@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro -- Section 2: Removable Partial Dentures
+Prosthodontics Pro: Section 2: Removable Partial Dentures
 Chapter 21: Component Parts, Part 2 (Direct Retainers, Indirect Retainers, Denture Base, Tooth Replacements)
 Sources merged:
 

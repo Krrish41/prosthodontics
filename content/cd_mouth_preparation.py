@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro -- Section 1: Complete Dentures
+Prosthodontics Pro: Section 1: Complete Dentures
 Chapter 3: Mouth Preparation
 Sources merged:
 
@@ -44,7 +44,7 @@ CHAPTERS = [
 * **Long Essay:** Discuss the sequelae of wearing complete dentures.
 * **Short Notes:** Denture stomatitis; Denture sore mouth; Angular cheilitis.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the sequelae of wearing complete dentures. Discuss the classification, aetiology and management of denture stomatitis.
 * **Short Notes (5 Marks each):** (a) Newton's classification; (b) Candida-associated denture stomatitis; (c) Angular cheilitis; (d) Denture hygiene in stomatitis; (e) Direct and indirect sequelae.
 * **Brief Answers (2 Marks each):** (1) Synonyms of denture stomatitis; (2) How is Candida confirmed? (3) Four local antifungal drugs; (4) Why avoid hypochlorite with a metal base? (5) What is perleche?
@@ -278,7 +278,7 @@ These factors do not directly produce the stomatitis; they favour its start or p
 * **Long Essay:** Discuss the sequelae of wearing complete dentures.
 * **Short Notes:** Denture hyperplasia; Epulis fissuratum; Flabby ridge; Combination syndrome.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the soft tissue lesions caused by ill-fitting complete dentures and their management.
 * **Short Notes (5 Marks each):** (a) Epulis fissuratum; (b) Flabby ridge; (c) Combination syndrome; (d) Traumatic ulcers; (e) Oral cancer in denture wearers.
 * **Brief Answers (2 Marks each):** (1) Synonyms of epulis fissuratum; (2) What is a leaf-like denture fibroma? (3) Histology of a flabby ridge; (4) Features of a sore spot; (5) Recall interval for denture patients.
@@ -495,7 +495,7 @@ These factors do not directly produce the stomatitis; they favour its start or p
 * **Long Essay:** Discuss the sequelae of wearing complete dentures.
 * **Short Notes:** Burning mouth syndrome; Gagging.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Define burning mouth syndrome. Discuss its aetiology, clinical features and management in denture wearers.
 * **Short Notes (5 Marks each):** (a) Gagging; (b) Indirect sequelae of complete dentures; (c) Altered taste and speech; (d) Disuse atrophy of masticatory muscles; (e) Prevention of the sequelae of complete dentures; (f) Overdenture abutments: caries and periodontal disease.
 * **Brief Answers (2 Marks each):** (1) Synonyms of burning mouth syndrome; (2) Burning mouth syndrome versus burning mouth sensations; (3) What triggers the gag reflex? (4) Define masticatory ability and efficiency; (5) What is galvanism?
@@ -747,7 +747,7 @@ Overdentures are tooth-supported complete dentures. The abutments are usually **
 * **Long Essay:** Discuss in detail mouth preparation for complete denture patient.
 * **Short Note:** Preprosthetic surgery.
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss mouth preparation for complete dentures.
 * **Short Notes (5 Marks each):** (a) Tissue conditioning before impressions; (b) Retained roots and unerupted teeth; (c) Hypertrophic frenum; (d) Hypermobile ridge tissue; (e) Classification of preprosthetic surgery.
 * **Brief Answers (2 Marks each):** (1) Define preprosthetic surgery; (2) Define mouth rehabilitation; (3) Tongue-tie test; (4) Why are buccal frena not excised? (5) How long should old dentures be left out?
@@ -936,7 +936,7 @@ Ask the patient to touch the **upper lip with the tongue**. If the lingual frenu
 * **Long Essay:** Discuss in detail mouth preparation for complete denture patient.
 * **Short Notes:** Preprosthetic surgery; Tori; Vestibuloplasty; Ridge augmentation; Maxillary torus [Ch 2].
 
-### Likely Questions (Predicted -- No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify preprosthetic surgery. Discuss the management of bony abnormalities before complete denture treatment.
 * **Short Notes (5 Marks each):** (a) Tori; (b) Vestibuloplasty; (c) Ridge undercuts; (d) Knife-edge ridge; (e) Maxillary tuberosity reduction; (f) Ridge augmentation.
 * **Brief Answers (2 Marks each):** (1) Define vestibuloplasty; (2) Meyer's classification; (3) Indications for removal of a maxillary torus; (4) Why are mandibular tori removed? (5) Define alveoloplasty.

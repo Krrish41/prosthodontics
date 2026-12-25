@@ -8,9 +8,10 @@ High-Yield Classifications, Verbatim Definitions, Numerical Cutoffs & Rapid Viva
 CHAPTERS = [
     {
         "id": "chap_rapid_revision_cheat_sheet",
-        "title": "Rapid Revision Master Cheat Sheet: Complete Dentures Diagnosis, Classifications & Numbers",
-        "badge": "Rapid Revision Master Cheat Sheet",
-        "category": "Rapid Revision & Cheat Sheet",
+        "title": "Cheat sheet: Complete Dentures Diagnosis, Classifications & Numbers",
+        "address": "rapid-revision-master-cheat-sheet-complete-dentures-diagnosis-classifications-numbers",
+        "badge": "Cheat sheet",
+        "category": "Cheat sheet",
         "reading_time": "8 min read",
         "key_points": [
             "Verbatim Diagnosis (p68): Determination of the nature of a disease; clinically, the examination and evaluation of the physical and psychological state and understanding the needs of each patient to ensure a predictable result.",
@@ -20,7 +21,7 @@ CHAPTERS = [
             "Wical & Swoope (p97): Original alveolar crest height = 3 x distance from inferior mandibular border to inferior margin of mental foramen.",
             "ACP PDI mandibular height (measured at least vertical height): Class I >= 21 mm, Class II 16-20 mm, Class III 11-15 mm, Class IV <= 10 mm."
         ],
-        "clinical_pearl": "For rapid viva recall: keep the 4-3-6-3-3-4 numerical grid sharp — House Attitude (4), Soft Palate angles (<10 / 45 / 70 deg), Atwood Orders (I-VI), Neil Throat Form (I-III), Wright Tongue (I-III), and ACP PDI (I-IV: >=21, 16-20, 11-15, <=10 mm).",
+        "clinical_pearl": "For rapid viva recall: keep the 4-3-6-3-3-4 numerical grid sharp: House Attitude (4), Soft Palate angles (<10 / 45 / 70 deg), Atwood Orders (I-VI), Neil Throat Form (I-III), Wright Tongue (I-III), and ACP PDI (I-IV: >=21, 16-20, 11-15, <=10 mm).",
         "viva_questions": [
             "Quote the two definitions of diagnosis from TPR Reference. (Answer: 'Determination of the nature of a disease' and 'the examination and evaluation of the physical and psychological state and understanding the needs of each patient to ensure a predictable result' [p68].)",
             "Quote Zarb and Bolender's definition of treatment planning. (Answer: 'Treatment planning is the process of matching possible treatment options with patient needs and systematically arranging the treatment in order of priority but in keeping with a logical or technically necessary sequence' [p99].)",
@@ -37,7 +38,7 @@ CHAPTERS = [
         ],
         "sections": [
             {
-                "title": "1. Master Classification Matrix (Chapter 2)",
+                "title": "1. All Classifications (Chapter 2)",
                 "content": """| Classification | Author / Body | Classes / Categories | Highest-Yield Clinical Note |
 | :--- | :--- | :--- | :--- |
 | **Mental Attitude** | M.M. House (1950) | I Philosophical, II Exacting, III Indifferent, IV Hysterical | Class I best; Class IV needs psychiatric counselling |
@@ -57,7 +58,7 @@ CHAPTERS = [
 | **Complete Edentulism** | ACP (PDI) | I (>=21 mm), II (16-20 mm), III (11-15 mm), IV (<=10 mm) | Measured at least vertical mandibular bone height |"""
             },
             {
-                "title": "2. High-Yield Numbers, Named Signs & Chairside Cutoffs",
+                "title": "2. Numbers to Remember, Named Signs & Chairside Cutoffs",
                 "content": """* **Nutritional food log:** **3 to 5 days** (p73).
 * **House Class 1 mucosa thickness:** **~1 mm** (p82).
 * **Soft palate flexure angles & seal widths:** Class I **< 10° (> 5 mm)**, Class II **45° (3–5 mm)**, Class III **70° (< 3 mm)** (p90-91).
@@ -67,7 +68,7 @@ CHAPTERS = [
 * **Hyperplastic tissue 4-step sequence:** Tissue rest -> Oral hygiene & massage -> Tissue conditioning -> Surgery last (p88)."""
             },
             {
-                "title": "3. Impressions & Casts Part 1 (TPR Ch 4 p145-256 | TP2 Ch 5-6 p65-99)",
+                "title": "3. Impressions & Casts Part 1 (TPR Ch 4 p145-256; TP2 Ch 5-6 p65-99)",
                 "content": """* **Denture-bearing areas:** Maxilla **24 cm2** vs Mandible **14 cm2** (TPR p152; TP2 p78, p80).
 * **Stephan's / Stefan's law:** **F = (4.7 k r^4 / h^3) x v** (TPR p157) = **((3/2 x 3.14 K r^4) / H^3) x v** (TP2 p82). Acts mainly in **maxilla** (liquid-air interface).
 * **Impression theories:** Mucostatic (**Richardson / Henry Page**), Mucocompressive (**Carole Jones**), Selective pressure (**Boucher**).
@@ -84,7 +85,7 @@ CHAPTERS = [
 * **Special tray (TP2 Ch 6):** Border **2-4 mm short**, spacer **2 mm**, **4 stoppers** (2x2 / 2x4 mm), Cold Mould Seal **2% Na-alginate**, Shellac (**90.9% resin, 4% wax, 2.8% glutin**), Acrylic **3:1 vol** (handle **3-4 x 8 x 8 mm**, Dresen 1 / Merkerly 3), store acrylic **in water**, shellac **dry**."""
             },
             {
-                "title": "4. Impressions & Casts Part 2 (TPR Ch 4 p257-336 | TP2 Ch 7-8 p100-117)",
+                "title": "4. Impressions & Casts Part 2 (TPR Ch 4 p257-336; TP2 Ch 7-8 p100-117)",
                 "content": """* **Custom tray types (TPR p258-263):** **Spacer** (ideal ridge), **Relief / close fitting** (papilla on crest, tender suture, sharp crest), **Window** (flabby ridge).
 * **Spacer:** **2 mm**, **2 mm short of tray**, stops at **AVL**, off **retromolar pad**; **4 stops 2 mm square** (2 canine, 2 molar).
 * **Tray outline:** **2 mm short** of reflection at rest; maxilla on hamular-notch line **2 mm behind fovea**; mandible just beyond retromolar pad; frena notched **1 mm**.
@@ -101,7 +102,7 @@ CHAPTERS = [
 * **Indexing:** grooves **5 mm** deep (2 perpendicular); **3 notches**; split plates on **0.5 inch** plexiglass."""
             },
             {
-                "title": "5. Record Bases & Occlusal Rims (TPR Ch 5 p337-384 | TP2 Ch 8 p117-126)",
+                "title": "5. Record Bases & Occlusal Rims (TPR Ch 5 p337-384; TP2 Ch 8 p117-126)",
                 "content": """* **Record base (GPT8):** interim denture base supporting the record rim for maxillomandibular records; **max 2 mm** thick; synonyms baseplate, trial base, temporary base.
 * **Temporary:** autopolymerizing (most used), light-cure, thermoplastic, shellac, wax, stabilized. **Permanent:** heat-cure, fluid resin, metal.
 * **Stone-mould:** Assadzadik and Yarmond **1975**; box **15 mm**; pressure pot **20 min / 20 psi**. **Wax-confined:** LaVere and Freda **1974**; 3 coats separator **10 min**; resin **2 mm**; TP2 mix **2:1**.
@@ -113,7 +114,7 @@ CHAPTERS = [
 * **Rolled wax:** **1 cm** roll (TPR); TP2 4 mm rolls, trapezoidal section. **Lines:** midline, low/high lip lines, cuspid lines (No. 7 spatula; inner canthus-ala)."""
             },
             {
-                "title": "6. Maxillomandibular Relations (TPR Ch 6 p385-516 | TP2 Ch 9 p128-171)",
+                "title": "6. Maxillomandibular Relations (TPR Ch 6 p385-516; TP2 Ch 9 p128-171)",
                 "content": """* **TMJ:** ginglymoarthrodial; rotation lower compartment, translation upper; pure rotation **12 mm** (TPR) / **10-13 deg, 20-25 mm** (TP2).
 * **Determinants:** condylar path (posterior, fixed), anterior guidance (alterable), neuromuscular. **Christensen's phenomenon:** posterior gap in protrusion.
 * **Bennett angle:** 2-44 deg, mean **16** (TPR); 7.5-12.8 (TP2); **L = H/8 + 12**; shift 1-4 mm, immediate 86%, avg 0.75 mm (TP2).
@@ -127,7 +128,7 @@ CHAPTERS = [
 * **Eccentric:** protrusive **5-6 mm**; two lateral records (opposite side); pantograph six flags (TP2)."""
             },
             {
-                "title": "7. Articulation (TPR Ch 7 p517-564 | TP2 Ch 10 p173-189)",
+                "title": "7. Articulation (TPR Ch 7 p517-564; TP2 Ch 10 p173-189)",
                 "content": """* **Terms:** articulation = dynamic, occlusion = static. Choice of articulator depends on the occlusion planned.
 * **Michigan 1972:** I holder (slab, hinge **Gariot 1805**); II no facebow: A average (**Grittman 1899, 15 deg**; **Gysi simplex 1914, 30/60 deg**), B theory (Monson, Bonwill, Hall), C engraved (**House 1927**); III facebow: A protrusive only, B some lateral; IV: A stereographic (**Swanson 1965**), B pantographic (**6 styli**).
 * **Theories:** Bonwill **4 inch** triangle; Monson **8 inch** sphere, glabella; Hall **1915** cone, **45 deg**.
@@ -138,7 +139,7 @@ CHAPTERS = [
 * **Programming:** protrusive record = HCI; lateral record sets the opposite side, or **L = H/8 + 12**; incisal guidance after anterior try-in."""
             },
             {
-                "title": "8. Occlusion (TPR Ch 8 p565-592 | TP2 Ch 10 p201-218)",
+                "title": "8. Occlusion (TPR Ch 8 p565-592; TP2 Ch 10 p201-218)",
                 "content": """* **Natural vs denture:** individual vs one unit; second molar vs **second premolar and first molar**; malocclusion tolerated vs immediate damage.
 * **Tripod:** 1 anterior + 2 posterior. **Units:** incisal, working, balancing. **Neutrocentric:** flat, parallel to ridge.
 * **Sheppard:** enter bolus, exit balance. **Brewer:** **10 min** vs **4 h**. **Realeff:** resiliency-like effect of mucosa.
@@ -151,7 +152,7 @@ CHAPTERS = [
 * **Jones:** upper second molar **2 mm** out of occlusion; plane at the upper/middle third junction of the retromolar pad."""
             },
             {
-                "title": "9. Selection of Artificial Teeth (TPR Ch 9 p593-642 | TP2 Ch 10 p189-201)",
+                "title": "9. Selection of Artificial Teeth (TPR Ch 9 p593-642; TP2 Ch 10 p189-201)",
                 "content": """* **Incisor:** width = bizygomatic / **16**; length = face / **16**. **Six anteriors:** bizygomatic / **3.3** (TPR), **3.36** (TP2). Lower = **4/5** of upper (TP2).
 * **Head circumference:** **10:1** to upper anterior width (TPR); / **13** for central incisor as printed (TP2).
 * **Landmarks:** mouth corners, ala, papilla line (canine tips), canine eminence, buccal frenum.
@@ -165,7 +166,7 @@ CHAPTERS = [
 * **Forms:** Gysi Trubyte **1914**; Sears channel **1927**; Hall inverted cusp **1929**; French **1935**; Hardy VO **1946**; shear-cusp **1951** (30% more wear resistant); Sosin crossblades **1961**."""
             },
             {
-                "title": "10. Teeth Arrangement (TPR Ch 10 p643-712 | TP2 Ch 10 p218-225)",
+                "title": "10. Teeth Arrangement (TPR Ch 10 p643-712; TP2 Ch 10 p218-225)",
                 "content": """* **Landmarks:** papilla to central **8-10 mm**; first rugae to canine **10.5 mm**; nose base = canine tips; philtrum = central width; first molar below the parotid duct.
 * **Pound line:** lingual border of retromolar pad to mesial angle of canine. **Plane:** upper two-third of the pad.
 * **Slope:** central **15**, lateral **20** degrees. **Lateral** edge 1 mm (TPR), 2 mm (TP2) up; lower anterior teeth **2 mm** above the plane.
@@ -177,7 +178,7 @@ CHAPTERS = [
 * **Wax-up:** carver **60** anterior, **45** posterior; palate **2-2.5 mm**; festooning, stippling."""
             },
             {
-                "title": "11. Try-in (TPR Ch 11 p713-740 | TP2 Ch 11 p226-228)",
+                "title": "11. Try-in (TPR Ch 11 p713-740; TP2 Ch 11 p226-228)",
                 "content": """* **Order:** articulator, mandibular alone, maxillary alone, both together.
 * **Border tests:** lower cheek up and in; upper cheek down and in; open wide for the distobuccal flange; tongue to lips (pouch), tongue to palate (frenum).
 * **Tongue:** lifts at once = no tongue space; lifts later = long lingual flange.
@@ -190,7 +191,7 @@ CHAPTERS = [
 * **Patient approval** is mandatory."""
             },
             {
-                "title": "12. Processing & Remounting (TPR Ch 12 p741-812 | TP2 Ch 12 p230-237)",
+                "title": "12. Processing & Remounting (TPR Ch 12 p741-812; TP2 Ch 12 p230-237)",
                 "content": """* **Waxing:** carver **60** anterior, **45** posterior; palate **2.5 mm**; stipple only the lower anterior teeth.
 * **Flask:** base, body, lid. **Pours:** plaster to the land area, stone to the occlusal surfaces, plaster to the lid.
 * **Cold mould seal:** **2%** sodium alginate forms calcium alginate; not on teeth; pack within **1 h**.
@@ -203,7 +204,7 @@ CHAPTERS = [
 * **Finish:** fissure bur for frena, 2-2.5 mm against the light, pumice, gold rouge, store in water."""
             },
             {
-                "title": "13. Denture Insertion (TPR Ch 13 p813-845 | TP2 Ch 13 p239-243)",
+                "title": "13. Denture Insertion (TPR Ch 13 p813-845; TP2 Ch 13 p239-243)",
                 "content": """* **PIP (1 min):** wiped = pressure; streaks = no contact; smooth = proper contact.
 * **Frena (TP2):** labial deep notch, buccal shallow notch.
 * **Speech (TP2):** f like v = teeth too high; th tongue **3 mm** (6 mm = teeth too lingual); s = **3-4 kHz**.
@@ -215,7 +216,7 @@ CHAPTERS = [
 * **Adhesive:** polyvinyl methyl ether maleate; powder on moist, cream on dry (**1 cm** beads); not for poor fit."""
             },
             {
-                "title": "14. Postinsertion Problems (TPR Ch 14 p846-879 | TP2 Ch 13 p243-249)",
+                "title": "14. Postinsertion Problems (TPR Ch 14 p846-879; TP2 Ch 13 p243-249)",
                 "content": """* **Looseness:** retention down (seal, air, saliva, muscle), displacement up, or poor support.
 * **Posterior seal:** over = loose on **talking**; shallow = loose on **eating** (bubble test).
 * **Undercut on one side:** rotational path. **Large tuberosities, wrong plane:** remove the second molars.
@@ -227,7 +228,7 @@ CHAPTERS = [
 * **Adhesive (TP2):** **0.5-1.5 g**; swells **50-150%**; carbonyl groups give bioadhesion."""
             },
             {
-                "title": "15. Refitting & Repair (TPR Ch 15 p880-934 | TP2 Ch 14 p258-268)",
+                "title": "15. Refitting & Repair (TPR Ch 15 p880-934; TP2 Ch 14 p258-268)",
                 "content": """* **Conditioner:** PEMA with ester and alcohol; physical gel; **1 mm** relief; **5-7 min** in centric; repeat every **3-4 days**.
 * **Permanent liner:** silicone, **1.5-2 mm**, **6 months-5 years**, lower denture only; prevents soreness.
 * **Reline** = new layer. **Rebase** = new base (teeth and **2 mm** stay); rebase if the vertical dimension changed (TP2).
@@ -239,7 +240,7 @@ CHAPTERS = [
 * **Repair:** sticky wax and sticks, cast, dovetails, outward bevel, wire, cold cure, **30 min** under pressure."""
             },
             {
-                "title": "16. Introduction to Complete Dentures (TPR Ch 1 p42-65 | TP2 Ch 1 p24-31, Ch 13 p253-256)",
+                "title": "16. Introduction to Complete Dentures (TPR Ch 1 p42-65; TP2 Ch 1 p24-31, Ch 13 p253-256)",
                 "content": """* **RRR (GPT8):** diminishing **quantity and quality** of the ridge after teeth are removed.
 * **Atwood:** 1 pre, 2 post, 3 high round, 4 knife, 5 low round, 6 depressed.
 * **Loss:** first year maxilla **2-3 mm**, mandible **4-5 mm**; then mandible **0.1-0.2 mm** a year, **four times** the maxilla.
@@ -251,7 +252,7 @@ CHAPTERS = [
 * **Steps:** TPR **16**, TP2 **25**."""
             },
             {
-                "title": "17. Mouth Preparation & Sequelae (TPR Ch 3 p106-144 | TP2 Ch 4 p60-63, Ch 13 p249-257)",
+                "title": "17. Mouth Preparation & Sequelae (TPR Ch 3 p106-144; TP2 Ch 4 p60-63, Ch 13 p249-257)",
                 "content": """* **Newton:** 1 pin-point (**trauma**), 2 diffuse, 3 granular (**plaque**). Candida: **more than 50 colonies**.
 * **Stomatitis:** no night wear, chlorhexidine **0.2-2%**, local antifungal **4 weeks**, cryosurgery for type 3. No hypochlorite on metal.
 * **Lozenges:** TPR dentures **out**, TP2 dentures **in**.
@@ -264,7 +265,7 @@ CHAPTERS = [
 * **Vestibuloplasty:** advancement; secondary epithelialization (**50% relapse**); graft (**best**)."""
             },
             {
-                "title": "18. Single Complete Denture (TPR Ch 16 p935-960 | TP2 Ch 15 p270-275)",
+                "title": "18. Single Complete Denture (TPR Ch 16 p935-960; TP2 Ch 15 p270-275)",
                 "content": """* **Primary consideration:** preservation. **Retained longest:** mandibular canines, then incisors.
 * **Plane correction:** Swenson (trial arrangement), Yurkstas (**U-shaped metal**), Bruce (**acrylic template**), Boucher (**porcelain teeth**).
 * **Records:** alginate for the dentulous arch, Niswonger for height, static centric.
@@ -277,7 +278,7 @@ CHAPTERS = [
 * **Fracture (TP2):** anterior load, deep notch, masseter; use a cast metal base."""
             },
             {
-                "title": "19. Immediate Dentures (TPR Ch 17 p961-993 | TP2 Ch 15 p275-278)",
+                "title": "19. Immediate Dentures (TPR Ch 17 p961-993; TP2 Ch 15 p275-278)",
                 "content": """* **Definition (GPT8):** for placement **immediately following** the removal of a natural tooth or teeth.
 * **Conventional:** anterior teeth remain, **relined**, one denture. **Interim:** all extracted together, **new dentures at 4-6 months**, two dentures.
 * **For:** no day without teeth, splint, height and muscle tone kept, less resorption. **Against:** no anterior try-in, cost, shrinkage.
@@ -290,7 +291,7 @@ CHAPTERS = [
 * **Interim casts:** wax teeth for processing, stone for records; one resin for one shade."""
             },
             {
-                "title": "20. RPD: Introduction (TPR Ch 18 p996-1030 | TP2 Ch 16 p286-290, p307-311)",
+                "title": "20. RPD: Introduction (TPR Ch 18 p996-1030; TP2 Ch 16 p286-290, p307-311)",
                 "content": """* **RPD (GPT8):** replaces **some teeth** in a partially dentate arch; removed and replaced **at will**.
 * **Acrylic** = flipper = gum stripper, temporary. **Cast** = clasp or attachment retained.
 * **Temporary (3):** interim, transitional (teeth added), treatment (conditioner).
@@ -311,7 +312,7 @@ CHAPTERS = [
 * **Combination syndrome:** Kelly **1972**."""
             },
             {
-                "title": "22. Classification of Partially Edentulous Arches (TPR Ch 20 p1044-1121 | TP2 Ch 16 p290-307)",
+                "title": "22. Classification of Partially Edentulous Arches (TPR Ch 20 p1044-1121; TP2 Ch 16 p290-307)",
                 "content": """* **Kennedy 1923:** I bilateral free end, II unilateral free end, III bounded, IV anterior across the midline. **I most, IV least** common.
 * **Demerits:** no abutment, tissue, tooth position or occlusal assessment.
 * **Applegate (8 rules):** extract first; third and second molars only if used or replaced; **most posterior decides**; count spaces, not size; **no Class IV mod**.
@@ -323,7 +324,7 @@ CHAPTERS = [
 * **ACP 2002:** heights **21, 16-20, 11-15, 10 mm**; sextants 0, 1-2, 3, 4 or more; maxilla A, A or B, C, D; **OVD changes only in IV**; missing canine is II; defects are IV."""
             },
             {
-                "title": "23. Component Parts, Part 1: Connectors and Rests (TPR Ch 21 p1122-1203 | TP2 Ch 18 p347-370)",
+                "title": "23. Component Parts, Part 1: Connectors and Rests (TPR Ch 21 p1122-1203; TP2 Ch 18 p347-370)",
                 "content": """* **Major connector:** rigid first. Clearance **6 mm** upper, **3 mm** lower; cross the margin at **90 degrees**.
 * **Upper:** beaded **0.5-1 mm**, fading 6 mm from the margin; no relief. **Lower:** always relieved, never beaded.
 * **Upper types:** bar (interim), **strap 8 mm** (most versatile), broad plate *(TP2)*, double bar (torus, sound teeth), horseshoe (Class IV, flexes), closed horseshoe (many teeth and torus), **complete palate** (best rigidity).
@@ -337,7 +338,7 @@ CHAPTERS = [
 * **Lingual rest:** maxillary canine; 2.5-3 by 2 by 1.5 mm *(TP2)*. **Incisal rest:** 2.5 by 1.5 mm, 1.5-2 mm from the angle."""
             },
             {
-                "title": "24. Component Parts, Part 2: Retainers, Bases and Teeth (TPR Ch 21 p1204-1281 | TP2 Ch 18 p371-400)",
+                "title": "24. Component Parts, Part 2: Retainers, Bases and Teeth (TPR Ch 21 p1204-1281; TP2 Ch 18 p371-400)",
                 "content": """* **Clasp:** resistance of metal to deformation. **Prothero 1916** cones; **Kennedy** height of contour; **DeVan 1955** suprabulge and infrabulge.
 * **Assembly:** rest, retentive arm (terminal, shoulder, body), reciprocal arm, minor connector. **Only the terminal flexes.** Reciprocal arm touches first.
 * **Six requirements:** retention, stability, support, reciprocation, encirclement (over 180 degrees), passivity.
@@ -352,7 +353,7 @@ CHAPTERS = [
 * **Teeth:** acrylic commonest; facing for deep bite; tube tooth for one premolar; RAP for restricted space; metal posterior only."""
             },
             {
-                "title": "25. Diagnosis & Treatment Planning (TPR Ch 22 p1282-1321 | TP2 Ch 17 p313-320, p325)",
+                "title": "25. Diagnosis & Treatment Planning (TPR Ch 22 p1282-1321; TP2 Ch 17 p313-320, p325)",
                 "content": """* **Clinical diagnosis:** personality, clinical, radiographic. **Derived:** diagnostic cast, surveyed and mounted.
 * **Diabetes:** xerostomia, macroglossia, periodontal breakdown. **Epilepsy:** radiopaque materials. **Atropine:** not in cardiac disease, prostatic hypertrophy, glaucoma.
 * **Periodontal tooth loss:** worse prognosis than caries. Choose rest seat abutments **before** restoring them.
@@ -365,7 +366,7 @@ CHAPTERS = [
 * **Six phases:** insertion is V *(TPR)* or VI *(TP2)*. Primary impression **six weeks** after surgery."""
             },
             {
-                "title": "26. Surveying (TPR Ch 23 p1322-1385 | TP2 Ch 18 p327-347)",
+                "title": "26. Surveying (TPR Ch 23 p1322-1385; TP2 Ch 18 p327-347)",
                 "content": """* **Fortunati 1918** *(TP2)*; **Ney 1923**. **Ney** fixed arm; **Jelenko (Wills)** swivel, spring loaded; **Williams** jointed.
 * **Tools:** analysing rod (first), carbon marker, undercut gauge (**0.010, 0.020, 0.030 inch**), wax trimmer.
 * **0 degree tilt first;** view from behind; limit **10 degrees**. Anteroposterior tilt: guiding planes. Lateral tilt: undercuts.
@@ -379,7 +380,7 @@ CHAPTERS = [
 * **Internal rest:** box shape; not with a distal extension. **Glaze after** resurveying the crown."""
             },
             {
-                "title": "27. Principles & Design (TPR Ch 24 p1386-1445 | TP2 Ch 18 p400-418)",
+                "title": "27. Principles & Design (TPR Ch 24 p1386-1445; TP2 Ch 18 p400-418)",
                 "content": """* **Machines:** lever and inclined plane. **Class I** distal extension; **Class II** indirect retention; **Class III** never.
 * **Fulcrum lines:** horizontal (greatest), sagittal (rocking), vertical (flat circular).
 * **Ridge:** flat gives good support, poor stability. **Mucosa** 1 mm.
@@ -394,7 +395,7 @@ CHAPTERS = [
 * **Gauges** *(TP2)*: chrome 0.010, gold 0.015, wrought wire 0.020 inch."""
             },
             {
-                "title": "28. Mouth Preparation (TPR Ch 25 p1446-1488 | TP2 Ch 17 p320-325, Ch 19 p420-427)",
+                "title": "28. Mouth Preparation (TPR Ch 25 p1446-1488; TP2 Ch 17 p320-325, Ch 19 p420-427)",
                 "content": """* **Parts:** mouth (nonprosthodontic, prosthodontic); abutments (minor changes, cast restorations). TP2: preprosthetic phase II, prosthetic phase V.
 * **Heal:** 6 weeks, preferably **3 months**. **Recall** 3 to 4 months.
 * **Occlusal plane:** enameloplasty, onlay, crown, endodontics with coping, extraction, surgery.
@@ -410,7 +411,7 @@ CHAPTERS = [
 * **Inlay:** 1-1.5 mm of metal beside the rest. **Ideal:** complete coverage crown."""
             },
             {
-                "title": "29. Secondary Impressions & Master Cast (TPR Ch 26 p1489-1519 | TP2 Ch 20 p429-444)",
+                "title": "29. Secondary Impressions & Master Cast (TPR Ch 26 p1489-1519; TP2 Ch 20 p429-444)",
                 "content": """* **Anatomic form:** no load. **Functional form:** loaded. **Teeth** always anatomic.
 * **Class III, most class IV:** single anatomic. **Lower class I, II; long-span IV:** dual.
 * **Upper distal extension:** TPR often anatomic; TP2 always dual.
@@ -425,7 +426,7 @@ CHAPTERS = [
 * **Cast base** *(TP2)*: 10 mm; land 3 mm; upper 7 sides, lower 6."""
             },
             {
-                "title": "30. Fabrication of the Partial Denture (TPR Ch 27 p1520-1587 | TP2 Ch 21 p446-463)",
+                "title": "30. Fabrication of the Partial Denture (TPR Ch 27 p1520-1587; TP2 Ch 21 p446-463)",
                 "content": """* **Before duplication:** retripod, design transfer, block out, relief, bead (upper only, up to 1 mm).
 * **Agar:** 100 C, pour at 50-60 C; clearance 0.25 inch. **Refractory cast:** 80-90 C, 60-90 min; beeswax 15 s.
 * **Gold:** gypsum-bonded. **Chrome:** phosphate-bonded.
@@ -440,7 +441,7 @@ CHAPTERS = [
 * **Occlusion:** upper I balanced; lower I, II and upper II working side; upper IV light centric; against a complete denture balanced."""
             },
             {
-                "title": "31. Insertion of the Partial Denture (TPR Ch 28 p1588-1613 | TP2 Ch 21 p463-467)",
+                "title": "31. Insertion of the Partial Denture (TPR Ch 28 p1588-1613; TP2 Ch 21 p463-467)",
                 "content": """* **When:** first half of the day, not the end of the week.
 * **Order:** inspect, fit, extension, occlusion, clasps, instructions.
 * **Resistance:** acrylic base. **Paste** displaced: relieve.
@@ -456,7 +457,7 @@ CHAPTERS = [
 * **Gagging, metal connector:** repeat the framework. **Loose:** poor fit is most common."""
             },
             {
-                "title": "32. Refitting and Repair of the Partial Denture (TPR Ch 29 p1614-1631 | TP2 Ch 23 p499-506)",
+                "title": "32. Refitting and Repair of the Partial Denture (TPR Ch 29 p1614-1631; TP2 Ch 23 p499-506)",
                 "content": """* **First check:** framework fit. If poor, make a new denture.
 * **Routine relining:** mandibular class I and II.
 * **Tests:** alginate **2-3 mm**; indirect retainer lifts **2 mm** or more.
@@ -472,7 +473,7 @@ CHAPTERS = [
 * **Rest fracture:** shallow seat. **Foil** *(TP2)*: 0.001 inch platinum."""
             },
             {
-                "title": "33. Forms of Partial Dentures (TPR Ch 30 p1632-1698 | TP2 Ch 22 p469-497)",
+                "title": "33. Forms of Partial Dentures (TPR Ch 30 p1632-1698; TP2 Ch 22 p469-497)",
                 "content": """* **Temporary:** interim (patient waits), transitional (teeth added), treatment (tissue or bite).
 * **Matrix** 8-10 mm; pot **20 pounds, 20 min**; wire 0.040 inch *(TPR)*, 0.020 *(TP2)*.
 * **Transitional:** lingual plate, loops; 24 hours, then 3 months *(TP2)*.
@@ -488,7 +489,7 @@ CHAPTERS = [
 * **Spoon:** class IV, 3-4 mm. **Every:** class III modified, 3 mm, wire stops. **Disjunct:** lower I and II, weak teeth."""
             },
             {
-                "title": "34. Introduction to Fixed Partial Dentures (TPR Ch 31 p1701-1729 | TP2 Ch 24 p510-521, Ch 30 p623-632)",
+                "title": "34. Introduction to Fixed Partial Dentures (TPR Ch 31 p1701-1729; TP2 Ch 24 p510-521, Ch 30 p623-632)",
                 "content": """* **Parts:** retainer, pontic, connector; the tooth is the **abutment**.
 * **Ideal:** one or two missing teeth, healthy abutments. **Avoid:** no distal abutment, long span, weak or short teeth, wide pulp, brittle teeth.
 * **Bad point:** irreversible preparation.
@@ -504,7 +505,7 @@ CHAPTERS = [
 * **Telescopic crown:** Peeso, 1916."""
             },
             {
-                "title": "35. Component Parts of the FPD (TPR Ch 32 p1730-1780 | TP2 Ch 25 p523-538)",
+                "title": "35. Component Parts of the FPD (TPR Ch 32 p1730-1780; TP2 Ch 25 p523-538)",
                 "content": """* **Retainer:** full (most retentive), partial, conservative; extracoronal, intracoronal, radicular.
 * **Reduction:** all metal least, all ceramic most. **Telescopic:** path differs from the long axis *(TP2)*.
 * **Choose by:** angulation, condition, aesthetics, conservation, retention, cost.
@@ -519,7 +520,7 @@ CHAPTERS = [
 * **Cement first:** mortise segment; mesial shoe; distal wing."""
             },
             {
-                "title": "36. FPD Diagnosis & Treatment Planning (TPR Ch 33 p1781-1874 | TP2 Ch 24, 26, 28)",
+                "title": "36. FPD Diagnosis & Treatment Planning (TPR Ch 33 p1781-1874; TP2 Ch 24, 26, 28)",
                 "content": """* **History:** pacemaker no electrosurgery; hypertension no adrenaline; diabetes periodontium; dry mouth caries; nickel allergy.
 * **Records:** centric (no stops, new height), maximum intercuspation (small work, three contacts), eccentric (condylar guides).
 * **Jig:** 2 mm thick, 1 mm posterior space. **Zero:** 30, 30, 0. **Pin** up 1-2 mm for the lower cast.
@@ -537,7 +538,7 @@ CHAPTERS = [
 * **Central core** *(TP2)*: pulp plus 1 mm. **Groove** 1 mm wide, 1.5 mm limit. **Pins** at four corners."""
             },
             {
-                "title": "37. Occlusion in the FPD (TPR Ch 34 p1875-1915 | TP2 Ch 27 p548-568)",
+                "title": "37. Occlusion in the FPD (TPR Ch 34 p1875-1915; TP2 Ch 27 p548-568)",
                 "content": """* **Occlusion** static; **articulation** also dynamic. **MI** need not equal **CR** in natural teeth.
 * **Rotation:** to 12 mm; TP2 20-22 mm. **Envelope:** Posselt; teeth guide only the top.
 * **Working:** laterotrusive. **Nonworking:** mediotrusive, an interference. **Protrusion:** anteriors only.
@@ -553,7 +554,7 @@ CHAPTERS = [
 * **Grinding** *(TP2)*: centric fossa, working BULL, protrusive last; paste on flat teeth only. **L = H/8 + 12.**"""
             },
             {
-                "title": "38. Tooth Preparation (TPR Ch 35 p1916-2102 | TP2 Ch 29 p587-621)",
+                "title": "38. Tooth Preparation (TPR Ch 35 p1916-2102; TP2 Ch 29 p587-621)",
                 "content": """* **Principles:** biologic, mechanical, aesthetic. **Lip of enamel** protects the neighbour. Crest distance: 2 mm TPR, 3 mm TP2.
 * **Lines:** chamfer (metal, half sunk); shoulder (ceramic, fully sunk); radial shoulder and heavy chamfer (all-ceramic); bevel (burnish gold); knife-edge (rare). **Gap:** 10 microns metal, 50 ceramic.
 * **Taper:** 2.5-6.5 degrees, up to 15; TP2 4-10. **Jorgensen, 1955.** Check with **one eye, 30 cm**.
@@ -569,7 +570,7 @@ CHAPTERS = [
 * **Removal force:** 3/4 409, with grooves 471; 7/8 418, 507; complete 1080."""
             },
             {
-                "title": "39. Fluid Control and Gingival Displacement (TPR Ch 36 p2103-2148 | TP2 Ch 31 p642-652)",
+                "title": "39. Fluid Control and Gingival Displacement (TPR Ch 36 p2103-2148; TP2 Ch 31 p642-652)",
                 "content": """* **Displacement:** "The deflection of the marginal gingiva away from a tooth (GPT8)."
 * **Rubber dam:** Barnum; never with polyvinyl siloxane. **Svedopter:** no tori.
 * **Drugs, 1 hour before:** atropine 0.4 mg, dicyclomine 10-20 mg, propantheline 7.5-15 mg, clonidine 0.2 mg; methantheline 50 mg *(TP2)*.
@@ -583,7 +584,7 @@ CHAPTERS = [
 * **Electrosurgery:** fully rectified, filtered *(TP2)*; 7 mm/s; rest 5 s, TP2 8-10 s; no pacemaker."""
             },
             {
-                "title": "40. Impression Making for FPD (TPR Ch 37 p2149-2211 | TP2 Ch 31 p652-657)",
+                "title": "40. Impression Making for FPD (TPR Ch 37 p2149-2211; TP2 Ch 31 p652-657)",
                 "content": """* **Impression:** "An imprint or negative likeness of the teeth and adjacent structures for use in dentistry (GPT8)." **Three Ms:** material, mould, method.
 * **Agar:** 99 degrees C; baths boiling, 63-66, 44-46; water cooled tray; pour at once. **Alginate:** not accurate enough.
 * **Polysulphide:** lead dioxide, 10 min, pour in 1 h. **Condensation silicone:** alcohol, 6-8 min.
@@ -597,7 +598,7 @@ CHAPTERS = [
 * **Disinfect:** silicone, polysulphide 2% glutaraldehyde 10 min; polyether, hydrocolloid 1:10 hypochlorite spray."""
             },
             {
-                "title": "41. Provisional Restorations (TPR Ch 38 p2212-2265 | TP2 Ch 32 p659-670)",
+                "title": "41. Provisional Restorations (TPR Ch 38 p2212-2265; TP2 Ch 32 p659-670)",
                 "content": """* **Needs:** biologic (pulp, periodontium, position, fracture), mechanical (function, retention, reuse), aesthetic. **Connector larger** than final.
 * **Classified by:** method, material, duration (2 weeks), technique.
 * **PMMA:** 8% shrinkage, heat, good colour. **Poly-R':** less heat, poor wear. **Bis-acryl:** least heat, brittle, radiopaque; wipe with alcohol.
@@ -623,7 +624,7 @@ CHAPTERS = [
 * **Laboratory:** written prescription: prosthesis, units, occlusion, connector, pontic."""
             },
             {
-                "title": "43. Lab Procedures (TPR Ch 40 p2298-2445 | TP2 Ch 33 p672-690)",
+                "title": "43. Lab Procedures (TPR Ch 40 p2298-2445; TP2 Ch 33 p672-690)",
                 "content": """* **Die:** "a positive reproduction of only the prepared teeth." Type IV gypsum; octagonal 1 inch handle. **Spacer** 20-40 micrometres, 1 mm short.
 * **Divestment:** die plus investment, gold only. **Electroforming:** silver (cyanide), copper.
 * **Removable dies:** prepour (bobby pin), postpour (cemented), Pindex (red light, parallel), Di-Lok (tray, no pins).
@@ -638,7 +639,7 @@ CHAPTERS = [
 * **Solder:** 55 degrees C lower; gap 0.2 (0.25 TP2); flux 55-35-10; solder lingual, flame buccal; pre 1075-1120, post 920 degrees C *(TP2)*."""
             },
             {
-                "title": "44. Try-in and Cementation (TPR Ch 41 p2446-2486 | TP2 Ch 34 p692-699)",
+                "title": "44. Try-in and Cementation (TPR Ch 41 p2446-2486; TP2 Ch 34 p692-699)",
                 "content": """* **On the cast:** white spot = perforated coping = remake. Contact, margin, stability, MIP.
 * **Order in the mouth:** seat, contact, margin, occlusion, contour and aesthetics, polish.
 * **Will not seat:** tight contact, binding, blebs, distorted impression or die.
@@ -652,7 +653,7 @@ CHAPTERS = [
 * **After:** chew after 1 h (TP2: no load for 24 h), no hard food for 24 h, floss after a couple of days."""
             },
             {
-                "title": "45. Failures in Fixed Partial Dentures (TPR Ch 42 p2487-2545 | TP2 Ch 34 p699-700)",
+                "title": "45. Failures in Fixed Partial Dentures (TPR Ch 42 p2487-2545; TP2 Ch 34 p699-700)",
                 "content": """* **Classes:** biologic (9), mechanical (5), aesthetic (immediate, delayed), psychogenic. **TP2:** six types.
 * **Caries** is commonest. Facial repair: gold foil, amalgam, composite, GIC. **Root caries:** Actinomyces viscosus, tongue.
 * **Pulp:** cooling, old caries, cement, occlusion; treat through the retainer. **Karlsson 1986:** 10% of 641; 19.8% of 303.
@@ -667,7 +668,7 @@ CHAPTERS = [
 * **Removal:** chisel, crown remover (weight, spring, air), cutting (lingual in front, facial on molars)."""
             },
             {
-                "title": "46. Metal-Free Ceramic Restorations (TPR Ch 43 p2546-2593 | TP2 Ch 30 p627)",
+                "title": "46. Metal-Free Ceramic Restorations (TPR Ch 43 p2546-2593; TP2 Ch 30 p627)",
                 "content": """* **History:** Land 1887; McLean and Hughes 1965; Dicor 1984; CEREC 1987; In-Ceram 1988; Empress, Procera 1990.
 * **Avoid:** clearance under 0.8 mm, thin teeth, deep bite with facets, bruxism.
 * **Firing:** high above 1300, medium 1101-1300, low 850-1101, ultra low below 850 degrees C.
@@ -681,7 +682,7 @@ CHAPTERS = [
 * **Never RMGIC** under all-ceramic."""
             },
             {
-                "title": "47. Resin-Bonded Fixed Partial Dentures (TPR Ch 44 p2594-2617 | TP2 Ch 30 p632-640)",
+                "title": "47. Resin-Bonded Fixed Partial Dentures (TPR Ch 44 p2594-2617; TP2 Ch 30 p632-640)",
                 "content": """* **GPT8:** luted to tooth structures, primarily enamel, which has been etched to provide mechanical retention for the resin cement.
 * **Choose:** young patient, one tooth, sound enamel, splints. **Avoid:** deep overlap, short or thin crown, long span, parafunction, base metal allergy.
 * **Rochette 1973:** perforations. **Maryland 1981:** etched. **Virginia 1983:** lost salt. **Cast mesh:** nylon. **Adhesive:** primers.
@@ -693,7 +694,7 @@ CHAPTERS = [
 * **Failure:** patient selection, preparation, bonding."""
             },
             {
-                "title": "48. Restoration of Endodontically Treated Teeth (TPR Ch 45 p2618-2694 | TP2 Ch 28 p575-580)",
+                "title": "48. Restoration of Endodontically Treated Teeth (TPR Ch 45 p2618-2694; TP2 Ch 28 p575-580)",
                 "content": """* **Post when:** anterior over 25% lost; posterior over 50% lost. It holds the core; it does not reinforce.
 * **Length:** 2/3 root or crown length; **4 mm** gutta-percha. **Width:** up to 1/3 root, 1 mm dentine around.
 * **Ferrule 1.5 mm** (TP2 1-2 mm). **Key-way** 0.6 by 4 mm, cast. **Pins** 0.6 by 2 mm, prefabricated.
@@ -705,7 +706,7 @@ CHAPTERS = [
 * **Drills:** Peeso 1-6 = 0.7-1.7 mm; Gates 1-6 = 0.6-1.5 mm. Threaded post: Peeso +1, Gates +2."""
             },
             {
-                "title": "49. Ceramic Laminate Veneers (TPR Ch 46 p2696-2747 | TP2 Ch 30 p627-628)",
+                "title": "49. Ceramic Laminate Veneers (TPR Ch 46 p2696-2747; TP2 Ch 30 p627-628)",
                 "content": """* **GPT:** a thin bonded ceramic restoration that restores the facial surface and part of the proximal surfaces of teeth requiring aesthetic restoration.
 * **History:** Pincus 1930s; Buonocore 1955; Bowen 1960s; Rochette 1973.
 * **Avoid:** over one-third lost, erupting, bruxism, severe periodontal disease, crowding, root-treated.

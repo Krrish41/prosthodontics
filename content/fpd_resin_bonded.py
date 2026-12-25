@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro -- Section 3: Fixed Partial Dentures
+Prosthodontics Pro: Section 3: Fixed Partial Dentures
 Chapter 44: Resin-Bonded Fixed Partial Dentures
 Sources merged:
 
@@ -9,10 +9,10 @@ Sources merged:
 
 Batch F6 Scope, Chapter 44 (4 Essay Topics):
 
-1. Definition, Development, Case Selection, Advantages & Disadvantages (TPR p2596-2598 | TP2 p632-633)
-2. Classification: Rochette, Maryland, Virginia, Cast Mesh & Adhesive Bridges (TPR p2599-2605 | TP2 p633-639)
-3. Tooth Preparation & Design, Anterior and Posterior (TPR p2606-2615 | TP2 p635-638)
-4. Impression, Provisional, Bonding, Recall & Failures (TPR p2615-2617 | TP2 p636, p638-640)
+1. Definition, Development, Case Selection, Advantages & Disadvantages (TPR p2596-2598; TP2 p632-633)
+2. Classification: Rochette, Maryland, Virginia, Cast Mesh & Adhesive Bridges (TPR p2599-2605; TP2 p633-639)
+3. Tooth Preparation & Design, Anterior and Posterior (TPR p2606-2615; TP2 p635-638)
+4. Impression, Provisional, Bonding, Recall & Failures (TPR p2615-2617; TP2 p636, p638-640)
 """
 
 CHAPTERS = [
@@ -52,7 +52,7 @@ CHAPTERS = [
 
 **Other names:** adhesive bridge *(TPR p2596)*; resin-retained FPD *(TP2 p632)*; acid-etch bridge *(question bank, TPR p3172)*.
 
-**In simple words** *(TPR p2596 | TP2 p632)*: one or more **pontics** joined to **thin metal retainers**, which are bonded with **resin cement** only to the **lingual, palatal or proximal** surface of the abutments."""
+**In simple words** *(TPR p2596; TP2 p632)*: one or more **pontics** joined to **thin metal retainers**, which are bonded with **resin cement** only to the **lingual, palatal or proximal** surface of the abutments."""
             },
             {
                 "title": "3. How It Holds",
@@ -130,7 +130,7 @@ TP2 puts the clearance need as **2 to 3 mm of vertical frictional retention in t
 6. **Greying** of thin teeth
 7. **Moderate aesthetics**
 
-*(TPR p2598 | TP2 p633)*
+*(TPR p2598; TP2 p633)*
 
 **TP2 adds** *(TP2 p633)*: patient selection **criteria are not discrete**; minor **laboratory errors** cannot be corrected easily; **bulk** may not be tolerated; patients expect more aesthetics than the routine result gives."""
             },
@@ -669,7 +669,7 @@ Posterior designs must resist **more occlusal force**; aesthetics is a smaller c
 | **Metal sensitivity** | | |
 | **Heavy occlusal forces** (TPR only) | | |
 
-*(TPR p2617 | TP2 p640)*"""
+*(TPR p2617; TP2 p640)*"""
             },
             {
                 "title": "8. Conclusion",

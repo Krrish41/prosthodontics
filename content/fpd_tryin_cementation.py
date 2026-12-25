@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro -- Section 3: Fixed Partial Dentures
+Prosthodontics Pro: Section 3: Fixed Partial Dentures
 Chapter 41: Try-in and Cementation
 Sources merged:
 
@@ -9,11 +9,11 @@ Sources merged:
 
 Batch F6 Scope, Chapter 41 (5 Essay Topics):
 
-1. Evaluation on the Cast & Try-in: Seating, Contacts, Margins, Stability (TPR p2449-2461 | TP2 p696)
-2. Try-in: Occlusion, Contours, Aesthetics, Finishing & Polishing (TPR p2461-2470 | TP2 p692, p696-698)
-3. Luting Agents I: Mechanisms, Requirements, Zinc-Based Cements (TPR p2471-2475 | TP2 p692-694)
-4. Luting Agents II: Glass Ionomer, Resin-Modified & Resin Cements (TPR p2475-2482 | TP2 p694-695)
-5. Cementation Procedure & Postcementation Instructions (TPR p2483-2486 | TP2 p698-699)
+1. Evaluation on the Cast & Try-in: Seating, Contacts, Margins, Stability (TPR p2449-2461; TP2 p696)
+2. Try-in: Occlusion, Contours, Aesthetics, Finishing & Polishing (TPR p2461-2470; TP2 p692, p696-698)
+3. Luting Agents I: Mechanisms, Requirements, Zinc-Based Cements (TPR p2471-2475; TP2 p692-694)
+4. Luting Agents II: Glass Ionomer, Resin-Modified & Resin Cements (TPR p2475-2482; TP2 p694-695)
+5. Cementation Procedure & Postcementation Instructions (TPR p2483-2486; TP2 p698-699)
 """
 
 CHAPTERS = [

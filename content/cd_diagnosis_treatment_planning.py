@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro — Section 1: Complete Dentures
+Prosthodontics Pro: Section 1: Complete Dentures
 Chapter 2: Diagnosis and Treatment Planning (TPR Reference, PDF pages 66-105)
 
 Essay topics:
@@ -19,7 +19,7 @@ CHAPTERS = [
         "key_points": [
             "A major reason for complete denture failure is inadequate and inappropriate diagnosis and treatment planning (TPR Reference, p105).",
             "Diagnosis consists of three pillars: patient evaluation (from the moment the patient walks into the operatory), systematic history (questionnaire + direct interrogation), and clinical/radiographic examination (p68).",
-            "Dr M.M. House (1950) classified patient mental attitude into Class I (Philosophical — best prognosis), Class II (Exacting — good if intelligent/understanding), Class III (Indifferent — questionable/unfavourable), and Class IV (Hysterical — unfavourable, psychiatric counselling required) (p70-71).",
+            "Dr M.M. House (1950) classified patient mental attitude into Class I (Philosophical, best prognosis), Class II (Exacting, good if intelligent/understanding), Class III (Indifferent, questionable/unfavourable), and Class IV (Hysterical, unfavourable, psychiatric counselling required) (p70-71).",
             "Nutritional history requires a 3 to 5 day food intake record; well-nourished oral tissues withstand denture stresses better (p73).",
             "Chief complaint must always be recorded in the patient's own words and evaluated for realism (p76).",
             "Medications alter the oral environment: antihypertensives and antidepressants cause xerostomia; diuretics alter tissue fluids (affecting retention/stability); psychotropics cause uncontrollable tongue/facial movements (p75-76).",
@@ -34,7 +34,7 @@ CHAPTERS = [
 * **Long Essay:** A patient forty-years-old suffering from diabetes comes to you for complete denture. Give your outline of the treatment with special reference to impression procedure.
 * **Short Notes:** Mental attitudes of patients; House’s classification; Importance of counselling for complete denture wearer; Psychological evaluation of edentulous patients; Pre-extraction records; Diagnostic casts.
 
-### Likely Questions (Predicted — No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify mental attitude of completely edentulous patients according to M.M. House and discuss in detail patient evaluation, systemic medical history, and dental history prior to complete denture fabrication.
 * **Short Notes (5 Marks each):** (a) House classification of mental attitude and its prosthodontic management; (b) Role of systemic medical diseases and medications in complete denture prognosis; (c) Value of pre-extraction records and mounted diagnostic casts.
 * **Brief Answers (2 Marks each):** (1) Define diagnosis; (2) What is the duration of a nutritional history food record? (3) How is the chief complaint recorded? (4) Name three skin complexions and their systemic significance; (5) Why are diagnostic casts mounted with a facebow?
@@ -167,7 +167,7 @@ Diagnosis comprises three integrated phases: **patient evaluation**, **history t
    * **Sequence & Duration of Edentulousness:** Record anterior vs posterior loss sequence and total duration of complete edentulousness; longer duration correlates with greater resorption, while sequence reveals resorption vectors.
    * **Previous Denture Experience:** Document number and type of previous maxillary/mandibular dentures; traumatic past experiences create anxiety requiring extra counselling.
 4. **Current Denture Evaluation (Objective + Patient Feedback):**
-   * **Objective checks:** Flange extension (maxilla: vestibule, hamular notch, vibrating line; mandible: vestibule, retromolar pad, retromylohyoid area, buccal shelf); vertical dimension & centric/horizontal jaw relation; occlusion (balance and premature contacts); artificial teeth (type, wear/breakage — **rapid severe wear indicates bruxism**); retention & stability; aesthetics; denture hygiene/maintenance; reasons for replacement.
+   * **Objective checks:** Flange extension (maxilla: vestibule, hamular notch, vibrating line; mandible: vestibule, retromolar pad, retromylohyoid area, buccal shelf); vertical dimension & centric/horizontal jaw relation; occlusion (balance and premature contacts); artificial teeth (type, wear/breakage: **rapid severe wear indicates bruxism**); retention & stability; aesthetics; denture hygiene/maintenance; reasons for replacement.
    * **Patient's comments on present denture:** Comfort, chewing efficiency, aesthetics, speech, soreness, and other complaints.
 5. **Pre-Extraction Records:**
    * **Old diagnostic casts:** Reveal original tooth size, arch position, and arrangement.
@@ -214,7 +214,7 @@ Diagnosis comprises three integrated phases: **patient evaluation**, **history t
         ],
         "comparisons": [
             {
-                "title": "House Classification of Mental Attitude (1950) — Quick Comparison",
+                "title": "House Classification of Mental Attitude (1950): Quick Comparison",
                 "headers": ["Class", "Type", "Key Behaviour", "Prosthodontic Action & Prognosis"],
                 "rows": [
                     ["Class I", "Philosophical", "Rational, composed, accepts treatment as normal, adapts fast", "Best prognosis; routine care"],
@@ -248,14 +248,14 @@ Diagnosis comprises three integrated phases: **patient evaluation**, **history t
         "reading_time": "18 min read",
         "key_points": [
             "Leon Williams classified face form into square, tapering, square-tapering, and ovoid using temporal, zygomatic, and mandibular angle landmarks to guide anterior tooth shape selection (p79).",
-            "Atwood classified residual ridge contour into Orders I (pre-extraction), II (post-extraction), III (high well rounded), IV (knife-edge — poorest prognosis), V (low well rounded), and VI (depressed) (p85).",
+            "Atwood classified residual ridge contour into Orders I (pre-extraction), II (post-extraction), III (high well rounded), IV (knife-edge, poorest prognosis), V (low well rounded), and VI (depressed) (p85).",
             "Maxillary ridge resorbs upwards and inwards; mandibular ridge resorbs downwards, forwards, and laterally (p87).",
             "Ideal residual ridge has a high contour, flat crest, and nearly parallel sides; bony undercuts do NOT aid retention in complete dentures and instead break the border seal (p85, p88).",
             "Frenal attachments most commonly requiring surgical repositioning are the maxillary labial frenum and mandibular lingual frenum; buccal frena rarely require surgery (p88).",
             "U-shaped hard palate offers the best retention and stability; Class I soft palate (<10 degree flexure, >5 mm coverage) gives the widest posterior palatal seal; Class III (70 degrees, <3 mm) is least favourable (p89-91).",
             "Neil's Class I (deep) lateral throat form and Wright's Class I tongue position (floor high enough to seal lingual flange) offer the best mandibular lingual border seal (p92-94)."
         ],
-        "clinical_pearl": "A knife-edge ridge (Atwood Order IV) has the poorest prognosis because sharp crestal bone under thin mucosa concentrates occlusal load and causes pain; always relieve it during final impression making. Similarly, never rely on maxillary anterior or tuberosity bony undercuts for retention — they destroy the peripheral seal during insertion.",
+        "clinical_pearl": "A knife-edge ridge (Atwood Order IV) has the poorest prognosis because sharp crestal bone under thin mucosa concentrates occlusal load and causes pain; always relieve it during final impression making. Similarly, never rely on maxillary anterior or tuberosity bony undercuts for retention; they destroy the peripheral seal during insertion.",
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Scope & Definitions",
@@ -264,7 +264,7 @@ Diagnosis comprises three integrated phases: **patient evaluation**, **history t
 * **Long Essays:** (a) What do you understand by the term ‘examination of the patient’? Name the objectives of examination of patient. Discuss in detail the clinical significance of anatomical landmarks of edentulous maxilla and mandible. (b) Role of saliva in success of complete denture prosthodontics.
 * **Short Notes:** Gagging; Maxillary torus; Classification of soft palate; Residual alveolar ridge; Saliva.
 
-### Likely Questions (Predicted — No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe in detail the systematic extraoral and intraoral clinical examination of a completely edentulous patient, citing all named classifications (Leon Williams, House, Atwood, Neil, Wright) and their prosthodontic significance.
 * **Short Notes (5 Marks each):** (a) Atwood's classification of residual alveolar ridges and resorption patterns; (b) Neil's lateral throat form and Wright's tongue position classification; (c) Evaluation of palatal morphology, soft palate flexure, and House's mucosal/muscular classifications; (d) Management of flabby tissue, hyperplastic tissue, bony undercuts, and tori.
 * **Brief Answers (2 Marks each):** (1) State the direction of resorption in maxilla and mandible; (2) What are the landmarks for Leon Williams face form? (3) Name the frena most frequently corrected surgically; (4) Define House Class 1 mucosal thickness; (5) Why is a Class III soft palate unfavourable?
@@ -275,34 +275,34 @@ Clinical examination systematically evaluates extraoral structures (head/neck, f
             {
                 "title": "2. Complete Classification Systems in Extraoral & Intraoral Examination",
                 "content": """### A. Extraoral Classifications *(p79-81)*
-* **Face Form — Leon Williams Classification:** Uses reference points on the **temporal region, zygomatic arch, and angle of the mandible** to classify faces into: (1) **Square**, (2) **Square-tapering**, (3) **Tapering**, and (4) **Ovoid** — guides selection of artificial anterior tooth shape.
+* **Face Form, Leon Williams Classification:** Uses reference points on the **temporal region, zygomatic arch, and angle of the mandible** to classify faces into: (1) **Square**, (2) **Square-tapering**, (3) **Tapering**, and (4) **Ovoid**, guides selection of artificial anterior tooth shape.
 * **Facial Profile:** Uses points on the **forehead, base of the nose, and chin**:
   * **Class I:** Straight profile.
   * **Class II:** Retrognathic (convex) profile.
   * **Class III:** Prognathic (concave) profile.
 * **Lip Length:** Classified as **Long**, **Medium (Normal)**, or **Short**.
-* **Muscular Examination — M.M. House Classification:**
+* **Muscular Examination, M.M. House Classification:**
   * **Class 1:** Normal muscle function and tone with no degeneration (most common in recent extractions).
   * **Class 2:** Normal muscle function with mildly decreased muscle tone.
   * **Class 3:** Decreased muscle tone and function (drooping commissures, exaggerated nasolabial fold, loss of vertical dimension).
 
 ### B. Intraoral Mucosal & Palatal Classifications *(p82-83, p89-91)*
-* **Mucosa Thickness — M.M. House Classification:**
-  * **Class 1:** Normal uniform density (~**1 mm thick**), firm yet not tense — forms the ideal cushion for the basal seat.
+* **Mucosa Thickness, M.M. House Classification:**
+  * **Class 1:** Normal uniform density (~**1 mm thick**), firm yet not tense, forms the ideal cushion for the basal seat.
   * **Class 2:** Either thin investing membrane highly susceptible to pressure irritation, OR mucous membrane twice normal thickness.
-  * **Class 3:** Excessively thick investing membrane filled with redundant tissue — requires tissue conditioning and often surgical correction.
-* **Mucosa Condition — House Classification:** **Class I** Healthy, **Class II** Irritated, **Class III** Pathological (assessed across buccal mucosa, floor of mouth, hard palate, and soft palate).
+  * **Class 3:** Excessively thick investing membrane filled with redundant tissue, requires tissue conditioning and often surgical correction.
+* **Mucosa Condition, House Classification:** **Class I** Healthy, **Class II** Irritated, **Class III** Pathological (assessed across buccal mucosa, floor of mouth, hard palate, and soft palate).
 * **Hard Palate Shape:** **U-shaped** (best retention and stability), **V-shaped** (least retention), **Flat** (poor retention and stability).
 * **Soft Palate Configuration (Angle with Hard Palate):**
   * **Class I:** Almost horizontal, **< 10°** flexure; most favourable, permits **> 5 mm** tissue coverage and wide posterior palatal seal.
   * **Class II:** **45°** angle with hard palate; moderate **3–5 mm** coverage.
   * **Class III:** **70°** angle; least favourable, **< 3 mm** coverage (usually associated with a V-shaped hard palate).
-* **Palatal Sensitivity / Gag Reflex — House Classification:** **Class I** Normal, **Class II** Hyposensitive, **Class III** Hypersensitive.
+* **Palatal Sensitivity / Gag Reflex, House Classification:** **Class I** Normal, **Class II** Hyposensitive, **Class III** Hypersensitive.
 
 ### C. Residual Ridge, Throat Form, Tongue & Saliva Classifications *(p83-96)*
 * **Arch Size:** **Small**, **Medium**, **Large** (assessed separately for maxilla and mandible).
 * **Arch Form:** **Square**, **Tapering**, **Ovoid**.
-* **Ridge Contour — Atwood's Classification:**
+* **Ridge Contour, Atwood's Classification:**
   * **Order I:** Pre-extraction.
   * **Order II:** Post-extraction.
   * **Order III:** High well rounded.
@@ -313,12 +313,12 @@ Clinical examination systematically evaluates extraoral structures (head/neck, f
   * **Interridge Distance (Interarch Space):** Normal, Excessive, Reduced.
   * **Parallelism:** Parallel, Non-parallel.
   * **Positional Relation:** Class I (Normal), Class II (Retrognathic), Class III (Prognathic).
-* **Lateral Throat Form — Neil's Classification *(p92)*:** Evaluated by placing a finger in the retromylohyoid region while the patient protrudes the tongue anteriorly:
+* **Lateral Throat Form: Neil's Classification *(p92)*:** Evaluated by placing a finger in the retromylohyoid region while the patient protrudes the tongue anteriorly:
   * **Class I (Deep):** Marked change in configuration; places **heavy pressure** on the examining finger.
   * **Class II (Moderate):** Intermediate between Class I and III.
   * **Class III (Shallow):** **Minimal pressure** on the finger.
-* **Tongue Position — Wright's Classification *(p94)*:**
-  * **Class I:** Tongue rests on floor of mouth with tip forwards and slightly below mandibular anterior incisal edges (**best prognosis** — high floor of mouth seals the lingual flange).
+* **Tongue Position: Wright's Classification *(p94)*:**
+  * **Class I:** Tongue rests on floor of mouth with tip forwards and slightly below mandibular anterior incisal edges (**best prognosis**, high floor of mouth seals the lingual flange).
   * **Class II:** Tongue is flattened and broadened, tip remains in normal position (unfavourable).
   * **Class III:** Tongue is retracted and depressed into floor of mouth with tip curled upwards, downwards, or assimilated into body of tongue (unfavourable; floor drops and loses lingual seal).
 * **Tongue Size:** Normal, Enlarged, Small.
@@ -331,7 +331,7 @@ Clinical examination systematically evaluates extraoral structures (head/neck, f
                 "content": """### Extraoral Structures *(p78-81)*
 * **Head, Neck, Nodes & Facial Symmetry:** Inspect for nodules, ulcerations, hair texture, eye clarity, neuromuscular symmetry; palpate face and neck for enlarged lymph nodes or masses.
 * **Colour of Face, Hair & Eyes:** Guides harmonious tooth shade selection (even without strict scientific correlation).
-* **Lip Health:** Fissures, cracking, or angular ulcers indicate **vitamin B deficiency**, **candidiasis**, **loss of vertical dimension**, or **neoplasm** — identify and resolve before impressions.
+* **Lip Health:** Fissures, cracking, or angular ulcers indicate **vitamin B deficiency**, **candidiasis**, **loss of vertical dimension**, or **neoplasm**; identify and resolve before impressions.
 * **Lip Support & Thickness:** Wrinkling from age/health cannot be eliminated by dentures, but proper **upper anterior tooth positioning** restores lip support and smooths wrinkles around the **modiolus**. **Thin lips** display slight labiolingual tooth changes immediately; **thick lips** mask small positional alterations.
 * **Lip Length:** **Short upper lip** exposes all anterior teeth and much of the labial flange (demanding careful tooth sizing and base characterization); **long lip** conceals teeth and flange.
 * **Temporomandibular Joint (TMJ):** Palpate and observe mandibular movement for pain/tenderness, range of opening, deviation, clicking, and crepitus; decide and explain whether denture therapy will improve symptoms.
@@ -451,7 +451,7 @@ All original labelled SVG panels for these seven diagrams are available interact
         "must_draw": "Seven high-yield schematics: Leon Williams face forms, facial profiles (Classes I-III), arch forms, Atwood ridge orders (I-VI), soft palate classes (I-III), Neil's lateral throat forms (Classes I-III), and Wright's tongue positions (Classes I-III).",
         "viva_questions": [
             "Who classified face forms and what are the four types? (Answer: Leon Williams classified face forms into square, tapering, square-tapering, and ovoid using temporal, zygomatic, and mandibular angle landmarks [p79].)",
-            "Which anatomical points determine facial profile classification? (Answer: Forehead, base of the nose, and chin — classifying profiles into Class I straight, Class II retrognathic/convex, and Class III prognathic/concave [p79-80].)",
+            "Which anatomical points determine facial profile classification? (Answer: Forehead, base of the nose, and chin, classifying profiles into Class I straight, Class II retrognathic/convex, and Class III prognathic/concave [p79-80].)",
             "What conditions are suggested by fissuring or cracking at the corners of the mouth? (Answer: Vitamin B deficiency, candidiasis, loss of vertical dimension, or neoplasm [p80].)",
             "What is the significance of thin versus thick lips in complete denture teeth setting? (Answer: Thin lips reveal even minor labiolingual tooth position changes immediately, whereas thick lips tolerate greater alterations [p80].)",
             "Describe M.M. House's Class 1, 2, and 3 mucosal thickness. (Answer: Class 1 is uniform ~1 mm ideal cushion; Class 2 is thin/easily irritated or twice normal thickness; Class 3 is excessively thick with redundant tissue [p82-83].)",
@@ -462,7 +462,7 @@ All original labelled SVG panels for these seven diagrams are available interact
             "Which frenal attachments most commonly require surgical correction? (Answer: Maxillary labial frenum and mandibular lingual frenum; buccal frena rarely require surgical repositioning [p88].)",
             "Compare the three soft palate classes by angle and posterior palatal seal width. (Answer: Class I <10 degrees with >5 mm coverage (best); Class II 45 degrees with 3-5 mm coverage; Class III 70 degrees with <3 mm coverage (worst) [p90-91].)",
             "How is Neil's lateral throat form tested clinically? (Answer: By placing a finger in the retromylohyoid area while the patient protrudes the tongue anteriorly; Class I deep places heavy pressure on the finger [p92].)",
-            "Which Wright tongue position gives the best mandibular denture prognosis and why? (Answer: Class I — tongue lies on the floor with tip slightly below lower incisors, keeping the floor high enough to seal the lingual flange [p94].)",
+            "Which Wright tongue position gives the best mandibular denture prognosis and why? (Answer: Class I: tongue lies on the floor with tip slightly below lower incisors, keeping the floor high enough to seal the lingual flange [p94].)",
             "Why does thick, ropy saliva reduce denture retention? (Answer: It prevents intimate contact between the denture base and the supporting mucosa [p96].)"
         ]
     },
@@ -480,7 +480,7 @@ All original labelled SVG panels for these seven diagrams are available interact
             "Mouth preparation follows five steps: (1) elimination of infection, (2) elimination of pathology, (3) tissue conditioning, (4) nutritional counselling, and (5) preprosthetic surgery (p99).",
             "The American College of Prosthodontics (ACP) Prosthodontic Diagnostic Index (PDI) grades complete edentulism from Class I to Class IV using four criteria, anchored by least vertical mandibular bone height: >= 21 mm (Class I), 16-20 mm (Class II), 11-15 mm (Class III), and <= 10 mm (Class IV) (p100-102)."
         ],
-        "clinical_pearl": "Always measure mandibular bone height at the site of LEAST vertical height for the ACP Prosthodontic Diagnostic Index, and remember Wical and Swoope's 3x constant — because the mental foramen maintains a stable distance from the inferior mandibular border even as the crest resorbs downward.",
+        "clinical_pearl": "Always measure mandibular bone height at the site of LEAST vertical height for the ACP Prosthodontic Diagnostic Index, and remember Wical and Swoope's 3x constant, because the mental foramen maintains a stable distance from the inferior mandibular border even as the crest resorbs downward.",
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
@@ -488,7 +488,7 @@ All original labelled SVG panels for these seven diagrams are available interact
 
 * **Short Note:** Prosthodontic Diagnostic Index.
 
-### Likely Questions (Predicted — No Past University Papers Available)
+### Likely Questions (Predicted, No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss radiographic evaluation of an edentulous patient (including Wical and Swoope's method), the sequence of treatment planning, and the American College of Prosthodontics Prosthodontic Diagnostic Index (PDI) for complete edentulism.
 * **Short Notes (5 Marks each):** (a) Wical and Swoope method of estimating mandibular ridge resorption; (b) Prosthodontic Diagnostic Index (PDI) Classes I to IV; (c) Mouth preparation phases and prosthodontic treatment options.
 * **Brief Answers (2 Marks each):** (1) Define treatment planning (Zarb and Bolender); (2) List the four criteria of the ACP PDI; (3) State the mandibular bone height cutoffs for PDI Classes I-IV; (4) List the five components of mouth preparation; (5) Name four radiographic findings screened on an edentulous OPG.
@@ -557,7 +557,7 @@ Developed by the **American College of Prosthodontics (ACP)** using **four diagn
   4. **Overdenture** (Ch 48).
 * **Completely edentulous patients:**
   1. **Conventional complete denture**.
-  2. **Implant-supported complete denture** — fixed or removable (Ch 49)."""
+  2. **Implant-supported complete denture**, fixed or removable (Ch 49)."""
             },
             {
                 "title": "5. Errors, Pitfalls & Comparison of Treatment Pathways",
@@ -576,8 +576,8 @@ Developed by the **American College of Prosthodontics (ACP)** using **four diagn
 | **Key Diagnostic Focus** | Abutment periodontal/endodontic prognosis, occlusal plane, opposing arch | ACP PDI Class (I-IV), Wical-Swoope resorption grade, ridge & mucosal quality |"""
             },
             {
-                "title": "6. Viva Pearls & Must-Draw Diagram (Wical and Swoope)",
-                "content": """### Rapid Review Pearls
+                "title": "6. Viva Points and Diagram (Wical and Swoope)",
+                "content": """### Rapid Review Points
 * **Zarb and Bolender** authored the standard textbook definition of treatment planning (p99).
 * **3x Rule (Wical and Swoope):** Original crest height = 3 x (inferior border of mandible to inferior margin of mental foramen) (p97).
 * **ACP PDI bone cutoffs:** **>= 21 mm** (I), **16–20 mm** (II), **11–15 mm** (III), **<= 10 mm** (IV) (p100-102).

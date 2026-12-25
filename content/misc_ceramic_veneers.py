@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Prosthodontics Pro -- Section 4: Miscellaneous
+Prosthodontics Pro: Section 4: Miscellaneous
 Chapter 46: Ceramic Laminate Veneers
 Sources merged:
 
@@ -9,7 +9,7 @@ Sources merged:
 
 Batch F7 Scope, Chapter 46 (4 Essay Topics):
 
-1. Definitions, History, Indications, Contraindications, Advantages & Shade (TPR p2699-2705 | TP2 p627-628)
+1. Definitions, History, Indications, Contraindications, Advantages & Shade (TPR p2699-2705; TP2 p627-628)
 2. Tooth Preparation (TPR p2706-2718)
 3. Soft Tissue, Impression, Provisional, Laboratory, Try-in & Colour (TPR p2719-2735)
 4. Bonding, Finishing, Maintenance & Failures (TPR p2735-2747)

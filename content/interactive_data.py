@@ -146,7 +146,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "cd_ch02_diagnosis_evaluation_history": {
-        "title": "M.M. House (1950) Mental Attitude Explorer",
+        "title": "M.M. House (1950) Mental Attitude",
         "types": [
             {
                 "name": "Class I: Philosophical",
@@ -175,7 +175,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "cd_ch02_clinical_examination": {
-        "title": "Atwood Residual Ridge & Soft Palate Classification Explorer",
+        "title": "Atwood Residual Ridge & Soft Palate Classification",
         "types": [
             {
                 "name": "Atwood Order I & II",
@@ -204,7 +204,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "cd_ch02_radiographic_treatment_planning_pdi": {
-        "title": "ACP Prosthodontic Diagnostic Index (PDI) Explorer",
+        "title": "ACP Prosthodontic Diagnostic Index (PDI) Classes",
         "types": [
             {
                 "name": "PDI Class I (Ideal / Minimal)",
@@ -372,7 +372,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "cd_ch04_principles_objectives_classifications": {
-        "title": "Complete Denture Impression Theories Explorer",
+        "title": "Complete Denture Impression Theories",
         "types": [
             {
                 "name": "Mucostatic (Passive)",
@@ -395,7 +395,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "cd_ch04_maxillary_landmarks_pps": {
-        "title": "Maxillary PPS Recording Methods Explorer",
+        "title": "Maxillary PPS Recording Methods",
         "types": [
             {
                 "name": "Functional Cast Scraping",
