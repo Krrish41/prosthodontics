@@ -5951,12 +5951,12 @@ def generate_svg_schematic(ch_id, title):
             <rect width="384" height="252" fill="#101a33" stroke="#1e3a5f" stroke-width="1.5" rx="10"/>
             <text x="192.0" y="26" fill="#7dd3fc" font-size="14.5" text-anchor="middle" font-weight="700">WHY LINGUAL IS PREFERRED</text>
             <path d="M98 52 C120 70 128 100 122 128 L110 214 Q98 226 86 214 L74 128 C68 100 76 70 98 52 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
-            <circle cx="98" cy="180" r="5" fill="#0b1329"/>
+            <circle data-keep="" cx="98" cy="180" r="5" fill="#0b1329"/>
             <path d="M164 58 L126 72 M136 61 L125 73 L140 76" fill="none" stroke="#fca5a5" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
             <path d="M58 72 V180 M53 72 H63 M53 180 H63" fill="none" stroke="#fca5a5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
             <text x="98" y="242" fill="#fca5a5" font-size="13" text-anchor="middle" font-weight="700">Incisal: long lever, tips</text>
             <path d="M280 52 C302 70 310 100 304 128 L292 214 Q280 226 268 214 L256 128 C250 100 258 70 280 52 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
-            <circle cx="280" cy="180" r="5" fill="#0b1329"/>
+            <circle data-keep="" cx="280" cy="180" r="5" fill="#0b1329"/>
             <path d="M346 104 L308 118 M318 107 L307 119 L322 122" fill="none" stroke="#a7f3d0" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
             <path d="M240 118 V180 M235 118 H245 M235 180 H245" fill="none" stroke="#a7f3d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
             <text x="280" y="242" fill="#a7f3d0" font-size="13" text-anchor="middle" font-weight="700">Lingual: short lever</text>
