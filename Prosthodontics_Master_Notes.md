@@ -531,7 +531,7 @@ Before fitting a new roof you check whether the walls are still sound. An ageing
 
 ### Definition
 
-### Verbatim Definition
+### Definition
 > **Residual ridge resorption:** "The diminishing quantity and quality of the residual ridge after teeth are removed (GPT8)." (TPR Reference, p45)
 
 TP2 describes RRR as **alveolar remodelling** that occurs due to a change in the functional stimulus of bone tissue. It is "a chronic progressive change in the bone structure, which results in severe impairment in the fit and function of the prosthesis" (TP2 p253). TP2 calls it the **most common and important sequel** of wearing complete dentures.
@@ -749,7 +749,7 @@ Atwood's Orders 1-6 as ridge cross-sections, with occlusal outlines showing cent
 
 ### Quick viva points
 
-* **Definition:** diminishing quantity **and quality**.
+* **RRR:** diminishing quantity **and quality** of the residual ridge.
 * **Atwood:** pre, post, high round, knife, low round, depressed.
 * **First year:** maxilla 2-3 mm, mandible 4-5 mm. **Then:** mandible 0.1-0.2 mm a year, four times the maxilla.
 * **Fastest:** first 6 months (TP2).
@@ -779,11 +779,10 @@ Atwood's Orders 1-6 as ridge cross-sections, with occlusal outlines showing cent
 
 1. Surfaces of a complete denture
 2. Component parts of a complete denture.
-3. Surfaces of a complete denture
-4. Denture flanges
-5. Denture base materials
-6. Objectives of complete denture treatment
-7. Denture border.
+3. Denture flanges
+4. Denture base materials
+5. Objectives of complete denture treatment
+6. Denture border.
 
 **Brief answers, 2 marks**
 
@@ -795,7 +794,7 @@ Atwood's Orders 1-6 as ridge cross-sections, with occlusal outlines showing cent
 
 ### Definitions
 
-### Verbatim Definitions: General Terms
+### General Terms
 
 > **Denture:** "An artificial substitute for missing natural teeth and adjacent tissues (GPT8)." (TPR Reference, p55)
 
@@ -807,7 +806,7 @@ Atwood's Orders 1-6 as ridge cross-sections, with occlusal outlines showing cent
 
 > **Complete denture prosthodontics or full denture prosthetics:** "The replacement of the natural teeth in the arch and their associated parts by artificial substitutes" - GPT. (TP2 Reference, p24)
 
-> **Also defined as:** "The art and science of the restoration of an edentulous mouth" - GPT. (TP2 Reference, p24)
+> **Complete denture prosthodontics or full denture prosthetics:** "The art and science of the restoration of an edentulous mouth" - GPT. (TP2 Reference, p24)
 
 **Classification** (TP2 p24): removable complete dentures and fixed complete dentures.
 
@@ -832,7 +831,7 @@ Atwood's Orders 1-6 as ridge cross-sections, with occlusal outlines showing cent
 
 **Sir Wilfred Fish (1948)** described three surfaces. Each plays an independent and important role in fit, stability and comfort (TPR p55).
 
-### Verbatim Definitions
+### Definitions
 
 > **Impression surface (intaglio surface):** "The portion of the denture surface that has its contour determined by the impression (GPT8)." (TPR Reference, p56)
 
@@ -880,7 +879,7 @@ TP2 quotes the same definitions for the impression and polished surfaces, tagged
 
 ### Denture Flanges
 
-### Verbatim Definitions
+### Definitions
 
 > **Denture flange:** "The part of the denture base that extends from the cervical ends of the teeth to the denture border (GPT8)." (TPR Reference, p61)
 
@@ -1036,7 +1035,7 @@ The insole must match the foot, the sole must meet the ground evenly, and the up
 
 ### Definitions
 
-### Verbatim Definitions *(all GPT, as quoted in TP2)*
+### Definitions
 
 > **Anatomic teeth:** "Teeth which have prominent pointed or rounded cusps on the masticating surfaces and which are designed to occlude with the teeth of the opposing denture or natural dentition." (TP2 Reference, p28)
 
@@ -1047,6 +1046,8 @@ The insole must match the foot, the sole must meet the ground evenly, and the up
 > **Cuspless teeth:** "They are teeth designed without cuspal prominences on the occlusal surfaces." (TP2 Reference, p29)
 
 > **Zero degree teeth:** "Artificial posterior teeth having no cusp angles in relation to the horizontal occlusal surfaces." (TP2 Reference, p29)
+
+All five come from the GPT, as TP2 quotes them.
 
 Selection of teeth is covered fully in Chapter 9. This topic is the introductory account from Chapter 1 of both books.
 
@@ -1305,7 +1306,7 @@ The tailor measures you, cuts the cloth, calls you for a trial and then stitches
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Diagnosis:** "Determination of the nature of a disease." (TPR Reference, p68)
 
 > **Diagnosis (Clinical Prosthodontic Definition):** "Diagnosis is the examination and evaluation of the physical and psychological state and understanding the needs of each patient to ensure a predictable result." (TPR Reference, p68)
@@ -1368,7 +1369,7 @@ A permanent written health and dental record must be compiled using a **combinat
 * Well-nourished mucosa resists functional denture loading far better than malnourished tissues; institute **dietary counselling** when deficits are found.
 
 ### Why Counselling Matters to a Complete Denture Wearer
-> This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
+This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
 
 1. **Expectations:** unrealistic expectations are detrimental to success; the patient must be told what is possible (TPR p76).
 2. **Attitude:** a **Class III** patient needs an education programme before treatment, and may be refused if interest cannot be raised. A **Class IV** patient needs psychiatric counselling first (TPR p71).
@@ -1402,7 +1403,7 @@ No prosthodontic treatment should begin until the patient's systemic status is e
 * **Drug Interactions:** Multiple prescriptions may act synergistically or antagonistically; document every medication name and purpose.
 
 ### Outline of Treatment: Complete Dentures for a Diabetic Patient
-> This is a question bank essay. Neither book answers it in one place, so the points are collected from the pages shown.
+This is a question bank essay. Neither book answers it in one place, so the points are collected from the pages shown.
 
 | Stage | What to do & why |
 | :--- | :--- |
@@ -1556,9 +1557,10 @@ Diagnostic triage flowchart from initial chairside observation (gait, complexion
 4. Define House Class 1 mucosal thickness
 5. Why is a Class III soft palate unfavourable?
 
-### Scope & Definitions
+### Clinical Examination Overview
 
-### Clinical Examination Overview (TPR Reference, p78-96)
+(TPR Reference, p78-96)
+
 Clinical examination systematically evaluates extraoral structures (head/neck, facial form and profile, complexion, lips, perioral musculature, and TMJ) followed by intraoral denture-bearing and limiting tissues (present teeth, mucosa, residual alveolar ridge, ridge relations, palate, lateral throat form, tongue, tori, and saliva).
 
 ### Complete Classification Systems in Extraoral & Intraoral Examination
@@ -1639,7 +1641,7 @@ Clinical examination systematically evaluates extraoral structures (head/neck, f
 * **Salivary Glands & Saliva:** Verify major gland duct orifices are patent. **Xerostomia** reduces retention and lubrication (soreness); **excessive saliva** complicates impressions; **thick ropy saliva** breaks intimate denture-mucosa contact.
 
 ### Examination of the Patient: Meaning & Objectives
-> The question bank asks for the objectives. Neither book gives a list under this name, so this one is put together from what each part of the examination is for.
+The question bank asks for the objectives. Neither book gives a list under this name, so this one is put together from what each part of the examination is for.
 
 **Examination** is one of the three parts of diagnosis, with patient evaluation and history (TPR p68). It is extraoral and intraoral, and radiographs and mounted diagnostic casts complete it.
 
@@ -1653,7 +1655,7 @@ Clinical examination systematically evaluates extraoral structures (head/neck, f
 The landmarks of the maxilla and mandible, with the significance of each, are in the two Chapter 4 topics on maxillary and mandibular landmarks.
 
 ### Role of Saliva in Complete Denture Success
-> This is a question bank essay and short note. Neither book answers it in one place, so the points are collected from the pages shown.
+This is a question bank essay and short note. Neither book answers it in one place, so the points are collected from the pages shown.
 
 | Role | Detail |
 | :--- | :--- |
@@ -1736,8 +1738,6 @@ Draw neat, labelled line schematics for:
 4. **Hard Palate Shapes** (U, V, Flat) and **Soft Palate Flexure Classes I (<10°), II (45°), III (70°)**.
 5. **Neil's Lateral Throat Form (Deep, Moderate, Shallow)** and **Wright's Tongue Positions (Classes I, II, III)**.
 
-All original labelled SVG panels for these seven diagrams are available interactively in the **Diagrams & Spotters** tab.
-
 ### Viva questions
 
 - **Who classified face forms and what are the four types?** Leon Williams classified face forms into square, tapering, square-tapering, and ovoid using temporal, zygomatic, and mandibular angle landmarks (p79).
@@ -1798,7 +1798,7 @@ All original labelled SVG panels for these seven diagrams are available interact
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definition
+### Definition
 > **Treatment Planning:** "Treatment planning is the process of matching possible treatment options with patient needs and systematically arranging the treatment in order of priority but in keeping with a logical or technically necessary sequence." *(Zarb and Bolender, Prosthodontic Treatment for Edentulous Patients, 12th edn; cited in TPR Reference, p99)*
 
 ### Classifications: Wical & Swoope Resorption and ACP PDI (Classes I–IV)
@@ -1904,6 +1904,8 @@ On a panoramic radiograph, the mental foramen acts like a fixed benchmark painte
 
 Wical and Swoope panoramic mandible schematic showing distance D (inferior border to inferior margin of mental foramen), original crest height 3D, and Class I (<1/3), Class II (1/3-2/3), and Class III (>2/3) bone resorption levels.
 
+Draw a schematic mandible in lateral/OPG view showing the **inferior mandibular border**, **mental foramen (inferior margin)**, distance **D** from border to foramen, total reconstructed original height **3D**, and the three resorption bands: **Class I (<= 1/3 lost)**, **Class II (1/3 to 2/3 lost)**, and **Class III (> 2/3 lost)**.
+
 ### Viva questions
 
 - **Quote the definition of treatment planning from Zarb and Bolender.** Treatment planning is the process of matching possible treatment options with patient needs and systematically arranging the treatment in order of priority but in keeping with a logical or technically necessary sequence (p99).
@@ -1921,15 +1923,10 @@ Wical and Swoope panoramic mandible schematic showing distance D (inferior borde
 
 ### Quick viva points
 
-### Viva Points and Diagram (Wical and Swoope)
-### Rapid Review Points
 * **Zarb and Bolender** authored the standard textbook definition of treatment planning (p99).
 * **3x Rule (Wical and Swoope):** Original crest height = 3 x (inferior border of mandible to inferior margin of mental foramen) (p97).
 * **ACP PDI bone cutoffs:** **>= 21 mm** (I), **16–20 mm** (II), **11–15 mm** (III), **<= 10 mm** (IV) (p100-102).
 * **Interarch space restriction** first appears explicitly in **PDI Class III**; **surgical reconstruction** is indicated in **PDI Class IV** (p101-102).
-
-### Must-Draw Diagram
-Draw a schematic mandible in lateral/OPG view showing the **inferior mandibular border**, **mental foramen (inferior margin)**, distance **D** from border to foramen, total reconstructed original height **3D**, and the three resorption bands: **Class I (<= 1/3 lost)**, **Class II (1/3 to 2/3 lost)**, and **Class III (> 2/3 lost)**.
 
 ---
 
@@ -1956,9 +1953,8 @@ Draw a schematic mandible in lateral/OPG view showing the **inferior mandibular 
 3. Angular cheilitis.
 4. Newton's classification
 5. Candida-associated denture stomatitis
-6. Angular cheilitis
-7. Denture hygiene in stomatitis
-8. Direct and indirect sequelae.
+6. Denture hygiene in stomatitis
+7. Direct and indirect sequelae.
 
 **Brief answers, 2 marks**
 
@@ -2076,7 +2072,7 @@ These factors do not directly produce the stomatitis; they favour its start or p
 
 **To prevent recurrence:** continue for **4 weeks**, with meticulous oral and denture hygiene.
 
-> **Lozenges: take the dentures out**, so the drug reaches the mucosa. TPR: **remove** the dentures while sucking the lozenge (p114). TP2: **retain** the dentures during its use (p251).
+**Lozenges, dentures in or out?** **Answer:** out, so that the drug reaches the mucosa. TPR: **remove** the dentures while sucking the lozenge (p114). TP2: **retain** the dentures during its use (p251).
 
 ### Step 4: Surgery
 * For **type 3**, to eliminate deep crypts and allow effective mucosal hygiene. **Cryosurgery** is preferred (TPR p114; TP2 p251).
@@ -2207,11 +2203,8 @@ Feet stay healthy if the socks are washed and taken off at bedtime. Skin kept da
 2. Epulis fissuratum
 3. Flabby ridge
 4. Combination syndrome.
-5. Epulis fissuratum
-6. Flabby ridge
-7. Combination syndrome
-8. Traumatic ulcers
-9. Oral cancer in denture wearers.
+5. Traumatic ulcers
+6. Oral cancer in denture wearers.
 
 **Brief answers, 2 marks**
 
@@ -2221,8 +2214,9 @@ Feet stay healthy if the socks are washed and taken off at bedtime. Skin kept da
 4. Features of a sore spot
 5. Recall interval for denture patients.
 
-### Verbatim Definition
+### Definitions
 
+### Definition
 > **Combination syndrome:** "The characteristic features that occur when an edentulous maxilla is opposed by natural mandibular anterior teeth, including loss of bone from the anterior portion of the maxillary ridge, overgrowth of the tuberosities, papillary hyperplasia of the hard palate's mucosa, extrusion of the lower anterior teeth, and loss of alveolar bone and ridge height beneath the mandibular removable dental prosthesis bases - also called anterior hyperfunction syndrome (GPT8)." (TPR Reference, p118)
 
 ### Denture Irritation Hyperplasia (Epulis Fissuratum)
@@ -2439,12 +2433,11 @@ A new tight shoe gives a blister in a day or two. Keep wearing it and the skin t
 
 1. Burning mouth syndrome
 2. Gagging.
-3. Gagging
-4. Indirect sequelae of complete dentures
-5. Altered taste and speech
-6. Disuse atrophy of masticatory muscles
-7. Prevention of the sequelae of complete dentures
-8. Overdenture abutments: caries and periodontal disease.
+3. Indirect sequelae of complete dentures
+4. Altered taste and speech
+5. Disuse atrophy of masticatory muscles
+6. Prevention of the sequelae of complete dentures
+7. Overdenture abutments: caries and periodontal disease.
 
 **Brief answers, 2 marks**
 
@@ -2456,7 +2449,7 @@ A new tight shoe gives a blister in a day or two. Keep wearing it and the skin t
 
 ### Definition
 
-### Verbatim Definition
+### Definition
 > **Burning mouth syndrome:** "Burning pain in the tongue or other oral mucous membrane associated with normal signs and laboratory findings lasting at least 4-6 months (International Association for the Study of Pain)." (TPR Reference, p121-122)
 
 **Synonyms:** stomatopyrosis, glossopyrosis, stomatodynia, glossodynia (TPR p122).
@@ -2723,7 +2716,7 @@ In burning mouth syndrome the alarm rings although the house looks normal. First
 
 ### Definitions
 
-### Verbatim Definitions
+### Definitions
 > **Preprosthetic surgery:** "Surgical procedures designed to facilitate the fabrication of a prosthesis or to improve the prognosis of prosthodontic care (GPT8)." (TPR Reference, p131)
 
 > **Mouth rehabilitation:** "Restoration of the form and function of the masticatory apparatus to as nearly normal as possible" - GPT. (TP2 Reference, p60)
@@ -2918,12 +2911,9 @@ Normal and hypertrophic labial and lingual frena shown in pairs, above a five-st
 3. Vestibuloplasty
 4. Ridge augmentation
 5. Maxillary torus [Ch 2].
-6. Tori
-7. Vestibuloplasty
-8. Ridge undercuts
-9. Knife-edge ridge
-10. Maxillary tuberosity reduction
-11. Ridge augmentation.
+6. Ridge undercuts
+7. Knife-edge ridge
+8. Maxillary tuberosity reduction
 
 **Brief answers, 2 marks**
 
@@ -2935,7 +2925,7 @@ Normal and hypertrophic labial and lingual frena shown in pairs, above a five-st
 
 ### Definitions
 
-### Verbatim Definitions
+### Definitions
 > **Vestibuloplasty:** "A surgical procedure designed to restore alveolar ridge height by lowering muscles attaching to the buccal, labial, and lingual aspects of the jaws (GPT8)." (TPR Reference, p142-143)
 
 > **Alveoloplasty:** "the surgical smoothing and shaping of the alveolar ridge prior to denture placement." (TPR Reference, p135)
@@ -3187,7 +3177,7 @@ Unilateral and bilateral ridge undercuts, Meyer's three sharp ridge forms, and a
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions (TPR Reference & TP2 Reference)
+### Definitions (TPR Reference & TP2 Reference)
 > **Impression (TPR Reference, GPT8, p150):** "A negative likeness or copy in reverse of the surface of an object, an imprint of the teeth and adjacent structures for use in dentistry (GPT8)."
 
 > **Impression (TP2 Reference, GPT, p65):** "an imprint or negative likeness of the teeth and/or edentulous areas where the teeth have been removed, made in a plastic material which becomes relatively hard or set while in contact with these tissues. Impressions may be made of full complements of teeth, of areas where some teeth have been removed, or in mouth from which all teeth have been removed."
@@ -3234,7 +3224,7 @@ Unilateral and bilateral ridge undercuts, Meyer's three sharp ridge forms, and a
 
 > **Neutral Zone (TP2 Reference, GPT, p84):** "The potential space between the lips and cheeks on one side and the tongue on the other. Natural or artificial teeth in this zone are subject to equal and opposite forces from the surrounding musculature."
 
-> **Preservation Dictum (Muller De Van, 1952; TP2 Reference, p85):** "the preservation of that which remains is of utmost importance and not the meticulous replacement of that which has been lost."
+> **Preservation Dictum (Muller De Van, 1952):** "the preservation of that which remains is of utmost importance and not the meticulous replacement of that which has been lost." (TP2 Reference, p85)
 
 ### Classification of Complete Denture Impressions
 
@@ -3289,7 +3279,7 @@ Both textbooks classify impressions across purpose, theory, and technique; TP2 a
 Maximizing denture-bearing coverage distributes vertical occlusal forces over the widest possible area, reducing force per unit area, known as the **snowshoe effect**. Confine loads to stress-bearing areas and relieve non-stress-bearing areas.
 
 ### How the Impression Surface & the Periphery Retain a Maxillary Denture
-> This is a question bank essay. Neither book answers it in one place, so the points are collected from the pages shown.
+This is a question bank essay. Neither book answers it in one place, so the points are collected from the pages shown.
 
 | Part | What it contributes | What spoils it |
 | :--- | :--- | :--- |
@@ -3299,7 +3289,7 @@ Maximizing denture-bearing coverage distributes vertical occlusal forces over th
 The two work together: without the seal, air enters and the forces of the impression surface are lost.
 
 ### Pascal's Law
-> Extra, not in the source. The question bank asks for a short note, but neither book explains the law. Their account of the mucostatic impression is on *TPR p168* and *TP2 p65*.
+Extra, not in the source. The question bank asks for a short note, but neither book explains the law. Their account of the mucostatic impression is on *TPR p168* and *TP2 p65*.
 
 * **The law:** pressure applied to a confined fluid is transmitted equally and undiminished in all directions.
 * **Use in prosthodontics:** it is the basis of the **mucostatic theory** (Page). The mucosa is mostly water. Held under a closely adapted base, it is said to behave like a confined fluid and spread the load evenly over the bone. The tissues are therefore recorded at rest, without pressure.
@@ -3489,7 +3479,7 @@ Picture two glass panes sandwiching a thin film of water: they slide easily side
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions (TPR Reference & TP2 Reference)
+### Definitions (TPR Reference & TP2 Reference)
 > **Residual Ridge (TPR Reference, GPT8, p183):** "The portion of the residual bone and its soft tissue covering that remain after the removal of teeth (GPT8)."
 
 > **Residual Ridge (TP2 Reference, GPT, p73):** "The portion of the alveolar ridge and its soft tissue covering which remains following the removal of teeth."
@@ -3568,7 +3558,7 @@ Picture two glass panes sandwiching a thin film of water: they slide easily side
 * **Special rules (TP2 p72):** Do **not** place posterior border over midpalatine raphe or posterior nasal spine; if a **midpalatine fissure** exists, extend PPS into it for seal; remove interfering torus palatinus.
 
 ### Muscles of the Soft Palate
-> The question bank asks for a short note, but neither book describes these muscles as a group. The sources say only that the **aponeurosis of tensor veli palatini** marks the posterior vibrating line (TPR p188), that a few of its fibres lie in the hamular notch (TP2 p72), and that **palatoglossus** bounds the retromylohyoid space posteromedially (TP2 p77). The table is extra, from general anatomy.
+The question bank asks for a short note, but neither book describes these muscles as a group. The sources say only that the **aponeurosis of tensor veli palatini** marks the posterior vibrating line (TPR p188), that a few of its fibres lie in the hamular notch (TP2 p72), and that **palatoglossus** bounds the retromylohyoid space posteromedially (TP2 p77). The table is extra, from general anatomy.
 
 | Muscle | Action | Significance for the denture |
 | :--- | :--- | :--- |
@@ -3735,10 +3725,10 @@ The posterior palatal seal behaves like a contoured rubber weather-strip along a
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions (TPR Reference & TP2 Reference)
+### Definitions (TPR Reference & TP2 Reference)
 > **Retromylohyoid Space (TPR Reference, GPT8, p213-214):** "An anatomic area in the alveololingual sulcus just lingual to the retromolar pad bounded anteriorly by the mylohyoid ridge, posteriorly by the retromylohyoid curtain, inferiorly by the floor of the alveololingual sulcus, and lingually by the anterior tonsillar pillar when the tongue is in a relaxed position (GPT8)."
 
-> **Retromolar Pad, Sicher's Description (cited in TP2 Reference, p77):** "a triangular soft elevation of mucosa that lies distal to the third molar. It is nothing but a collection of loose connective tissues with an aggregate of mucosal glands."
+> **Retromolar Pad (Sicher):** "a triangular soft elevation of mucosa that lies distal to the third molar. It is nothing but a collection of loose connective tissues with an aggregate of mucosal glands." (TP2 Reference, p77)
 
 > **Pterygomandibular Raphe (TP2 Reference, p78):** "A raphe is a tendinous insertion of two muscles. In this case, the superior constrictor is inserted posteromedially and the buccinator is inserted anterolaterally."
 
@@ -3897,7 +3887,7 @@ In the lower jaw, the narrow ridge crest is too spongy to carry heavy weight, so
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions (TPR Reference & TP2 Reference)
+### Definitions (TPR Reference & TP2 Reference)
 > **Impression Tray (TPR Reference, p218-219):** "A receptacle or device used to carry the impression material to the mouth, confine the material in apposition to the surface to be recorded, and control the impression material, while it sets to form the impression."
 
 > **Impression Tray (TP2 Reference, GPT, p85):** "a receptacle into which a suitable material is placed to make an impression." / "A device which is used to carry, confine and control an impression material while making an impression."
@@ -4078,6 +4068,8 @@ A preliminary impression with a stock tray is like taking quick rough measuremen
 
 ### Likely questions
 
+**From the textbook's question bank** (TPR p3140; not a past university paper). This topic is TP2 Chapter 6 (p90-98). The custom trays of TPR (p257-278) are the next topic. The brief answers are predicted.
+
 **Short notes, 5 marks**
 
 1. Fabrication of custom tray for completely edentulous arches.
@@ -4094,13 +4086,9 @@ A preliminary impression with a stock tray is like taking quick rough measuremen
 4. Why is non-asbestos liner used instead of wax for shellac/vinyl trays?
 5. How are acrylic vs shellac trays stored?
 
-### Definitions & Scope Note
+### Definition
 
-*Batch note:* Covers **TP2 Reference Chapter 6 (p90-98)** in full. Cross-source comparison with **TPR Reference Custom Trays (p257-278)** is scheduled for **Batch B2**.
-
-**From the textbook's question bank** (TPR p3140; not a past university paper):
-
-### Formal Verbatim Definition
+### Definition
 > **Special Tray (TP2 Reference, p90):** "A custom made device prepared for a particular patient which is used to carry, confine and control an impression material while making an impression."
 
 ### Ideal Requirements of a Special Tray (TP2 p91)
@@ -4188,7 +4176,6 @@ The 2 mm wax spacer reserves uniform room for elastic impression material like a
 
 ### Remember
 
-- Scope note: This topic captures **TP2 Reference Chapter 6 (p90-98)** completely. **TPR Reference Chapter 4 Custom Trays (p257-278)** will be merged in Batch B2.
 - Special tray borders end **2-4 mm short** of the sulcus on the conditioned cast (p91; note shellac finishing later trims **1-2 mm deficient**, p94; Ch 5 p67 also states **2 mm short**) to provide space for greenstick border moulding.
 - Spacer & stoppers: **2 mm thick spacer** (needed for elastomers, usually not for ZOE wash, p92); **2-4 stoppers** (typically 4: two canine eminences, two posterior ridge), sized **2 mm square** or **2 x 4 mm**.
 - Cold Mould Seal (most common separating medium) = **2% aqueous sodium alginate** + glycerin + alcohol + sodium phosphate + preservatives; reacts with cast calcium to form **insoluble calcium alginate** (p92).
@@ -4262,7 +4249,7 @@ The 2 mm wax spacer reserves uniform room for elastic impression material like a
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Custom Tray (TPR Reference, GPT8):** "An individualized impression tray made from a cast recovered from a preliminary impression. It is used in making a final impression (GPT8)." (TPR Reference, p257)
 
 > **Special Tray (TP2 Reference):** "A custom made device prepared for a particular patient which is used to carry, confine and control an impression material while making an impression." *(TP2 Reference, p90; tray preparation is detailed in the Part 1 topic on TP2 Ch 6)*
@@ -4313,7 +4300,7 @@ Custom trays are fabricated depending on the condition of the ridge (TPR Referen
 * It **allows free movement of muscle attachments**.
 
 ### Advantages of a Special Tray
-> This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
+This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
 
 1. **Even thickness** of the impression material (TP2 p91).
 2. **Supports the greenstick compound**, so the sulcus is recorded in function and the denture border is not overextended (TP2 p90-91).
@@ -4511,14 +4498,14 @@ A builder pours concrete differently on firm rock, on rock with a soft spot, and
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
-> **Border Moulding, definition 1 (TPR Reference):** "The shaping of the border areas of an impression material by functional or manual manipulation of the soft tissue adjacent to the borders to duplicate the contour and size of the vestibule." (TPR Reference, p280)
+### Definitions
+> **Border Moulding:** "The shaping of the border areas of an impression material by functional or manual manipulation of the soft tissue adjacent to the borders to duplicate the contour and size of the vestibule." (TPR Reference, p280)
 
-> **Border Moulding, definition 2 (TPR Reference, GPT8):** "Determining the extension of a prosthesis by using tissue function or manual manipulation of the tissues to shape the border areas of an impression material (GPT8)." (TPR Reference, p280)
+> **Border Moulding:** "Determining the extension of a prosthesis by using tissue function or manual manipulation of the tissues to shape the border areas of an impression material (GPT8)." (TPR Reference, p280)
 
-> **Border Moulding (TP2 Reference, GPT):** "The shaping of an impression material by the manipulation or action of the tissues adjacent to the borders of the impression" (TP2 Reference, p100)
+> **Border Moulding:** "The shaping of an impression material by the manipulation or action of the tissues adjacent to the borders of the impression" (TP2 Reference, GPT, p100)
 
-> **Border Moulding (TP2 Reference, Ch 5):** "The shaping of the borders of an impression tray to conform accurately to vestibular areas and border seal areas." *(TP2 Reference, p66; quoted in Part 1)*
+> **Border Moulding:** "The shaping of the borders of an impression tray to conform accurately to vestibular areas and border seal areas." *(TP2 Reference, p66; quoted in Part 1)*
 
 * **Synonyms:** peripheral tracing (TPR p280; TP2 p100); muscle trimming (TP2 p66).
 * **Purpose:** the main purpose of border moulding is to **create a peripheral seal** (TPR p280).
@@ -4771,12 +4758,12 @@ A tailor pins a trouser hem while the customer walks, sits and climbs a step, so
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Final Impression (TPR Reference):** "The impression that represents the completion of registration of the surface or object." (TPR Reference, p279)
 
-> **Final Impression (TPR Reference, introductory list):** "An impression that represents completion of registration of the surface or object, made for the purpose of fabricating a prosthesis; also referred to as 'secondary impression' or 'master impression'." *(TPR Reference, p150; quoted in Part 1)*
+> **Final Impression:** "An impression that represents completion of registration of the surface or object, made for the purpose of fabricating a prosthesis; also referred to as 'secondary impression' or 'master impression'." *(TPR Reference, p150; quoted in Part 1)*
 
-> **Posterior Palatal Seal (TP2 Reference, GPT):** "The soft tissues along the junction of the hard and soft palates on which pressure within the physiological limits of the tissues can be applied by a denture to aid in the retention of the denture" (TP2 Reference, p104)
+> **Posterior Palatal Seal:** "The soft tissues along the junction of the hard and soft palates on which pressure within the physiological limits of the tissues can be applied by a denture to aid in the retention of the denture" (TP2 Reference, GPT, p104)
 
 > **Selective pressure impression making (TP2 Reference):** "This concept of applying pressure on certain area and relieving the others is called selective pressure impression making." (TP2 Reference, p100)
 
@@ -5067,7 +5054,7 @@ The preliminary impression is a rough sketch; the final impression is the signed
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Definitive Cast (TPR Reference):** "Definitive cast is a replica of the tooth surfaces, residual ridge areas, and/or other parts of the dental arch and/or facial structures used to fabricate a dental restoration or prosthesis. It is also called 'final cast'." (TPR Reference, p321)
 
 > **Beading and Boxing (TPR Reference):** "Beading preserves the depth and width of the sulcus, while boxing produces the desired form and size of the base of the cast." (TPR Reference, p321)
@@ -5319,7 +5306,7 @@ Beading is the rim on a cake tin that keeps the edge of the cake full and rounde
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Record Base (TPR Reference, GPT8):** "An interim denture base used to support the occlusal/record rim material for recording maxillomandibular records (GPT8)." (TPR Reference, p340-341)
 
 > **Temporary Denture Base (TP2 Reference, GPT):** "A temporary substance representing the base of a denture which is used for making maxillomandibular (jaw) relation records and for arrangement of teeth" - GPT. (TP2 Reference, p117)
@@ -5379,7 +5366,7 @@ TP2 notes the resin base plate is made like a special tray but **without a space
 * The base plate should **not abrade the surface of the cast** during removal and placement.
 * It should **bond to the undercut blockout material**, so the blockout and base plate form one single temporary denture base.
 
-[NOTE] On colour the two books differ: TPR asks for a colour that **blends** with the mucosa; Elder (TP2) asks for one that **contrasts** enough to show the borders. **Answer:** a tissue-like colour for the try-in, contrasting enough to see the borders.
+On colour the two books differ: TPR asks for a colour that **blends** with the mucosa; Elder (TP2) asks for one that **contrasts** enough to show the borders. **Answer:** a tissue-like colour for the try-in, contrasting enough to see the borders.
 
 ### Temporary Bases: Autopolymerizing Resin Techniques (Step by Step)
 
@@ -5480,7 +5467,7 @@ Shellac and wax bases are commonly stabilized, at the cost of extra time. Method
 **Alloys:** TPR: **Type IV gold**, **chromium-based alloys**, **titanium and titanium alloys**. TP2: gold alloys, chrome base alloys, **aluminium alloys**, titanium and its alloys.
 
 ### Chrome Cobalt Complete Denture Base
-> This is a question bank short note. Neither book has a separate section on it: the points are those of metal bases in general (TPR p358-359; TP2 p25, p121-122).
+This is a question bank short note. Neither book has a separate section on it: the points are those of metal bases in general (TPR p358-359; TP2 p25, p121-122).
 
 * **What it is:** a cast metal base in a chromium-based alloy. TP2 names chromium-cobalt and nickel-chromium with gold and gold alloys (p25).
 * **How it is made:** duplicate the master cast, pour a refractory cast, make the wax pattern, sprue, invest and cast. The teeth are attached to it with acrylic resin.
@@ -5633,12 +5620,12 @@ Builders put up a temporary scaffold to measure and mark the walls before the re
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Occlusal Rim (TPR Reference, GPT8):** "Occluding surfaces fabricated on interim or final denture bases for the purpose of making maxillomandibular relation records and arranging teeth, also called record rim (GPT8)." (TPR Reference, p340, p360)
 
 > **Occlusal Rim (TP2 Reference, GPT):** "Occluding surfaces built on temporary or permanent denture bases for the purpose of making maxillomandibular relation records and arranging teeth." - GPT. (TP2 Reference, p123)
 
-> **Occlusal Rim (TP2 Reference, alternate):** "wax form used to establish accurate maxillomandibular relation and for arranging artificial teeth to form the trial denture." (TP2 Reference, p123)
+> **Occlusal Rim (TP2 Reference):** "wax form used to establish accurate maxillomandibular relation and for arranging artificial teeth to form the trial denture." (TP2 Reference, p123)
 
 > **Low Lip Line (TPR Reference, GPT8):** "The lowest position of the inferior border of the upper lip when it is at rest (GPT8)." (TPR Reference, p381)
 
@@ -5701,7 +5688,7 @@ General rule: the rim is **parallel to the long axis of the tooth to be replaced
 | **Maxillary** | **22 mm** high from the depth of the sulcus at the canine eminence; anterior edge at the midline **about 8 mm** from the incisive papilla; **4-6 mm** wide anteriorly; occlusal table **10-12 mm** above the ridge crest anteriorly; **18 mm** from sulcus depth posteriorly; **5-7 mm** above the crest posteriorly; **8-12 mm** wide posteriorly |
 | **Mandibular** | **6-8 mm** above the crest anteriorly; **18 mm** from sulcus depth at the canine eminence; **3-6 mm** above the crest posteriorly; plane flush with **two-thirds the height of the retromolar pad**; width **4-6 mm** anterior, **8-12 mm** posterior |
 
-[NOTE] **Answers:** posterior width **8-10 mm**; mandibular height to **two-thirds of the retromolar pad**; maxillary rim **10-12 mm** and **5-7 mm** from the crest. The books: posterior width **8-10 mm (TPR)** vs **8-12 mm (TP2)**; mandibular posterior height **up to the retromolar pad (TPR)** vs **two-thirds of the pad height (TP2)**. TP2's Fig. 8.32a labels the maxillary rim 6-8 mm and 3-6 mm above the crest, while its text says 10-12 mm and 5-7 mm.
+**Answers:** posterior width **8-10 mm**; mandibular height to **two-thirds of the retromolar pad**; maxillary rim **10-12 mm** and **5-7 mm** from the crest. The books: posterior width **8-10 mm (TPR)** vs **8-12 mm (TP2)**; mandibular posterior height **up to the retromolar pad (TPR)** vs **two-thirds of the pad height (TP2)**. TP2's Fig. 8.32a labels the maxillary rim 6-8 mm and 3-6 mm above the crest, while its text says 10-12 mm and 5-7 mm.
 
 ### Fabrication of Occlusal Rims (Laboratory Steps)
 
@@ -5916,9 +5903,8 @@ An architect builds a foam model before cutting stone. The wax rim is the foam m
 2. Christensen’s phenomenon
 3. Bennett movement.
 4. Bennett movement and Bennett angle
-5. Christensen's phenomenon
-6. Condylar guidance and incisal guidance
-7. Working and nonworking condyle.
+5. Condylar guidance and incisal guidance
+6. Working and nonworking condyle.
 
 **Brief answers, 2 marks**
 
@@ -5930,7 +5916,7 @@ An architect builds a foam model before cutting stone. The wax rim is the foam m
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions (TPR Reference, GPT8, p388-390)
+### Definitions (TPR Reference, GPT8, p388-390)
 > **Temporomandibular joint:** "1. The articulation between the temporal bone and the mandible. It is a bilateral diarthrodial and bilateral ginglymoid joint. 2. The articulation of the condylar process of the mandible and the intra-articular disc with the mandibular fossa of the squamous portion of the temporal bone; a diarthrodial, sliding hinge (ginglymus) joint. Movement in the upper joint compartment is mostly translational, whereas that in the lower joint compartment is mostly rotational. The joint connects the mandibular condyle to the articular fossa of the temporal bone with the temporomandibular disc interposed (GPT8)." (TPR Reference, p388)
 
 > **Glenoid fossa:** "The concavity in the temporal bone by the zygomatic arch that receives the mandibular condyle (GPT8)." (TPR p388)
@@ -5963,7 +5949,9 @@ An architect builds a foam model before cutting stone. The wax rim is the foam m
 
 > **Translatory movement:** "The motion of a body at any instant when all points within the body are moving at the same velocity and in the same direction (GPT1)." (TPR p403)
 
-> **Protrusion:** "A position of the mandible anterior to CR (GPT8)." **Retrusion:** "Movement towards the posterior (GPT8)." (TPR p406-407)
+> **Protrusion:** "A position of the mandible anterior to CR (GPT8)." (TPR p406)
+
+> **Retrusion:** "Movement towards the posterior (GPT8)." (TPR p407)
 
 > **Condylar guidance (TP2):** "Mandibular guidance generated by the condyle and articular disc traversing the contour of the glenoid fossa" - GPT. (TP2 p129)
 
@@ -6196,9 +6184,8 @@ The jaw joint is a door hinge mounted on a sliding track. For the first small op
 **Short notes, 5 marks**
 
 1. Posselt’s envelope of motion.
-2. Posselt's envelope of motion
-3. Chewing cycle (Murphy)
-4. Parafunctional movements.
+2. Chewing cycle (Murphy)
+3. Parafunctional movements.
 
 **Brief answers, 2 marks**
 
@@ -6210,7 +6197,7 @@ The jaw joint is a door hinge mounted on a sliding track. For the first small op
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Border movement (TPR Reference, GPT8):** "Mandibular movement at the limits dictated by anatomic structures, as viewed in a given plane (GPT8)." *(TPR p413; TP2 p136 gives the same GPT wording)*
 
 > **Envelope of motion (TPR Reference, GPT8):** "The three-dimensional space circumscribed by mandibular border movements within which all unstrained mandibular movements occur (GPT8)." (TPR p389, p416)
@@ -6360,9 +6347,8 @@ Border movements are the fence of a playground: the jaw can run up to it and alw
 2. Arbitrary facebow
 3. Parts of a facebow.
 4. Arbitrary vs kinematic facebow
-5. Parts of a facebow
-6. Indications of facebow
-7. Earpiece vs facia type facebow.
+5. Indications of facebow
+6. Earpiece vs facia type facebow.
 
 **Brief answers, 2 marks**
 
@@ -6374,7 +6360,7 @@ Border movements are the fence of a playground: the jaw can run up to it and alw
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Maxillomandibular relationship (TPR, GPT8):** "Any spatial relationship of the maxillae to the mandible; any one of the infinite relationships of the mandible to the maxillae (GPT8)." (TPR p389, p423)
 
 > **Maxillomandibular relationship record (TPR, GPT8):** "A registration of any positional relationship of the mandible relative to the maxillae (GPT8)." (TPR p389, p423)
@@ -6396,17 +6382,28 @@ Border movements are the fence of a playground: the jaw can run up to it and alw
 > **Orientation jaw relation (TP2, GPT):** "the jaw relation when the mandible is kept in its most posterior position, it can rotate in the sagittal plane around an imaginary transverse axis passing through or near the condyles" - GPT. (TP2 p142)
 
 ### Jaw relation terms (TP2 Reference, p142, GPT wording)
-* **Centric jaw relation:** "The most posterior relation of the mandible to the maxillae at the established vertical dimension."
-* **Eccentric jaw relation:** "Any jaw relation other than centric jaw relation."
-* **Median jaw relation:** "Any jaw relation when the mandible is in the median sagittal plane."
-* **Posterior border jaw relation:** "The most posterior relation of the mandible to the maxillae at any specific vertical relation."
-* **Protrusive jaw relation:** "A jaw relation resulting from a protrusion of the mandible."
-* **Rest jaw relation:** "The habitual postural jaw relation when the patient is resting comfortably in an upright position and the condyles are in an neutral, unrestrained position in the glenoid fossa."
-* **Unstrained jaw relation:** "The relation of the mandible to the skull when a state of balanced tonus exists among all the muscles involved." "Any jaw relation that is attained without undue or unnatural force and which causes no undue distortion of the tissues of the temporomandibular joint."
-* **Jaw relation record:** "A registration of any positional relationship of the mandible in reference to the maxilla. These records may be any of the many vertical, horizontal, orientation relations."
-* **Terminal jaw relation record:** "A record of the relationship of the mandible to the maxilla made at the vertical dimension of occlusion and at the centric relation."
-* **Jaw repositioning:** "The changing of any relative position of the mandible to the maxilla, usually by altering the occlusion of the natural or artificial teeth."
-* TP2 also gives working descriptions: **vertical relation** = amount of separation between maxilla and mandible in the frontal plane; **horizontal relation** = condyles on the thinnest avascular portion of the discs, anterosuperior against the eminences.
+
+> **Centric jaw relation:** "The most posterior relation of the mandible to the maxillae at the established vertical dimension."
+
+> **Eccentric jaw relation:** "Any jaw relation other than centric jaw relation."
+
+> **Median jaw relation:** "Any jaw relation when the mandible is in the median sagittal plane."
+
+> **Posterior border jaw relation:** "The most posterior relation of the mandible to the maxillae at any specific vertical relation."
+
+> **Protrusive jaw relation:** "A jaw relation resulting from a protrusion of the mandible."
+
+> **Rest jaw relation:** "The habitual postural jaw relation when the patient is resting comfortably in an upright position and the condyles are in an neutral, unrestrained position in the glenoid fossa."
+
+> **Unstrained jaw relation:** "The relation of the mandible to the skull when a state of balanced tonus exists among all the muscles involved." "Any jaw relation that is attained without undue or unnatural force and which causes no undue distortion of the tissues of the temporomandibular joint."
+
+> **Jaw relation record:** "A registration of any positional relationship of the mandible in reference to the maxilla. These records may be any of the many vertical, horizontal, orientation relations."
+
+> **Terminal jaw relation record:** "A record of the relationship of the mandible to the maxilla made at the vertical dimension of occlusion and at the centric relation."
+
+> **Jaw repositioning:** "The changing of any relative position of the mandible to the maxilla, usually by altering the occlusion of the natural or artificial teeth."
+
+TP2 also gives working descriptions: **vertical relation** = amount of separation between maxilla and mandible in the frontal plane; **horizontal relation** = condyles on the thinnest avascular portion of the discs, anterosuperior against the eminences.
 
 ### Classification of Jaw Relations & Classification of Facebows
 
@@ -6448,7 +6445,7 @@ In a rotating circle only the centre rotates; every other point translates. The 
 Checked before any jaw relation, including the orientation record: **lip support and labial fullness** (flange wax gives labial fullness, incisal wax gives lip support); **overjet** about 2 mm (flush in Class III, increased in Class II); **cheek support** (rims within the **neutral zone**, else displacement and cheek biting); **level of the occlusal plane** (midpoint of the interarch distance; upper rim up to or 2 mm below the upper lip during speech; lower rim at lower lip and mouth corner; posteriorly two-thirds of the retromolar pad; upper posterior plane 1/4 inch below Stensen's duct); **orientation of the plane** (parallel to the interpupillary line anteriorly and Camper's line posteriorly, checked with a **Fox plane**; ala-tragus line marked on the face with a thread dipped in dental plaster or pumice; rim reduced on a hot plate until the outer arm of the Fox plane is parallel).
 
 ### Biological Significance of Jaw Relations
-> This is a question bank essay. Neither book answers it in one place, so the points are collected from the pages shown.
+This is a question bank essay. Neither book answers it in one place, so the points are collected from the pages shown.
 
 | Relation | Why it matters to the living tissues |
 | :--- | :--- |
@@ -6651,11 +6648,9 @@ Before hanging a picture you note how it tilts relative to the floor. The facebo
 8. Freeway space
 9. Significance of rest position of the mandible
 10. Boos bimeter.
-11. Freeway space
-12. Niswonger's method
-13. Closest speaking space
-14. Pre-extraction records
-15. Effects of decreased vertical dimension.
+11. Closest speaking space
+12. Pre-extraction records
+13. Effects of decreased vertical dimension.
 
 **Brief answers, 2 marks**
 
@@ -6667,7 +6662,7 @@ Before hanging a picture you note how it tilts relative to the floor. The facebo
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Vertical dimension (TPR):** "the length of the face as determined by the amount of separation of the jaws under specified conditions." (TPR p452)
 
 > **Vertical jaw relation (TP2, GPT):** "The length of the face as determined by the amount of separation of the jaws" - GPT. (TP2 p149)
@@ -6810,7 +6805,7 @@ Old dentures in place, facial measurement taken; a guide only, because of ridge 
 | Stretching of facial muscles | Loss of lip fullness; obstruction of the **eustachian tube** opening (soft palate raised by the elevated tongue/mandible); loss of muscle tone; corners of the mouth turned down; thinning of the vermilion borders |
 | Increased volume (cubical space) of the oral cavity | Decreased volume of the oral cavity |
 
-[NOTE] The books differ on **cheek biting**: TPR lists it under **decreased** VD (flabby cheeks); TP2's table lists it under **increased** VD. **Answer: decreased VD**, where the cheeks collapse between the teeth.
+The books differ on **cheek biting**: TPR lists it under **decreased** VD (flabby cheeks); TP2's table lists it under **increased** VD. **Answer: decreased VD**, where the cheeks collapse between the teeth.
 
 ### Final rule (TPR p470)
 There is no single method; all determinations are **tentative until the teeth are arranged**, and the vertical relation is reassessed at **try-in**.
@@ -6936,10 +6931,8 @@ A good door rests slightly ajar and closes with a small push. The jaw at rest al
 5. Methods of retruding the mandible
 6. Functional method of registering centric relation
 7. Interocclusal check records.
-8. Methods of retruding the mandible
-9. Nick and notch method
-10. Interocclusal check record
-11. Functional (chew-in) methods.
+8. Interocclusal check record
+9. Functional (chew-in) methods.
 
 **Brief answers, 2 marks**
 
@@ -6951,7 +6944,7 @@ A good door rests slightly ajar and closes with a small push. The jaw at rest al
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Centric relation (TPR, GPT5):** "The maxillomandibular relationship in which the condyles articulate with the thinnest avascular portion of their respective discs with the complex in the anterior-superior position against the slopes of the articular eminencies. This position is independent of tooth contact. This position is clinically discernible when the mandible is directed superiorly and anteriorly. It is restricted to a purely rotary movement about the transverse horizontal axis (GPT5)." (TPR p389-390, p471)
 
 > **Centric relation (TPR, GPT3):** "The most retruded physiologic relation of the mandible to the maxillae to and from which the individual can make lateral movements. It is a condition that can exist at various degrees of jaw separation. It occurs around the terminal hinge axis (GPT3)." (TPR p471)
@@ -7134,7 +7127,7 @@ Used to **verify CR at try-in or insertion**, and to check occlusion of existing
 | **Patterson** (TPR p484-485; TP2 p165-166) | Wax rims (TP2: **modelling wax**); **trench / trough** along the lower rim filled with **equal parts (1:1) carborundum and plaster** | Functional movements generate **compensating curves** (lateral and anteroposterior) and reduce the height; at the right VD the patient retrudes and the rims are joined with **metal staples** | Retruded position at the end |
 | **Meyer** (TPR p485) | **Soft wax** | Generates the functional pathway and records CR | -- |
 
-[NOTE] TPR and TP2 differ on the Needle-House stylus positions (canine vs premolar) and on which point of the diamond marks CR (most anterior vs posterior-most). **Answer: the most anterior point is CR**, because the upper stylus marks further back on the lower rim as the mandible protrudes.
+TPR and TP2 differ on the Needle-House stylus positions (canine vs premolar) and on which point of the diamond marks CR (most anterior vs posterior-most). **Answer: the most anterior point is CR**, because the upper stylus marks further back on the lower rim as the mandible protrudes.
 
 ### Common considerations (TP2; p164-165)
 Tentative CR and VD are measured first; rims are reduced more than the tentative VD; the exact VDO is reached only when the patient closes on the rims and their attachments; bases must be very stable (a displaced base drives the mandible eccentric); unequal pressure causes error; good neuromuscular coordination needed.
@@ -7271,7 +7264,7 @@ Centric relation is the garage the jaw parks in: the back-most comfortable spot 
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Central bearing tracing device (TPR, GPT8):** "A device that provides a central point of bearing or support between the maxillary and mandibular dental arches. It consists of a contacting point that is attached to one dental arch and a plate attached to the opposing dental arch. The plate provides the surface on which the bearing point rests or moves and on which the tracing of the mandibular movement is recorded. It may be used to distribute occlusal forces evenly during the recording of maxillomandibular relationships and/or for the correction of disharmonious occlusal contacts. First attributed to Alfred Gysi, Swiss prosthodontist, in 1910 (GPT8)." (TPR p390; TP2 p167 same GPT text)
 
 > **Central bearing point (TPR, GPT4):** "The contact point of a central bearing device (GPT4)." (TPR p390; TP2 p167)
@@ -7539,7 +7532,7 @@ A pen on one rim draws on a plate on the other as the jaw slides forward and to 
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Articulator (TPR):** "A mechanical device which represents the temporomandibular joints and the jaw members to which maxillary and mandibular casts may be attached to simulate jaw movements (GPT8)." (TPR Reference, p520)
 
 > **Articulator (TP2):** "A mechanical device which represents the temporomandibular joints and the jaw members to which maxillary and mandibular casts may be attached to simulate jaw movements" - GPT. (TP2 Reference, p173)
@@ -7838,7 +7831,7 @@ A slab or hinge articulator is a door hinge: it only opens and shuts. A mean val
 
 ### Terminology
 
-### Verbatim Definition
+### Definition
 > **Incisal guide table:** "That part of the articulator which maintains the incisal guide angle" - GPT. (TP2 Reference, p180)
 
 **Articulation (procedure):** attaching the maxillary and mandibular casts to the articulator in their recorded jaw relation. The maxillary cast is articulated first, after the orientation relation, with a facebow; the mandibular cast follows, after the vertical and centric relations are recorded (TP2 p186).
@@ -8096,7 +8089,7 @@ Before driving a new car you put every control at its standard position, then se
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Occlusion (TPR):** "The static relationship between the incising or masticating surfaces of the maxillary or mandibular teeth or tooth analogues (GPT8)." (TPR Reference, p567)
 
 > **Occlusion (TP2):** "Any contact between the incising or masticating surfaces of the maxillary and mandibular teeth" - GPT. (TP2 Reference, p201)
@@ -8295,7 +8288,7 @@ Natural teeth are fence posts, each fixed in its own hole: push one and the rest
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Balanced occlusion (TPR):** "The bilateral, simultaneous, anterior and posterior occlusal contact of teeth in centric and eccentric positions (GPT8)." (TPR Reference, p570)
 
 > **Balanced occlusion (TP2):** "The simultaneous contacting of the maxillary and mandibular teeth on the right and left and in the posterior and anterior occlusal areas in centric and eccentric positions, developed to lessen or limit tipping or rotating of the denture bases in relation to the supporting structures" - GPT. (TP2 Reference, p204)
@@ -8408,9 +8401,9 @@ Most are now of historical interest, but present ideas derive from them (TP2 p20
 2. The **angulation of the cusp** is more important than its height.
 3. The compensating curve lets one increase cusp height without changing the form of the teeth.
 
-> **Boucher on the plane:** "the plane of occlusion should be oriented exactly as it was when natural teeth were present" (TP2 p209)
+> **Plane of occlusion (Boucher):** "the plane of occlusion should be oriented exactly as it was when natural teeth were present" (TP2 p209)
 
-> **Boucher on the curve:** "the value of the compensating curve is that it permits alteration of cusp height without changing the form of the manufactured teeth… If the teeth themselves do not have any cusps, the equivalence of a cusp can be produced by a compensating curve." (TP2 p209)
+> **Compensating curve (Boucher):** "the value of the compensating curve is that it permits alteration of cusp height without changing the form of the manufactured teeth… If the teeth themselves do not have any cusps, the equivalence of a cusp can be produced by a compensating curve." (TP2 p209)
 
 ### Lott: Laws Related to Posterior Separation
 1. The greater the condylar path angle, the greater the posterior separation in protrusion.
@@ -8527,11 +8520,9 @@ A stool stands steady if at least three legs touch the floor. Balanced occlusion
 1. Law of balanced occlusion
 2. Hanau’s quint
 3. Compensating curves.
-4. Hanau's quint
-5. Compensating curves
-6. Incisal guidance
-7. Curve of Spee, Wilson and Monson
-8. Pleasure curve.
+4. Incisal guidance
+5. Curve of Spee, Wilson and Monson
+6. Pleasure curve.
 
 **Brief answers, 2 marks**
 
@@ -8543,7 +8534,7 @@ A stool stands steady if at least three legs touch the floor. Balanced occlusion
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Condylar guidance:** "The mechanical form located in the upper posterior region of an articulator that controls movement of its mobile member (GPT8)." (TPR Reference, p573)
 
 > **Condylar guide inclination:** "The angle formed by the inclination of a condylar guide control surface of an articulator and a specified reference plane (GPT8)." (TPR p573-574)
@@ -8783,9 +8774,8 @@ The condylar and incisal guidances push the back teeth apart like two people ope
 2. Monoplane occlusal scheme
 3. Lingualized occlusion.
 4. Monoplane occlusion
-5. Lingualized occlusion
-6. Concepts of nonbalanced occlusion
-7. Philip M. Jones scheme.
+5. Concepts of nonbalanced occlusion
+6. Philip M. Jones scheme.
 
 **Brief answers, 2 marks**
 
@@ -8797,7 +8787,7 @@ The condylar and incisal guidances push the back teeth apart like two people ope
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Monoplane occlusion:** "An occlusal arrangement wherein the posterior teeth have masticatory surfaces that lack any cuspal height (GPT8)." (TPR Reference, p587-588)
 
 > **Lingualized occlusion:** "This form of denture occlusion articulates the maxillary lingual cusps with the mandibular occlusal surfaces in centric working and nonworking mandibular positions. The term is attributed to Earl Pound and was first described by S. Howard Payne, in 1941 (GPT8)." (TPR p590-591)
@@ -9248,7 +9238,7 @@ A frame is chosen to fit both the picture and the wall. The face is the wall: it
 
 ### Definitions & Terminology
 
-### Verbatim Definition
+### Definition
 > **Colour:** "A phenomenon of light or visual perception that enables one to differentiate otherwise identical objects (GPT8)." (TPR Reference, p611)
 
 **Factors for form:** form and contour of the face, dentogenic concept, pre-extraction records (TPR p608). TP2 lists facial form, profile, and dentogenic concept with **dynesthetics** (TP2 p193).
@@ -9301,7 +9291,7 @@ Advocated by **Frush and Fisher (1957)** (TPR p610-611; TP2 p194-196).
   * Enamel is abraded and yellow dentine shows more.
 
 ### Selection of Teeth for a Geriatric Patient
-> This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
+This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
 
 | Feature | Choice |
 | :--- | :--- |
@@ -9478,7 +9468,7 @@ Form is the cut of the suit, chosen for the person's build, age and personality.
 
 ### Terminology
 
-### Terms
+### Terminology
 * **Anatomic teeth (cusp teeth):** simulate the occlusal surface of natural teeth; standard cusp angle about **33 deg** (TPR p621).
 * **Modified anatomic or semi-anatomic teeth:** cusp incline less than 33 deg (TPR p621).
 * **Nonanatomic teeth:** also **cuspless, monoplane, flat or zero degree** teeth; the occlusal surface is essentially flat (TPR p623; TP2 p200).
@@ -9699,7 +9689,7 @@ Cusped teeth are deep-tread tyres: excellent grip, but on a weak road they tear 
 
 ### Definition & Terminology
 
-### Verbatim Definition
+### Definition
 > **Diatoric:** "A channel placed in denture teeth to serve as a mechanical means of retaining the teeth in a chemically dissimilar denture base material (GPT8)" (TPR Reference, p627)
 
 ### Classification of Denture Tooth Materials
@@ -10534,10 +10524,9 @@ Incisor relations in Class I, II and III with the premolar that is omitted, and 
 **Short notes, 5 marks**
 
 1. Neutral zone.
-2. Neutral zone
-3. Muscles that influence mandibular denture stability
-4. Modiolus
-5. Recording the neutral zone.
+2. Muscles that influence mandibular denture stability
+3. Modiolus
+4. Recording the neutral zone.
 
 **Brief answers, 2 marks**
 
@@ -10549,7 +10538,7 @@ Incisor relations in Class I, II and III with the premolar that is omitted, and 
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Neutral zone (GPT8):** "The potential space between the lips and cheeks on one side and the tongue on the other; that area or position where the forces between the tongue and cheeks or lips are equal." (TPR Reference, p704)
 
 TP2 describes it as the zone where the forces of the buccal musculature are compensated by the lingual musculature (TP2 p223).
@@ -10683,7 +10672,7 @@ A tent pole stays upright when both teams pull with equal force. The tongue is o
 
 ### Quick viva points
 
-* **Definition:** space where tongue and cheek or lip forces are equal.
+* **Neutral zone:** space where tongue and cheek or lip forces are equal.
 * **Four indications:** atrophic ridge, long edentulousness, large tongue, abnormal anatomy.
 * **Modiolus:** premolar region.
 * **Mentalis:** pushes the zone lingually in resorbed ridges.
@@ -10724,7 +10713,7 @@ A tent pole stays upright when both teams pull with equal force. The tongue is o
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Waxing up (GPT):** "The contouring of a pattern in wax generally applied to shaping in wax of the contours of a trial denture." (TP2 Reference, p223)
 
 TP2 also defines wax-up as the contouring of a wax pattern, or the wax base of a trial denture, into a desired form (TP2 p224).
@@ -10884,7 +10873,7 @@ Labial view of the waxed trial denture with free gingiva, festooning, stippling,
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Try-in (GPT8):** "The process of placing a trial denture in the patient's mouth for evaluation." (TPR Reference, p715)
 
 It is also referred to as **trial placement** (TPR p715).
@@ -11370,7 +11359,7 @@ Both actors are on stage for the first time. You check that they meet at the rig
 
 ### Definitions
 
-### Formal Verbatim Definitions (TPR Reference, p743)
+### Definitions (TPR Reference, p743)
 > **Denture processing (GPT8):** "(i) The means by which the denture base materials are polymerized to the form of a denture. (ii) The conversion of the wax pattern of a denture or a portion of a denture into resin or other material." (TPR Reference, p743)
 
 > **Waxing (GPT1):** "The contouring of a wax pattern or the wax base of a trial denture into the desired form." (TPR Reference, p743)
@@ -11653,7 +11642,7 @@ Press a shell in wet sand and you can cast its exact shape. The flask is the san
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Packing (GPT8):** "The act of filling a mould." (TPR Reference, p743)
 
 > **Denture packing (GPT8):** "The act of pressing a denture base material into a mould within a refractory flask." (TPR Reference, p743)
@@ -11796,7 +11785,7 @@ TPR describes curing as the process by which the denture base materials are hard
 (TPR p771-784; TP2 p232-236)
 
 ### Porosity in Complete Dentures
-> This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
+This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
 
 | Cause | Source | Prevention |
 | :--- | :--- | :--- |
@@ -11928,7 +11917,7 @@ Row of polymerization stages with the packing stage marked, above a temperature-
 
 ### Definitions
 
-### Formal Verbatim Definitions (TPR Reference, p743)
+### Definitions (TPR Reference, p743)
 > **Remounting, remount procedure (GPT8):** "Any method used to relate restorations to an articulator for analysis and/or to assist in development of a plan for occlusal equilibration or reshaping." (TPR Reference, p743, p793)
 
 > **Selective grinding (GPT):** "The modification of the occlusal forms of teeth by grinding at selected places marked by spots made by articulating paper." (TPR Reference, p743)
@@ -12137,7 +12126,7 @@ Frontal sections of opposing molars showing the areas ground for the three centr
 
 ### Definitions
 
-### Formal Verbatim Definitions (TPR Reference, p743)
+### Definitions (TPR Reference, p743)
 > **Finishing (GPT8):** "The refinement of form prior to polishing." (TPR Reference, p743)
 
 > **Polishing (GPT8):** "The act or process of making a denture or casting smooth and glossy." (TPR Reference, p743)
@@ -12182,7 +12171,7 @@ Hold the denture against the light. **Opaque or dark areas are too thick.** Main
 The sequence should be followed diligently: gross errors at this stage are expensive and time consuming to correct (TPR p812).
 
 ### Abrasives & Polishing Agents
-> This is a question bank short note. The books name these agents in the steps of finishing and polishing (TPR p805-811; TP2 p237); they do not classify them.
+This is a question bank short note. The books name these agents in the steps of finishing and polishing (TPR p805-811; TP2 p237); they do not classify them.
 
 | Order | Agent | Carrier | Use |
 | :--- | :--- | :--- | :--- |
@@ -12284,10 +12273,9 @@ Flowchart of recovery, finishing and polishing with the instrument used at each 
 
 1. Pressure indicating paste
 2. Phonetics in complete denture [Ch 11].
-3. Pressure indicating paste
-4. Inspection of a processed denture
-5. Speech in complete dentures
-6. Frenal relief.
+3. Inspection of a processed denture
+4. Speech in complete dentures
+5. Frenal relief.
 
 **Brief answers, 2 marks**
 
@@ -12509,10 +12497,9 @@ Three PIP patterns with their meaning, and a maxillary labial flange showing a d
 1. Remount cast
 2. Realeff [Ch 9].
 3. Clinical remounting
-4. Remount cast
-5. Disadvantages of intraoral occlusal correction
-6. Occlusal indicator wax
-7. Realeff.
+4. Disadvantages of intraoral occlusal correction
+5. Occlusal indicator wax
+6. Realeff.
 
 **Brief answers, 2 marks**
 
@@ -12524,7 +12511,7 @@ Three PIP patterns with their meaning, and a maxillary labial flange showing a d
 
 ### Definition
 
-### Formal Verbatim Definition
+### Definition
 > **Remount cast (GPT8):** "A cast formed on prosthesis for the purpose of mounting the prosthesis on an articulator." (TPR Reference, p826)
 
 ### Causes of Occlusal Discrepancy
@@ -12712,9 +12699,8 @@ On thick carpet a wobbly table feels level, because the pile hides the short leg
 2. Hygiene of complete denture
 3. Denture cleansers.
 4. Instructions to a new denture wearer
-5. Denture cleansers
-6. Night wear of dentures
-7. Recall schedule.
+5. Night wear of dentures
+6. Recall schedule.
 
 **Brief answers, 2 marks**
 
@@ -12949,7 +12935,7 @@ The aircraft is ready, but the pilot is not. Dentures need training too: where t
 
 ### Definition
 
-### Formal Verbatim Definition
+### Definition
 > **Denture adhesive (GPT8):** "A material used to adhere a denture to the oral mucosa." (TPR Reference, p841)
 
 Adhesives are an important **adjunct** in providing retention. The patient must be educated in their use and understand their limits (TPR p841).
@@ -13720,10 +13706,9 @@ Where the foot hurts tells you where the stone is. The position of a denture ulc
 
 1. Tissue conditioners
 2. Treatment of abused tissues.
-3. Tissue conditioners
-4. Composition and gelation of tissue conditioners
-5. Uses of tissue conditioners
-6. Management of abused tissues in a denture wearer.
+3. Composition and gelation of tissue conditioners
+4. Uses of tissue conditioners
+5. Management of abused tissues in a denture wearer.
 
 **Brief answers, 2 marks**
 
@@ -13936,9 +13921,8 @@ The best cure for a blister is to stop walking. If you must walk, a fresh gel in
 
 1. Resilient liners
 2. Soft liners.
-3. Resilient liners
-4. Requirements of a soft liner
-5. Limitations of permanent soft liners.
+3. Requirements of a soft liner
+4. Limitations of permanent soft liners.
 
 **Brief answers, 2 marks**
 
@@ -14091,7 +14075,7 @@ A sports hall has a sprung floor so that knees do not take each jump. It needs d
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 
 | Term | TPR Reference | TP2 Reference |
 | :--- | :--- | :--- |
@@ -14568,7 +14552,7 @@ Press a lid straight on a jar full of honey and it sits too high, because the ho
 
 ### Definition
 
-### Formal Verbatim Definition
+### Definition
 > **Jig (GPT8):** "A device used to maintain mechanically the correct positional relationship between a piece of work and a tool or between components during assembly or alteration." (TPR Reference, p915)
 
 ### Principle
@@ -14972,7 +14956,7 @@ Upper denture with a midline fracture, perpendicular dovetailed grooves and rein
 
 ### Definition
 
-### Verbatim Definition
+### Definition
 > **Single complete denture:** "A single complete denture is a complete denture that occludes against some or all of the natural teeth, a fixed restoration, or a previously constructed removable partial denture or a complete denture." (TPR Reference, p937)
 
 ### Primary Consideration (TPR p937)
@@ -15443,7 +15427,7 @@ Coronal section of a maxillary rim over a lower molar: compound in the central f
 
 ### Definition
 
-### Verbatim Definition
+### Definition
 > **Combination syndrome:** "The characteristic features that occur when an edentulous maxilla is opposed by natural mandibular anterior teeth, including loss of bone from the anterior portion of the maxillary ridge, overgrowth of the tuberosities, papillary hyperplasia of the hard palate's mucosa, extrusion of the lower anterior teeth and loss of alveolar bone and ridge height beneath the mandibular removable dental prosthesis bases - also called anterior hyperfunction syndrome (GPT8)." (TPR Reference, p955)
 
 **Described by Kelly in 1972** (TPR p955; TP2 p272), in patients who wore a maxillary complete denture opposing a mandibular **distal extension prosthesis**. It is **not seen** when the denture opposes natural mandibular **posterior** teeth (TP2 p272).
@@ -15655,7 +15639,7 @@ When the back legs of a table sink into soft ground, everything slides and press
 
 ### Definitions
 
-### Verbatim Definitions
+### Definitions
 > **Immediate denture:** "Any removable dental prosthesis fabricated for placement immediately following the removal of a natural tooth/teeth (GPT8)." (TPR Reference, p965)
 
 > **Immediate denture:** "A complete or removable partial denture constructed for insertion immediately following the removal of natural teeth" - GPT. (TP2 Reference, p275)
@@ -16227,7 +16211,7 @@ Take the boot off an ankle that has just been sprained and it will not go back o
 * **Periodontally involved** natural teeth that can be removed **without any surgical trauma** (TPR p985).
 * Periodontal disease needing **total extraction** (TP2 p275).
 
-It is an immediate denture used **temporarily** during healing, to preserve the **ridge contour** until the permanent denture can be made (TP2 p275). The verbatim definitions are in the first topic of this chapter.
+It is an immediate denture used **temporarily** during healing, to preserve the **ridge contour** until the permanent denture can be made (TP2 p275). The definitions are in the first topic of this chapter.
 
 ### Advantages
 
@@ -16372,7 +16356,7 @@ The impression copies the old teeth, wax holds their shape, and resin takes the 
 
 ### Likely questions
 
-The textbook's question bank asks indications and steps in fabrication from this chapter; see the next two topics (TPR p3151). The long answers and the short notes and the brief answers are predicted.
+The textbook's question bank asks indications and steps in fabrication from this chapter; see the next two topics (TPR p3151). All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -16395,7 +16379,7 @@ The textbook's question bank asks indications and steps in fabrication from this
 
 ### Core Definitions
 
-### Verbatim Definitions
+### Definitions
 > **Removable prosthodontics:** "The branch of prosthodontics concerned with the replacement of teeth and contiguous structures for edentulous or partially edentulous patients by artificial substitutes that are readily removable from the mouth (GPT8)." (TPR Reference, p999)
 
 > **Removable prosthodontics:** "The replacement of missing teeth and supporting tissues with a prosthesis designed to be removed by the wearer" - GPT. (TP2 Reference, p286)
@@ -16501,7 +16485,7 @@ A treatment denture may also be used after surgery to **protect a surgical site*
 
 > **Centric occlusion:** "It is the maximum intercuspation between the upper and lower teeth." (TP2 Reference, p287)
 
-The latest term for centric occlusion is **intercuspal position (ICP)** or **maximal intercuspal position** (TP2 p287). Centric relation is discussed in the Maxillomandibular Relations topics of Section 1, where the newer definitions are given.
+The latest term for centric occlusion is **intercuspal position (ICP)** or **maximal intercuspal position** (TP2 p287). Centric relation is discussed in the Maxillomandibular Relations topics of complete dentures, where the newer definitions are given.
 
 ### Common Errors in Use of Terms
 
@@ -16592,7 +16576,7 @@ Tree of removable partial dentures (acrylic: with or without wrought wire clasps
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3151; not a past university paper). The long answers and the short notes and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3151; not a past university paper). All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -16793,7 +16777,7 @@ Two-column chart of extraoral and intraoral indications, with an Ante's law sket
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3151; not a past university paper). The long answers and the short notes and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3151; not a past university paper). All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -16993,7 +16977,7 @@ Flowchart of the 15 steps in TPR, with clinical and laboratory steps in differen
 
 ### Likely questions
 
-The textbook's question bank asks "Write the components of removable partial dentures" as the opening part of its essays on Chapter 21 (TPR p3152). This topic is that opening; the detail of each part is in the Component Parts topics. The long answers and the short notes and the brief answers are predicted.
+The textbook's question bank asks "Write the components of removable partial dentures" as the opening part of its essays on Chapter 21 (TPR p3152). This topic is that opening; the detail of each part is in the Component Parts topics. All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -17015,7 +16999,7 @@ The textbook's question bank asks "Write the components of removable partial den
 
 ### Definitions
 
-### Verbatim Definitions *(all GPT, TP2 Reference, p310-311)*
+### Definitions (TP2 Reference, p310-311)
 > **Major connector:** "A part of a removable partial denture which connects the components on one side of the arch to the components on the opposite side of the arch."
 
 > **Minor connector:** "The connecting link between the major connector or base of a removable partial denture and other units of the prosthesis, such as clasps, indirect retainers and occlusal rests."
@@ -17027,6 +17011,8 @@ The textbook's question bank asks "Write the components of removable partial den
 > **Attachment:** "A mechanical device for the fixation, retention and stabilization of a dental prosthesis."
 
 > **Indirect retainer:** "A part of a removable partial denture which assists the direct retainers in preventing displacement of distal extension denture bases by functioning through lever action on the opposite side of the fulcrum line."
+
+All six come from the GPT.
 
 ### Classification of the Parts
 
@@ -17162,7 +17148,7 @@ The frame joins both sides (major connector), small stitched links hold the stra
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3151; not a past university paper). The long answers and the short notes and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3151; not a past university paper). All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -17261,7 +17247,7 @@ Disrupted occlusion makes the mandible take a new path to **avoid deflective occ
 * The edentulous areas end up with **different heights** and **different capacities to support loads**, so denture components are difficult to place.
 
 ### Combination Syndrome (TPR p1043)
-Specific destructive changes in patients with a **maxillary complete denture** and a **mandibular distal extension partial denture**, identified by **Kelly in 1972**. It is described fully in the Section 1 topic on combination syndrome (Chapter 16).
+Specific destructive changes in patients with a **maxillary complete denture** and a **mandibular distal extension partial denture**, identified by **Kelly in 1972**. It is described fully in the complete denture topic on combination syndrome (Chapter 16).
 
 ### The Chain After One Missing Posterior Tooth
 
@@ -17507,7 +17493,7 @@ Four upper molars at increasing levels below the occlusal plane, labelled Class 
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3151; not a past university paper). The brief answers are predicted.
+**From the textbook's question bank** (TPR p3151; not a past university paper). **How to answer the essay:** need (5 points), requirements (4 points), Kennedy with four diagrams, Applegate's rules, merits and demerits, then name the other systems from the table of all systems. The brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -17526,10 +17512,6 @@ Four upper molars at increasing levels below the occlusal plane, labelled Class 
 3. Which class has no modification?
 4. Two requirements of a classification
 5. Which Kennedy class is fully tooth supported?
-
-### Definitions
-
-**How to answer the essay:** need (5 points), requirements (4 points), Kennedy with four diagrams, Applegate's rules, merits and demerits, then name the other systems from the table in section 7.
 
 ### Need for Classification (Its Importance)
 
@@ -18370,7 +18352,7 @@ Height is measured at the **least vertical height of the mandible** on a **panor
 | **III** | **11-15 mm** | **Minimum** influence | **Type C** | Class I, II or III |
 | **IV** | **10 mm** | **No** resistance | **Type D** | Class I, II or III |
 
-**Reading the end values (extra):** Class I is 21 mm **or more** and Class IV is 10 mm **or less**; the text prints only the number. The complete edentulism index is in the Section 1 topic on the Prosthodontic Diagnostic Index (Chapter 2).
+**Reading the end values (extra):** Class I is 21 mm **or more** and Class IV is 10 mm **or less**; the text prints only the number. The complete edentulism index is in the complete denture topic on the Prosthodontic Diagnostic Index (Chapter 2).
 
 ### Common Errors
 
@@ -18459,7 +18441,7 @@ One map shows where the path is broken; a grade tells you how hard the climb is.
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3152-3153; not a past university paper). The brief answers are predicted.
+**From the textbook's question bank** (TPR p3152-3153; not a past university paper). **How to answer the essays:** use this topic for the definition, requirements and design, then the next two topics for the types. If the question asks for the components of an RPD, list them first: major connector, minor connector, rest, direct retainer, indirect retainer, denture base and artificial teeth. The brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -18480,8 +18462,6 @@ One map shows where the path is broken; a grade tells you how hard the climb is.
 5. Blatterfein's five steps.
 
 ### Definitions
-
-**How to answer the essays:** use this topic for the definition, requirements and design, then the next two topics for the types. If the question asks for the components of an RPD, list them first: major connector, minor connector, rest, direct retainer, indirect retainer, denture base and artificial teeth.
 
 > **Major connector:** "The part of a partial removable dental prosthesis that joins the components on one side of the arch to those on the opposite side" (GPT8). (TPR Reference, p1125)
 
@@ -19909,7 +19889,7 @@ Canine rests: lingual view with the inverted V, proximal section with labial and
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3152-3154; not a past university paper). The brief answers are predicted.
+**From the textbook's question bank** (TPR p3152-3154; not a past university paper). **How to answer the essays:** this topic gives the definitions, classification and parts. The next three topics give the requirements, the clasp types and the clasp for each undercut. The brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -19933,8 +19913,6 @@ Canine rests: lingual view with the inverted V, proximal section with labial and
 5. Functions of the reciprocal arm.
 
 ### Definitions
-
-**How to answer the essays:** this topic gives the definitions, classification and parts. The next three topics give the requirements, the clasp types and the clasp for each undercut.
 
 > **Direct retainer:** "That component of a partial removable dental prosthesis used to retain and prevent dislodgment, consisting of a clasp assembly or precision attachment" (GPT8). (TPR Reference, p1204)
 
@@ -21996,7 +21974,7 @@ A normal picture is glued to the wall, a facing is a poster on a steel plate, a 
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3154-3155; not a past university paper). The brief answers are predicted.
+**From the textbook's question bank** (TPR p3154-3155; not a past university paper). **How to answer the essay:** use this topic for the history and examination, the next topic for the impressions and casts, and the third for the derived diagnosis and the plan. The brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -22018,8 +21996,6 @@ A normal picture is glued to the wall, a facing is a poster on a steel plate, a 
 5. Signs of trauma from occlusion.
 
 ### Overview
-
-**How to answer the essay:** use this topic for the history and examination, the next topic for the impressions and casts, and the third for the derived diagnosis and the plan.
 
 ### Diagnosis has two parts (TP2 p313, p315)
 
@@ -22303,7 +22279,7 @@ A builder checks the old pillars, the soil and the pipes before adding a floor. 
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3154-3155; not a past university paper): this topic is part of the long essay "Discuss diagnosis and treatment planning for cast removable partial dentures". The long answers and the short notes and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3154-3155; not a past university paper): this topic is part of the long essay "Discuss diagnosis and treatment planning for cast removable partial dentures". All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -22594,7 +22570,7 @@ A footprint is accurate only for a short time. Fill it with plaster at once and 
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3154-3155; not a past university paper). The brief answers are predicted.
+**From the textbook's question bank** (TPR p3154-3155; not a past university paper). **How to answer the essay:** four headings: history and examination, diagnostic casts, derived and differential diagnosis, six phases. The brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -22614,10 +22590,6 @@ A footprint is accurate only for a short time. Fill it with plaster at once and 
 3. In which jaw position is the denture made when natural centric stops are missing?
 4. Limit of tilting the cast
 5. Two advantages of a treatment plan.
-
-### Definitions
-
-**How to answer the essay:** four headings: history and examination, diagnostic casts, derived and differential diagnosis, six phases.
 
 ### Derived Diagnosis from the Diagnostic Cast
 
@@ -24667,7 +24639,7 @@ Ridge forms in section (well formed, flat, spiny, flabby); straight versus curve
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3156-3157; not a past university paper).
+**From the textbook's question bank** (TPR p3156-3157; not a past university paper). The definition of **direct retainer**, the clasp assembly and the types of clasp are in the **Direct Retainers** topics (Chapter 21). This topic adds how the clasp is used to control stress. The brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -24688,10 +24660,6 @@ Ridge forms in section (well formed, flat, spiny, flabby); straight versus curve
 5. Disadvantage of a mesial rest.
 
 ### Definitions
-
-The definition of **direct retainer**, the clasp assembly and the types of clasp are in the **Direct Retainers** topics (Chapter 21). This topic adds how the clasp is used to control stress.
-
-**Predicted** (no past university papers available):
 
 > **Adhesion:** "The physical attraction of unlike molecules for one another" (GPT). (TP2 Reference, p406)
 
@@ -25166,7 +25134,7 @@ A flat sheet of paper droops. Fold its sides down and it holds a pen. A palatal 
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3156-3157; not a past university paper).
+**From the textbook's question bank** (TPR p3156-3157; not a past university paper). The indications for RPD are in the topic **Removable Partial Dentures II: Indications & Contraindications** (Chapter 18). The brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -25187,10 +25155,6 @@ A flat sheet of paper droops. Fold its sides down and it holds a pen. A palatal 
 5. Broad stress distribution.
 
 ### Definitions
-
-For essay (b), the indications are in the topic **Removable Partial Dentures II: Indications & Contraindications** (Chapter 18).
-
-**Predicted** (no past university papers available):
 
 > **Stress breaker:** "A device which relieves the abutment teeth of all or part of the occlusal forces" (GPT). (TP2 Reference, p413)
 
@@ -26623,7 +26587,7 @@ A ball settles at the lowest point of a saucer and does not roll off. The rest s
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3157; not a past university paper).
+**From the textbook's question bank** (TPR p3157; not a past university paper). The forms and choice of canine rests are in the topic **Rests & Rest Seats II** (Chapter 21). The brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -26643,12 +26607,6 @@ A ball settles at the lowest point of a saucer and does not roll off. The rest s
 3. Ideal crown for an abutment
 4. Metal between rest and inlay margin
 5. Why resurvey after veneering?
-
-### Definitions
-
-The forms and choice of canine rests are in **Rests & Rest Seats II** (Chapter 21).
-
-**Predicted** (no past university papers available):
 
 ### Cingulum (Lingual) Rest Seat
 
@@ -27917,7 +27875,7 @@ Altered cast in four steps: two cuts, grooves, framework seated without contact,
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3158; not a past university paper): Chapter 27 has five short notes. They are answered in topics V and VI of this chapter. None is set on this topic. The long answers and the short notes and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3158; not a past university paper): Chapter 27 has five short notes. They are answered in topics V and VI of this chapter. None is set on this topic. All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -28948,7 +28906,7 @@ Functional pathway in a high wax rim, and paste between a low rim and the opposi
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3158; not a past university paper). The long answers and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3158; not a past university paper). Definitions of the denture base and the full account of each type of base and tooth are in the component parts topics, Chapter 21. This topic covers **selection**, with the extra points of TP2 Chapter 21. The long answers and the brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -28968,10 +28926,6 @@ Functional pathway in a high wax rim, and paste between a low rim and the opposi
 3. Factors in shade selection
 4. Advantage of gold occlusals
 5. How is posterior tooth size chosen?
-
-### Definitions
-
-Definitions of the denture base and the full account of each type of base and tooth are in the component parts topics, Chapter 21. This topic covers **selection**, with the extra points of TP2 Chapter 21.
 
 ### Ideal Requirements of a Denture Base
 
@@ -29387,7 +29341,7 @@ The natural teeth are the old team and they set the game. The artificial teeth l
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3159; not a past university paper): Chapter 28 has two short notes, "Postinsertion problems in cast RPDs" and "Adjusting clasps in RPD". They are answered in topics III and II of this chapter. The long answers and the short notes and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3159; not a past university paper): Chapter 28 has two short notes, "Postinsertion problems in cast RPDs" and "Adjusting clasps in RPD". They are answered in topics III and II of this chapter. Neither book gives a formal definition of insertion in this chapter. For the complete denture version, see the Chapter 13 topics. All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -29406,10 +29360,6 @@ The natural teeth are the old team and they set the game. The artificial teeth l
 3. Common areas of interference
 4. Where is the flange deliberately thin?
 5. Shape of frenal relief.
-
-### Definitions
-
-Neither book gives a formal definition of insertion in this chapter. For the complete denture version, see the Chapter 13 topics.
 
 ### Objectives of the Appointment
 
@@ -30037,7 +29987,7 @@ Direction and point of force for removing cast circumferential, wrought wire and
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3159; not a past university paper): Chapter 29 has two short notes, "Rebasing of removal partial denture" and "Repair of RPD" (printed so). They are answered in topics II and III of this chapter. The long answers and the short notes and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3159; not a past university paper): Chapter 29 has two short notes, "Rebasing of removal partial denture" and "Repair of RPD" (printed so). They are answered in topics II and III of this chapter. All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -31056,7 +31006,7 @@ Mandibular lingual plate receiving replacement teeth in stages on soldered reten
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3159-3160): Chapter 30 has twelve short notes. None is set on this topic. The long answers and the short notes and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3159-3160): Chapter 30 has twelve short notes. None is set on this topic. All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -31244,7 +31194,7 @@ You rest a wound under a soft dressing before you wear tight shoes again. The co
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3159-3160): Chapter 30 has twelve short notes. None is set on this topic. The long answers and the short notes and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3159-3160): Chapter 30 has twelve short notes. None is set on this topic. All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -31627,7 +31577,7 @@ Loose books stand if they are held from both sides. The plate is one bookend and
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3159; not a past university paper). The long answers and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3159; not a past university paper). The I-bar as one of the bar clasps is in the Chapter 21 topic on combination and bar clasps. The long answers and the brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -31651,9 +31601,9 @@ Loose books stand if they are held from both sides. The plate is one bookend and
 
 ### Definitions
 
-Neither book quotes a glossary definition. **TP2's description** (p469): "I-bar is a modified direct retainer designed to minimize tooth contact. Dentures using I-bar retainers are called I-bar removable partial dentures."
+Neither book quotes a glossary definition. The description of TP2:
 
-The I-bar as one of the bar clasps is in the Chapter 21 topic on combination and bar clasps.
+> **I-bar:** "I-bar is a modified direct retainer designed to minimize tooth contact. Dentures using I-bar retainers are called I-bar removable partial dentures." (TP2 p469)
 
 ### Concept
 
@@ -31969,7 +31919,7 @@ Buccal views of RPI and RPA assemblies on a premolar, with the three proximal pl
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3159-3160): Chapter 30 has twelve short notes. None is set on this topic. The long answers and the short notes and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3159-3160): Chapter 30 has twelve short notes. None is set on this topic. All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -32503,20 +32453,20 @@ Spoon and Every dentures walk on the path and leave the grass, the gingiva, alon
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3160 and p3162; not a past university paper). The long answers and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3160 and p3162; not a past university paper). The brief answers are predicted.
 
 **Long answers, 15 marks**
 
-1. Define fixed partial denture. Discuss its indications, contraindications, advantages and disadvantages.
+1. Define fixed partial denture. Enumerate the indications and contraindications for its use and give an account of the factors affecting the selection of abutment teeth. This topic answers the first two parts. Abutment selection belongs to Chapter 33.
+2. Define fixed partial denture. Discuss its indications, contraindications, advantages and disadvantages.
 
 **Short notes, 5 marks**
 
 1. Contraindication for FPDs
 2. Indications for FPDs.
-3. **Essay, listed under Chapter 33:** Define fixed partial denture. Enumerate the indications and contraindications for its use and give an account of the factors affecting the selection of abutment teeth. This topic answers the first two parts. Abutment selection belongs to Chapter 33.
-4. Crown
-5. Laminate veneer
-6. Inlay and onlay.
+3. Crown
+4. Laminate veneer
+5. Inlay and onlay.
 
 **Brief answers, 2 marks**
 
@@ -32526,7 +32476,7 @@ Spoon and Every dentures walk on the path and leave the grass, the gingiva, alon
 4. Radicular retained restoration
 5. Why is an FPD avoided in a very young patient?
 
-### Verbatim Definitions
+### Definitions
 
 > **Fixed prosthodontics:** "The branch of prosthodontics concerned with the replacement and/or restoration of teeth by artificial substitutes that are not readily removed from the mouth (GPT8)." (TPR Reference, p1704)
 
@@ -32728,18 +32678,18 @@ Three-unit fixed partial denture in side view with abutment, retainer, pontic, c
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3160-3161; not a past university paper). The long answers and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3160-3161; not a past university paper). The brief answers are predicted.
 
 **Long answers, 15 marks**
 
-1. Classify fixed partial dentures and describe each type with examples.
+1. Describe the method of classifying fixed bridge. Explain the various design of pontics and their indications in bridges. (Pontics are in the Chapter 32 topics.)
+2. Name various types of bridges. Diagrammatically name the parts of bridge. Classify retainers. Discuss in detail about radicular retainers. (The first part is answered here.)
+3. Classify fixed partial dentures and describe each type with examples.
 
 **Short notes, 5 marks**
 
 1. Classifications of FPDs
 2. Tensofrictional resistance.
-3. **Essay, Chapter 32 list:** Describe the method of classifying fixed bridge. Explain the various design of pontics and their indications in bridges. (Pontics are in the Chapter 32 topics.)
-4. **Essay, Chapter 32 list:** Name various types of bridges. Diagrammatically name the parts of bridge. Classify retainers. Discuss in detail about radicular retainers. (The first part is answered here.)
 
 **Brief answers, 2 marks**
 
@@ -32878,7 +32828,8 @@ Criteria 2 and 3 are described in the topics on designs, criterion 4 in the topi
 
 TPR names the term only in its question bank. The matching text is its "frictional resistance" (p1727). TP2 calls it **tensofriction**, one of the major sources of retention in an FPD (p587).
 
-* **Retention** (TP2 p587): "the ability of the preparation to prevent displacement of the restoration in a direction opposite to the path of insertion."
+> **Retention:** "the ability of the preparation to prevent displacement of the restoration in a direction opposite to the path of insertion." (TP2 p587)
+
 * **Primary retention:** **sleeve** retention from opposing vertical walls, and **wedge** retention in intracoronal restorations.
 * **Secondary retention:** pins, boxes and grooves.
 * **Taper:** retention is **inversely proportional** to taper. A convergence of **4 to 10 degrees** is sufficient (TP2 p587).
@@ -32973,19 +32924,19 @@ Flowchart of the TP2 system: Class (I-III), Division (I-III), Sub-division (I-V)
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3160-3161; not a past university paper). The long answers and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3160-3161; not a past university paper). The brief answers are predicted.
 
 **Long answers, 15 marks**
 
-1. Classify fixed partial dentures by type of connector. Compare fixed-fixed and fixed-movable designs.
+1. Name various types of bridges.
+2. Classify fixed partial dentures by type of connector. Compare fixed-fixed and fixed-movable designs.
 
 **Short notes, 5 marks**
 
 1. Spring cantilever bridges.
-2. **Essay, Chapter 32 list:** Name various types of bridges.
-3. Cantilever FPD
-4. Fixed-movable FPD
-5. Fixed-fixed FPD.
+2. Cantilever FPD
+3. Fixed-movable FPD
+4. Fixed-fixed FPD.
 
 **Brief answers, 2 marks**
 
@@ -32997,13 +32948,14 @@ Flowchart of the TP2 system: Class (I-III), Division (I-III), Sub-division (I-V)
 
 ### Conventional FPD
 
-* **Definition:** abutments are **adjacent** to the space and the pontic is supported on **both sides** (TPR p1715).
+> **Conventional FPD:** "Abutment is located **adjacent** to the edentulous space and pontic is supported on **both sides**." (TPR p1715)
+
 * The **majority** of FPDs are of this design (TPR p1715; TP2 p623).
 * The design may change with the condition of the abutments, but the abutments on **either side must be able to support** the denture (TP2 p623).
 
 ### Cantilever FPD
 
-**Definition:** the abutment is adjacent to the space, but the pontic is supported on **one side only** (TPR p1715).
+> **Cantilever FPD:** "Abutment is located adjacent to edentulous space but pontic is supported on **one side only**." (TPR p1715)
 
 * **Use:** when support can be obtained from one side only (TP2 p623).
 * The abutment must be strong enough to resist the **added torsional forces**. Support may be taken from **more than one tooth on the same side** (TP2 p623).
@@ -33018,7 +32970,9 @@ Selection of cantilever cases is discussed in Chapter 33.
 
 ### Spring Cantilever FPD
 
-**Definition:** the abutment is **not adjacent** to the space, and the pontic is supported from one side only (TPR p1715). A posterior abutment replaces an **anterior** tooth, and a **bar (loop connector)** joins the two.
+> **Spring cantilever FPD:** "Abutment is **not located adjacent** to edentulous space and pontic receives support from one side only." (TPR p1715)
+
+A posterior abutment replaces an **anterior** tooth, and a **bar (loop connector)** joins the two.
 
 ### The two descriptions side by side
 
@@ -33052,7 +33006,9 @@ The bar is **closely adapted** to the palatal soft tissue and runs over it, so t
 
 ### Fixed-Fixed FPD
 
-**Definition:** the connectors on **both sides** of the pontic are **rigid**, with no movement (TPR p1716). It is the most commonly used design (TP2 p624).
+> **Fixed-fixed FPD:** "Connectors on **both sides** of the pontic are **rigid** with no scope for any movement." (TPR p1716)
+
+It is the most commonly used design (TP2 p624).
 
 | Advantages (TP2 p624) | Disadvantages (TP2 p624) |
 | :--- | :--- |
@@ -33331,20 +33287,20 @@ Andrews bridge: two cemented retainers joined by a bar, removable teeth with fla
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3160-3161; not a past university paper). The long answers and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3160-3161; not a past university paper). The brief answers are predicted.
 
 **Long answers, 15 marks**
 
-1. Classify fixed partial dentures by material and discuss the advantages and disadvantages of each.
+1. Name various types of bridges.
+2. Classify fixed partial dentures by material and discuss the advantages and disadvantages of each.
 
 **Short notes, 5 marks**
 
 1. Classifications of FPDs (the material group is given here).
-2. **Essay, Chapter 32 list:** Name various types of bridges.
-3. Metal-ceramic FPD
-4. All-ceramic FPD
-5. Resin facings
-6. Fibre-reinforced composite bridge.
+2. Metal-ceramic FPD
+3. All-ceramic FPD
+4. Resin facings
+5. Fibre-reinforced composite bridge.
 
 **Brief answers, 2 marks**
 
@@ -33555,7 +33511,7 @@ Steel never breaks but looks plain. China looks lovely but chips. Enamelled stee
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3160; not a past university paper): only "Classifications of FPDs" touches this topic; the duration group is given here. The long answers and the short notes and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3160; not a past university paper): only "Classifications of FPDs" touches this topic; the duration group is given here. All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -33733,7 +33689,13 @@ One person is pushed over easily. A row with linked arms holds. A circle with li
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3161; not a past university paper).
+**From the textbook's question bank** (TPR p3161; not a past university paper). For an essay on all component parts, add the topics on pontics and connectors to this one. The brief answers are predicted.
+
+**Long answers, 15 marks**
+
+1. Describe the component parts of FPD.
+2. Discuss the component parts of FPD. Describe in detail retainers and their selection.
+3. Name various types of bridges. Diagrammatically name the parts of bridge. Classify retainers. Discuss in detail about radicular retainers.
 
 **Short notes, 5 marks**
 
@@ -33750,14 +33712,6 @@ One person is pushed over easily. A row with linked arms holds. A circle with li
 3. Name five partial veneer retainers
 4. Which retainer needs the most tooth reduction?
 5. Why are acrylic retainers not definitive?
-
-### Definitions
-
-* **Essays:** Describe the component parts of FPD. Discuss the component parts of FPD. Describe in detail retainers and their selection. Name various types of bridges. Diagrammatically name the parts of bridge. Classify retainers. Discuss in detail about radicular retainers.
-
-For an essay on all component parts, use sections 2 to 7 here with the topics on pontics and connectors.
-
-**Predicted** (no past university papers available):
 
 ### Definitions
 
@@ -33799,11 +33753,13 @@ For an essay on all component parts, use sections 2 to 7 here with the topics on
 * They grip the **outside** of the prepared crown. Parallel walls and cement give **frictional resistance** (TPR p1727).
 * **Full veneer** type: most retentive; needs more reduction. **Partial veneer** type: conserves tooth and the facial surface, but is less retentive.
 * They may be all metal, metal-ceramic, all ceramic, or acrylic (temporary).
-* Selection follows section 7.
+* How to choose one: see "Selection of Retainers".
 
 ### Radicular Retainers
 
-**Definition:** they obtain retention from **within the root** of the abutment (TPR p1737). They are **posts** with a **core**, used in **endodontically treated** teeth. This section is an overview for the essay question; the full account belongs to Chapter 45.
+> **Radicular retainers:** "Obtain retention from **within the root** of the abutment." (TPR p1737)
+
+They are **posts** with a **core**, used in **endodontically treated** teeth. This section is an overview for the essay question; the full account belongs to Chapter 45.
 
 **Purpose** (TPR p2622): the basic purpose of a post is to **retain a core**.
 
@@ -33980,6 +33936,11 @@ Extracoronal, intracoronal and radicular retainers in section, and choice of ret
 
 **From the textbook's question bank** (TPR p3161-3162; not a past university paper). The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. Define pontic. Explain various types of pontic used in FPD.
+2. Describe the method of classifying fixed bridge. Explain the various design of pontics and their indications in bridges.
+
 **Short notes, 5 marks**
 
 1. Hygienic pontic
@@ -33998,10 +33959,6 @@ Extracoronal, intracoronal and radicular retainers in section, and choice of ret
 3. T-shaped contact
 4. Minimum thickness of a sanitary pontic
 5. Pontic for a knife-edged ridge.
-
-### Definitions
-
-* **Essays:** Define pontic. Explain various types of pontic used in FPD. Describe the method of classifying fixed bridge. Explain the various design of pontics and their indications in bridges.
 
 ### Definition & Ideal Requirements
 
@@ -34252,11 +34209,12 @@ A wide flat seat on the grass kills it and cannot be swept under. One thin leg h
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3161-3162; not a past university paper). The long answers and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3161-3162; not a past university paper). The brief answers are predicted.
 
 **Long answers, 15 marks**
 
-1. Classify pontics by material. Give the indications, advantages and disadvantages of each.
+1. Define pontic. Explain various types of pontic used in FPD. (The material and fabrication groups are answered here.)
+2. Classify pontics by material. Give the indications, advantages and disadvantages of each.
 
 **Short notes, 5 marks**
 
@@ -34272,10 +34230,6 @@ A wide flat seat on the grass kills it and cannot be swept under. One thin leg h
 3. Pontips
 4. Why is a gold backing used?
 5. Pontic for a bruxer.
-
-### Definitions
-
-* **Essays:** Define pontic. Explain various types of pontic used in FPD. (The material and fabrication groups are answered here.)
 
 ### All Metal Pontic
 
@@ -34481,11 +34435,12 @@ Steel for daily rough use, bone china for guests, coated steel for both. The pap
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3161-3162; not a past university paper). The long answers and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3161-3162; not a past university paper). The brief answers are predicted.
 
 **Long answers, 15 marks**
 
-1. Discuss the factors that influence pontic design and the design of each pontic surface.
+1. Classify bridge pontics. Give the biomechanical requirements in design and fabrication of pontic. (The classification is in the topic on mucosal contact.)
+2. Discuss the factors that influence pontic design and the design of each pontic surface.
 
 **Short notes, 5 marks**
 
@@ -34502,10 +34457,6 @@ Steel for daily rough use, bone china for guests, coated steel for both. The pap
 3. Pink gingival porcelain
 4. Embrasure size
 5. Best material for the gingival surface.
-
-### Definitions
-
-* **Essay:** Classify bridge pontics. Give the biomechanical requirements in design and fabrication of pontic. (The classification is in the topic on mucosal contact.)
 
 ### Biomechanical Requirements at a Glance
 
@@ -34561,7 +34512,7 @@ In a heavily resorbed ridge, **large open gingival embrasures** between pontics 
 
 ### Factor 3: Occlusal Load (TP2)
 
-> **Stein:** "the basic requirement of a pontic is that it should be able to restore proper function". (TP2 Reference, p527)
+> **Pontic (Stein):** "the basic requirement of a pontic is that it should be able to restore proper function". (TP2 Reference, p527)
 
 * The load decides the **material** and the **design**.
 * The most critical consideration is the relation of the **pontic cusps to the opposing teeth**.
@@ -34711,11 +34662,12 @@ If only the width is lost, widen it. If it has sunk, raise it. If both, rebuild.
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3161; not a past university paper). The long answers and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3161; not a past university paper). The brief answers are predicted.
 
 **Long answers, 15 marks**
 
-1. Define and classify connectors. Describe nonrigid connectors and their indications.
+1. Describe the component parts of FPD.
+2. Define and classify connectors. Describe nonrigid connectors and their indications.
 
 **Short notes, 5 marks**
 
@@ -34735,10 +34687,6 @@ If only the width is lost, widen it. If it has sunk, raise it. If both, rebuild.
 3. Shape of an ideal connector
 4. Connector for a tilted abutment
 5. Which segment is cemented first in a split pontic?
-
-### Definitions
-
-* **Essay:** Describe the component parts of FPD.
 
 ### Definition & Classification
 
@@ -35432,7 +35380,7 @@ Anterior jig in section with 1 mm posterior clearance, the three interocclusal r
 
 ### Likely questions
 
-The question bank has no separate question on this part. It supports the essay on indications and contraindications of an FPD (TPR p3162). The long answers and the short notes and the brief answers are predicted.
+The question bank has no separate question on this part. It supports the essay on indications and contraindications of an FPD (TPR p3162). All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -35678,7 +35626,13 @@ Decision tree for an edentulous space (RPD, conventional, resin-bonded, implant,
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3162-3163; not a past university paper).
+**From the textbook's question bank** (TPR p3162-3163; not a past university paper). The definition, indications and contraindications of an FPD are in the Chapter 31 topic (TPR p1704, p1710-1712). The brief answers are predicted.
+
+**Long answers, 15 marks**
+
+1. Define abutment. Discuss selection of an abutment teeth for fixed partial denture.
+2. What are the requirements of ideal abutment for fixed partial denture.
+3. Define fixed partial denture. Enumerate the indications and contraindications for its use and give an account of the factors affecting the selection of abutment teeth.
 
 **Short notes, 5 marks**
 
@@ -35697,14 +35651,6 @@ Decision tree for an edentulous space (RPD, conventional, resin-bonded, implant,
 3. Why not a pulp-capped tooth?
 4. Best root form
 5. Tylman's statement.
-
-### Definitions
-
-* **Essays:** Define abutment. Discuss selection of an abutment teeth for fixed partial denture. What are the requirements of ideal abutment for fixed partial denture. Define fixed partial denture. Enumerate the indications and contraindications for its use and give an account of the factors affecting the selection of abutment teeth.
-
-The definition, indications and contraindications of an FPD are in the Chapter 31 topic (TPR p1704, p1710-1712).
-
-**Predicted** (no past university papers available):
 
 ### Definitions
 
@@ -35789,7 +35735,9 @@ The four groups are only a memory aid (extra); the book gives one list.
 
 ### Crown-Root Ratio
 
-**Meaning** (TPR p1842): length of tooth **occlusal to the alveolar crest**, compared with the length of root **embedded in bone**. It is **not** the clinical or anatomic crown (TP2 p543). So bone loss makes the "crown" longer.
+> **Crown-root ratio:** "This ratio is the measure of the length of tooth **occlusal to the alveolar crest** of the bone, to the length of the root **embedded in the bone**." (TPR p1842)
+
+It is **not** the clinical or anatomic crown (TP2 p543). So bone loss makes the "crown" longer.
 
 | Ratio | Verdict |
 | :--- | :--- |
@@ -36024,7 +35972,7 @@ Forces depend on the **opposing dentition**, the patient's **muscular activity**
 
 ### Double Abutments (question-bank short note)
 
-**Meaning** (TPR p1862): use of **two adjacent teeth** at one or both ends of the FPD.
+> **Double abutments:** "This refers to the use of **two adjacent teeth** at one or both ends of the FPD as abutments." (TPR p1862)
 
 * **Primary abutment:** next to the edentulous space.
 * **Secondary abutment:** the tooth beside it.
@@ -36390,8 +36338,8 @@ Any tooth next to an unrestored space can tilt.
 | **1. Orthodontic uprighting** | **Treatment of choice** (TPR p1852). Better position for preparation and for occlusal force; **removes the mesial bony defect**. Then a conventional FPD |
 | **2. Proximal stripping** (mesial reduction of the third molar) | **Slight** encroachment. Recontour the mesial surface of the third molar. The second molar is over-tapered, so add **facial and lingual grooves** (TPR p1851) |
 | **3. Proximal half crown** (modified partial veneer) | Retainer on the tilted abutment; the **distal surface is not covered** *(extra explanation)* |
-| **4. Telescopic crown** | Section 5 |
-| **5. Nonrigid connector** | Section 6 |
+| **4. Telescopic crown** | See "Telescopic Crown" |
+| **5. Nonrigid connector** | See "Nonrigid Connector for a Tilted Molar" |
 
 Methods 3 to 5 are used if orthodontics cannot be done and the long axes converge by **not more than 25-30 degrees** (TPR p1853).
 
@@ -36405,7 +36353,9 @@ The preparation is in Chapter 35.
 
 ### Telescopic Crown (question-bank short note)
 
-**Meaning:** the crown that fits over a **coping** on the prepared tooth (TPR p1854). The coping changes the contour, and so the **path of insertion** (TP2 p573).
+> **Telescopic crown:** "The proximal one half crown (any crown) which fits over the **coping** is called 'telescopic crown'." (TPR p1854)
+
+The coping changes the contour, and so the **path of insertion** (TP2 p573).
 
 **Steps** (TPR p1854)
 
@@ -36558,7 +36508,11 @@ Best is to pull the post straight. If you cannot, put a straight sleeve over it 
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3163; not a past university paper).
+**From the textbook's question bank** (TPR p3163; not a past university paper). The short notes and the brief answers are predicted.
+
+**Long answers, 15 marks**
+
+1. Discuss in detail mandibular movements and occlusal contact in natural dentition.
 
 **Short notes, 5 marks**
 
@@ -36574,12 +36528,6 @@ Best is to pull the post straight. If you cannot, put a straight sleeve over it 
 3. What is mandibular side shift?
 4. Mediotrusive contact
 5. Bruxism versus clenching.
-
-### Definitions
-
-* **Essay:** Discuss in detail mandibular movements and occlusal contact in natural dentition.
-
-**Predicted** (no past university papers available):
 
 ### Definitions
 
@@ -36687,7 +36635,7 @@ The tracings are detailed in the Chapter 6 topic on border movements.
 
 ### Parafunctional Movements
 
-**Meaning** (TPR p1896): sustained movements other than normal, with long periods of increased muscle activity. The patient can hardly control them.
+> **Parafunctional movements:** "These are sustained movements of the mandible that occur other than normal, manifested by long periods of increased muscle activity. They are almost impossible for the patient to control." (TPR p1896)
 
 > **Bruxism:** "An oral habit consisting of involuntary rhythmic or spasmodic nonfunctional gnashing, grinding, or clenching of teeth, in other than chewing movements of the mandible, which may lead to occlusal trauma" - called also tooth grinding, occlusal neurosis (GPT8). (TPR Reference, p1896)
 
@@ -36780,7 +36728,7 @@ Working and nonworking side molars in frontal section with contact areas, and Po
 
 ### Likely questions
 
-The question bank has no separate question on this part. It supports the essay on mandibular movements (TPR p3163). The long answers and the short notes and the brief answers are predicted.
+The question bank has no separate question on this part. It supports the essay on mandibular movements (TPR p3163). All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -37039,7 +36987,7 @@ Based on **Schuyler's** concept.
 
 Also called **organic occlusion**. Proposed by **D'Amico, Stuart, Stallard and Lucia** (TPR p1904).
 
-**Meaning:** **anterior teeth protect the posterior** in all excursions, and **posterior teeth protect the anterior** in maximal intercuspation. Wear is reduced.
+> **Mutually protected occlusion:** "**Anterior teeth protect the posterior** teeth in all excursive movements and **posterior teeth protect the anterior** teeth in the maximal intercuspal position (mutual protection). Frictional wear of teeth is reduced." (TPR p1904)
 
 **Characteristics** (TPR p1904; TP2 p553)
 
@@ -37369,7 +37317,7 @@ Centric, working, nonworking and protrusive interferences with the inclines in c
 
 ### Likely questions
 
-The question bank has no question on this part. TPR refers to it only as an indication for a fully adjustable articulator (p1812); the account here is from TP2. The long answers and the short notes and the brief answers are predicted.
+The question bank has no question on this part. TPR refers to it only as an indication for a fully adjustable articulator (p1812); the account here is from TP2. All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -37448,7 +37396,9 @@ The question bank has no question on this part. TPR refers to it only as an indi
 
 ### Full Mouth Rehabilitation: Meaning & Indications
 
-**Meaning** (TP2 p559): replacement of missing teeth that involves **complete functional and aesthetic rehabilitation** of the mouth. It follows gnathological concepts, in which the **true hinge axis is the centre of all joint functions**. It is often called **occlusal rehabilitation**.
+> **Full mouth rehabilitation:** "When the restoration of missing teeth involves **complete rehabilitation of the oral cavity** (functional and aesthetic) it is termed as full mouth rehabilitation." (TP2 p559)
+
+It follows gnathological concepts, in which the **true hinge axis is the centre of all joint functions**. It is often called **occlusal rehabilitation**.
 
 **It may include** (TP2 p559): restoring vertical dimension, treating joint or muscle dysfunction, alveoloplasty, ridge augmentation, correcting occlusal discrepancies and modifying mandibular movements.
 
@@ -37761,7 +37711,11 @@ Frontal sections showing the sites ground in centric (fossa), on the working sid
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3165-3166; not a past university paper).
+**From the textbook's question bank** (TPR p3165-3166; not a past university paper). The second half of that essay, evaluation of the abutment, is in the Chapter 33 topic on abutment selection. The brief answers are predicted.
+
+**Long answers, 15 marks**
+
+1. Enumerate the principles of tooth preparation. Explain in detail the evaluation of abutment teeth for fixed partial denture.
 
 **Short notes, 5 marks**
 
@@ -37776,14 +37730,6 @@ Frontal sections showing the sites ground in centric (fossa), on the working sid
 3. Two causes of pulpal damage
 4. What did De Van state?
 5. How far should the finish line be from the alveolar crest?
-
-### Definitions
-
-* **Essay:** Enumerate the principles of tooth preparation. Explain in detail the evaluation of abutment teeth for fixed partial denture.
-
-The second half of that essay, evaluation of the abutment, is in the Chapter 33 topic on abutment selection.
-
-**Predicted** (no past university papers available):
 
 ### Definition & Need
 
@@ -37965,6 +37911,10 @@ Leave a thin row of leaves next to the wall while you trim. The wall stays unscr
 
 **From the textbook's question bank** (TPR p3164-3165; not a past university paper). The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. Discuss various marginal preparations on abutments in crown and bridge restoration. Give the indication, significance, merits and demerits of each.
+
 **Short notes, 5 marks**
 
 1. Finishing lines of prepared teeth
@@ -37979,10 +37929,6 @@ Leave a thin row of leaves next to the wall while you trim. The wall stays unscr
 3. What is lipping?
 4. Acceptable marginal gap
 5. Advantages of a bevel.
-
-### Definitions
-
-* **Essay:** Discuss various marginal preparations on abutments in crown and bridge restoration. Give the indication, significance, merits and demerits of each.
 
 ### Definitions
 
@@ -38214,7 +38160,13 @@ Seven finish line configurations in section with the use of each.
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3164-3166; not a past university paper).
+**From the textbook's question bank** (TPR p3164-3166; not a past university paper). For the essays, begin with the table of principles in the first topic, and add structural durability from the next topic. The brief answers are predicted.
+
+**Long answers, 15 marks**
+
+1. Describe the biomechanical consideration of tooth preparation for fixed partial denture.
+2. Mention the principles of tooth preparation and discuss how you obtain retention and resistance form.
+3. Discuss biomechanical principles of tooth preparation for fixed partial denture.
 
 **Short notes, 5 marks**
 
@@ -38231,16 +38183,6 @@ Seven finish line configurations in section with the use of each.
 3. Primary and secondary retention
 4. Optimum taper
 5. How is an undercut seen in the mouth?
-
-### Definitions
-
-* **Essay:** Describe the biomechanical consideration of tooth preparation for fixed partial denture.
-* **Essay:** Mention the principles of tooth preparation and discuss how you obtain retention and resistance form.
-* **Essay:** Discuss biomechanical principles of tooth preparation for fixed partial denture.
-
-For the essays, begin with the table of principles in the first topic, and add structural durability from the next topic.
-
-**Predicted** (no past university papers available):
 
 ### Definitions
 
@@ -38472,7 +38414,7 @@ Straight glasses jam together and pull apart hard. Wide, sloping ones lift off w
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3165-3166; not a past university paper).
+**From the textbook's question bank** (TPR p3165-3166; not a past university paper). Structural durability is also the third part of the essays on biomechanical principles (TPR p3164). The brief answers are predicted.
 
 **Short notes, 5 marks**
 
@@ -38489,12 +38431,6 @@ Straight glasses jam together and pull apart hard. Wide, sloping ones lift off w
 3. Name the five instruments of a standard kit
 4. Uses of an end-cutting diamond
 5. Results of inadequate axial reduction.
-
-### Definitions
-
-Structural durability is also the third part of the essays on biomechanical principles (TPR p3164).
-
-**Predicted** (no past university papers available):
 
 ### Meaning
 
@@ -38695,7 +38631,7 @@ If you leave no room, the roof is thin and leaks, or it is built too high and hi
 
 ### Likely questions
 
-The question bank has no separate question on the all-metal crown. It supports the short notes on **depth orienting groove**, **functional cusp bevel** and **comparison between full veneer and partial veneer crown** (TPR p3166). The metal-ceramic molar question uses the same occlusal and lingual steps. The long answers and the short notes and the brief answers are predicted.
+The question bank has no separate question on the all-metal crown. It supports the short notes on **depth orienting groove**, **functional cusp bevel** and **comparison between full veneer and partial veneer crown** (TPR p3166). The metal-ceramic molar question uses the same occlusal and lingual steps. All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -38915,6 +38851,11 @@ It covers everything and holds best. The groove is the notch that stops it turni
 
 **From the textbook's question bank** (TPR p3164-3166; not a past university paper). The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. Discuss tooth preparation for metal ceramic restoration in maxillary central incisors.
+2. Describe in detail the procedure of preparing vital teeth to receive a metal ceramic retainer.
+
 **Short notes, 5 marks**
 
 1. Facial veneers in full crown
@@ -38930,11 +38871,6 @@ It covers everything and holds best. The groove is the notch that stops it turni
 3. Finish lines used
 4. Why is a wing formed?
 5. Which wax checks the lingual clearance?
-
-### Definitions
-
-* **Essay:** Discuss tooth preparation for metal ceramic restoration in maxillary central incisors.
-* **Essay:** Describe in detail the procedure of preparing vital teeth to receive a metal ceramic retainer.
 
 ### Types, Merits & Facial Veneer
 
@@ -39105,7 +39041,11 @@ Tiles go only on the front, so the front is cut back more. The back is plain met
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3164-3166; not a past university paper).
+**From the textbook's question bank** (TPR p3164-3166; not a past university paper). The books describe the steps on a **maxillary premolar**. The end of this topic shows how to apply them to a molar. The brief answers are predicted.
+
+**Long answers, 15 marks**
+
+1. Mention indication and contraindication for metal ceramic crown. Describe the step-by-step procedure in preparation of molar tooth for metal ceramic crown.
 
 **Short notes, 5 marks**
 
@@ -39120,14 +39060,6 @@ Tiles go only on the front, so the front is cut back more. The back is plain met
 3. Width of the gingival bevel
 4. When is no wing made?
 5. Two disadvantages.
-
-### Definitions
-
-* **Essay:** Mention indication and contraindication for metal ceramic crown. Describe the step-by-step procedure in preparation of molar tooth for metal ceramic crown.
-
-The books describe the steps on a **maxillary premolar**. Section 8 shows how to apply them to a molar.
-
-**Predicted** (no past university papers available):
 
 ### Indications & Contraindications
 
@@ -39306,7 +39238,11 @@ The side people see is tiled. The floor that takes the traffic is steel.
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3164-3166; not a past university paper).
+**From the textbook's question bank** (TPR p3164-3166; not a past university paper). The classification of retainers is in the Chapter 32 topic on retainers. The brief answers are predicted.
+
+**Long answers, 15 marks**
+
+1. Classify retainers used in fixed partial denture. Enumerate the steps in preparation of full ceramic crown for 21. Add a note on advantages and disadvantages of the same.
 
 **Short notes, 5 marks**
 
@@ -39322,14 +39258,6 @@ The side people see is tiled. The floor that takes the traffic is steel.
 3. Two contraindications
 4. Use of a No. 6 round bur
 5. Wax thickness for the clearance check.
-
-### Definitions
-
-* **Essay:** Classify retainers used in fixed partial denture. Enumerate the steps in preparation of full ceramic crown for 21. Add a note on advantages and disadvantages of the same.
-
-The classification of retainers is in the Chapter 32 topic on retainers.
-
-**Predicted** (no past university papers available):
 
 ### Indications & Contraindications
 
@@ -39504,7 +39432,12 @@ It looks best but breaks at a sharp corner. Give it an even, rounded shelf to st
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3164-3166; not a past university paper).
+**From the textbook's question bank** (TPR p3164-3166; not a past university paper). The comparison with full veneer crowns is in the next topic. The brief answers are predicted.
+
+**Long answers, 15 marks**
+
+1. Explain the indication, contraindication steps to be followed in tooth preparation of partial veneer crown.
+2. Discuss in detail about partial veneer crown. Mention their advantages, disadvantages over other types of retainers.
 
 **Short notes, 5 marks**
 
@@ -39521,15 +39454,6 @@ It looks best but breaks at a sharp corner. Give it an even, rounded shelf to st
 3. Purpose of a flare
 4. Which groove is cut first?
 5. Width of the buccal bevel.
-
-### Definitions
-
-* **Essay:** Explain the indication, contraindication steps to be followed in tooth preparation of partial veneer crown.
-* **Essay:** Discuss in detail about partial veneer crown. Mention their advantages, disadvantages over other types of retainers.
-
-The comparison with full veneer crowns is in the next topic.
-
-**Predicted** (no past university papers available):
 
 ### Definition & Names
 
@@ -39909,7 +39833,11 @@ Tie it round the side that needs cover and leave the clean side open. Turn it, a
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3164; not a past university paper).
+**From the textbook's question bank** (TPR p3164; not a past university paper). The short notes and the brief answers are predicted.
+
+**Long answers, 15 marks**
+
+1. Define partial veneer crown. Write in detail step-by-step preparation of maxillary canine to receive 3/4 crown.
 
 **Short notes, 5 marks**
 
@@ -39924,12 +39852,6 @@ Tie it round the side that needs cover and leave the clean side open. Turn it, a
 3. What breaks the contact?
 4. Use of a contrabevel
 5. Two ways to gain retention with a short lingual wall.
-
-### Definitions
-
-* **Essay:** Define partial veneer crown. Write in detail step-by-step preparation of maxillary canine to receive 3/4 crown.
-
-**Predicted** (no past university papers available):
 
 ### Definition, Indications & Contraindications
 
@@ -40118,7 +40040,7 @@ Maxillary canine three-quarter preparation in lingual view with grooves, flare, 
 
 ### Likely questions
 
-The question bank has no separate question on pinledges. It supports the short note on **types of partial crowns** and the essays on partial veneer crowns (TPR p3164-3166). The long answers and the short notes and the brief answers are predicted.
+The question bank has no separate question on pinledges. It supports the short note on **types of partial crowns** and the essays on partial veneer crowns (TPR p3164-3166). All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -40147,7 +40069,7 @@ The question bank has no separate question on pinledges. It supports the short n
 | **Pin-modified three-quarter crown** | An ordinary anterior three-quarter crown with **one cingulum pinhole** (p2076) | Covers the **lingual and one proximal** surface, with grooves and pins (p613) |
 | **Pinledge** | Three designs with ledges and pinholes (p2081) | Only in a **summary chart** (p621) |
 
-TP2's pin-modified crown is almost the same as TPR's **pinledge with proximal groove**. They are merged in sections 7 and 8.
+TP2's pin-modified crown is almost the same as TPR's **pinledge with proximal groove**. They are merged under "Pinledge as a Retainer" and "Grooves, Ledges, Offsets & Bevels".
 
 ### Merits, Indications & Contraindications
 
@@ -40221,7 +40143,7 @@ On a **maxillary central incisor**, for a **single** tooth (TPR p2081-2082). **I
 * Walls of the indentations are parallel to the **path**; the floor is level with the ledge. They leave **0.5 mm** of space for metal around the hole (TP2 p621).
 * **Rotary** for both: flat-end tapering fissure bur.
 
-**Pinholes** (TPR p2088-2089): drill as in section 4. Put a **nylon bristle** in the first hole; drill the second at the **opposite end** of the incisal ledge, and the third in the **cervical ledge**.
+**Pinholes** (TPR p2088-2089): drill as under "Cingulum Pinhole". Put a **nylon bristle** in the first hole; drill the second at the **opposite end** of the incisal ledge, and the third in the **cervical ledge**.
 
 ### Pinledge as a Retainer: Slice & Proximal Groove
 
@@ -40351,7 +40273,12 @@ The peg holes must all point the same way. Put a stick in the first hole and cop
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3166-3167; not a past university paper). The brief answers are predicted.
+**From the textbook's question bank** (TPR p3166-3167; not a past university paper). The two essays also need the gingival displacement topics of this chapter. The brief answers are predicted.
+
+**Long answers, 15 marks**
+
+1. Describe the methods to control saliva and soft tissue management for fixed partial denture procedure.
+2. Describe in detail the various isolation and gingival retraction techniques in FPD impression making.
 
 **Short notes, 5 marks**
 
@@ -40368,12 +40295,6 @@ The peg holes must all point the same way. Put a stick in the first hole and cop
 3. Why is rubber dam avoided with addition silicone?
 4. Contraindications of anticholinergics
 5. How does local anaesthesia reduce saliva?
-
-### Definitions
-
-* **Essays:** Describe the methods to control saliva and soft tissue management for fixed partial denture procedure. Describe in detail the various isolation and gingival retraction techniques in FPD impression making.
-
-The two essays also need the gingival displacement topics of this chapter.
 
 ### Meaning & Objectives
 
@@ -40550,6 +40471,10 @@ No paint sticks to a wet wall. Dry it, hold the curtain aside, then paint. Sucti
 
 **From the textbook's question bank** (TPR p3166-3167; not a past university paper). The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. Define gingival retraction. What are the various methods of gingival retraction followed in fixed partial denture work.
+
 **Short notes, 5 marks**
 
 1. Chemical methods of gingival retraction
@@ -40567,10 +40492,6 @@ No paint sticks to a wet wall. Dry it, hold the curtain aside, then paint. Sucti
 3. What is a Comprecap?
 4. Active agent in Expasyl
 5. Two objectives of gingival displacement.
-
-### Definitions
-
-* **Essay:** Define gingival retraction. What are the various methods of gingival retraction followed in fixed partial denture work.
 
 ### Definition
 
@@ -40737,6 +40658,10 @@ The finish line hides under the gum like a neck under a collar. Fold the collar 
 
 **From the textbook's question bank** (TPR p3166-3167; not a past university paper). The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. Define gingival retraction. What are the various methods of gingival retraction followed in fixed partial denture work.
+
 **Short notes, 5 marks**
 
 1. Retraction cords
@@ -40753,10 +40678,6 @@ The finish line hides under the gum like a neck under a collar. Fold the collar 
 3. Concentration of aluminium chloride
 4. Why is a cord never red?
 5. Why is the cord moistened before removal?
-
-### Definitions
-
-* **Essay:** Define gingival retraction. What are the various methods of gingival retraction followed in fixed partial denture work.
 
 ### Principle
 
@@ -40963,6 +40884,10 @@ Section of a prepared tooth and sulcus with one cord, then with a thin deep cord
 
 **From the textbook's question bank** (TPR p3166-3167; not a past university paper). The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. Describe in detail the various isolation and gingival retraction techniques in FPD impression making.
+
 **Short notes, 5 marks**
 
 1. Gingettage
@@ -40979,10 +40904,6 @@ Section of a prepared tooth and sulcus with one cord, then with a thin deep cord
 3. Purpose of the grounding plate
 4. Speed of the electrode
 5. Sequence of strokes around a tooth.
-
-### Definitions
-
-* **Essay:** Describe in detail the various isolation and gingival retraction techniques in FPD impression making.
 
 ### Rotary Curettage (Gingettage)
 
@@ -41192,7 +41113,11 @@ Move a hot wire quickly and the cut is clean. Stop, and the foam melts all round
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3167; not a past university paper). The brief answers are predicted.
+**From the textbook's question bank** (TPR p3167; not a past university paper). For the essay, add the techniques from the fourth and fifth topics of this chapter. The brief answers are predicted.
+
+**Long answers, 15 marks**
+
+1. What are the objectives of impression and classify and discuss the technique of recording impression of fixed partial denture.
 
 **Short notes, 5 marks**
 
@@ -41208,12 +41133,6 @@ Move a hot wire quickly and the cut is clean. Stop, and the foam melts all round
 3. Syneresis and imbibition
 4. Three requirements of an impression for a cast restoration
 5. Direction of gelation in agar.
-
-### Definitions
-
-* **Essay:** What are the objectives of impression and classify and discuss the technique of recording impression of fixed partial denture.
-
-For the essay, add the techniques from the fourth and fifth topics of this chapter.
 
 ### Definition
 
@@ -41749,6 +41668,10 @@ One bite marks the top slice, the bottom slice and how the jaws meet. The triple
 
 **From the textbook's question bank** (TPR p3167; not a past university paper). The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. What are the objectives of impression and classify and discuss the technique of recording impression of fixed partial denture.
+
 **Short notes, 5 marks**
 
 1. Impression techniques for FPD
@@ -41764,10 +41687,6 @@ One bite marks the top slice, the bottom slice and how the jaws meet. The triple
 3. Why seat the tray from the back?
 4. Storage time of a resin tray
 5. Duration of putty in the mouth.
-
-### Definitions
-
-* **Essay:** What are the objectives of impression and classify and discuss the technique of recording impression of fixed partial denture.
 
 ### Classification
 
@@ -42170,6 +42089,10 @@ If one face in a group photo is blurred, retake that face alone. The hard part i
 
 **From the textbook's question bank** (TPR p3168; not a past university paper). The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. What is a provisional restoration? What are the requirements of provisional restoration? Write an account on various types of provisional restoration.
+
 **Short notes, 5 marks**
 
 1. Classification of provisional restorations
@@ -42187,15 +42110,13 @@ If one face in a group photo is blurred, retake that face alone. The hard part i
 4. Why are connectors made larger?
 5. Two indications of a long-term temporary.
 
-### Definitions
-
-* **Essay:** What is a provisional restoration? What are the requirements of provisional restoration? Write an account on various types of provisional restoration.
-
 ### What It Is
 
-**Meaning** (TPR p2215): a restoration made for a **particular period of time**, until the definitive restoration is fabricated. The terms **provisional, temporary, interim and transitional** are used interchangeably.
+> **Provisional restoration:** "It is a restoration which is fabricated for a **particular period of time** until definitive restoration is fabricated." (TPR p2215)
 
 > **Provisional:** "established for the time being, until a permanent arrangement can be made." (TP2 Reference, p659)
+
+The terms **provisional, temporary, interim and transitional** are used interchangeably (TPR p2215).
 
 * Made **immediately after tooth preparation**, preferably at the same appointment (TPR p2215); on the same day (TP2 p659).
 * It can be modified easily and is a **blueprint** for the definitive restoration (TPR p2215).
@@ -42370,6 +42291,10 @@ It keeps out the weather, holds the plot, and shows where the rooms will go. It 
 
 **From the textbook's question bank** (TPR p3168; not a past university paper). The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. What is a provisional restoration? What are the requirements of provisional restoration? Write an account on various types of provisional restoration.
+
 **Short notes, 5 marks**
 
 1. Material for provisional restoration
@@ -42387,10 +42312,6 @@ It keeps out the weather, holds the plot, and shows where the rooms will go. It 
 3. How is the oxygen-inhibited layer removed?
 4. Thickness of a cellulose acetate crown
 5. Use of a stretching block.
-
-### Definitions
-
-* **Essay:** What is a provisional restoration? What are the requirements of provisional restoration? Write an account on various types of provisional restoration.
 
 ### Ideal Requirements of the Material
 
@@ -43102,7 +43023,7 @@ It must hold for now and come off clean later. Strong glue tears the page.
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3168; not a past university paper): the bank has no question on colour science alone. Its short notes on shade guides, shade selection guidelines and metamerism are in the next two topics, and this topic is their base. The long answers and the short notes and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3168; not a past university paper): the bank has no question on colour science alone. Its short notes on shade guides, shade selection guidelines and metamerism are in the next two topics, and this topic is their base. All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -43322,7 +43243,7 @@ Munsell solid with value axis, hue ring and chroma arrow; additive and subtracti
 
 > **Metamerism:** "An object appears to be having different colours when viewed under different light sources." (TPR Reference, p2281)
 
-> **Metamerism (glossary wording):** "pairs of objects that have different spectral curves but appear to match when viewed in a given hue exhibit metamerism." (TP2 Reference, p816)
+> **Metamerism (glossary):** "pairs of objects that have different spectral curves but appear to match when viewed in a given hue exhibit metamerism." (TP2 Reference, p816)
 
 **The two differ.** TPR speaks of **one object** that changes colour. The TP2 glossary speaks of a **pair** that matches only under one condition, and warns that metamerism should not be confused with **flair or colour constancy**, where a single colour changes with the light.
 
@@ -43668,6 +43589,10 @@ Labial view of an incisor divided into thirds with a shade in each region, a hyp
 
 **From the textbook's question bank** (TPR p3169-3170; not a past university paper). The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. Define 'die'. Describe any one technique of making separable dies for fixed partial prosthesis. *(definition here; techniques in the next topic)*
+
 **Short notes, 5 marks**
 
 1. Die materials
@@ -43687,11 +43612,9 @@ Labial view of an incisor divided into thirds with a shade in each region, a hyp
 4. Two gypsum hardeners
 5. Why is divestment not used for base metal alloys?
 
-### Definitions
+### Foundation Restoration
 
-* **Essay:** Define 'die'. Describe any one technique of making separable dies for fixed partial prosthesis. *(definition here; techniques in the next topic)*
-
-**Foundation restoration:** neither book describes it in this chapter. The term appears only in the definition of a cast post and core, "A one-piece foundation restoration for an endodontically treated tooth that comprises a post within the root canal and a core replacing missing coronal structure to form the tooth preparation (GPT8)" (TPR p2630). In short, it is the **core build-up** that restores a broken tooth so that it can be prepared for a crown (extra). It belongs with the restoration of endodontically treated teeth, Chapter 45.
+Neither book describes it in this chapter. The term appears only in the definition of a cast post and core, "A one-piece foundation restoration for an endodontically treated tooth that comprises a post within the root canal and a core replacing missing coronal structure to form the tooth preparation (GPT8)" (TPR p2630). In short, it is the **core build-up** that restores a broken tooth so that it can be prepared for a crown (extra). It belongs with the restoration of endodontically treated teeth, Chapter 45.
 
 ### Definitions
 
@@ -43873,7 +43796,11 @@ Trimmed die with octagonal one-inch handle, root-like neck and spacer ending 1 m
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3169; not a past university paper). The brief answers are predicted.
+**From the textbook's question bank** (TPR p3169; not a past university paper). The definition of a **die** is in the previous topic. The brief answers are predicted.
+
+**Long answers, 15 marks**
+
+1. Define 'die'. Describe any one technique of making separable dies for fixed partial prosthesis.
 
 **Short notes, 5 marks**
 
@@ -43892,12 +43819,6 @@ Trimmed die with octagonal one-inch handle, root-like neck and spacer ending 1 m
 3. Why is a groove cut in the base of the cast?
 4. What fixes the pin in the postpour technique?
 5. Purpose of the red light in the Pindex.
-
-### Definitions
-
-* **Essay:** Define 'die'. Describe any one technique of making separable dies for fixed partial prosthesis.
-
-The definition of a **die** is in the previous topic.
 
 ### Definition & Classification
 
@@ -44070,7 +43991,7 @@ Cross-section of a working cast with dowel pin, groove, two pours and converging
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3169-3170): no question is set on wax patterns. The long answers and the short notes and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3169-3170): no question is set on wax patterns. All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -44288,7 +44209,7 @@ Heights of contour of maxillary and mandibular molars; correct, narrow and wide 
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3169-3170): no question is set on occlusal waxing. The long answers and the short notes and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3169-3170): no question is set on occlusal waxing. All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -44487,7 +44408,7 @@ Four stages of the occlusal wax-up (cones, ridges, triangular ridges, grooves) a
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3169-3170): no question is set on these points. The short notes and the brief answers are predicted.
+**From the textbook's question bank** (TPR p3169-3170): no question is set on these points. All of these questions are predicted.
 
 **Short notes, 5 marks**
 
@@ -45681,7 +45602,11 @@ The filler runs to the hotter side. Put it at the cool side and warm the other, 
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3170; not a past university paper).
+**From the textbook's question bank** (TPR p3170; not a past university paper). The short notes and the brief answers are predicted.
+
+**Long answers, 15 marks**
+
+1. Discuss in detail the steps involved in try-in of a fixed partial denture. (This topic and the next one.)
 
 **Short notes, 5 marks**
 
@@ -45696,12 +45621,6 @@ The filler runs to the hotter side. Put it at the cool side and warm the other, 
 3. What is Fit Checker?
 4. Effects of an open contact
 5. Acceptable marginal gap.
-
-### Definitions
-
-* **Essay:** Discuss in detail the steps involved in try-in of a fixed partial denture. (This topic and the next one.)
-
-**Predicted** (no past university papers available):
 
 ### Place in Treatment
 
@@ -45720,7 +45639,7 @@ TP2 reminds that the casting was already tried in once **before the ceramic buil
 | **Tissue (fitting) surface** | Look for **blebs, nodules** | Remove them |
 | | Look for **white spots**: usually a **perforation in the metal coping** of a metal-ceramic crown; seen clearly against a **light source** | **Send back to be remade.** Ceramic over the hole is unsupported and will fracture in time |
 | **Proximal contact** | **Dental floss** | **Open:** metal needs **soldering** or a remake; metal-ceramic can have **ceramic added by firing**. **Tight:** check again in the mouth before correcting |
-| **Margins** | Retainers on the **sectioned dies**: over- and underextension | See section 7 |
+| **Margins** | Retainers on the **sectioned dies**: over- and underextension | See "Marginal Integrity" |
 | **Stability** | Must not **rock or rotate** under force | Remove a nodule if that is the cause; if not, review in the mouth; if it persists, **refabricate** |
 | **Occlusion** | **Articulating paper** | Correct contacts in **maximum intercuspation (MIP)** on the cast; leave **eccentric** contacts for try-in |
 
@@ -45891,7 +45810,11 @@ Four margin faults (overhang, positive ledge, negative ledge, open margin) with 
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3170; not a past university paper).
+**From the textbook's question bank** (TPR p3170; not a past university paper). The short notes and the brief answers are predicted.
+
+**Long answers, 15 marks**
+
+1. Discuss in detail the steps involved in try-in of a fixed partial denture. (Second half of the answer; the first half is in the previous topic.)
 
 **Short notes, 5 marks**
 
@@ -45906,12 +45829,6 @@ Four margin faults (overhang, positive ledge, negative ledge, open margin) with 
 3. Effect of undercontouring in a metal-ceramic crown
 4. What is the Beilby layer?
 5. Best way to finish porcelain.
-
-### Definitions
-
-* **Essay:** Discuss in detail the steps involved in try-in of a fixed partial denture. (Second half of the answer; the first half is in the previous topic.)
-
-**Predicted** (no past university papers available):
 
 ### Occlusion: Steps
 
@@ -46087,6 +46004,10 @@ Shim stock test without and with a high crown; crown with MIP and eccentric mark
 
 **From the textbook's question bank** (TPR p3170-3171; not a past university paper). The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. Discuss various luting agents used in crown and bridge cementing. Describe the procedure and care to be taken to cement metal-ceramic crown. (Agents: this topic and the next. Procedure: the last topic of this chapter.)
+
 **Short notes, 5 marks**
 
 1. Cements used in crown and bridge.
@@ -46102,10 +46023,6 @@ Shim stock test without and with a high crown; crown with MIP and eccentric mark
 3. Why use polycarboxylate while glossy?
 4. What is EBA cement?
 5. Two disadvantages of zinc phosphate.
-
-### Definitions
-
-* **Essay:** Discuss various luting agents used in crown and bridge cementing. Describe the procedure and care to be taken to cement metal-ceramic crown. (Agents: this topic and the next. Procedure: the last topic of this chapter.)
 
 ### Definitions
 
@@ -46327,6 +46244,10 @@ Three mechanisms of cementation in section; mixing of zinc phosphate in small in
 
 **From the textbook's question bank** (TPR p3170-3171; not a past university paper). The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. Discuss various luting agents used in crown and bridge cementing. Describe the procedure and care to be taken to cement metal-ceramic crown. (Second half of the agents.)
+
 **Short notes, 5 marks**
 
 1. Resin cements
@@ -46342,10 +46263,6 @@ Three mechanisms of cementation in section; mixing of zinc phosphate in small in
 3. Why is RMGIC not used under all-ceramic crowns?
 4. What is a dual cure cement?
 5. What are HEMA and 4-META?
-
-### Definitions
-
-* **Essay:** Discuss various luting agents used in crown and bridge cementing. Describe the procedure and care to be taken to cement metal-ceramic crown. (Second half of the agents.)
 
 ### Glass Ionomer: Uses & Properties
 
@@ -46547,7 +46464,11 @@ Flow chart for choosing a cement by restoration, retention, pulp and caries; set
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3170; not a past university paper).
+**From the textbook's question bank** (TPR p3170; not a past university paper). The short notes and the brief answers are predicted.
+
+**Long answers, 15 marks**
+
+1. Discuss various luting agents used in crown and bridge cementing. Describe the **procedure and care** to be taken to cement metal-ceramic crown. (The procedure is here; the agents are in the two topics before.)
 
 **Short notes, 5 marks**
 
@@ -46562,17 +46483,13 @@ Flow chart for choosing a cement by restoration, retention, pulp and caries; set
 4. How is excess cement removed?
 5. When may the patient floss?
 
-### Definitions
-
-* **Essay:** Discuss various luting agents used in crown and bridge cementing. Describe the **procedure and care** to be taken to cement metal-ceramic crown. (The procedure is here; the agents are in the two topics before.)
-
-**Predicted** (no past university papers available):
-
 ### Scope
 
 This is the procedure for **conventional** cements under **metal and metal-ceramic** restorations. All-ceramic restorations are bonded with resin by a different sequence (Chapter 43).
 
-**Definition:** see **Luting Agents I**. TP2 describes cementation as the process by which the restoration is cemented to the tooth using a **suitable luting agent** (TP2 p698).
+> **Cementation:** "It is the process by which the restoration is cemented to the tooth using a **suitable luting agent**." (TP2 p698)
+
+The other definitions stand in **Luting Agents I**.
 
 ### Prepare the Tooth
 
@@ -46720,6 +46637,10 @@ Five steps of cementation in order; crown seated with a rocking force and excess
 
 **From the textbook's question bank** (TPR p3170-3171; not a past university paper). The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. Classify and discuss in detail the fixed partial denture failures. (Start here; the details run through all five topics of this chapter.)
+
 **Short notes, 5 marks**
 
 1. Abutment failures
@@ -46735,10 +46656,6 @@ Five steps of cementation in order; crown seated with a rocking force and excess
 3. Why is vitality testing difficult?
 4. Karlsson's finding
 5. Order of materials for facial caries repair.
-
-### Definitions
-
-* **Essay:** Classify and discuss in detail the fixed partial denture failures. (Start here; the details run through all five topics of this chapter.)
 
 ### Why FPDs Fail
 
@@ -46927,6 +46844,10 @@ Classification tree of FPD failures; crowned abutment showing sites of caries, p
 
 **From the textbook's question bank** (TPR p3170-3171; not a past university paper). The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. Classify and discuss in detail the fixed partial denture failures. (Second part of the biologic failures.)
+
 **Short notes, 5 marks**
 
 1. Biologic failures in FPDs
@@ -46943,10 +46864,6 @@ Classification tree of FPD failures; crowned abutment showing sites of caries, p
 3. Treatment of mobility from interference
 4. Symptoms of occlusal problems
 5. Four causes of maintenance failure.
-
-### Definitions
-
-* **Essay:** Classify and discuss in detail the fixed partial denture failures. (Second part of the biologic failures.)
 
 ### Tooth Perforation: Causes & Location
 
@@ -47097,6 +47014,10 @@ Three levels of root perforation with treatment; pontic with small contact clean
 
 **From the textbook's question bank** (TPR p3170-3171; not a past university paper). The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. Classify and discuss in detail the fixed partial denture failures. (First part of the mechanical failures.)
+
 **Short notes, 5 marks**
 
 1. Mechanical failures in FPDs
@@ -47113,10 +47034,6 @@ Three levels of root perforation with treatment; pontic with small contact clean
 3. Two causes of connector failure
 4. Define retrofit
 5. Treatment of root fracture.
-
-### Definitions
-
-* **Essay:** Classify and discuss in detail the fixed partial denture failures. (First part of the mechanical failures.)
 
 ### Loss of Retention
 
@@ -47304,6 +47221,10 @@ Bubble test for a loose retainer; retrofit post and core in four steps; connecto
 
 **From the textbook's question bank** (TPR p3170-3171; not a past university paper). The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. Classify and discuss in detail the fixed partial denture failures. (Second part of the mechanical failures.)
+
 **Short notes, 5 marks**
 
 1. Mechanical failures in FPDs
@@ -47319,10 +47240,6 @@ Bubble test for a loose retainer; retrofit post and core in four steps; connecto
 3. Time of hydrofluoric acid etching
 4. Is silane light cured?
 5. Types of all-ceramic crown fracture.
-
-### Definitions
-
-* **Essay:** Classify and discuss in detail the fixed partial denture failures. (Second part of the mechanical failures.)
 
 ### Metal-Ceramic: Framework Design
 
@@ -47486,6 +47403,10 @@ Metal-ceramic junction placed wrongly and correctly; acute and correct incisolin
 
 **From the textbook's question bank** (TPR p3170-3171; not a past university paper). The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. Classify and discuss in detail the fixed partial denture failures. (Last part: aesthetic and psychogenic failures, and removal.)
+
 **Short notes, 5 marks**
 
 1. Aesthetic failures of FPDs
@@ -47501,10 +47422,6 @@ Metal-ceramic junction placed wrongly and correctly; acute and correct incisolin
 3. Why a lingual slot in front?
 4. Two causes of gingival recession round a crown
 5. Role of counselling.
-
-### Definitions
-
-* **Essay:** Classify and discuss in detail the fixed partial denture failures. (Last part: aesthetic and psychogenic failures, and removal.)
 
 ### Immediate Aesthetic Failure
 
@@ -48229,6 +48146,10 @@ Flow lines of slip-casting, heat pressing, Procera and milling; cross-section of
 
 **From the textbook's question bank** (TPR p3171; not a past university paper). The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. Discuss various luting agents used in crown and bridge cementing. Describe the procedure and care to be taken to cement all-ceramic crown. (Agents: **Luting Agents I and II**. Procedure: here.)
+
 **Short notes, 5 marks**
 
 1. Adhesive cementation
@@ -48245,10 +48166,6 @@ Flow lines of slip-casting, heat pressing, Procera and milling; cross-section of
 3. Why not etch zirconia?
 4. Why not RMGIC?
 5. When is occlusion checked?
-
-### Definitions
-
-* **Essay:** Discuss various luting agents used in crown and bridge cementing. Describe the procedure and care to be taken to cement all-ceramic crown. (Agents: **Luting Agents I and II**. Procedure: here.)
 
 ### All-Ceramic Bridges: Design
 
@@ -48436,7 +48353,7 @@ A nail holds by itself. Wallpaper needs a clean wall, primer and paste in the ri
 
 ### Definition
 
-**GPT8:** "A fixed dental prosthesis that is luted to tooth structures, primarily enamel, which has been etched to provide mechanical retention for the resin cement." (TPR p2596)
+> **Resin-bonded fixed partial denture:** "A fixed dental prosthesis that is luted to tooth structures, primarily enamel, which has been etched to provide mechanical retention for the resin cement" (GPT8). (TPR p2596)
 
 **Other names:** adhesive bridge (TPR p2596); resin-retained FPD (TP2 p632); acid-etch bridge *(question bank, TPR p3172)*.
 
@@ -48602,6 +48519,10 @@ Strong glue holds a small shelf on a sound wall. On crumbling plaster, or with a
 
 **From the textbook's question bank** (TPR p3172; not a past university paper). The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. Classify resin-bonded bridges. Discuss in detail the tooth preparation for an anterior bridge. (Classification here; preparation in the next topic.)
+
 **Short notes, 5 marks**
 
 1. Maryland bridge
@@ -48620,10 +48541,6 @@ Strong glue holds a small shelf on a sound wall. On crumbling plaster, or with a
 3. What is 4-META?
 4. Size of salt crystals
 5. What is Rocatec?
-
-### Definitions
-
-* **Essay:** Classify resin-bonded bridges. Discuss in detail the tooth preparation for an anterior bridge. (Classification here; preparation in the next topic.)
 
 ### Classification
 
@@ -48837,11 +48754,12 @@ Sections of Rochette, Maryland, Virginia and adhesive retainers; table of etchin
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3172; not a past university paper).
+**From the textbook's question bank** (TPR p3172; not a past university paper). The short notes and the brief answers are predicted.
 
 **Long answers, 15 marks**
 
-1. Describe the principles and steps of tooth preparation for resin-bonded FPDs.
+1. Classify resin-bonded bridges. Discuss in detail the tooth preparation for an anterior bridge.
+2. Describe the principles and steps of tooth preparation for resin-bonded FPDs.
 
 **Short notes, 5 marks**
 
@@ -48856,12 +48774,6 @@ Sections of Rochette, Maryland, Virginia and adhesive retainers; table of etchin
 3. Finish lines used
 4. When is a proximal groove cut?
 5. Occlusal clearance.
-
-### Definitions
-
-* **Essay:** Classify resin-bonded bridges. Discuss in detail the tooth preparation for an anterior bridge.
-
-**Predicted** (no past university papers available):
 
 ### Principles
 
@@ -49211,9 +49123,9 @@ Jam keeps only when air is shut out. This resin sets only when air is shut out, 
 
 ### Definitions & Parts
 
-**Post:** "It is that part of the prosthesis usually made of metal that is fitted into a prepared canal of a natural tooth." (TPR p2622)
+> **Post:** "It is that part of the prosthesis usually made of metal that is fitted into a prepared canal of a natural tooth." (TPR p2622)
 
-**Dowel core (post core):** "A dowel core has two parts namely a dowel and a core. The dowel is the screw component that is inserted into the root canal and the core is the retentive component, which behaves like a prepared crown for the placement of a retainer." (TP2 p575)
+> **Dowel core (post core):** "A dowel core has two parts namely a dowel and a core. The dowel is the screw component that is inserted into the root canal and the core is the retentive component, which behaves like a prepared crown for the placement of a retainer." (TP2 p575)
 
 | Part (TPR p2622) | What it is | Significance |
 | :--- | :--- | :--- |
@@ -49369,7 +49281,11 @@ The pole in the ground is there to hold the flag up. It does not make the ground
 
 ### Likely questions
 
-**From the textbook's question bank** (TPR p3172-3173; not a past university paper).
+**From the textbook's question bank** (TPR p3172-3173; not a past university paper). For the classification of retainers (extracoronal, intracoronal, radicular), see the Chapter 32 topic on retainers. For radicular retainers, use this topic with the next three. The brief answers are predicted.
+
+**Long answers, 15 marks**
+
+1. Classify retainers. Discuss in detail about radicular retainers.
 
 **Short notes, 5 marks**
 
@@ -49386,14 +49302,6 @@ The pole in the ground is there to hold the flag up. It does not make the ground
 3. What is FRC?
 4. Define cast post and core
 5. Two aesthetic posts.
-
-### Definitions
-
-* **Essay:** Classify retainers. Discuss in detail about radicular retainers.
-
-For the classification of retainers (extracoronal, intracoronal, radicular), see the Chapter 32 topic on retainers. For radicular retainers, use this topic with the next three.
-
-**Predicted** (no past university papers available):
 
 ### Classification by Feature
 
@@ -49459,7 +49367,7 @@ A post **stiffer than dentine** sends stress to the area next to its **bottom** 
 
 ### Cast Post vs Prefabricated Post
 
-**Cast post and core (GPT8):** "A one-piece foundation restoration for an endodontically treated tooth that comprises a post within the root canal and a core replacing missing coronal structure to form the tooth preparation." (TPR p2630)
+> **Cast post and core (GPT8):** "A one-piece foundation restoration for an endodontically treated tooth that comprises a post within the root canal and a core replacing missing coronal structure to form the tooth preparation." (TPR p2630)
 
 Also called the **one-piece post**.
 
@@ -49892,7 +49800,7 @@ The alginate and other post space impressions of TP2 are in the Chapter 37 topic
 
 ### Post Crown (Richmond Crown)
 
-"This is a one-piece post crown. It is also called 'Richmond crown'." (TPR p2712)
+> **Post crown:** "This is a one-piece post crown. It is also called 'Richmond crown'" (TPR p2692)
 
 * **Indication:** **deep incisal overbite**, where there is no room for a separate core and crown.
 * **Steps shown:** coronal preparation, canal preparation, post crown by the **indirect method**, cementation (TPR p2694).
@@ -49919,7 +49827,7 @@ The alginate and other post space impressions of TP2 are in the Chapter 37 topic
 | Best for | Single canal (extra) | Multiple posts, multirooted teeth |
 | Impression | None for the post | Putty and light body |
 
-### Cast Post and Core vs Richmond Crown (TPR p2630, p2712)
+### Cast Post and Core vs Richmond Crown (TPR p2630, p2692)
 
 | Point | Cast post and core | Richmond crown |
 | --- | --- | --- |
@@ -49947,7 +49855,7 @@ Soft material takes the shape of the lock. Move it while it is soft, or it will 
 - Molar: one piece if canals are parallel or convergent, two pieces if divergent (TPR p2654).
 - TP2: 1-2 cc extra water and no liner, so the dowel comes out slightly small (TP2 p579).
 - Vent groove along the dowel lets cement escape (TP2 p580).
-- Richmond crown: one-piece post crown for a deep incisal overbite (TPR p2712).
+- Richmond crown: one-piece post crown for a deep incisal overbite (TPR p2692).
 
 ### Draw this
 
@@ -49971,8 +49879,8 @@ Soft material takes the shape of the lock. Move it while it is soft, or it will 
 - **How is a cast post made for divergent canals?** In two pieces (TPR p2654).
 - **Which post is made first in a lower molar with divergent canals?** The distal post, overextended occlusally (TPR p2662).
 - **What does TP2 say about custom dowels in molars?** They are not used because the roots are divergent (TP2 p577).
-- **What is a Richmond crown?** A one-piece post crown (TPR p2712).
-- **When is the Richmond crown indicated?** Deep incisal overbite with no space for a separate core and crown (TPR p2712).
+- **What is a Richmond crown?** A one-piece post crown (TPR p2692).
+- **When is the Richmond crown indicated?** Deep incisal overbite with no space for a separate core and crown (TPR p2692).
 
 ### Quick viva points
 
@@ -50229,15 +50137,15 @@ Threaded, serrated and fibre posts in section; adhesive cementation sequence for
 
 ### Definitions
 
-**Porcelain laminate veneer (GPT):** "A thin bonded ceramic restoration that restores the facial surface and part of the proximal surfaces of teeth requiring aesthetic restoration." (TPR p2700)
+> **Porcelain laminate veneer:** "A thin bonded ceramic restoration that restores the facial surface and part of the proximal surfaces of teeth requiring aesthetic restoration" (GPT). (TPR p2700)
 
-**Veneer (GPT8):** "A thin sheet of material usually used as a finish." (TPR p2700)
+> **Veneer:** "A thin sheet of material usually used as a finish" (GPT8). (TPR p2700)
 
-**Laminating:** "Constructing a veneer and bonding it to etched tooth structure." (TPR p2700)
+> **Veneer:** "Veneer is a layer of restoration placed over the labial surface of a tooth." Used mainly for the looks of **discoloured or fractured** teeth. (TP2 p627)
 
-**The treatment:** "It is the prosthetic treatment that consists of replacing the visible portion of the dental enamel with a ceramic substitute, intimately bonded to the tooth surface, yielding optical, mechanical and biological properties closely resembling those of the natural enamel." (TPR p2700)
+> **Laminating:** "Constructing a veneer and bonding it to etched tooth structure." (TPR p2700)
 
-**TP2:** "Veneer is a layer of restoration placed over the labial surface of a tooth." Used mainly for the looks of **discoloured or fractured** teeth (TP2 p627).
+> **The treatment:** "It is the prosthetic treatment that consists of replacing the visible portion of the dental enamel with a ceramic substitute, intimately bonded to the tooth surface, yielding optical, mechanical and biological properties closely resembling those of the natural enamel." (TPR p2700)
 
 It is also called **"bonded artificial enamel"** (TPR p2747).
 
@@ -50385,7 +50293,7 @@ Section of a facial veneer with resin and enamel labelled; indication and contra
 
 ### Likely questions
 
-**Question bank** (TPR p3173): no question on preparation is listed for this chapter. The long answers and the short notes and the brief answers are predicted.
+**Question bank** (TPR p3173): no question on preparation is listed for this chapter. All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -50929,7 +50837,7 @@ Bonding layers from enamel to ceramic; parallel flowchart of veneer and tooth pr
 
 ### Likely questions
 
-**Question bank** (TPR p3173-3174), short notes answered here.
+**Question bank** (TPR p3173-3174), short notes answered here. The long answers and the brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -50937,9 +50845,12 @@ Bonding layers from enamel to ceramic; parallel flowchart of veneer and tooth pr
 
 **Short notes, 5 marks**
 
-1. Resilient attachments
-2. Retention in attachments
-3. Precision versus semiprecision attachments.
+1. Classification of attachments in prosthodontics
+2. Precision attachments
+3. Semi-precision attachments
+4. Resilient attachments
+5. Retention in attachments
+6. Precision versus semiprecision attachments.
 
 **Brief answers, 2 marks**
 
@@ -50951,19 +50862,11 @@ Bonding layers from enamel to ceramic; parallel flowchart of veneer and tooth pr
 
 ### Definitions
 
-* Classification of attachments in prosthodontics
-* Precision attachments
-* Semi-precision attachments
+> **Attachment:** "Attachment is a mechanical device for the fixation, retention, and stabilization of a prosthesis" (GPT8). (TPR p2750)
 
-**Predicted** (no past university papers available):
+> **Precision attachment:** "A retainer consisting of a metal receptacle (matrix) and a closely fitting part (patrix); matrix is usually contained within the normal or expanded contours of the crown on the abutment/dental implant and the patrix is attached to a pontic or the removable dental prostheses framework" (GPT8). (TPR p2755)
 
-### Definitions
-
-**Attachment:** "Attachment is a mechanical device for the fixation, retention, and stabilization of a prosthesis" (GPT8). (TPR p2750)
-
-**Precision attachment:** "A retainer consisting of a metal receptacle (matrix) and a closely fitting part (patrix); matrix is usually contained within the normal or expanded contours of the crown on the abutment/dental implant and the patrix is attached to a pontic or the removable dental prostheses framework" (GPT8). (TPR p2755)
-
-**Semiprecision attachment:** "A laboratory fabricated rigid metallic extension (patrix) of a fixed or removable dental prosthesis that fits into a slot-type keyway (matrix) in a cast restoration, allowing some movement between the components." (TPR p2757)
+> **Semiprecision attachment:** "A laboratory fabricated rigid metallic extension (patrix) of a fixed or removable dental prosthesis that fits into a slot-type keyway (matrix) in a cast restoration, allowing some movement between the components." (TPR p2757)
 
 **Other names** (TPR p2750): in general all attachments are called **precision** attachments. Also **parallel**, **frictional**, **internal**, **key and keyway**, and **slotted** attachments.
 
@@ -51128,7 +51031,7 @@ A bolt lets nothing move. A hinge lets the door swing. A ball joint lets it move
 
 ### Likely questions
 
-**Question bank** (TPR p3173-3174), short notes answered here.
+**Question bank** (TPR p3173-3174), short notes answered here. The long answers and the brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -51136,9 +51039,12 @@ A bolt lets nothing move. A hinge lets the door swing. A ball joint lets it move
 
 **Short notes, 5 marks**
 
-1. Connecting units
-2. Auxiliary attachments
-3. Intracoronal versus extracoronal attachments.
+1. Intracoronal attachment
+2. Extracoronal attachment
+3. Advantages of attachment retained partial dentures
+4. Connecting units
+5. Auxiliary attachments
+6. Intracoronal versus extracoronal attachments.
 
 **Brief answers, 2 marks**
 
@@ -51147,14 +51053,6 @@ A bolt lets nothing move. A hinge lets the door swing. A ball joint lets it move
 3. Why double abutments?
 4. Example of a combined unit
 5. Parts of an intracoronal attachment.
-
-### Definitions
-
-* Intracoronal attachment
-* Extracoronal attachment
-* Advantages of attachment retained partial dentures
-
-**Predicted** (no past university papers available):
 
 ### Classification by Location
 
@@ -51388,6 +51286,10 @@ Abutments with an intracoronal box (5 mm each way) and an extracoronal projectio
 
 **Question bank** (TPR p3174), answered here. The brief answers are predicted.
 
+**Long answers, 15 marks**
+
+1. Define overdentures. Describe advantages, disadvantages and treatment planning of tooth supported overdenture. *(Treatment planning is in the second topic.)*
+
 **Short notes, 5 marks**
 
 1. Tooth supported over dentures
@@ -51407,13 +51309,9 @@ Abutments with an intracoronal box (5 mm each way) and an extracoronal projectio
 
 ### Definitions
 
-* **Essay:** Define overdentures. Describe advantages, disadvantages and treatment planning of tooth supported overdenture. *(Treatment planning is in the second topic.)*
+> **Overdenture:** "Any removable dental prosthesis that covers and rests on one or more remaining natural teeth, the roots of natural teeth, and/or dental implants; a dental prosthesis that covers and is partially supported by natural teeth, natural tooth roots, and/or dental implants also called overlay denture, overlay prosthesis, superimposed prosthesis" (GPT8). (TPR p2791)
 
-### Definitions
-
-**Overdenture:** "Any removable dental prosthesis that covers and rests on one or more remaining natural teeth, the roots of natural teeth, and/or dental implants; a dental prosthesis that covers and is partially supported by natural teeth, natural tooth roots, and/or dental implants also called overlay denture, overlay prosthesis, superimposed prosthesis" (GPT8). (TPR p2791)
-
-**Tooth-supported overdenture:** "a dental prosthesis that replaces the lost or missing natural dentition and associated structures of the maxilla and/or mandible and receives partial support and stability from one or more modified natural teeth". (TP2 p279)
+> **Tooth-supported overdenture:** "a dental prosthesis that replaces the lost or missing natural dentition and associated structures of the maxilla and/or mandible and receives partial support and stability from one or more modified natural teeth". (TP2 p279)
 
 **Other names:** overlay denture, overlay prosthesis, superimposed prosthesis (TPR p2791); **hybrid denture**, tooth-supported complete denture (TP2 p279).
 
@@ -51614,11 +51512,12 @@ Pull out every post and the bank of earth slumps. Leave two short stumps and the
 
 ### Likely questions
 
-**Question bank** (TPR p3174), answered here. The long answers and the brief answers are predicted.
+**Question bank** (TPR p3174), answered here. The brief answers are predicted.
 
 **Long answers, 15 marks**
 
-1. Discuss selection and preparation of abutments for a tooth-supported overdenture. Outline the clinical steps.
+1. Describe the treatment planning of tooth supported overdenture.
+2. Discuss selection and preparation of abutments for a tooth-supported overdenture. Outline the clinical steps.
 
 **Short notes, 5 marks**
 
@@ -51634,10 +51533,6 @@ Pull out every post and the bank of earth slumps. Leave two short stumps and the
 3. Best fulcrum line
 4. When can endodontic treatment be avoided?
 5. Role of fluoride gel.
-
-### Definitions
-
-* **Essay (planning part):** Describe the treatment planning of tooth supported overdenture.
 
 ### Patient Selection
 
@@ -51830,7 +51725,7 @@ Two arches showing a straight and a diagonal fulcrum line between abutments.
 
 ### Likely questions
 
-**Question bank** (TPR p3174), short notes answered here.
+**Question bank** (TPR p3174), short notes answered here. The long answers and the brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -51838,10 +51733,12 @@ Two arches showing a straight and a diagonal fulcrum line between abutments.
 
 **Short notes, 5 marks**
 
-1. Telescopic crown
-2. Dome-shaped coping
-3. Intraradicular attachments
-4. Bare root overdenture.
+1. Classification of tooth supported overdentures
+2. Stud attachments
+3. Telescopic crown
+4. Dome-shaped coping
+5. Intraradicular attachments
+6. Bare root overdenture.
 
 **Brief answers, 2 marks**
 
@@ -51850,13 +51747,6 @@ Two arches showing a straight and a diagonal fulcrum line between abutments.
 3. Zest attachment
 4. Minimum coping thickness
 5. Why not use a bare root against natural teeth?
-
-### Definitions
-
-* Classification of tooth supported overdentures
-* Stud attachments
-
-**Predicted** (no past university papers available):
 
 ### Classification of Tooth-Supported Overdentures
 
@@ -51910,7 +51800,7 @@ Two arches showing a straight and a diagonal fulcrum line between abutments.
 
 ### Telescopic Crown
 
-**Definition:** "an artificial crown constructed to fit over a coping (framework). The coping can be another crown, a bar or any other suitable rigid support for the dental prosthesis" (GPT8). (TPR p2808)
+> **Telescopic crown:** "an artificial crown constructed to fit over a coping (framework). The coping can be another crown, a bar or any other suitable rigid support for the dental prosthesis" (GPT8). (TPR p2808)
 
 * It is used with **thimble-shaped copings** to **increase retention**.
 * **How it works (extra):** the inner coping is cemented to the tooth. The outer crown is in the denture and holds by friction on the coping walls. The less the taper, the better it holds.
@@ -52062,7 +51952,7 @@ One button has the knob on the coat and the ring on the flap. The other has the 
 
 ### Likely questions
 
-**Question bank** (TPR p3174), short notes answered here.
+**Question bank** (TPR p3174), short notes answered here. The long answers and the brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -52070,9 +51960,11 @@ One button has the knob on the coat and the ring on the flap. The other has the 
 
 **Short notes, 5 marks**
 
-1. Magnets in prosthodontics
-2. Bar joint versus bar unit
-3. Resiliency of a bar.
+1. Hader bar
+2. Dolder bar
+3. Magnets in prosthodontics
+4. Bar joint versus bar unit
+5. Resiliency of a bar.
 
 **Brief answers, 2 marks**
 
@@ -52084,16 +51976,9 @@ One button has the knob on the coat and the ring on the flap. The other has the 
 
 ### Definitions
 
-* Hader bar
-* Dolder bar
+> **Hader bar:** "A rigid bar connecting two or more abutments, which when viewed in cross-section, resembles a keyhole, consisting of a rectangular bar with a rounded superior (occlusal) ridge that creates a retentive undercut for the female clip within the removable prosthesis" (GPT8). (TPR p2834)
 
-**Predicted** (no past university papers available):
-
-### Definitions
-
-**Hader bar:** "A rigid bar connecting two or more abutments, which when viewed in cross-section, resembles a keyhole, consisting of a rectangular bar with a rounded superior (occlusal) ridge that creates a retentive undercut for the female clip within the removable prosthesis" (GPT8). (TPR p2834)
-
-**Dolder bar:** "The bar is straight with parallel sides and a round top. The sleeve or clip that fits over the bar gains retention by friction only. The bar may be of variable size and is pear-shaped at cross-section, similar to its accompanying sleeve. This clip allows for some measure of rotational movement about the bar" (GPT8). (TPR p2836)
+> **Dolder bar:** "The bar is straight with parallel sides and a round top. The sleeve or clip that fits over the bar gains retention by friction only. The bar may be of variable size and is pear-shaped at cross-section, similar to its accompanying sleeve. This clip allows for some measure of rotational movement about the bar" (GPT8). (TPR p2836)
 
 ### Bar Attachment: Principle
 
@@ -52313,11 +52198,11 @@ A clip on a rail holds and can turn a little. A fridge magnet slides if pushed s
 
 ### Definitions
 
-**Dental implant (TPR):** "Dental implant is a prosthetic device made up of alloplastic material(s) implanted into the oral tissues beneath the mucosal or/and periosteal layer, and on/or within the bone to provide retention and support for a fixed or removable dental prosthesis; a substance that is placed into or/and upon the jaw bone to support a fixed or removable dental prosthesis." (TPR p2850)
+> **Dental implant:** "Dental implant is a prosthetic device made up of alloplastic material(s) implanted into the oral tissues beneath the mucosal or/and periosteal layer, and on/or within the bone to provide retention and support for a fixed or removable dental prosthesis; a substance that is placed into or/and upon the jaw bone to support a fixed or removable dental prosthesis." (TPR p2850)
 
-**Implant (TP2):** "A graft or insert set firmly or deeply into or onto the alveolar process that may be prepared for its insertion". (TP2 p740)
+> **Dental implant:** "A substance that is placed into the jaw to support a crown or fixed or removable denture". (TP2 p740)
 
-**Dental implant (TP2):** "A substance that is placed into the jaw to support a crown or fixed or removable denture". (TP2 p740)
+> **Implant:** "A graft or insert set firmly or deeply into or onto the alveolar process that may be prepared for its insertion". (TP2 p740)
 
 **In short:** the implant is the artificial **root**; the prosthesis is made on it afterwards (TPR p2850).
 
@@ -52522,19 +52407,19 @@ The implant is the post sunk into the ground. The crown is only the panel fixed 
 
 ### Definitions
 
-**Endosteal implant:** "A device placed into the alveolar and/or basal bone of the mandible or maxilla and transecting only one cortical plate" (GPT8). (TPR p2857)
+> **Endosteal implant:** "A device placed into the alveolar and/or basal bone of the mandible or maxilla and transecting only one cortical plate" (GPT8). (TPR p2857)
 
-**Blade implant:** "A faciolingual narrowed, wedge-shaped dental implant body with openings or vents through which tissue may grow" (GPT8). (TPR p2858)
+> **Blade implant:** "A faciolingual narrowed, wedge-shaped dental implant body with openings or vents through which tissue may grow" (GPT8). (TPR p2858)
 
-**Endodontic implant:** "A smooth and/or threaded pin implant that extends through the root canal of a tooth into periapical bone and is used to stabilize a mobile tooth, sometimes called an endodontic stabilizer" (GPT8). (TPR p2859)
+> **Endodontic implant:** "A smooth and/or threaded pin implant that extends through the root canal of a tooth into periapical bone and is used to stabilize a mobile tooth, sometimes called an endodontic stabilizer" (GPT8). (TPR p2859)
 
-**Transosteal implant:** "A dental implant that penetrates both cortical plates and passes through the full thickness of the alveolar bone" (GPT8). (TPR p2869)
+> **Transosteal implant:** "A dental implant that penetrates both cortical plates and passes through the full thickness of the alveolar bone" (GPT8). (TPR p2869)
 
-**Eposteal implant:** "A dental implant that receives its primary support by means of resting upon the bone" (GPT8). (TPR p2869)
+> **Eposteal implant:** "A dental implant that receives its primary support by means of resting upon the bone" (GPT8). (TPR p2869)
 
-**Subperiosteal implant:** "An eposteal dental implant that is placed beneath the periosteum while overlying the bony cortex - first attributed to Swedish dentist, G.S. Dahl" (GPT8). (TPR p2870)
+> **Subperiosteal implant:** "An eposteal dental implant that is placed beneath the periosteum while overlying the bony cortex - first attributed to Swedish dentist, G.S. Dahl" (GPT8). (TPR p2870)
 
-**Mucosal insert:** "Any metal form attached to the tissue surface of a removable dental prosthesis that mechanically engages undercuts in a surgically prepared mucosal site - called also button implant, intramucosal insert, mucosal implant" (GPT8). (TPR p2871)
+> **Mucosal insert:** "Any metal form attached to the tissue surface of a removable dental prosthesis that mechanically engages undercuts in a surgically prepared mucosal site - called also button implant, intramucosal insert, mucosal implant" (GPT8). (TPR p2871)
 
 ### Classification in TPR
 
@@ -52762,13 +52647,13 @@ Four jaw sections: endosteal, transosteal, subperiosteal and mucosal implants, w
 
 ### Definitions
 
-**Osseointegration (TPR):** "The apparent direct attachment or connection of osseous tissue to an inert, alloplastic material without intervening connective tissue" (GPT8). (TPR p2874)
+> **Osseointegration:** "The apparent direct attachment or connection of osseous tissue to an inert, alloplastic material without intervening connective tissue" (GPT8). (TPR p2874)
 
-**Osseointegration (TP2):** "1. Osseous integration (1993) the apparent direct attachment or connection of osseous tissue to an inert alloplastic material without intervening connective tissue. 2. The process and resultant apparent direct connection of the endogenous material surface and the host bone tissues without intervening connective tissue. 3. The interface between alloplastic material and bone." (GPT). (TP2 p746)
+> **Osseointegration:** "1. Osseous integration (1993) the apparent direct attachment or connection of osseous tissue to an inert alloplastic material without intervening connective tissue. 2. The process and resultant apparent direct connection of the endogenous material surface and the host bone tissues without intervening connective tissue. 3. The interface between alloplastic material and bone." (GPT). (TP2 p746)
 
-**Clinical meaning (TP2):** "a clinically asymptomatic rigid fixation of the implant within bone, during functional loading". (TP2 p746)
+> **Clinical meaning:** "a clinically asymptomatic rigid fixation of the implant within bone, during functional loading". (TP2 p746)
 
-**Fibro-osseous integration:** "Tissue to implant contact with interposition of healthy, dense collagenous tissue between implant and bone" (American Academy of Implant Dentistry, Glossary of Terms, 1986). (TPR p2874)
+> **Fibro-osseous integration:** "Tissue to implant contact with interposition of healthy, dense collagenous tissue between implant and bone" (American Academy of Implant Dentistry, Glossary of Terms, 1986). (TPR p2874)
 
 **Word origin:** Latin *os*, bone, and *integration*, being combined into a whole (TPR p2874).
 
@@ -53193,13 +53078,13 @@ Fixture with body, crest module and collar labelled, beside three thread shapes 
 
 ### Definitions
 
-**Abutment:** "The portion of a dental implant that serves to support and/or retain any fixed or removable dental prosthesis" (GPT8). (TPR p2887)
+> **Abutment:** "The portion of a dental implant that serves to support and/or retain any fixed or removable dental prosthesis" (GPT8). (TPR p2887)
 
-**Implant analogue:** "A replica of the entire dental implant, not intended for human implantation" (GPT8). (TPR p2913)
+> **Implant analogue:** "A replica of the entire dental implant, not intended for human implantation" (GPT8). (TPR p2913)
 
-**Impression coping:** "That component of a dental implant system used to provide a spatial relationship of an endosteal dental implant to the alveolar ridge and adjacent dentition or other structures" (GPT8). (TPR p2915)
+> **Impression coping:** "That component of a dental implant system used to provide a spatial relationship of an endosteal dental implant to the alveolar ridge and adjacent dentition or other structures" (GPT8). (TPR p2915)
 
-**Superstructure (TP2):** "the prosthetic component fabricated over the implant after it's placement". (TP2 p748)
+> **Superstructure:** "the prosthetic component fabricated over the implant after it's placement". (TP2 p748)
 
 ### Classification of Abutments
 
@@ -53656,11 +53541,11 @@ Four bone blocks, D1 to D4, with cortical thickness, trabecular pattern, Hounsfi
 
 ### Definitions
 
-**Surgical guide:** "A guide used to assist in proper surgical placement and angulation of dental implants." (TPR p2941)
+> **Surgical guide:** "A guide used to assist in proper surgical placement and angulation of dental implants." (TPR p2941)
 
-**Stent (TP2):** "Eponym for a device used in conjunction with a surgical procedure to keep a skin graft in place; often modified with acrylic resin or dental modelling impression compound that was previously termed Stent's mass; also refers to any device or mold used to hold a skin graft in place or provide support for anastomosed structures." (GPT). (TP2 p752)
+> **Stent:** "Eponym for a device used in conjunction with a surgical procedure to keep a skin graft in place; often modified with acrylic resin or dental modelling impression compound that was previously termed Stent's mass; also refers to any device or mold used to hold a skin graft in place or provide support for anastomosed structures." (GPT). (TP2 p752)
 
-**Surgical stent (TP2):** "An appliance named for the dentist who first described its use, Charles R. Stent, a stent is used to apply pressure to soft tissues to facilitate healing and prevent cicatrisation or collapse" (GPT). (TP2 p752)
+> **Surgical stent:** "An appliance named for the dentist who first described its use, Charles R. Stent, a stent is used to apply pressure to soft tissues to facilitate healing and prevent cicatrisation or collapse" (GPT). (TP2 p752)
 
 * Synonyms: columellar, periodontal, skin graft stent. **Charles R. Stent** was an English dentist (TP2 p752).
 
@@ -53908,7 +53793,9 @@ Arch with A-P spread x and cantilever 2.5x marked, beside a ball bearing stent w
 
 The plan depends on presence or loss of bone (FP-1 or FP-2) and mucosal thickness (TPR p2946).
 
-**Emergence profile** (TPR p2946-2947): "the position and relationship of the crowns to the underlying mucoperiosteal layer and bone, which give the illusion, of the crown emerging from the gingival as seen in the natural tooth". It depends on:
+> **Emergence profile:** "the position and relationship of the crowns to the underlying mucoperiosteal layer and bone, which give the illusion, of the crown emerging from the gingival as seen in the natural tooth" (TPR p2946-2947)
+
+The emergence profile depends on:
 
 * **Location of the implant head**
 * **Permucosal extension** of the abutment, set by implant height, implant diameter, and the quality and quantity of gingiva
@@ -53978,7 +53865,7 @@ The text gives 6-8 months for graft healing (p2956), the table 6-10 months (p295
 
 ### Immediate Implantation
 
-**Meaning:** the implant is placed **immediately after extraction** (TPR p2959).
+> **Immediate implantation:** "The implant is placed **immediately following the extraction** of the teeth." (TPR p2959)
 
 **Advantages** (TPR p2961)
 
@@ -54607,7 +54494,7 @@ Two legs rock, three are steadier, four stand firm. The bar options OD-3A, OD-4 
 * Liquid or semiliquid diet for the first few days
 * No tobacco or alcohol for **1-2 weeks**
 
-**[NOTE] Doses:** the frequency and the paracetamol dose are misprinted in the source, so they are quoted and not corrected. Confirm them in a pharmacology reference before writing a prescription.
+**Doses:** the frequency and the paracetamol dose are misprinted in the source, so they are quoted and not corrected. Confirm them in a pharmacology reference before writing a prescription.
 
 **TP2** (p753)
 
@@ -54743,7 +54630,7 @@ Mark the point, start with a thin bit, go slowly and keep it wet. Rush or run dr
 
 ### Definition of Loading
 
-**Loading:** "The process of placing axial or tangential force on a dental implant usually associated with the intentional exposure of the dental implant either at the time of initial surgical placement of the dental implant or subsequent surgical exposure. Such forces may come from a variety of sources including intentional or/and unintentional occlusal loading, unintentional forces from the tongue or other oral tissues, food bolus, as well as alveolar/osseous deformation. Generally application of intentional occlusal forces may be termed immediate loading, progressive loading or delayed loading" (GPT8). (TPR p3010-3011)
+> **Loading:** "The process of placing axial or tangential force on a dental implant usually associated with the intentional exposure of the dental implant either at the time of initial surgical placement of the dental implant or subsequent surgical exposure. Such forces may come from a variety of sources including intentional or/and unintentional occlusal loading, unintentional forces from the tongue or other oral tissues, food bolus, as well as alveolar/osseous deformation. Generally application of intentional occlusal forces may be termed immediate loading, progressive loading or delayed loading" (GPT8). (TPR p3010-3011)
 
 ### Method 1: As for a Tooth-Supported FPD
 
@@ -55238,7 +55125,7 @@ Developed by **Hann and Palich**. A hydroxyapatite plasma spray improves the rat
 * **Nickel** allergy (TPR p3018; TP2 p759)
 * **Galvanism** with a dissimilar metal crown (TP2 p759)
 
-**[NOTE] Units:** TP2 prints tensile strengths of all three metals in psi. Values of this size are normally in thousands of psi (extra).
+**Units:** TP2 prints tensile strengths of all three metals in psi. Values of this size are normally in thousands of psi (extra).
 
 ### Ceramics: General Properties
 
@@ -55362,7 +55249,7 @@ One is only tolerated, one is quietly accepted, and one brings the street togeth
 
 ### Likely questions
 
-**Question bank** (TPR p3175-3176): no question on this part alone. Its questions are answered in the next topics. The long answers and the short notes and the brief answers are predicted.
+**Question bank** (TPR p3175-3176): no question on this part alone. Its questions are answered in the next topics. All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -55384,9 +55271,9 @@ One is only tolerated, one is quietly accepted, and one brings the street togeth
 
 ### Definitions
 
-**Maxillofacial prosthesis:** "Maxillofacial prosthesis is the art and science of anatomic, functional or cosmetic reconstruction by means of nonliving substitutes in the regions of maxilla, mandible and face that are missing or defective because of surgical intervention, trauma, pathology or congenital malformation." (TPR p3022)
+> **Maxillofacial prosthesis:** "Maxillofacial prosthesis is the art and science of anatomic, functional or cosmetic reconstruction by means of nonliving substitutes in the regions of maxilla, mandible and face that are missing or defective because of surgical intervention, trauma, pathology or congenital malformation." (TPR p3022)
 
-**Maxillofacial prosthodontia:** "Maxillofacial prosthodontia is the art and science of functional, or cosmetic reconstruction by means of non-living substitutes for those regions in the maxilla, mandible, and face that are missing or defective because of surgical intervention, trauma, pathology, or developmental or congenital malformation." (TP2 p704)
+> **Maxillofacial prosthodontia:** "Maxillofacial prosthodontia is the art and science of functional, or cosmetic reconstruction by means of non-living substitutes for those regions in the maxilla, mandible, and face that are missing or defective because of surgical intervention, trauma, pathology, or developmental or congenital malformation." (TP2 p704)
 
 **Why it is needed** (TPR p3022; TP2 p704)
 
@@ -55557,7 +55444,7 @@ Tree of maxillofacial defects with the four retention groups of prostheses.
 
 ### Likely questions
 
-**Question bank** (TPR p3175), short note answered here.
+**Question bank** (TPR p3175), short note answered here. The long answers and the brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -55565,10 +55452,11 @@ Tree of maxillofacial defects with the four retention groups of prostheses.
 
 **Short notes, 5 marks**
 
-1. Veau's classification
-2. Feeding plate
-3. Complete denture for a cleft palate patient
-4. Cleft palate team.
+1. Cleft palate prosthesis
+2. Veau's classification
+3. Feeding plate
+4. Complete denture for a cleft palate patient
+5. Cleft palate team.
 
 **Brief answers, 2 marks**
 
@@ -55577,12 +55465,6 @@ Tree of maxillofacial defects with the four retention groups of prostheses.
 3. Why relieve scar tissue?
 4. Age for a permanent prosthesis
 5. How are fistulae protected in impressions?
-
-### Definitions
-
-* Cleft palate prosthesis
-
-**Predicted** (no past university papers available):
 
 ### Embryology
 
@@ -55829,7 +55711,7 @@ Four palatal views showing Veau classes I to IV.
 
 ### Likely questions
 
-**Question bank** (TPR p3175), short note answered in part here.
+**Question bank** (TPR p3175), short note answered in part here. The long answers and the brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -55837,9 +55719,10 @@ Four palatal views showing Veau classes I to IV.
 
 **Short notes, 5 marks**
 
-1. Aramany's classification
-2. Skin graft in maxillectomy
-3. Terminology of maxillectomy.
+1. Write in brief the treatment planning for maxillary obturator prosthesis *(surgical planning and classification here; types and design in the next topics)*
+2. Aramany's classification
+3. Skin graft in maxillectomy
+4. Terminology of maxillectomy.
 
 **Brief answers, 2 marks**
 
@@ -55848,12 +55731,6 @@ Four palatal views showing Veau classes I to IV.
 3. Drawback of Aramany's classification
 4. Members of the resection team
 5. Total and partial maxillectomy.
-
-### Definitions
-
-* Write in brief the treatment planning for maxillary obturator prosthesis *(surgical planning and classification here; types and design in the next topics)*
-
-**Predicted** (no past university papers available):
 
 ### Causes
 
@@ -56012,7 +55889,7 @@ Six palatal views showing Aramany classes I to VI.
 
 ### Likely questions
 
-**Question bank** (TPR p3175), short note answered here.
+**Question bank** (TPR p3175), short note answered here. The long answers and the brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -56020,10 +55897,11 @@ Six palatal views showing Aramany classes I to VI.
 
 **Short notes, 5 marks**
 
-1. Palatal lift prosthesis
-2. Speech bulb
-3. Meatal obturator
-4. Passavant's ridge.
+1. Palatal speech prosthesis
+2. Palatal lift prosthesis
+3. Speech bulb
+4. Meatal obturator
+5. Passavant's ridge.
 
 **Brief answers, 2 marks**
 
@@ -56035,19 +55913,13 @@ Six palatal views showing Aramany classes I to VI.
 
 ### Definitions
 
-* Palatal speech prosthesis
+> **Velopharyngeal inadequacy (VPI):** "Velopharyngeal inadequacy (VPI) is a malfunction of a velopharyngeal mechanism." (TPR p3042)
 
-**Predicted** (no past university papers available):
+> **Velopharyngeal insufficiency:** "The inability of the velopharyngeal sphincter to sufficiently separate the nasal cavity from the oral cavity during speech." (TPR p3043)
 
-### Definitions
+> **Velopharyngeal incompetency:** "When the soft palate and the lateral/posterior pharyngeal walls fail to separate the oral cavity from the nasal cavity during speech." (TPR p3043)
 
-**Velopharyngeal inadequacy (VPI):** "Velopharyngeal inadequacy (VPI) is a malfunction of a velopharyngeal mechanism." (TPR p3042)
-
-**Velopharyngeal insufficiency:** "The inability of the velopharyngeal sphincter to sufficiently separate the nasal cavity from the oral cavity during speech." (TPR p3043)
-
-**Velopharyngeal incompetency:** "When the soft palate and the lateral/posterior pharyngeal walls fail to separate the oral cavity from the nasal cavity during speech." (TPR p3043)
-
-TPR's two definitions read almost alike. **TP2 gives the working difference** (p713), shown in section 4.
+TPR's two definitions read almost alike. **TP2 gives the working difference** (p713), shown under "Causes & Types".
 
 ### Normal Mechanism
 
@@ -56220,11 +56092,19 @@ Sagittal sections of a palatal lift and a speech bulb.
 
 ### Likely questions
 
-**Question bank** (TPR p3175-3176), short notes answered here.
+**Question bank** (TPR p3175-3176), short notes answered here. The long answers and the brief answers are predicted.
 
 **Long answers, 15 marks**
 
 1. Define and classify obturators. Describe the surgical, interim and definitive obturators.
+
+**Short notes, 5 marks**
+
+1. Classification and advantages of obturators
+2. Obturators
+3. Hollow bulb obturator
+4. Surgical obturator
+5. Write in brief the treatment planning for maxillary obturator prosthesis
 
 **Brief answers, 2 marks**
 
@@ -56236,27 +56116,17 @@ Sagittal sections of a palatal lift and a speech bulb.
 
 ### Definitions
 
-* Classification and advantages of obturators
-* Obturators
-* Hollow bulb obturator
-* Surgical obturator
-* Write in brief the treatment planning for maxillary obturator prosthesis
+> **Obturator:** "prosthesis used to close a congenital or acquired tissue opening primarily of the hard palate and/or contiguous alveolar structures". (TPR p3045)
 
-**Predicted** (no past university papers available):
+> **Obturator:** "A prosthesis used to close a congenital or acquired tissue opening, primarily of the hard palate and/or contiguous alveolar structures. Prosthetic restoration of the defect often includes use of a surgical obturator, interim obturator, and definitive obturator" (GPT). (TP2 p726)
 
-### Definitions
+> **Obturator:** "A prosthesis used to close a congenital or acquired opening in the palate" (GPT). (TP2 p282)
 
-**Obturator:** "prosthesis used to close a congenital or acquired tissue opening primarily of the hard palate and/or contiguous alveolar structures". (TPR p3045)
+> **Surgical obturator:** "A temporary prosthesis used to restore the continuity of the hard palate immediately after surgery or traumatic loss of a portion or all of the hard palate and/or contiguous alveolar structures (i.e., gingival tissue, teeth)" (GPT). (TP2 p726)
 
-**Obturator:** "A prosthesis used to close a congenital or acquired tissue opening, primarily of the hard palate and/or contiguous alveolar structures. Prosthetic restoration of the defect often includes use of a surgical obturator, interim obturator, and definitive obturator" (GPT). (TP2 p726)
+> **Interim obturator:** "A prosthesis that is made several weeks or months following the surgical resection of a portion of one or both maxillae. It frequently includes replacement of teeth in the defect area. This prosthesis, when used, replaces the surgical obturator that is placed immediately following the resection and may be subsequently replaced with a definitive obturator" (GPT). (TP2 p726)
 
-**Obturator (short form):** "A prosthesis used to close a congenital or acquired opening in the palate" (GPT). (TP2 p282)
-
-**Surgical obturator:** "A temporary prosthesis used to restore the continuity of the hard palate immediately after surgery or traumatic loss of a portion or all of the hard palate and/or contiguous alveolar structures (i.e., gingival tissue, teeth)" (GPT). (TP2 p726)
-
-**Interim obturator:** "A prosthesis that is made several weeks or months following the surgical resection of a portion of one or both maxillae. It frequently includes replacement of teeth in the defect area. This prosthesis, when used, replaces the surgical obturator that is placed immediately following the resection and may be subsequently replaced with a definitive obturator" (GPT). (TP2 p726)
-
-**Definitive obturator:** "A prosthesis that artificially replaces part or all of the maxilla and the associated teeth lost due to surgery or trauma" (GPT). (TP2 p726)
+> **Definitive obturator:** "A prosthesis that artificially replaces part or all of the maxilla and the associated teeth lost due to surgery or trauma" (GPT). (TP2 p726)
 
 ### Classification
 
@@ -56470,7 +56340,7 @@ First a sheet over the hole on the same day, then a temporary patch, and a prope
 
 ### Likely questions
 
-**Question bank** (TPR p3175), short note completed here.
+**Question bank** (TPR p3175), short note completed here. The long answers and the brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -56478,10 +56348,11 @@ First a sheet over the hole on the same day, then a temporary patch, and a prope
 
 **Short notes, 5 marks**
 
-1. Design for Aramany class I
-2. Attachment-retained obturator
-3. Complete denture for a maxillectomy patient
-4. Impression for a definitive obturator.
+1. Write in brief the treatment planning for maxillary obturator prosthesis *(design part)*
+2. Design for Aramany class I
+3. Attachment-retained obturator
+4. Complete denture for a maxillectomy patient
+5. Impression for a definitive obturator.
 
 **Brief answers, 2 marks**
 
@@ -56490,12 +56361,6 @@ First a sheet over the hole on the same day, then a temporary patch, and a prope
 3. Why is indirect retention not needed in class III?
 4. Finish line distance from the defect
 5. Arch form with the best prognosis.
-
-### Definitions
-
-* Write in brief the treatment planning for maxillary obturator prosthesis *(design part)*
-
-**Predicted** (no past university papers available):
 
 ### Principles
 
@@ -56736,7 +56601,7 @@ Obturator design for Aramany class I and class III.
 
 ### Likely questions
 
-**Question bank** (TPR p3176), short note answered here.
+**Question bank** (TPR p3176), short note answered here. The long answers and the brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -56744,10 +56609,11 @@ Obturator design for Aramany class I and class III.
 
 **Short notes, 5 marks**
 
-1. Cantor and Curtis classification
-2. Mandibular guidance flange
-3. Palatal ramp
-4. Complete denture in a discontinuity defect.
+1. Mandibular resection devices
+2. Cantor and Curtis classification
+3. Mandibular guidance flange
+4. Palatal ramp
+5. Complete denture in a discontinuity defect.
 
 **Brief answers, 2 marks**
 
@@ -56756,12 +56622,6 @@ Obturator design for Aramany class I and class III.
 3. Dimensions of the guidance flange
 4. Why is neutrocentric occlusion used?
 5. Two congenital mandibular defects.
-
-### Definitions
-
-* Mandibular resection devices
-
-**Predicted** (no past university papers available):
 
 ### Congenital & Acquired Defects
 
@@ -56987,7 +56847,7 @@ Continuity and discontinuity defects; guidance flange on the sound side.
 
 ### Likely questions
 
-**Question bank** (TPR p3176), short note answered here.
+**Question bank** (TPR p3176), short note answered here. The long answers and the brief answers are predicted.
 
 **Long answers, 15 marks**
 
@@ -56995,10 +56855,11 @@ Continuity and discontinuity defects; guidance flange on the sound side.
 
 **Short notes, 5 marks**
 
-1. Magnets in maxillofacial prosthetics
-2. Craniofacial implants
-3. Adhesive retention
-4. Extracoronal retainers in obturators.
+1. Retention in maxillofacial prosthodontics
+2. Magnets in maxillofacial prosthetics
+3. Craniofacial implants
+4. Adhesive retention
+5. Extracoronal retainers in obturators.
 
 **Brief answers, 2 marks**
 
@@ -57007,12 +56868,6 @@ Continuity and discontinuity defects; guidance flange on the sound side.
 3. Newer magnet alloy
 4. Use of a telescopic crown
 5. Two auxiliary retention devices.
-
-### Definitions
-
-* Retention in maxillofacial prosthodontics
-
-**Predicted** (no past university papers available):
 
 ### Classification
 
@@ -57175,7 +57030,7 @@ A ledge, a nail, glue or a magnet can each hold a picture. Choose by the wall yo
 
 ### Likely questions
 
-**Question bank** (TPR p3175-3176): no question on this part is listed. The long answers and the short notes and the brief answers are predicted.
+**Question bank** (TPR p3175-3176): no question on this part is listed. All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -57280,7 +57135,7 @@ A ledge, a nail, glue or a magnet can each hold a picture. Choose by the wall yo
 
 ### Treatment Prosthesis & Radiation Appliances
 
-**Treatment prosthesis:** "a prosthetic appliance used for the purpose of treating or conditioning the tissues that are called upon to support and retain it". (TPR p3089) TP2 has the same definition (p729).
+> **Treatment prosthesis:** "a prosthetic appliance used for the purpose of treating or conditioning the tissues that are called upon to support and retain it" (TPR p3089; TP2 p729)
 
 **Examples** (TP2 p729): surgical obturator, mandibular training flange, radiation appliances.
 
@@ -57305,7 +57160,7 @@ A ledge, a nail, glue or a magnet can each hold a picture. Choose by the wall yo
 
 **Cerrobend** (TP2 p731): low-fusing alloy, **158 degrees F**. **Bismuth 50%, lead 26.7%, tin 13.3%, cadmium 10%.** One cm stops **95%** of an **18 MeV** electron beam.
 
-**Radiation carrier, definition:** "A device used to administer radiation to confined areas by means of capsules, beads, or needles of radiation emitting materials such as radium or cesium. Its function is to hold the radiation source securely in the same position during the entire period of treatment" (GPT). (TP2 p731)
+> **Radiation carrier:** "A device used to administer radiation to confined areas by means of capsules, beads, or needles of radiation emitting materials such as radium or cesium. Its function is to hold the radiation source securely in the same position during the entire period of treatment" (GPT). (TP2 p731)
 
 **Synonyms:** carrier prosthesis, intracavity applicator, intracavity carrier, radiation applicator, radium carrier, radiotherapy prosthesis.
 
@@ -57391,7 +57246,7 @@ The beam is a spotlight. A stent moves people out of the light, a shield is an u
 
 ### Likely questions
 
-**Question bank** (TPR p3175-3176): no question on materials is listed. The long answers and the short notes and the brief answers are predicted.
+**Question bank** (TPR p3175-3176): no question on materials is listed. All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -57643,7 +57498,7 @@ Section of a facial prosthesis with its three materials; HTV and RTV compared.
 
 ### Likely questions
 
-**Question bank** (TPR p3176): the only question listed for this chapter is **Golden proportion**, answered in the third topic. The long answers and the short notes and the brief answers are predicted.
+**Question bank** (TPR p3176): the only question listed for this chapter is **Golden proportion**, answered in the third topic. All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -57665,11 +57520,11 @@ Section of a facial prosthesis with its three materials; HTV and RTV compared.
 
 ### Definitions
 
-**Aesthetics:** "The art and science of beauty is known as aesthetics." (TPR p3111)
+> **Aesthetics:** "The art and science of beauty is known as aesthetics." (TPR p3111)
 
-**Appearance zone:** "While smiling, a person typically displays the maxillary anterior and premolar teeth, and frequently maxillary first molars also. This zone of exposure during smile is called the 'appearance zone'." (TPR p3111)
+> **Appearance zone:** "While smiling, a person typically displays the maxillary anterior and premolar teeth, and frequently maxillary first molars also. This zone of exposure during smile is called the 'appearance zone'." (TPR p3111)
 
-**Gingival zenith:** "The gingival zenith point is the most apical point of the gingival tissues along the long axis of the tooth." (TPR p3116)
+> **Gingival zenith:** "The gingival zenith point is the most apical point of the gingival tissues along the long axis of the tooth." (TPR p3116)
 
 ### What Makes a Smile Attractive
 
@@ -57806,7 +57661,7 @@ First choose the wall, then the frame, then the picture, and only then the brush
 
 ### Likely questions
 
-**Question bank** (TPR p3176): no question on macroaesthetics is listed. The long answers and the short notes and the brief answers are predicted.
+**Question bank** (TPR p3176): no question on macroaesthetics is listed. All of these questions are predicted.
 
 **Long answers, 15 marks**
 
@@ -57829,15 +57684,15 @@ First choose the wall, then the frame, then the picture, and only then the brush
 
 ### Definitions
 
-**Macroaesthetics:** the composition of the lips, their relation to each other, and the anterior teeth, as they change with lip activity (TPR p3116).
+> **Macroaesthetics:** "This refers to the composition consisting of the lips, its relationship with each other, anterior set of teeth and its dynamic quotient with the lip activity." (TPR p3116)
 
-**Smile line (incisal curve):** "The smile line or incisal curve is made up of the incisal edges of the maxillary anterior teeth and parallels the inner curve of the lower lip." (TPR p3118)
+> **Smile line (incisal curve):** "The smile line or incisal curve is made up of the incisal edges of the maxillary anterior teeth and parallels the inner curve of the lower lip." (TPR p3118)
 
-**Radiating symmetry:** "If teeth have different shapes but left and right sides are mirror images of each other, it is called radiating symmetry." (TPR p3124)
+> **Radiating symmetry:** "If teeth have different shapes but left and right sides are mirror images of each other, it is called radiating symmetry." (TPR p3124)
 
-**Incisal embrasure:** "Incisal embrasure is an open space that is formed between the proximal surfaces of incisal edges from the contact points." (TPR p3124)
+> **Incisal embrasure:** "Incisal embrasure is an open space that is formed between the proximal surfaces of incisal edges from the contact points." (TPR p3124)
 
-**Buccal corridor:** "The area between the corners of the mouth during smile formation and the buccal surfaces of the maxillary teeth (particularly the bicuspids and molars) form a space known as the buccal corridor." (TPR p3125)
+> **Buccal corridor:** "The area between the corners of the mouth during smile formation and the buccal surfaces of the maxillary teeth (particularly the bicuspids and molars) form a space known as the buccal corridor." (TPR p3125)
 
 ### Lip Analysis
 
@@ -58028,9 +57883,7 @@ The lips are the curtains, the teeth are the actors. A little darkness at the si
 * The ratio of succeeding terms is about **1:1.618**: the **golden or divine proportion**.
 * **Lombardi** first mentioned it in dentistry; **Levin** developed it.
 
-"When a line is bisected in the golden proportion, the ratio of the smaller section to the larger section is the same as the ratio of the larger section to the whole line."
-
-(TPR p3129)
+> **Golden proportion:** "When a line is bisected in the golden proportion, the ratio of the smaller section to the larger section is the same as the ratio of the larger section to the whole line." (TPR p3129)
 
 **Seen in nature and art:** butterfly wings, flowers, peacock feathers, shells, Greek architecture, Egyptian pyramids, DNA (TPR p3130).
 
@@ -58432,7 +58285,7 @@ Each step seems smaller than the one before it by the same ratio, so the eye fin
 
 ### Immediate Dentures (TPR Ch 17 p961-993; TP2 Ch 15 p275-278)
 
-* **Definition (GPT8):** for placement **immediately following** the removal of a natural tooth or teeth.
+* **Immediate denture (GPT8):** for placement **immediately following** the removal of a natural tooth or teeth.
 * **Conventional:** anterior teeth remain, **relined**, one denture. **Interim:** all extracted together, **new dentures at 4-6 months**, two dentures.
 * **For:** no day without teeth, splint, height and muscle tone kept, less resorption. **Against:** no anterior try-in, cost, shrinkage.
 * **Avoid in:** cardiac disease, uncontrolled diabetes, blood dyscrasia, psychological disorder, no cooperation.
@@ -58941,8 +58794,8 @@ Before taking a single impression, every number and classification in Chapter 2 
 
 ### Remember
 
-- Verbatim Diagnosis (p68): Determination of the nature of a disease; clinically, the examination and evaluation of the physical and psychological state and understanding the needs of each patient to ensure a predictable result.
-- Verbatim Treatment Planning (Zarb & Bolender, 12th edn, p99): The process of matching possible treatment options with patient needs and systematically arranging the treatment in order of priority but in keeping with a logical or technically necessary sequence.
+- Diagnosis (p68): Determination of the nature of a disease; clinically, the examination and evaluation of the physical and psychological state and understanding the needs of each patient to ensure a predictable result.
+- Treatment Planning (Zarb & Bolender, 12th edn, p99): The process of matching possible treatment options with patient needs and systematically arranging the treatment in order of priority but in keeping with a logical or technically necessary sequence.
 - House Mental Attitude (1950): Class I Philosophical (best), Class II Exacting (good if intelligent), Class III Indifferent (questionable/unfavourable), Class IV Hysterical (unfavourable; psychiatric counselling first).
 - Resorption vectors: Maxilla resorbs upwards and inwards; Mandible resorbs downwards, forwards, and laterally.
 - Wical & Swoope (p97): Original alveolar crest height = 3 x distance from inferior mandibular border to inferior margin of mental foramen.
