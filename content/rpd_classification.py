@@ -45,7 +45,7 @@ CHAPTERS = [
 
 * **Brief Answers (2 Marks each):** (1) Year and author of the most used classification; (2) Which Kennedy class is most common? (3) Which class has no modification? (4) Two requirements of a classification; (5) Which Kennedy class is fully tooth supported?
 
-**How to answer the essay:** need (5 points), requirements (4 points), Kennedy with four diagrams, Applegate's rules, merits and demerits, then name the other systems from the table in section 7."""
+**How to answer the essay:** need (5 points), requirements (4 points), Kennedy with four diagrams, Applegate's rules, merits and demerits, then name the other systems from the table of all systems."""
             },
             {
                 "title": "2. Need for Classification (Its Importance)",
@@ -831,7 +831,7 @@ TPR prints the name as "American College of **Prosthodontics**" *(p1113)*. The b
 | **III** | **11-15 mm** | **Minimum** influence | **Type C** | Class I, II or III |
 | **IV** | **10 mm** | **No** resistance | **Type D** | Class I, II or III |
 
-**Reading the end values (extra):** Class I is 21 mm **or more** and Class IV is 10 mm **or less**; the text prints only the number. The complete edentulism index is in the Section 1 topic on the Prosthodontic Diagnostic Index (Chapter 2)."""
+**Reading the end values (extra):** Class I is 21 mm **or more** and Class IV is 10 mm **or less**; the text prints only the number. The complete edentulism index is in the complete denture topic on the Prosthodontic Diagnostic Index (Chapter 2)."""
             },
             {
                 "title": "7. Common Errors",

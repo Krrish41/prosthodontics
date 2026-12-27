@@ -51,9 +51,9 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """**Maxillofacial prosthesis:** "Maxillofacial prosthesis is the art and science of anatomic, functional or cosmetic reconstruction by means of nonliving substitutes in the regions of maxilla, mandible and face that are missing or defective because of surgical intervention, trauma, pathology or congenital malformation." *(TPR p3022)*
+                "content": """> **Maxillofacial prosthesis:** "Maxillofacial prosthesis is the art and science of anatomic, functional or cosmetic reconstruction by means of nonliving substitutes in the regions of maxilla, mandible and face that are missing or defective because of surgical intervention, trauma, pathology or congenital malformation." *(TPR p3022)*
 
-**Maxillofacial prosthodontia:** "Maxillofacial prosthodontia is the art and science of functional, or cosmetic reconstruction by means of non-living substitutes for those regions in the maxilla, mandible, and face that are missing or defective because of surgical intervention, trauma, pathology, or developmental or congenital malformation." *(TP2 p704)*
+> **Maxillofacial prosthodontia:** "Maxillofacial prosthodontia is the art and science of functional, or cosmetic reconstruction by means of non-living substitutes for those regions in the maxilla, mandible, and face that are missing or defective because of surgical intervention, trauma, pathology, or developmental or congenital malformation." *(TP2 p704)*
 
 **Why it is needed** *(TPR p3022; TP2 p704)*
 
@@ -652,13 +652,13 @@ Palatal defects are classified by **surgical extension** (Spiro and Shah), **inc
             },
             {
                 "title": "2. Definitions",
-                "content": """**Velopharyngeal inadequacy (VPI):** "Velopharyngeal inadequacy (VPI) is a malfunction of a velopharyngeal mechanism." *(TPR p3042)*
+                "content": """> **Velopharyngeal inadequacy (VPI):** "Velopharyngeal inadequacy (VPI) is a malfunction of a velopharyngeal mechanism." *(TPR p3042)*
 
-**Velopharyngeal insufficiency:** "The inability of the velopharyngeal sphincter to sufficiently separate the nasal cavity from the oral cavity during speech." *(TPR p3043)*
+> **Velopharyngeal insufficiency:** "The inability of the velopharyngeal sphincter to sufficiently separate the nasal cavity from the oral cavity during speech." *(TPR p3043)*
 
-**Velopharyngeal incompetency:** "When the soft palate and the lateral/posterior pharyngeal walls fail to separate the oral cavity from the nasal cavity during speech." *(TPR p3043)*
+> **Velopharyngeal incompetency:** "When the soft palate and the lateral/posterior pharyngeal walls fail to separate the oral cavity from the nasal cavity during speech." *(TPR p3043)*
 
-TPR's two definitions read almost alike. **TP2 gives the working difference** *(p713)*, shown in section 4."""
+TPR's two definitions read almost alike. **TP2 gives the working difference** *(p713)*, shown under "Causes & Types"."""
             },
             {
                 "title": "3. Normal Mechanism",
@@ -844,17 +844,17 @@ TP2 records the velopharyngeal extension by asking the patient to **swallow**, *
             },
             {
                 "title": "2. Definitions",
-                "content": """**Obturator:** "prosthesis used to close a congenital or acquired tissue opening primarily of the hard palate and/or contiguous alveolar structures". *(TPR p3045)*
+                "content": """> **Obturator:** "prosthesis used to close a congenital or acquired tissue opening primarily of the hard palate and/or contiguous alveolar structures". *(TPR p3045)*
 
-**Obturator:** "A prosthesis used to close a congenital or acquired tissue opening, primarily of the hard palate and/or contiguous alveolar structures. Prosthetic restoration of the defect often includes use of a surgical obturator, interim obturator, and definitive obturator" (GPT). *(TP2 p726)*
+> **Obturator:** "A prosthesis used to close a congenital or acquired tissue opening, primarily of the hard palate and/or contiguous alveolar structures. Prosthetic restoration of the defect often includes use of a surgical obturator, interim obturator, and definitive obturator" (GPT). *(TP2 p726)*
 
-**Obturator (short form):** "A prosthesis used to close a congenital or acquired opening in the palate" (GPT). *(TP2 p282)*
+> **Obturator:** "A prosthesis used to close a congenital or acquired opening in the palate" (GPT). *(TP2 p282)*
 
-**Surgical obturator:** "A temporary prosthesis used to restore the continuity of the hard palate immediately after surgery or traumatic loss of a portion or all of the hard palate and/or contiguous alveolar structures (i.e., gingival tissue, teeth)" (GPT). *(TP2 p726)*
+> **Surgical obturator:** "A temporary prosthesis used to restore the continuity of the hard palate immediately after surgery or traumatic loss of a portion or all of the hard palate and/or contiguous alveolar structures (i.e., gingival tissue, teeth)" (GPT). *(TP2 p726)*
 
-**Interim obturator:** "A prosthesis that is made several weeks or months following the surgical resection of a portion of one or both maxillae. It frequently includes replacement of teeth in the defect area. This prosthesis, when used, replaces the surgical obturator that is placed immediately following the resection and may be subsequently replaced with a definitive obturator" (GPT). *(TP2 p726)*
+> **Interim obturator:** "A prosthesis that is made several weeks or months following the surgical resection of a portion of one or both maxillae. It frequently includes replacement of teeth in the defect area. This prosthesis, when used, replaces the surgical obturator that is placed immediately following the resection and may be subsequently replaced with a definitive obturator" (GPT). *(TP2 p726)*
 
-**Definitive obturator:** "A prosthesis that artificially replaces part or all of the maxilla and the associated teeth lost due to surgery or trauma" (GPT). *(TP2 p726)*"""
+> **Definitive obturator:** "A prosthesis that artificially replaces part or all of the maxilla and the associated teeth lost due to surgery or trauma" (GPT). *(TP2 p726)*"""
             },
             {
                 "title": "3. Classification",
@@ -1809,7 +1809,7 @@ A separate acrylic bulb can be joined to the denture with **magnets** *(Figs 50.
             },
             {
                 "title": "7. Treatment Prosthesis & Radiation Appliances",
-                "content": """**Treatment prosthesis:** "a prosthetic appliance used for the purpose of treating or conditioning the tissues that are called upon to support and retain it". *(TPR p3089)* TP2 has the same definition *(p729)*.
+                "content": """> **Treatment prosthesis:** "a prosthetic appliance used for the purpose of treating or conditioning the tissues that are called upon to support and retain it" *(TPR p3089; TP2 p729)*
 
 **Examples** *(TP2 p729)*: surgical obturator, mandibular training flange, radiation appliances.
 
@@ -1834,7 +1834,7 @@ A separate acrylic bulb can be joined to the denture with **magnets** *(Figs 50.
 
 **Cerrobend** *(TP2 p731)*: low-fusing alloy, **158 degrees F**. **Bismuth 50%, lead 26.7%, tin 13.3%, cadmium 10%.** One cm stops **95%** of an **18 MeV** electron beam.
 
-**Radiation carrier, definition:** "A device used to administer radiation to confined areas by means of capsules, beads, or needles of radiation emitting materials such as radium or cesium. Its function is to hold the radiation source securely in the same position during the entire period of treatment" (GPT). *(TP2 p731)*
+> **Radiation carrier:** "A device used to administer radiation to confined areas by means of capsules, beads, or needles of radiation emitting materials such as radium or cesium. Its function is to hold the radiation source securely in the same position during the entire period of treatment" (GPT). *(TP2 p731)*
 
 **Synonyms:** carrier prosthesis, intracavity applicator, intracavity carrier, radiation applicator, radium carrier, radiotherapy prosthesis.
 

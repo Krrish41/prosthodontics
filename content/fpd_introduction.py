@@ -51,7 +51,7 @@ CHAPTERS = [
 * **Brief Answers (2 Marks each):** (1) Define retainer; (2) Define pontic; (3) Clinical, anatomical and artificial crown; (4) Radicular retained restoration; (5) Why is an FPD avoided in a very young patient?"""
             },
             {
-                "title": "2. Verbatim Definitions",
+                "title": "2. Definitions",
                 "content": """> **Fixed prosthodontics:** "The branch of prosthodontics concerned with the replacement and/or restoration of teeth by artificial substitutes that are not readily removed from the mouth (GPT8)." *(TPR Reference, p1704)*
 
 > **Fixed partial denture (FPD) or fixed dental prosthesis:** "A dental prosthesis that is luted, screwed or mechanically attached or otherwise securely retained to natural teeth, tooth roots and/or dental implant abutments that furnish the primary support for the dental prosthesis." *(TPR Reference, p1704)*
@@ -392,7 +392,8 @@ Criteria 2 and 3 are described in the topics on designs, criterion 4 in the topi
 
 TPR names the term only in its question bank. The matching text is its "frictional resistance" *(p1727)*. TP2 calls it **tensofriction**, one of the major sources of retention in an FPD *(p587)*.
 
-* **Retention** *(TP2 p587)*: "the ability of the preparation to prevent displacement of the restoration in a direction opposite to the path of insertion."
+> **Retention:** "the ability of the preparation to prevent displacement of the restoration in a direction opposite to the path of insertion." *(TP2 p587)*
+
 * **Primary retention:** **sleeve** retention from opposing vertical walls, and **wedge** retention in intracoronal restorations.
 * **Secondary retention:** pins, boxes and grooves.
 * **Taper:** retention is **inversely proportional** to taper. A convergence of **4 to 10 degrees** is sufficient *(TP2 p587)*.
@@ -497,13 +498,14 @@ The implant types are described in Chapter 49."""
             },
             {
                 "title": "2. Conventional FPD",
-                "content": """* **Definition:** abutments are **adjacent** to the space and the pontic is supported on **both sides** *(TPR p1715)*.
+                "content": """> **Conventional FPD:** "Abutment is located **adjacent** to the edentulous space and pontic is supported on **both sides**." *(TPR p1715)*
+
 * The **majority** of FPDs are of this design *(TPR p1715; TP2 p623)*.
 * The design may change with the condition of the abutments, but the abutments on **either side must be able to support** the denture *(TP2 p623)*."""
             },
             {
                 "title": "3. Cantilever FPD",
-                "content": """**Definition:** the abutment is adjacent to the space, but the pontic is supported on **one side only** *(TPR p1715)*.
+                "content": """> **Cantilever FPD:** "Abutment is located adjacent to edentulous space but pontic is supported on **one side only**." *(TPR p1715)*
 
 * **Use:** when support can be obtained from one side only *(TP2 p623)*.
 * The abutment must be strong enough to resist the **added torsional forces**. Support may be taken from **more than one tooth on the same side** *(TP2 p623)*.
@@ -518,7 +520,9 @@ Selection of cantilever cases is discussed in Chapter 33."""
             },
             {
                 "title": "4. Spring Cantilever FPD",
-                "content": """**Definition:** the abutment is **not adjacent** to the space, and the pontic is supported from one side only *(TPR p1715)*. A posterior abutment replaces an **anterior** tooth, and a **bar (loop connector)** joins the two.
+                "content": """> **Spring cantilever FPD:** "Abutment is **not located adjacent** to edentulous space and pontic receives support from one side only." *(TPR p1715)*
+
+A posterior abutment replaces an **anterior** tooth, and a **bar (loop connector)** joins the two.
 
 ### The two descriptions side by side
 
@@ -552,7 +556,9 @@ The bar is **closely adapted** to the palatal soft tissue and runs over it, so t
             },
             {
                 "title": "5. Fixed-Fixed FPD",
-                "content": """**Definition:** the connectors on **both sides** of the pontic are **rigid**, with no movement *(TPR p1716)*. It is the most commonly used design *(TP2 p624)*.
+                "content": """> **Fixed-fixed FPD:** "Connectors on **both sides** of the pontic are **rigid** with no scope for any movement." *(TPR p1716)*
+
+It is the most commonly used design *(TP2 p624)*.
 
 | Advantages *(TP2 p624)* | Disadvantages *(TP2 p624)* |
 | :--- | :--- |

@@ -6256,7 +6256,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "fpd_ch45_cast_post_richmond": {
-        "title": "Custom Cast Posts (TPR p2644-2654, p2712)",
+        "title": "Custom Cast Posts (TPR p2644-2654, p2692)",
         "types": [
             {
                 "name": "Direct",
@@ -12988,7 +12988,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Crown With a Post Attached",
         "clue": "A crown and post in one piece.",
         "diagnosis": "Post crown or Richmond crown.",
-        "viva_pearl": "Deep incisal overbite (TPR p2712)."
+        "viva_pearl": "Deep incisal overbite (TPR p2692)."
     },
     {
         "id": "spot_ch45_keyway",

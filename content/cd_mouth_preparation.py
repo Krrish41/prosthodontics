@@ -155,7 +155,7 @@ These factors do not directly produce the stomatitis; they favour its start or p
 
 **To prevent recurrence:** continue for **4 weeks**, with meticulous oral and denture hygiene.
 
-> **Lozenges: take the dentures out**, so the drug reaches the mucosa. TPR: **remove** the dentures while sucking the lozenge *(p114)*. TP2: **retain** the dentures during its use *(p251)*.
+**Lozenges, dentures in or out?** **Answer:** out, so that the drug reaches the mucosa. TPR: **remove** the dentures while sucking the lozenge *(p114)*. TP2: **retain** the dentures during its use *(p251)*.
 
 ### Step 4: Surgery
 * For **type 3**, to eliminate deep crypts and allow effective mucosal hygiene. **Cryosurgery** is preferred *(TPR p114; TP2 p251)*."""
@@ -283,7 +283,7 @@ These factors do not directly produce the stomatitis; they favour its start or p
 * **Short Notes (5 Marks each):** (a) Epulis fissuratum; (b) Flabby ridge; (c) Combination syndrome; (d) Traumatic ulcers; (e) Oral cancer in denture wearers.
 * **Brief Answers (2 Marks each):** (1) Synonyms of epulis fissuratum; (2) What is a leaf-like denture fibroma? (3) Histology of a flabby ridge; (4) Features of a sore spot; (5) Recall interval for denture patients.
 
-### Verbatim Definition
+### Definition
 > **Combination syndrome:** "The characteristic features that occur when an edentulous maxilla is opposed by natural mandibular anterior teeth, including loss of bone from the anterior portion of the maxillary ridge, overgrowth of the tuberosities, papillary hyperplasia of the hard palate's mucosa, extrusion of the lower anterior teeth, and loss of alveolar bone and ridge height beneath the mandibular removable dental prosthesis bases - also called anterior hyperfunction syndrome (GPT8)." *(TPR Reference, p118)*"""
             },
             {
@@ -500,7 +500,7 @@ These factors do not directly produce the stomatitis; they favour its start or p
 * **Short Notes (5 Marks each):** (a) Gagging; (b) Indirect sequelae of complete dentures; (c) Altered taste and speech; (d) Disuse atrophy of masticatory muscles; (e) Prevention of the sequelae of complete dentures; (f) Overdenture abutments: caries and periodontal disease.
 * **Brief Answers (2 Marks each):** (1) Synonyms of burning mouth syndrome; (2) Burning mouth syndrome versus burning mouth sensations; (3) What triggers the gag reflex? (4) Define masticatory ability and efficiency; (5) What is galvanism?
 
-### Verbatim Definition
+### Definition
 > **Burning mouth syndrome:** "Burning pain in the tongue or other oral mucous membrane associated with normal signs and laboratory findings lasting at least 4-6 months (International Association for the Study of Pain)." *(TPR Reference, p121-122)*
 
 **Synonyms:** stomatopyrosis, glossopyrosis, stomatodynia, glossodynia *(TPR p122)*."""
@@ -752,7 +752,7 @@ Overdentures are tooth-supported complete dentures. The abutments are usually **
 * **Short Notes (5 Marks each):** (a) Tissue conditioning before impressions; (b) Retained roots and unerupted teeth; (c) Hypertrophic frenum; (d) Hypermobile ridge tissue; (e) Classification of preprosthetic surgery.
 * **Brief Answers (2 Marks each):** (1) Define preprosthetic surgery; (2) Define mouth rehabilitation; (3) Tongue-tie test; (4) Why are buccal frena not excised? (5) How long should old dentures be left out?
 
-### Verbatim Definitions
+### Definitions
 > **Preprosthetic surgery:** "Surgical procedures designed to facilitate the fabrication of a prosthesis or to improve the prognosis of prosthodontic care (GPT8)." *(TPR Reference, p131)*
 
 > **Mouth rehabilitation:** "Restoration of the form and function of the masticatory apparatus to as nearly normal as possible" - GPT. *(TP2 Reference, p60)*
@@ -941,7 +941,7 @@ Ask the patient to touch the **upper lip with the tongue**. If the lingual frenu
 * **Short Notes (5 Marks each):** (a) Tori; (b) Vestibuloplasty; (c) Ridge undercuts; (d) Knife-edge ridge; (e) Maxillary tuberosity reduction; (f) Ridge augmentation.
 * **Brief Answers (2 Marks each):** (1) Define vestibuloplasty; (2) Meyer's classification; (3) Indications for removal of a maxillary torus; (4) Why are mandibular tori removed? (5) Define alveoloplasty.
 
-### Verbatim Definitions
+### Definitions
 > **Vestibuloplasty:** "A surgical procedure designed to restore alveolar ridge height by lowering muscles attaching to the buccal, labial, and lingual aspects of the jaws (GPT8)." *(TPR Reference, p142-143)*
 
 > **Alveoloplasty:** "the surgical smoothing and shaping of the alveolar ridge prior to denture placement." *(TPR Reference, p135)*

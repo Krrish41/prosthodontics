@@ -49,9 +49,11 @@ CHAPTERS = [
             },
             {
                 "title": "2. What It Is",
-                "content": """**Meaning** *(TPR p2215)*: a restoration made for a **particular period of time**, until the definitive restoration is fabricated. The terms **provisional, temporary, interim and transitional** are used interchangeably.
+                "content": """> **Provisional restoration:** "It is a restoration which is fabricated for a **particular period of time** until definitive restoration is fabricated." *(TPR p2215)*
 
 > **Provisional:** "established for the time being, until a permanent arrangement can be made." *(TP2 Reference, p659)*
+
+The terms **provisional, temporary, interim and transitional** are used interchangeably *(TPR p2215)*.
 
 * Made **immediately after tooth preparation**, preferably at the same appointment *(TPR p2215)*; on the same day *(TP2 p659)*.
 * It can be modified easily and is a **blueprint** for the definitive restoration *(TPR p2215)*.

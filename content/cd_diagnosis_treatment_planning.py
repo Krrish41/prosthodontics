@@ -39,7 +39,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) House classification of mental attitude and its prosthodontic management; (b) Role of systemic medical diseases and medications in complete denture prognosis; (c) Value of pre-extraction records and mounted diagnostic casts.
 * **Brief Answers (2 Marks each):** (1) Define diagnosis; (2) What is the duration of a nutritional history food record? (3) How is the chief complaint recorded? (4) Name three skin complexions and their systemic significance; (5) Why are diagnostic casts mounted with a facebow?
 
-### Formal Verbatim Definitions
+### Definitions
 > **Diagnosis:** "Determination of the nature of a disease." *(TPR Reference, p68)*
 
 > **Diagnosis (Clinical Prosthodontic Definition):** "Diagnosis is the examination and evaluation of the physical and psychological state and understanding the needs of each patient to ensure a predictable result." *(TPR Reference, p68)*
@@ -102,7 +102,7 @@ Diagnosis comprises three integrated phases: **patient evaluation**, **history t
 * Well-nourished mucosa resists functional denture loading far better than malnourished tissues; institute **dietary counselling** when deficits are found.
 
 ### Why Counselling Matters to a Complete Denture Wearer
-> This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
+This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
 
 1. **Expectations:** unrealistic expectations are detrimental to success; the patient must be told what is possible *(TPR p76)*.
 2. **Attitude:** a **Class III** patient needs an education programme before treatment, and may be refused if interest cannot be raised. A **Class IV** patient needs psychiatric counselling first *(TPR p71)*.
@@ -136,7 +136,7 @@ Diagnosis comprises three integrated phases: **patient evaluation**, **history t
 * **Drug Interactions:** Multiple prescriptions may act synergistically or antagonistically; document every medication name and purpose.
 
 ### Outline of Treatment: Complete Dentures for a Diabetic Patient
-> This is a question bank essay. Neither book answers it in one place, so the points are collected from the pages shown.
+This is a question bank essay. Neither book answers it in one place, so the points are collected from the pages shown.
 
 | Stage | What to do & why |
 | :--- | :--- |
@@ -350,7 +350,7 @@ Clinical examination systematically evaluates extraoral structures (head/neck, f
 * **Salivary Glands & Saliva:** Verify major gland duct orifices are patent. **Xerostomia** reduces retention and lubrication (soreness); **excessive saliva** complicates impressions; **thick ropy saliva** breaks intimate denture-mucosa contact.
 
 ### Examination of the Patient: Meaning & Objectives
-> The question bank asks for the objectives. Neither book gives a list under this name, so this one is put together from what each part of the examination is for.
+The question bank asks for the objectives. Neither book gives a list under this name, so this one is put together from what each part of the examination is for.
 
 **Examination** is one of the three parts of diagnosis, with patient evaluation and history *(TPR p68)*. It is extraoral and intraoral, and radiographs and mounted diagnostic casts complete it.
 
@@ -364,7 +364,7 @@ Clinical examination systematically evaluates extraoral structures (head/neck, f
 The landmarks of the maxilla and mandible, with the significance of each, are in the two Chapter 4 topics on maxillary and mandibular landmarks.
 
 ### Role of Saliva in Complete Denture Success
-> This is a question bank essay and short note. Neither book answers it in one place, so the points are collected from the pages shown.
+This is a question bank essay and short note. Neither book answers it in one place, so the points are collected from the pages shown.
 
 | Role | Detail |
 | :--- | :--- |
@@ -431,9 +431,7 @@ The landmarks of the maxilla and mandible, with the significance of each, are in
 2. **Facial Profiles** (Straight Class I, Convex/Retrognathic Class II, Concave/Prognathic Class III) using forehead, subnasale, and chin points.
 3. **Arch Forms** (Square, Tapering, Ovoid) and **Atwood's Residual Ridge Orders I–VI**.
 4. **Hard Palate Shapes** (U, V, Flat) and **Soft Palate Flexure Classes I (<10°), II (45°), III (70°)**.
-5. **Neil's Lateral Throat Form (Deep, Moderate, Shallow)** and **Wright's Tongue Positions (Classes I, II, III)**.
-
-All original labelled SVG panels for these seven diagrams are available interactively in the **Diagrams & Spotters** tab."""
+5. **Neil's Lateral Throat Form (Deep, Moderate, Shallow)** and **Wright's Tongue Positions (Classes I, II, III)**."""
             }
         ],
         "comparisons": [
@@ -493,7 +491,7 @@ All original labelled SVG panels for these seven diagrams are available interact
 * **Short Notes (5 Marks each):** (a) Wical and Swoope method of estimating mandibular ridge resorption; (b) Prosthodontic Diagnostic Index (PDI) Classes I to IV; (c) Mouth preparation phases and prosthodontic treatment options.
 * **Brief Answers (2 Marks each):** (1) Define treatment planning (Zarb and Bolender); (2) List the four criteria of the ACP PDI; (3) State the mandibular bone height cutoffs for PDI Classes I-IV; (4) List the five components of mouth preparation; (5) Name four radiographic findings screened on an edentulous OPG.
 
-### Formal Verbatim Definition
+### Definition
 > **Treatment Planning:** "Treatment planning is the process of matching possible treatment options with patient needs and systematically arranging the treatment in order of priority but in keeping with a logical or technically necessary sequence." *(Zarb and Bolender, Prosthodontic Treatment for Edentulous Patients, 12th edn; cited in TPR Reference, p99)*"""
             },
             {
@@ -576,15 +574,15 @@ Developed by the **American College of Prosthodontics (ACP)** using **four diagn
 | **Key Diagnostic Focus** | Abutment periodontal/endodontic prognosis, occlusal plane, opposing arch | ACP PDI Class (I-IV), Wical-Swoope resorption grade, ridge & mucosal quality |"""
             },
             {
-                "title": "6. Viva Points and Diagram (Wical and Swoope)",
-                "content": """### Rapid Review Points
-* **Zarb and Bolender** authored the standard textbook definition of treatment planning (p99).
+                "title": "6. Viva Points",
+                "content": """* **Zarb and Bolender** authored the standard textbook definition of treatment planning (p99).
 * **3x Rule (Wical and Swoope):** Original crest height = 3 x (inferior border of mandible to inferior margin of mental foramen) (p97).
 * **ACP PDI bone cutoffs:** **>= 21 mm** (I), **16–20 mm** (II), **11–15 mm** (III), **<= 10 mm** (IV) (p100-102).
-* **Interarch space restriction** first appears explicitly in **PDI Class III**; **surgical reconstruction** is indicated in **PDI Class IV** (p101-102).
-
-### Must-Draw Diagram
-Draw a schematic mandible in lateral/OPG view showing the **inferior mandibular border**, **mental foramen (inferior margin)**, distance **D** from border to foramen, total reconstructed original height **3D**, and the three resorption bands: **Class I (<= 1/3 lost)**, **Class II (1/3 to 2/3 lost)**, and **Class III (> 2/3 lost)**. View the interactive vector schematic in the **Diagrams & Spotters** tab."""
+* **Interarch space restriction** first appears explicitly in **PDI Class III**; **surgical reconstruction** is indicated in **PDI Class IV** (p101-102)."""
+            },
+            {
+                "title": "7. Must-Draw Diagram",
+                "content": """Draw a schematic mandible in lateral/OPG view showing the **inferior mandibular border**, **mental foramen (inferior margin)**, distance **D** from border to foramen, total reconstructed original height **3D**, and the three resorption bands: **Class I (<= 1/3 lost)**, **Class II (1/3 to 2/3 lost)**, and **Class III (> 2/3 lost)**. View the interactive vector schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [

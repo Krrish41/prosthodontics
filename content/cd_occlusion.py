@@ -45,7 +45,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Differences between natural and complete denture occlusion; (b) Sears' axioms; (c) Incisal, working and balancing units; (d) Neutrocentric concept of occlusion.
 * **Brief Answers (2 Marks each):** (1) Define occlusion; (2) What is lever balance? (3) What is group function? (4) Name the types of complete denture occlusion; (5) Why is the second molar not used for heavy chewing in dentures?
 
-### Formal Verbatim Definitions
+### Definitions
 > **Occlusion (TPR):** "The static relationship between the incising or masticating surfaces of the maxillary or mandibular teeth or tooth analogues (GPT8)." *(TPR Reference, p567)*
 
 > **Occlusion (TP2):** "Any contact between the incising or masticating surfaces of the maxillary and mandibular teeth" - GPT. *(TP2 Reference, p201)*
@@ -223,7 +223,7 @@ Generally **occlusion** deals with the static relationship and **articulation** 
 * **Short Notes (5 Marks each):** (a) Enter bolus, exit balance; (b) Protrusive balance; (c) Trapozzano's triad and Boucher's concept; (d) Lott's laws of occlusion.
 * **Brief Answers (2 Marks each):** (1) Define balanced occlusion; (2) List Hanau's nine factors; (3) What is Levin's quad? (4) What is lever balance? (5) What is meant by realeff?
 
-### Formal Verbatim Definitions
+### Definitions
 > **Balanced occlusion (TPR):** "The bilateral, simultaneous, anterior and posterior occlusal contact of teeth in centric and eccentric positions (GPT8)." *(TPR Reference, p570)*
 
 > **Balanced occlusion (TP2):** "The simultaneous contacting of the maxillary and mandibular teeth on the right and left and in the posterior and anterior occlusal areas in centric and eccentric positions, developed to lessen or limit tipping or rotating of the denture bases in relation to the supporting structures" - GPT. *(TP2 Reference, p204)*
@@ -336,9 +336,9 @@ Steep cusps displace the base more than shallow or cuspless forms. An increase i
 2. The **angulation of the cusp** is more important than its height.
 3. The compensating curve lets one increase cusp height without changing the form of the teeth.
 
-> **Boucher on the plane:** "the plane of occlusion should be oriented exactly as it was when natural teeth were present" *(TP2 p209)*
+> **Plane of occlusion (Boucher):** "the plane of occlusion should be oriented exactly as it was when natural teeth were present" *(TP2 p209)*
 
-> **Boucher on the curve:** "the value of the compensating curve is that it permits alteration of cusp height without changing the form of the manufactured teeth… If the teeth themselves do not have any cusps, the equivalence of a cusp can be produced by a compensating curve." *(TP2 p209)*
+> **Compensating curve (Boucher):** "the value of the compensating curve is that it permits alteration of cusp height without changing the form of the manufactured teeth… If the teeth themselves do not have any cusps, the equivalence of a cusp can be produced by a compensating curve." *(TP2 p209)*
 
 ### Lott: Laws Related to Posterior Separation
 1. The greater the condylar path angle, the greater the posterior separation in protrusion.
@@ -452,7 +452,7 @@ Steep cusps displace the base more than shallow or cuspless forms. An increase i
 * **Short Notes (5 Marks each):** (a) Hanau's quint; (b) Compensating curves; (c) Incisal guidance; (d) Curve of Spee, Wilson and Monson; (e) Pleasure curve.
 * **Brief Answers (2 Marks each):** (1) Write Thielman's formula; (2) Define compensating curve; (3) Which factor is not under the dentist's control? (4) Define cusp angle; (5) Define incisal guide angle.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Condylar guidance:** "The mechanical form located in the upper posterior region of an articulator that controls movement of its mobile member (GPT8)." *(TPR Reference, p573)*
 
 > **Condylar guide inclination:** "The angle formed by the inclination of a condylar guide control surface of an articulator and a specified reference plane (GPT8)." *(TPR p573-574)*
@@ -690,7 +690,7 @@ With a steep condylar guidance, decrease the incisal guidance to limit jaw separ
 * **Short Notes (5 Marks each):** (a) Monoplane occlusion; (b) Lingualized occlusion; (c) Concepts of nonbalanced occlusion; (d) Philip M. Jones scheme.
 * **Brief Answers (2 Marks each):** (1) Define monoplane occlusion; (2) What are balancing ramps? (3) What is MLI? (4) What is an occlusal pivot? (5) Overjet and overbite in monoplane occlusion?
 
-### Formal Verbatim Definitions
+### Definitions
 > **Monoplane occlusion:** "An occlusal arrangement wherein the posterior teeth have masticatory surfaces that lack any cuspal height (GPT8)." *(TPR Reference, p587-588)*
 
 > **Lingualized occlusion:** "This form of denture occlusion articulates the maxillary lingual cusps with the mandibular occlusal surfaces in centric working and nonworking mandibular positions. The term is attributed to Earl Pound and was first described by S. Howard Payne, in 1941 (GPT8)." *(TPR p590-591)*"""

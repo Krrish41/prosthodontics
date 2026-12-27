@@ -44,7 +44,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Evaluation of the mandibular trial denture; (b) Tests for retention of the maxillary trial denture; (c) Lack of tongue space; (d) Verification of the occlusal plane.
 * **Brief Answers (2 Marks each):** (1) Define trial denture; (2) How is stability tested? (3) How is lingual overextension told from lack of tongue space? (4) How is the posterior palatal seal checked? (5) What is linea alba buccalis?
 
-### Formal Verbatim Definitions
+### Definitions
 > **Try-in (GPT8):** "The process of placing a trial denture in the patient's mouth for evaluation." *(TPR Reference, p715)*
 
 It is also referred to as **trial placement** *(TPR p715)*.

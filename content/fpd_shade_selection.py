@@ -230,7 +230,7 @@ CHAPTERS = [
                 "title": "2. Metamerism: Definition",
                 "content": """> **Metamerism:** "An object appears to be having different colours when viewed under different light sources." *(TPR Reference, p2281)*
 
-> **Metamerism (glossary wording):** "pairs of objects that have different spectral curves but appear to match when viewed in a given hue exhibit metamerism." *(TP2 Reference, p816)*
+> **Metamerism (glossary):** "pairs of objects that have different spectral curves but appear to match when viewed in a given hue exhibit metamerism." *(TP2 Reference, p816)*
 
 **The two differ.** TPR speaks of **one object** that changes colour. The TP2 glossary speaks of a **pair** that matches only under one condition, and warns that metamerism should not be confused with **flair or colour constancy**, where a single colour changes with the light.
 

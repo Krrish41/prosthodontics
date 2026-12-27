@@ -1313,7 +1313,7 @@ Disadvantages, and more on the material, are in the next topic and in the Chapte
 * **Essay:** Mention indication and contraindication for metal ceramic crown. Describe the step-by-step procedure in preparation of molar tooth for metal ceramic crown.
 * **Short Note:** Advantages of porcelain fused to metal crown.
 
-The books describe the steps on a **maxillary premolar**. Section 8 shows how to apply them to a molar.
+The books describe the steps on a **maxillary premolar**. The end of this topic shows how to apply them to a molar.
 
 **Predicted** (no past university papers available):
 
@@ -2270,7 +2270,7 @@ Its place among other solutions for a tilted molar is in the Chapter 33 topic on
 | **Pin-modified three-quarter crown** | An ordinary anterior three-quarter crown with **one cingulum pinhole** *(p2076)* | Covers the **lingual and one proximal** surface, with grooves and pins *(p613)* |
 | **Pinledge** | Three designs with ledges and pinholes *(p2081)* | Only in a **summary chart** *(p621)* |
 
-TP2's pin-modified crown is almost the same as TPR's **pinledge with proximal groove**. They are merged in sections 7 and 8."""
+TP2's pin-modified crown is almost the same as TPR's **pinledge with proximal groove**. They are merged under "Pinledge as a Retainer" and "Grooves, Ledges, Offsets & Bevels"."""
             },
             {
                 "title": "3. Merits, Indications & Contraindications",
@@ -2344,7 +2344,7 @@ TP2's pin-modified crown is almost the same as TPR's **pinledge with proximal gr
 * Walls of the indentations are parallel to the **path**; the floor is level with the ledge. They leave **0.5 mm** of space for metal around the hole *(TP2 p621)*.
 * **Rotary** for both: flat-end tapering fissure bur.
 
-**Pinholes** *(TPR p2088-2089)*: drill as in section 4. Put a **nylon bristle** in the first hole; drill the second at the **opposite end** of the incisal ledge, and the third in the **cervical ledge**."""
+**Pinholes** *(TPR p2088-2089)*: drill as under "Cingulum Pinhole". Put a **nylon bristle** in the first hole; drill the second at the **opposite end** of the incisal ledge, and the third in the **cervical ledge**."""
             },
             {
                 "title": "7. Pinledge as a Retainer: Slice & Proximal Groove",

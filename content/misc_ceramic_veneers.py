@@ -47,15 +47,15 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """**Porcelain laminate veneer (GPT):** "A thin bonded ceramic restoration that restores the facial surface and part of the proximal surfaces of teeth requiring aesthetic restoration." *(TPR p2700)*
+                "content": """> **Porcelain laminate veneer:** "A thin bonded ceramic restoration that restores the facial surface and part of the proximal surfaces of teeth requiring aesthetic restoration" (GPT). *(TPR p2700)*
 
-**Veneer (GPT8):** "A thin sheet of material usually used as a finish." *(TPR p2700)*
+> **Veneer:** "A thin sheet of material usually used as a finish" (GPT8). *(TPR p2700)*
 
-**Laminating:** "Constructing a veneer and bonding it to etched tooth structure." *(TPR p2700)*
+> **Veneer:** "Veneer is a layer of restoration placed over the labial surface of a tooth." Used mainly for the looks of **discoloured or fractured** teeth. *(TP2 p627)*
 
-**The treatment:** "It is the prosthetic treatment that consists of replacing the visible portion of the dental enamel with a ceramic substitute, intimately bonded to the tooth surface, yielding optical, mechanical and biological properties closely resembling those of the natural enamel." *(TPR p2700)*
+> **Laminating:** "Constructing a veneer and bonding it to etched tooth structure." *(TPR p2700)*
 
-**TP2:** "Veneer is a layer of restoration placed over the labial surface of a tooth." Used mainly for the looks of **discoloured or fractured** teeth *(TP2 p627)*.
+> **The treatment:** "It is the prosthetic treatment that consists of replacing the visible portion of the dental enamel with a ceramic substitute, intimately bonded to the tooth surface, yielding optical, mechanical and biological properties closely resembling those of the natural enamel." *(TPR p2700)*
 
 It is also called **"bonded artificial enamel"** *(TPR p2747)*."""
             },

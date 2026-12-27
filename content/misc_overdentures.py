@@ -47,9 +47,9 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """**Overdenture:** "Any removable dental prosthesis that covers and rests on one or more remaining natural teeth, the roots of natural teeth, and/or dental implants; a dental prosthesis that covers and is partially supported by natural teeth, natural tooth roots, and/or dental implants also called overlay denture, overlay prosthesis, superimposed prosthesis" (GPT8). *(TPR p2791)*
+                "content": """> **Overdenture:** "Any removable dental prosthesis that covers and rests on one or more remaining natural teeth, the roots of natural teeth, and/or dental implants; a dental prosthesis that covers and is partially supported by natural teeth, natural tooth roots, and/or dental implants also called overlay denture, overlay prosthesis, superimposed prosthesis" (GPT8). *(TPR p2791)*
 
-**Tooth-supported overdenture:** "a dental prosthesis that replaces the lost or missing natural dentition and associated structures of the maxilla and/or mandible and receives partial support and stability from one or more modified natural teeth". *(TP2 p279)*
+> **Tooth-supported overdenture:** "a dental prosthesis that replaces the lost or missing natural dentition and associated structures of the maxilla and/or mandible and receives partial support and stability from one or more modified natural teeth". *(TP2 p279)*
 
 **Other names:** overlay denture, overlay prosthesis, superimposed prosthesis *(TPR p2791)*; **hybrid denture**, tooth-supported complete denture *(TP2 p279)*.
 
@@ -513,7 +513,7 @@ General immediate denture steps are in the complete denture topics of Chapter 17
             },
             {
                 "title": "5. Telescopic Crown",
-                "content": """**Definition:** "an artificial crown constructed to fit over a coping (framework). The coping can be another crown, a bar or any other suitable rigid support for the dental prosthesis" (GPT8). *(TPR p2808)*
+                "content": """> **Telescopic crown:** "an artificial crown constructed to fit over a coping (framework). The coping can be another crown, a bar or any other suitable rigid support for the dental prosthesis" (GPT8). *(TPR p2808)*
 
 * It is used with **thimble-shaped copings** to **increase retention**.
 * **How it works (extra):** the inner coping is cemented to the tooth. The outer crown is in the denture and holds by friction on the coping walls. The less the taper, the better it holds."""
@@ -678,9 +678,9 @@ General immediate denture steps are in the complete denture topics of Chapter 17
             },
             {
                 "title": "2. Definitions",
-                "content": """**Hader bar:** "A rigid bar connecting two or more abutments, which when viewed in cross-section, resembles a keyhole, consisting of a rectangular bar with a rounded superior (occlusal) ridge that creates a retentive undercut for the female clip within the removable prosthesis" (GPT8). *(TPR p2834)*
+                "content": """> **Hader bar:** "A rigid bar connecting two or more abutments, which when viewed in cross-section, resembles a keyhole, consisting of a rectangular bar with a rounded superior (occlusal) ridge that creates a retentive undercut for the female clip within the removable prosthesis" (GPT8). *(TPR p2834)*
 
-**Dolder bar:** "The bar is straight with parallel sides and a round top. The sleeve or clip that fits over the bar gains retention by friction only. The bar may be of variable size and is pear-shaped at cross-section, similar to its accompanying sleeve. This clip allows for some measure of rotational movement about the bar" (GPT8). *(TPR p2836)*"""
+> **Dolder bar:** "The bar is straight with parallel sides and a round top. The sleeve or clip that fits over the bar gains retention by friction only. The bar may be of variable size and is pear-shaped at cross-section, similar to its accompanying sleeve. This clip allows for some measure of rotational movement about the bar" (GPT8). *(TPR p2836)*"""
             },
             {
                 "title": "3. Bar Attachment: Principle",

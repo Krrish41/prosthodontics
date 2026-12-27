@@ -154,7 +154,7 @@ The tracings are detailed in the Chapter 6 topic on border movements."""
             },
             {
                 "title": "8. Parafunctional Movements",
-                "content": """**Meaning** *(TPR p1896)*: sustained movements other than normal, with long periods of increased muscle activity. The patient can hardly control them.
+                "content": """> **Parafunctional movements:** "These are sustained movements of the mandible that occur other than normal, manifested by long periods of increased muscle activity. They are almost impossible for the patient to control." *(TPR p1896)*
 
 > **Bruxism:** "An oral habit consisting of involuntary rhythmic or spasmodic nonfunctional gnashing, grinding, or clenching of teeth, in other than chewing movements of the mandible, which may lead to occlusal trauma" - called also tooth grinding, occlusal neurosis (GPT8). *(TPR Reference, p1896)*
 
@@ -474,7 +474,7 @@ Based on **Schuyler's** concept.
                 "title": "4. Mutually Protected Occlusion",
                 "content": """Also called **organic occlusion**. Proposed by **D'Amico, Stuart, Stallard and Lucia** *(TPR p1904)*.
 
-**Meaning:** **anterior teeth protect the posterior** in all excursions, and **posterior teeth protect the anterior** in maximal intercuspation. Wear is reduced.
+> **Mutually protected occlusion:** "**Anterior teeth protect the posterior** teeth in all excursive movements and **posterior teeth protect the anterior** teeth in the maximal intercuspal position (mutual protection). Frictional wear of teeth is reduced." *(TPR p1904)*
 
 **Characteristics** *(TPR p1904; TP2 p553)*
 
@@ -856,7 +856,9 @@ This is reached by **occlusal equalization** procedures or by appliances such as
             },
             {
                 "title": "6. Full Mouth Rehabilitation: Meaning & Indications",
-                "content": """**Meaning** *(TP2 p559)*: replacement of missing teeth that involves **complete functional and aesthetic rehabilitation** of the mouth. It follows gnathological concepts, in which the **true hinge axis is the centre of all joint functions**. It is often called **occlusal rehabilitation**.
+                "content": """> **Full mouth rehabilitation:** "When the restoration of missing teeth involves **complete rehabilitation of the oral cavity** (functional and aesthetic) it is termed as full mouth rehabilitation." *(TP2 p559)*
+
+It follows gnathological concepts, in which the **true hinge axis is the centre of all joint functions**. It is often called **occlusal rehabilitation**.
 
 **It may include** *(TP2 p559)*: restoring vertical dimension, treating joint or muscle dysfunction, alveoloplasty, ridge augmentation, correcting occlusal discrepancies and modifying mandibular movements.
 

@@ -63,7 +63,7 @@ TP2 reminds that the casting was already tried in once **before the ceramic buil
 | **Tissue (fitting) surface** | Look for **blebs, nodules** | Remove them |
 | | Look for **white spots**: usually a **perforation in the metal coping** of a metal-ceramic crown; seen clearly against a **light source** | **Send back to be remade.** Ceramic over the hole is unsupported and will fracture in time |
 | **Proximal contact** | **Dental floss** | **Open:** metal needs **soldering** or a remake; metal-ceramic can have **ceramic added by firing**. **Tight:** check again in the mouth before correcting |
-| **Margins** | Retainers on the **sectioned dies**: over- and underextension | See section 7 |
+| **Margins** | Retainers on the **sectioned dies**: over- and underextension | See "Marginal Integrity" |
 | **Stability** | Must not **rock or rotate** under force | Remove a nodule if that is the cause; if not, review in the mouth; if it persists, **refabricate** |
 | **Occlusion** | **Articulating paper** | Correct contacts in **maximum intercuspation (MIP)** on the cast; leave **eccentric** contacts for try-in |
 
@@ -858,7 +858,9 @@ The full adhesive procedure is in the chapter on **metal-free ceramic restoratio
                 "title": "2. Scope",
                 "content": """This is the procedure for **conventional** cements under **metal and metal-ceramic** restorations. All-ceramic restorations are bonded with resin by a different sequence (Chapter 43).
 
-**Definition:** see **Luting Agents I**. TP2 describes cementation as the process by which the restoration is cemented to the tooth using a **suitable luting agent** *(TP2 p698)*."""
+> **Cementation:** "It is the process by which the restoration is cemented to the tooth using a **suitable luting agent**." *(TP2 p698)*
+
+The other definitions stand in **Luting Agents I**."""
             },
             {
                 "title": "3. Prepare the Tooth",

@@ -42,7 +42,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Stabilized record bases; (b) Shellac base plate: fabrication, advantages and disadvantages; (c) Permanent (metal) denture bases; (d) Stone-mould and wax-confined dough methods.
 * **Brief Answers (2 Marks each):** (1) Give two synonyms of record base; (2) What is the maximum thickness of a record base? (3) Why is the finger-adapted dough method prone to distortion? (4) Where are reinforcing wires placed in shellac bases? (5) Name three materials used to stabilize a record base.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Record Base (TPR Reference, GPT8):** "An interim denture base used to support the occlusal/record rim material for recording maxillomandibular records (GPT8)." *(TPR Reference, p340-341)*
 
 > **Temporary Denture Base (TP2 Reference, GPT):** "A temporary substance representing the base of a denture which is used for making maxillomandibular (jaw) relation records and for arrangement of teeth" - GPT. *(TP2 Reference, p117)*
@@ -102,7 +102,7 @@ TP2 notes the resin base plate is made like a special tray but **without a space
 * The base plate should **not abrade the surface of the cast** during removal and placement.
 * It should **bond to the undercut blockout material**, so the blockout and base plate form one single temporary denture base.
 
-[NOTE] On colour the two books differ: TPR asks for a colour that **blends** with the mucosa; Elder (TP2) asks for one that **contrasts** enough to show the borders. **Answer:** a tissue-like colour for the try-in, contrasting enough to see the borders."""
+On colour the two books differ: TPR asks for a colour that **blends** with the mucosa; Elder (TP2) asks for one that **contrasts** enough to show the borders. **Answer:** a tissue-like colour for the try-in, contrasting enough to see the borders."""
             },
             {
                 "title": "4. Temporary Bases: Autopolymerizing Resin Techniques (Step by Step)",
@@ -203,7 +203,7 @@ Shellac and wax bases are commonly stabilized, at the cost of extra time. Method
 **Alloys:** TPR: **Type IV gold**, **chromium-based alloys**, **titanium and titanium alloys**. TP2: gold alloys, chrome base alloys, **aluminium alloys**, titanium and its alloys.
 
 ### Chrome Cobalt Complete Denture Base
-> This is a question bank short note. Neither book has a separate section on it: the points are those of metal bases in general *(TPR p358-359; TP2 p25, p121-122)*.
+This is a question bank short note. Neither book has a separate section on it: the points are those of metal bases in general *(TPR p358-359; TP2 p25, p121-122)*.
 
 * **What it is:** a cast metal base in a chromium-based alloy. TP2 names chromium-cobalt and nickel-chromium with gold and gold alloys *(p25)*.
 * **How it is made:** duplicate the master cast, pour a refractory cast, make the wax pattern, sprue, invest and cast. The teeth are attached to it with acrylic resin.
@@ -340,12 +340,12 @@ Shellac and wax bases are commonly stabilized, at the cost of extra time. Method
 * **Short Notes (5 Marks each):** (a) Lines marked on occlusal rims; (b) Effects of under- and over-extended maxillary rims on the face; (c) Orientation of the occlusal plane with the Fox plane; (d) Factors controlling the form of an occlusal rim.
 * **Brief Answers (2 Marks each):** (1) Define low lip line; (2) Define high lip line; (3) How is the cuspid line marked? (4) What is the height of the maxillary rim anteriorly? (5) Name the line the occlusal plane parallels in profile.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Occlusal Rim (TPR Reference, GPT8):** "Occluding surfaces fabricated on interim or final denture bases for the purpose of making maxillomandibular relation records and arranging teeth, also called record rim (GPT8)." *(TPR Reference, p340, p360)*
 
 > **Occlusal Rim (TP2 Reference, GPT):** "Occluding surfaces built on temporary or permanent denture bases for the purpose of making maxillomandibular relation records and arranging teeth." - GPT. *(TP2 Reference, p123)*
 
-> **Occlusal Rim (TP2 Reference, alternate):** "wax form used to establish accurate maxillomandibular relation and for arranging artificial teeth to form the trial denture." *(TP2 Reference, p123)*
+> **Occlusal Rim (TP2 Reference):** "wax form used to establish accurate maxillomandibular relation and for arranging artificial teeth to form the trial denture." *(TP2 Reference, p123)*
 
 > **Low Lip Line (TPR Reference, GPT8):** "The lowest position of the inferior border of the upper lip when it is at rest (GPT8)." *(TPR Reference, p381)*
 
@@ -408,7 +408,7 @@ Shellac and wax bases are commonly stabilized, at the cost of extra time. Method
 | **Maxillary** | **22 mm** high from the depth of the sulcus at the canine eminence; anterior edge at the midline **about 8 mm** from the incisive papilla; **4-6 mm** wide anteriorly; occlusal table **10-12 mm** above the ridge crest anteriorly; **18 mm** from sulcus depth posteriorly; **5-7 mm** above the crest posteriorly; **8-12 mm** wide posteriorly |
 | **Mandibular** | **6-8 mm** above the crest anteriorly; **18 mm** from sulcus depth at the canine eminence; **3-6 mm** above the crest posteriorly; plane flush with **two-thirds the height of the retromolar pad**; width **4-6 mm** anterior, **8-12 mm** posterior |
 
-[NOTE] **Answers:** posterior width **8-10 mm**; mandibular height to **two-thirds of the retromolar pad**; maxillary rim **10-12 mm** and **5-7 mm** from the crest. The books: posterior width **8-10 mm (TPR)** vs **8-12 mm (TP2)**; mandibular posterior height **up to the retromolar pad (TPR)** vs **two-thirds of the pad height (TP2)**. TP2's Fig. 8.32a labels the maxillary rim 6-8 mm and 3-6 mm above the crest, while its text says 10-12 mm and 5-7 mm."""
+**Answers:** posterior width **8-10 mm**; mandibular height to **two-thirds of the retromolar pad**; maxillary rim **10-12 mm** and **5-7 mm** from the crest. The books: posterior width **8-10 mm (TPR)** vs **8-12 mm (TP2)**; mandibular posterior height **up to the retromolar pad (TPR)** vs **two-thirds of the pad height (TP2)**. TP2's Fig. 8.32a labels the maxillary rim 6-8 mm and 3-6 mm above the crest, while its text says 10-12 mm and 5-7 mm."""
             },
             {
                 "title": "4. Fabrication of Occlusal Rims (Laboratory Steps)",

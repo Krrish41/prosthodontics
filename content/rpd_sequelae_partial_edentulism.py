@@ -120,7 +120,7 @@ Disrupted occlusion makes the mandible take a new path to **avoid deflective occ
 * The edentulous areas end up with **different heights** and **different capacities to support loads**, so denture components are difficult to place.
 
 ### Combination Syndrome *(TPR p1043)*
-Specific destructive changes in patients with a **maxillary complete denture** and a **mandibular distal extension partial denture**, identified by **Kelly in 1972**. It is described fully in the Section 1 topic on combination syndrome (Chapter 16)."""
+Specific destructive changes in patients with a **maxillary complete denture** and a **mandibular distal extension partial denture**, identified by **Kelly in 1972**. It is described fully in the complete denture topic on combination syndrome (Chapter 16)."""
             },
             {
                 "title": "6. The Chain After One Missing Posterior Tooth",

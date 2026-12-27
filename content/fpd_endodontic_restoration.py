@@ -48,9 +48,9 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions & Parts",
-                "content": """**Post:** "It is that part of the prosthesis usually made of metal that is fitted into a prepared canal of a natural tooth." *(TPR p2622)*
+                "content": """> **Post:** "It is that part of the prosthesis usually made of metal that is fitted into a prepared canal of a natural tooth." *(TPR p2622)*
 
-**Dowel core (post core):** "A dowel core has two parts namely a dowel and a core. The dowel is the screw component that is inserted into the root canal and the core is the retentive component, which behaves like a prepared crown for the placement of a retainer." *(TP2 p575)*
+> **Dowel core (post core):** "A dowel core has two parts namely a dowel and a core. The dowel is the screw component that is inserted into the root canal and the core is the retentive component, which behaves like a prepared crown for the placement of a retainer." *(TP2 p575)*
 
 | Part *(TPR p2622)* | What it is | Significance |
 | :--- | :--- | :--- |
@@ -282,7 +282,7 @@ For the classification of retainers (extracoronal, intracoronal, radicular), see
             },
             {
                 "title": "8. Cast Post vs Prefabricated Post",
-                "content": """**Cast post and core (GPT8):** "A one-piece foundation restoration for an endodontically treated tooth that comprises a post within the root canal and a core replacing missing coronal structure to form the tooth preparation." *(TPR p2630)*
+                "content": """> **Cast post and core (GPT8):** "A one-piece foundation restoration for an endodontically treated tooth that comprises a post within the root canal and a core replacing missing coronal structure to form the tooth preparation." *(TPR p2630)*
 
 Also called the **one-piece post**.
 
@@ -599,7 +599,7 @@ For the same number, a **Peeso is one step wider** than a Gates."""
             "Molar: one piece if canals are parallel or convergent, two pieces if divergent (TPR p2654).",
             "TP2: 1-2 cc extra water and no liner, so the dowel comes out slightly small (TP2 p579).",
             "Vent groove along the dowel lets cement escape (TP2 p580).",
-            "Richmond crown: one-piece post crown for a deep incisal overbite (TPR p2712)."
+            "Richmond crown: one-piece post crown for a deep incisal overbite (TPR p2692)."
         ],
         "clinical_pearl": "Pump the resin pattern when it is doughy. Leave it still and it locks into an undercut; pull it too early and it distorts.",
         "sections": [
@@ -691,7 +691,7 @@ The alginate and other post space impressions of TP2 are in the Chapter 37 topic
             },
             {
                 "title": "7. Post Crown (Richmond Crown)",
-                "content": """"This is a one-piece post crown. It is also called 'Richmond crown'." *(TPR p2712)*
+                "content": """> **Post crown:** "This is a one-piece post crown. It is also called 'Richmond crown'" *(TPR p2692)*
 
 * **Indication:** **deep incisal overbite**, where there is no room for a separate core and crown.
 * **Steps shown:** coronal preparation, canal preparation, post crown by the **indirect method**, cementation *(TPR p2694)*.
@@ -733,7 +733,7 @@ The alginate and other post space impressions of TP2 are in the Chapter 37 topic
                 ]
             },
             {
-                "title": "Cast Post and Core vs Richmond Crown (TPR p2630, p2712)",
+                "title": "Cast Post and Core vs Richmond Crown (TPR p2630, p2692)",
                 "headers": ["Point", "Cast post and core", "Richmond crown"],
                 "rows": [
                     ["Pieces", "Post-core, then a separate crown", "Post and crown in one piece"],
@@ -769,8 +769,8 @@ The alginate and other post space impressions of TP2 are in the Chapter 37 topic
             "How is a cast post made for divergent canals? (Answer: In two pieces [TPR p2654].)",
             "Which post is made first in a lower molar with divergent canals? (Answer: The distal post, overextended occlusally [TPR p2662].)",
             "What does TP2 say about custom dowels in molars? (Answer: They are not used because the roots are divergent [TP2 p577].)",
-            "What is a Richmond crown? (Answer: A one-piece post crown [TPR p2712].)",
-            "When is the Richmond crown indicated? (Answer: Deep incisal overbite with no space for a separate core and crown [TPR p2712].)"
+            "What is a Richmond crown? (Answer: A one-piece post crown [TPR p2692].)",
+            "When is the Richmond crown indicated? (Answer: Deep incisal overbite with no space for a separate core and crown [TPR p2692].)"
         ]
     },
     {

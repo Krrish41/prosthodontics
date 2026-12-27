@@ -48,7 +48,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definition",
-                "content": """**GPT8:** "A fixed dental prosthesis that is luted to tooth structures, primarily enamel, which has been etched to provide mechanical retention for the resin cement." *(TPR p2596)*
+                "content": """> **Resin-bonded fixed partial denture:** "A fixed dental prosthesis that is luted to tooth structures, primarily enamel, which has been etched to provide mechanical retention for the resin cement" (GPT8). *(TPR p2596)*
 
 **Other names:** adhesive bridge *(TPR p2596)*; resin-retained FPD *(TP2 p632)*; acid-etch bridge *(question bank, TPR p3172)*.
 

@@ -45,7 +45,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Requirements of waxing; (b) Three-pour flasking technique; (c) Separating media; (d) Cold mould seal; (e) Festooning and stippling.
 * **Brief Answers (2 Marks each):** (1) Define flasking; (2) Name the parts of a flask; (3) Why is the trial denture sealed to the cast? (4) Composition of sodium alginate separating medium; (5) At what angle is the carver held?
 
-### Formal Verbatim Definitions *(TPR Reference, p743)*
+### Definitions *(TPR Reference, p743)*
 > **Denture processing (GPT8):** "(i) The means by which the denture base materials are polymerized to the form of a denture. (ii) The conversion of the wax pattern of a denture or a portion of a denture into resin or other material." *(TPR Reference, p743)*
 
 > **Waxing (GPT1):** "The contouring of a wax pattern or the wax base of a trial denture into the desired form." *(TPR Reference, p743)*
@@ -313,7 +313,7 @@ Polishing is as for the maxillary trial denture."""
 * **Short Notes (5 Marks each):** (a) Stages of polymerization of heat cure acrylic; (b) Trial closure; (c) Bench curing; (d) Curing cycles; (e) Dewaxing.
 * **Brief Answers (2 Marks each):** (1) Polymer-monomer ratio; (2) What are diatorics? (3) What is flash? (4) Boiling point of monomer; (5) Why is the flask cooled slowly?
 
-### Formal Verbatim Definitions
+### Definitions
 > **Packing (GPT8):** "The act of filling a mould." *(TPR Reference, p743)*
 
 > **Denture packing (GPT8):** "The act of pressing a denture base material into a mould within a refractory flask." *(TPR Reference, p743)*
@@ -456,7 +456,7 @@ Retentive holes in the **ridge lap** of the teeth that strengthen attachment to 
 *(TPR p771-784; TP2 p232-236)*
 
 ### Porosity in Complete Dentures
-> This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
+This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
 
 | Cause | Source | Prevention |
 | :--- | :--- | :--- |
@@ -569,7 +569,7 @@ Retentive holes in the **ridge lap** of the teeth that strengthen attachment to 
 * **Short Notes (5 Marks each):** (a) Laboratory remounting; (b) BULL rule; (c) Correction of centric errors; (d) Working side errors; (e) Deflasking.
 * **Brief Answers (2 Marks each):** (1) Define selective grinding; (2) How does a processing error show on the articulator? (3) Expand BULL; (4) Why is a second colour of articulating paper used? (5) Types of remounting.
 
-### Formal Verbatim Definitions *(TPR Reference, p743)*
+### Definitions *(TPR Reference, p743)*
 > **Remounting, remount procedure (GPT8):** "Any method used to relate restorations to an articulator for analysis and/or to assist in development of a plan for occlusal equilibration or reshaping." *(TPR Reference, p743, p793)*
 
 > **Selective grinding (GPT):** "The modification of the occlusal forms of teeth by grinding at selected places marked by spots made by articulating paper." *(TPR Reference, p743)*
@@ -761,7 +761,7 @@ Reduce the **distolingual inclines of the upper buccal** cusps and the **mesiobu
 * **Short Notes (5 Marks each):** (a) Finishing of a complete denture; (b) Polishing of a complete denture; (c) Shell blaster.
 * **Brief Answers (2 Marks each):** (1) Define finishing; (2) Define polishing; (3) How is denture thickness checked? (4) Bur used for frenal relief; (5) Why is the denture stored in water?
 
-### Formal Verbatim Definitions *(TPR Reference, p743)*
+### Definitions *(TPR Reference, p743)*
 > **Finishing (GPT8):** "The refinement of form prior to polishing." *(TPR Reference, p743)*
 
 > **Polishing (GPT8):** "The act or process of making a denture or casting smooth and glossy." *(TPR Reference, p743)*"""
@@ -806,7 +806,7 @@ Hold the denture against the light. **Opaque or dark areas are too thick.** Main
 The sequence should be followed diligently: gross errors at this stage are expensive and time consuming to correct *(TPR p812)*.
 
 ### Abrasives & Polishing Agents
-> This is a question bank short note. The books name these agents in the steps of finishing and polishing *(TPR p805-811; TP2 p237)*; they do not classify them.
+This is a question bank short note. The books name these agents in the steps of finishing and polishing *(TPR p805-811; TP2 p237)*; they do not classify them.
 
 | Order | Agent | Carrier | Use |
 | :--- | :--- | :--- | :--- |

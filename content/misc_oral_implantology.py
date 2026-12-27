@@ -57,11 +57,11 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """**Dental implant (TPR):** "Dental implant is a prosthetic device made up of alloplastic material(s) implanted into the oral tissues beneath the mucosal or/and periosteal layer, and on/or within the bone to provide retention and support for a fixed or removable dental prosthesis; a substance that is placed into or/and upon the jaw bone to support a fixed or removable dental prosthesis." *(TPR p2850)*
+                "content": """> **Dental implant:** "Dental implant is a prosthetic device made up of alloplastic material(s) implanted into the oral tissues beneath the mucosal or/and periosteal layer, and on/or within the bone to provide retention and support for a fixed or removable dental prosthesis; a substance that is placed into or/and upon the jaw bone to support a fixed or removable dental prosthesis." *(TPR p2850)*
 
-**Implant (TP2):** "A graft or insert set firmly or deeply into or onto the alveolar process that may be prepared for its insertion". *(TP2 p740)*
+> **Dental implant:** "A substance that is placed into the jaw to support a crown or fixed or removable denture". *(TP2 p740)*
 
-**Dental implant (TP2):** "A substance that is placed into the jaw to support a crown or fixed or removable denture". *(TP2 p740)*
+> **Implant:** "A graft or insert set firmly or deeply into or onto the alveolar process that may be prepared for its insertion". *(TP2 p740)*
 
 **In short:** the implant is the artificial **root**; the prosthesis is made on it afterwards *(TPR p2850)*."""
             },
@@ -254,19 +254,19 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """**Endosteal implant:** "A device placed into the alveolar and/or basal bone of the mandible or maxilla and transecting only one cortical plate" (GPT8). *(TPR p2857)*
+                "content": """> **Endosteal implant:** "A device placed into the alveolar and/or basal bone of the mandible or maxilla and transecting only one cortical plate" (GPT8). *(TPR p2857)*
 
-**Blade implant:** "A faciolingual narrowed, wedge-shaped dental implant body with openings or vents through which tissue may grow" (GPT8). *(TPR p2858)*
+> **Blade implant:** "A faciolingual narrowed, wedge-shaped dental implant body with openings or vents through which tissue may grow" (GPT8). *(TPR p2858)*
 
-**Endodontic implant:** "A smooth and/or threaded pin implant that extends through the root canal of a tooth into periapical bone and is used to stabilize a mobile tooth, sometimes called an endodontic stabilizer" (GPT8). *(TPR p2859)*
+> **Endodontic implant:** "A smooth and/or threaded pin implant that extends through the root canal of a tooth into periapical bone and is used to stabilize a mobile tooth, sometimes called an endodontic stabilizer" (GPT8). *(TPR p2859)*
 
-**Transosteal implant:** "A dental implant that penetrates both cortical plates and passes through the full thickness of the alveolar bone" (GPT8). *(TPR p2869)*
+> **Transosteal implant:** "A dental implant that penetrates both cortical plates and passes through the full thickness of the alveolar bone" (GPT8). *(TPR p2869)*
 
-**Eposteal implant:** "A dental implant that receives its primary support by means of resting upon the bone" (GPT8). *(TPR p2869)*
+> **Eposteal implant:** "A dental implant that receives its primary support by means of resting upon the bone" (GPT8). *(TPR p2869)*
 
-**Subperiosteal implant:** "An eposteal dental implant that is placed beneath the periosteum while overlying the bony cortex - first attributed to Swedish dentist, G.S. Dahl" (GPT8). *(TPR p2870)*
+> **Subperiosteal implant:** "An eposteal dental implant that is placed beneath the periosteum while overlying the bony cortex - first attributed to Swedish dentist, G.S. Dahl" (GPT8). *(TPR p2870)*
 
-**Mucosal insert:** "Any metal form attached to the tissue surface of a removable dental prosthesis that mechanically engages undercuts in a surgically prepared mucosal site - called also button implant, intramucosal insert, mucosal implant" (GPT8). *(TPR p2871)*"""
+> **Mucosal insert:** "Any metal form attached to the tissue surface of a removable dental prosthesis that mechanically engages undercuts in a surgically prepared mucosal site - called also button implant, intramucosal insert, mucosal implant" (GPT8). *(TPR p2871)*"""
             },
             {
                 "title": "3. Classification in TPR",
@@ -481,13 +481,13 @@ In TP2 *(p753-754)* a single-stage implant has its **prosthetic post in the mout
             },
             {
                 "title": "2. Definitions",
-                "content": """**Osseointegration (TPR):** "The apparent direct attachment or connection of osseous tissue to an inert, alloplastic material without intervening connective tissue" (GPT8). *(TPR p2874)*
+                "content": """> **Osseointegration:** "The apparent direct attachment or connection of osseous tissue to an inert, alloplastic material without intervening connective tissue" (GPT8). *(TPR p2874)*
 
-**Osseointegration (TP2):** "1. Osseous integration (1993) the apparent direct attachment or connection of osseous tissue to an inert alloplastic material without intervening connective tissue. 2. The process and resultant apparent direct connection of the endogenous material surface and the host bone tissues without intervening connective tissue. 3. The interface between alloplastic material and bone." (GPT). *(TP2 p746)*
+> **Osseointegration:** "1. Osseous integration (1993) the apparent direct attachment or connection of osseous tissue to an inert alloplastic material without intervening connective tissue. 2. The process and resultant apparent direct connection of the endogenous material surface and the host bone tissues without intervening connective tissue. 3. The interface between alloplastic material and bone." (GPT). *(TP2 p746)*
 
-**Clinical meaning (TP2):** "a clinically asymptomatic rigid fixation of the implant within bone, during functional loading". *(TP2 p746)*
+> **Clinical meaning:** "a clinically asymptomatic rigid fixation of the implant within bone, during functional loading". *(TP2 p746)*
 
-**Fibro-osseous integration:** "Tissue to implant contact with interposition of healthy, dense collagenous tissue between implant and bone" (American Academy of Implant Dentistry, Glossary of Terms, 1986). *(TPR p2874)*
+> **Fibro-osseous integration:** "Tissue to implant contact with interposition of healthy, dense collagenous tissue between implant and bone" (American Academy of Implant Dentistry, Glossary of Terms, 1986). *(TPR p2874)*
 
 **Word origin:** Latin *os*, bone, and *integration*, being combined into a whole *(TPR p2874)*."""
             },
@@ -881,13 +881,13 @@ TP2 names four main two-stage fixtures *(p581)*: titanium screw, hydroxyapatite-
             },
             {
                 "title": "2. Definitions",
-                "content": """**Abutment:** "The portion of a dental implant that serves to support and/or retain any fixed or removable dental prosthesis" (GPT8). *(TPR p2887)*
+                "content": """> **Abutment:** "The portion of a dental implant that serves to support and/or retain any fixed or removable dental prosthesis" (GPT8). *(TPR p2887)*
 
-**Implant analogue:** "A replica of the entire dental implant, not intended for human implantation" (GPT8). *(TPR p2913)*
+> **Implant analogue:** "A replica of the entire dental implant, not intended for human implantation" (GPT8). *(TPR p2913)*
 
-**Impression coping:** "That component of a dental implant system used to provide a spatial relationship of an endosteal dental implant to the alveolar ridge and adjacent dentition or other structures" (GPT8). *(TPR p2915)*
+> **Impression coping:** "That component of a dental implant system used to provide a spatial relationship of an endosteal dental implant to the alveolar ridge and adjacent dentition or other structures" (GPT8). *(TPR p2915)*
 
-**Superstructure (TP2):** "the prosthetic component fabricated over the implant after it's placement". *(TP2 p748)*"""
+> **Superstructure:** "the prosthetic component fabricated over the implant after it's placement". *(TP2 p748)*"""
             },
             {
                 "title": "3. Classification of Abutments",
@@ -1311,11 +1311,11 @@ TP2 says an OPG shows both width and height *(p580)*. TPR credits it only with *
             },
             {
                 "title": "2. Definitions",
-                "content": """**Surgical guide:** "A guide used to assist in proper surgical placement and angulation of dental implants." *(TPR p2941)*
+                "content": """> **Surgical guide:** "A guide used to assist in proper surgical placement and angulation of dental implants." *(TPR p2941)*
 
-**Stent (TP2):** "Eponym for a device used in conjunction with a surgical procedure to keep a skin graft in place; often modified with acrylic resin or dental modelling impression compound that was previously termed Stent's mass; also refers to any device or mold used to hold a skin graft in place or provide support for anastomosed structures." (GPT). *(TP2 p752)*
+> **Stent:** "Eponym for a device used in conjunction with a surgical procedure to keep a skin graft in place; often modified with acrylic resin or dental modelling impression compound that was previously termed Stent's mass; also refers to any device or mold used to hold a skin graft in place or provide support for anastomosed structures." (GPT). *(TP2 p752)*
 
-**Surgical stent (TP2):** "An appliance named for the dentist who first described its use, Charles R. Stent, a stent is used to apply pressure to soft tissues to facilitate healing and prevent cicatrisation or collapse" (GPT). *(TP2 p752)*
+> **Surgical stent:** "An appliance named for the dentist who first described its use, Charles R. Stent, a stent is used to apply pressure to soft tissues to facilitate healing and prevent cicatrisation or collapse" (GPT). *(TP2 p752)*
 
 * Synonyms: columellar, periodontal, skin graft stent. **Charles R. Stent** was an English dentist *(TP2 p752)*."""
             },
@@ -1545,7 +1545,9 @@ TP2 pierces with a **needle** under anaesthesia, mainly in the **maxilla**; comp
                 "title": "2. Aesthetic Zone: Emergence Profile and Diameter",
                 "content": """The plan depends on presence or loss of bone (FP-1 or FP-2) and mucosal thickness *(TPR p2946)*.
 
-**Emergence profile** *(TPR p2946-2947)*: "the position and relationship of the crowns to the underlying mucoperiosteal layer and bone, which give the illusion, of the crown emerging from the gingival as seen in the natural tooth". It depends on:
+> **Emergence profile:** "the position and relationship of the crowns to the underlying mucoperiosteal layer and bone, which give the illusion, of the crown emerging from the gingival as seen in the natural tooth" *(TPR p2946-2947)*
+
+The emergence profile depends on:
 
 * **Location of the implant head**
 * **Permucosal extension** of the abutment, set by implant height, implant diameter, and the quality and quantity of gingiva
@@ -1615,7 +1617,7 @@ The text gives 6-8 months for graft healing *(p2956)*, the table 6-10 months *(p
             },
             {
                 "title": "7. Immediate Implantation",
-                "content": """**Meaning:** the implant is placed **immediately after extraction** *(TPR p2959)*.
+                "content": """> **Immediate implantation:** "The implant is placed **immediately following the extraction** of the teeth." *(TPR p2959)*
 
 **Advantages** *(TPR p2961)*
 
@@ -2202,7 +2204,7 @@ A five-implant plan with PM0 behaves like RP-4, although the table is titled RP-
 * Liquid or semiliquid diet for the first few days
 * No tobacco or alcohol for **1-2 weeks**
 
-**[NOTE] Doses:** the frequency and the paracetamol dose are misprinted in the source, so they are quoted and not corrected. Confirm them in a pharmacology reference before writing a prescription.
+**Doses:** the frequency and the paracetamol dose are misprinted in the source, so they are quoted and not corrected. Confirm them in a pharmacology reference before writing a prescription.
 
 **TP2** *(p753)*
 
@@ -2322,7 +2324,7 @@ The gingival former stays 2-5 weeks on TPR p2910, but impressions start at 1-2 w
             },
             {
                 "title": "2. Definition of Loading",
-                "content": """**Loading:** "The process of placing axial or tangential force on a dental implant usually associated with the intentional exposure of the dental implant either at the time of initial surgical placement of the dental implant or subsequent surgical exposure. Such forces may come from a variety of sources including intentional or/and unintentional occlusal loading, unintentional forces from the tongue or other oral tissues, food bolus, as well as alveolar/osseous deformation. Generally application of intentional occlusal forces may be termed immediate loading, progressive loading or delayed loading" (GPT8). *(TPR p3010-3011)*"""
+                "content": """> **Loading:** "The process of placing axial or tangential force on a dental implant usually associated with the intentional exposure of the dental implant either at the time of initial surgical placement of the dental implant or subsequent surgical exposure. Such forces may come from a variety of sources including intentional or/and unintentional occlusal loading, unintentional forces from the tongue or other oral tissues, food bolus, as well as alveolar/osseous deformation. Generally application of intentional occlusal forces may be termed immediate loading, progressive loading or delayed loading" (GPT8). *(TPR p3010-3011)*"""
             },
             {
                 "title": "3. Method 1: As for a Tooth-Supported FPD",
@@ -2789,7 +2791,7 @@ The choice depends on bone density and number of implants.
 * **Nickel** allergy *(TPR p3018; TP2 p759)*
 * **Galvanism** with a dissimilar metal crown *(TP2 p759)*
 
-**[NOTE] Units:** TP2 prints tensile strengths of all three metals in psi. Values of this size are normally in thousands of psi (extra)."""
+**Units:** TP2 prints tensile strengths of all three metals in psi. Values of this size are normally in thousands of psi (extra)."""
             },
             {
                 "title": "8. Ceramics: General Properties",

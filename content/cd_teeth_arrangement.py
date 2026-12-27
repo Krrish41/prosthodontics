@@ -619,7 +619,7 @@ The figure for protrusive balance in TPR shows an example with incisal guidance 
 * **Short Notes (5 Marks each):** (a) Neutral zone; (b) Muscles that influence mandibular denture stability; (c) Modiolus; (d) Recording the neutral zone.
 * **Brief Answers (2 Marks each):** (1) Define neutral zone; (2) Name four indications; (3) What is the modiolus? (4) Why is an index made? (5) What are the vertical projections for?
 
-### Formal Verbatim Definitions
+### Definitions
 > **Neutral zone (GPT8):** "The potential space between the lips and cheeks on one side and the tongue on the other; that area or position where the forces between the tongue and cheeks or lips are equal." *(TPR Reference, p704)*
 
 TP2 describes it as the zone where the forces of the buccal musculature are compensated by the lingual musculature *(TP2 p223)*."""
@@ -708,7 +708,7 @@ TP2 describes it as the zone where the forces of the buccal musculature are comp
             },
             {
                 "title": "8. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Definition:** space where tongue and cheek or lip forces are equal.
+                "content": """* **Neutral zone:** space where tongue and cheek or lip forces are equal.
 * **Four indications:** atrophic ridge, long edentulousness, large tongue, abnormal anatomy.
 * **Modiolus:** premolar region.
 * **Mentalis:** pushes the zone lingually in resorbed ridges.
@@ -780,7 +780,7 @@ TP2 describes it as the zone where the forces of the buccal musculature are comp
 * **Short Notes (5 Marks each):** (a) Wax-up of the trial denture; (b) Characterization of dentures.
 * **Brief Answers (2 Marks each):** (1) Define waxing up; (2) What is festooning? (3) How is stippling produced? (4) At what angle is the carver held? (5) Name four methods of characterization.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Waxing up (GPT):** "The contouring of a pattern in wax generally applied to shaping in wax of the contours of a trial denture." *(TP2 Reference, p223)*
 
 TP2 also defines wax-up as the contouring of a wax pattern, or the wax base of a trial denture, into a desired form *(TP2 p224)*."""

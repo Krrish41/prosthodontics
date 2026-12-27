@@ -45,7 +45,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Occlusal plane correction for a single complete denture; (b) Indications for a single complete denture; (c) Yurkstas and Bruce techniques; (d) Boucher's technique of occlusal modification.
 * **Brief Answers (2 Marks each):** (1) Define single complete denture; (2) Which natural teeth are retained the longest? (3) Shape of the Yurkstas template; (4) Why are porcelain teeth used in Boucher's technique? (5) Three adverse changes in the denture foundation.
 
-### Verbatim Definition
+### Definition
 > **Single complete denture:** "A single complete denture is a complete denture that occludes against some or all of the natural teeth, a fixed restoration, or a previously constructed removable partial denture or a complete denture." *(TPR Reference, p937)*
 
 ### Primary Consideration *(TPR p937)*
@@ -480,7 +480,7 @@ Common, because the denture receives excessive load from the natural teeth.
 * **Short Notes (5 Marks each):** (a) Features of combination syndrome; (b) Pathogenesis of combination syndrome; (c) Prevention of combination syndrome; (d) Kelly's syndrome.
 * **Brief Answers (2 Marks each):** (1) Who described it and when? (2) Give its synonym; (3) What did Saunders et al. add? (4) Where is the fulcrum of rotation? (5) How far is the lower base extended?
 
-### Verbatim Definition
+### Definition
 > **Combination syndrome:** "The characteristic features that occur when an edentulous maxilla is opposed by natural mandibular anterior teeth, including loss of bone from the anterior portion of the maxillary ridge, overgrowth of the tuberosities, papillary hyperplasia of the hard palate's mucosa, extrusion of the lower anterior teeth and loss of alveolar bone and ridge height beneath the mandibular removable dental prosthesis bases - also called anterior hyperfunction syndrome (GPT8)." *(TPR Reference, p955)*
 
 **Described by Kelly in 1972** *(TPR p955; TP2 p272)*, in patients who wore a maxillary complete denture opposing a mandibular **distal extension prosthesis**. It is **not seen** when the denture opposes natural mandibular **posterior** teeth *(TP2 p272)*."""

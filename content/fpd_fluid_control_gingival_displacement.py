@@ -38,7 +38,8 @@ CHAPTERS = [
                 "title": "1. Likely Exam Questions",
                 "content": """**From the textbook's question bank** (TPR p3166-3167; not a past university paper):
 
-* **Essays:** Describe the methods to control saliva and soft tissue management for fixed partial denture procedure. Describe in detail the various isolation and gingival retraction techniques in FPD impression making.
+* **Essay:** Describe the methods to control saliva and soft tissue management for fixed partial denture procedure.
+* **Essay:** Describe in detail the various isolation and gingival retraction techniques in FPD impression making.
 * **Short notes:** Fluid control; Tissue management in FPD.
 
 **Predicted** (no past university papers available):

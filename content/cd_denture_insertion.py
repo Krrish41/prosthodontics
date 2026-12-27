@@ -253,7 +253,7 @@ Examine vertical and horizontal relations as at try-in, and ask about comfort *(
 * **Short Notes (5 Marks each):** (a) Clinical remounting; (b) Remount cast; (c) Disadvantages of intraoral occlusal correction; (d) Occlusal indicator wax; (e) Realeff.
 * **Brief Answers (2 Marks each):** (1) Define remount cast; (2) Why place articulating paper bilaterally? (3) What is Realeff? (4) Two disadvantages of articulating paper; (5) How is the lower cast mounted in a clinical remount?
 
-### Formal Verbatim Definition
+### Definition
 > **Remount cast (GPT8):** "A cast formed on prosthesis for the purpose of mounting the prosthesis on an articulator." *(TPR Reference, p826)*"""
             },
             {
@@ -648,7 +648,7 @@ Store the dentures in **water** or a dilute medicinal solution at night *(TP2 p2
 * **Short Notes (5 Marks each):** (a) Denture adhesives; (b) Indications and contraindications of denture adhesives; (c) Powder and cream adhesives.
 * **Brief Answers (2 Marks each):** (1) Define denture adhesive; (2) Main ingredient of present adhesives; (3) Two contraindications; (4) Function of silicon dioxide; (5) What does an increasing need for adhesive suggest? (6) Four ADA requirements of a denture adhesive.
 
-### Formal Verbatim Definition
+### Definition
 > **Denture adhesive (GPT8):** "A material used to adhere a denture to the oral mucosa." *(TPR Reference, p841)*
 
 Adhesives are an important **adjunct** in providing retention. The patient must be educated in their use and understand their limits *(TPR p841)*.

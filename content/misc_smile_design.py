@@ -44,11 +44,11 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """**Aesthetics:** "The art and science of beauty is known as aesthetics." *(TPR p3111)*
+                "content": """> **Aesthetics:** "The art and science of beauty is known as aesthetics." *(TPR p3111)*
 
-**Appearance zone:** "While smiling, a person typically displays the maxillary anterior and premolar teeth, and frequently maxillary first molars also. This zone of exposure during smile is called the 'appearance zone'." *(TPR p3111)*
+> **Appearance zone:** "While smiling, a person typically displays the maxillary anterior and premolar teeth, and frequently maxillary first molars also. This zone of exposure during smile is called the 'appearance zone'." *(TPR p3111)*
 
-**Gingival zenith:** "The gingival zenith point is the most apical point of the gingival tissues along the long axis of the tooth." *(TPR p3116)*"""
+> **Gingival zenith:** "The gingival zenith point is the most apical point of the gingival tissues along the long axis of the tooth." *(TPR p3116)*"""
             },
             {
                 "title": "3. What Makes a Smile Attractive",
@@ -195,15 +195,15 @@ The facial thirds are given with the other proportions in the third topic."""
             },
             {
                 "title": "2. Definitions",
-                "content": """**Macroaesthetics:** the composition of the lips, their relation to each other, and the anterior teeth, as they change with lip activity *(TPR p3116)*.
+                "content": """> **Macroaesthetics:** "This refers to the composition consisting of the lips, its relationship with each other, anterior set of teeth and its dynamic quotient with the lip activity." *(TPR p3116)*
 
-**Smile line (incisal curve):** "The smile line or incisal curve is made up of the incisal edges of the maxillary anterior teeth and parallels the inner curve of the lower lip." *(TPR p3118)*
+> **Smile line (incisal curve):** "The smile line or incisal curve is made up of the incisal edges of the maxillary anterior teeth and parallels the inner curve of the lower lip." *(TPR p3118)*
 
-**Radiating symmetry:** "If teeth have different shapes but left and right sides are mirror images of each other, it is called radiating symmetry." *(TPR p3124)*
+> **Radiating symmetry:** "If teeth have different shapes but left and right sides are mirror images of each other, it is called radiating symmetry." *(TPR p3124)*
 
-**Incisal embrasure:** "Incisal embrasure is an open space that is formed between the proximal surfaces of incisal edges from the contact points." *(TPR p3124)*
+> **Incisal embrasure:** "Incisal embrasure is an open space that is formed between the proximal surfaces of incisal edges from the contact points." *(TPR p3124)*
 
-**Buccal corridor:** "The area between the corners of the mouth during smile formation and the buccal surfaces of the maxillary teeth (particularly the bicuspids and molars) form a space known as the buccal corridor." *(TPR p3125)*"""
+> **Buccal corridor:** "The area between the corners of the mouth during smile formation and the buccal surfaces of the maxillary teeth (particularly the bicuspids and molars) form a space known as the buccal corridor." *(TPR p3125)*"""
             },
             {
                 "title": "3. Lip Analysis",
@@ -383,9 +383,7 @@ The tissues around the mouth sag with age, which causes this change."""
 * The ratio of succeeding terms is about **1:1.618**: the **golden or divine proportion**.
 * **Lombardi** first mentioned it in dentistry; **Levin** developed it.
 
-"When a line is bisected in the golden proportion, the ratio of the smaller section to the larger section is the same as the ratio of the larger section to the whole line."
-
-*(TPR p3129)*
+> **Golden proportion:** "When a line is bisected in the golden proportion, the ratio of the smaller section to the larger section is the same as the ratio of the larger section to the whole line." *(TPR p3129)*
 
 **Seen in nature and art:** butterfly wings, flowers, peacock feathers, shells, Greek architecture, Egyptian pyramids, DNA *(TPR p3130)*."""
             },

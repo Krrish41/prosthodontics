@@ -44,7 +44,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Arcon and nonarcon articulators; (b) Requirements of an articulator; (c) Theories of occlusion used in articulator design; (d) Fully adjustable articulators.
 * **Brief Answers (2 Marks each):** (1) Define articulation; (2) What is the Bonwill triangle? (3) Who coined the term arcon? (4) Give two limitations of articulators; (5) What is a stereographic record?
 
-### Formal Verbatim Definitions
+### Definitions
 > **Articulator (TPR):** "A mechanical device which represents the temporomandibular joints and the jaw members to which maxillary and mandibular casts may be attached to simulate jaw movements (GPT8)." *(TPR Reference, p520)*
 
 > **Articulator (TP2):** "A mechanical device which represents the temporomandibular joints and the jaw members to which maxillary and mandibular casts may be attached to simulate jaw movements" - GPT. *(TP2 Reference, p173)*
@@ -328,7 +328,7 @@ The restorations made on an articulator should not interfere with mastication, s
 * **Short Notes (5 Marks each):** (a) Mean value articulator; (b) Zeroing of the articulator; (c) Setting the horizontal condylar guidance; (d) Incisal guide table and its programming.
 * **Brief Answers (2 Marks each):** (1) What is the intercondylar distance of a mean value articulator? (2) What is the midincisal pin for? (3) Why is the incisal pin of the Dentatus curved? (4) Define incisal guide table; (5) What is a centric stop?
 
-### Verbatim Definition
+### Definition
 > **Incisal guide table:** "That part of the articulator which maintains the incisal guide angle" - GPT. *(TP2 Reference, p180)*
 
 **Articulation (procedure):** attaching the maxillary and mandibular casts to the articulator in their recorded jaw relation. The maxillary cast is articulated first, after the orientation relation, with a facebow; the mandibular cast follows, after the vertical and centric relations are recorded *(TP2 p186)*.

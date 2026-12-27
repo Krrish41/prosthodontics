@@ -52,7 +52,8 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** Requirements of a die; Working cast with separate dies; Accutrac system.
 * **Brief Answers (2 Marks each):** (1) Define die; (2) Thickness of die spacer; (3) Shape of the die handle; (4) Two gypsum hardeners; (5) Why is divestment not used for base metal alloys?
 
-**Foundation restoration:** neither book describes it in this chapter. The term appears only in the definition of a cast post and core, "A one-piece foundation restoration for an endodontically treated tooth that comprises a post within the root canal and a core replacing missing coronal structure to form the tooth preparation (GPT8)" *(TPR p2630)*. In short, it is the **core build-up** that restores a broken tooth so that it can be prepared for a crown (extra). It belongs with the restoration of endodontically treated teeth, Chapter 45."""
+### Foundation Restoration
+Neither book describes it in this chapter. The term appears only in the definition of a cast post and core, "A one-piece foundation restoration for an endodontically treated tooth that comprises a post within the root canal and a core replacing missing coronal structure to form the tooth preparation (GPT8)" *(TPR p2630)*. In short, it is the **core build-up** that restores a broken tooth so that it can be prepared for a crown (extra). It belongs with the restoration of endodontically treated teeth, Chapter 45."""
             },
             {
                 "title": "2. Definitions",

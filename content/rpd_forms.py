@@ -928,9 +928,11 @@ Neither book quotes a glossary definition for these two. Describe them as below.
 * **Short Notes (5 Marks each):** Mesial rest and its advantages; Proximal plate; I-bar retainer; Design variations for tipped abutments.
 * **Brief Answers (2 Marks each):** (1) Who introduced the I-bar denture? (2) Three components; (3) What gives reciprocation? (4) Distance from the gingival margin; (5) Major connectors used.
 
-Neither book quotes a glossary definition. **TP2's description** *(p469)*: "I-bar is a modified direct retainer designed to minimize tooth contact. Dentures using I-bar retainers are called I-bar removable partial dentures."
+The I-bar as one of the bar clasps is in the Chapter 21 topic on combination and bar clasps.
 
-The I-bar as one of the bar clasps is in the Chapter 21 topic on combination and bar clasps."""
+Neither book quotes a glossary definition. The description of TP2:
+
+> **I-bar:** "I-bar is a modified direct retainer designed to minimize tooth contact. Dentures using I-bar retainers are called I-bar removable partial dentures." *(TP2 p469)*"""
             },
             {
                 "title": "2. Concept",

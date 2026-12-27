@@ -738,7 +738,9 @@ Individual procedures are described in the Chapter 25 topics.
                 "title": "1. Likely Exam Questions",
                 "content": """**From the textbook's question bank** (TPR p3162-3163; not a past university paper):
 
-* **Essays:** Define abutment. Discuss selection of an abutment teeth for fixed partial denture. What are the requirements of ideal abutment for fixed partial denture. Define fixed partial denture. Enumerate the indications and contraindications for its use and give an account of the factors affecting the selection of abutment teeth.
+* **Essay:** Define abutment. Discuss selection of an abutment teeth for fixed partial denture.
+* **Essay:** What are the requirements of ideal abutment for fixed partial denture.
+* **Essay:** Define fixed partial denture. Enumerate the indications and contraindications for its use and give an account of the factors affecting the selection of abutment teeth.
 * **Short Notes:** Criteria for good abutment selection; Ideal abutment; Evaluation of abutment teeth; Ante's law and its significance.
 
 The definition, indications and contraindications of an FPD are in the Chapter 31 topic *(TPR p1704, p1710-1712)*.
@@ -831,7 +833,9 @@ The four groups are only a memory aid (extra); the book gives one list."""
             },
             {
                 "title": "6. Crown-Root Ratio",
-                "content": """**Meaning** *(TPR p1842)*: length of tooth **occlusal to the alveolar crest**, compared with the length of root **embedded in bone**. It is **not** the clinical or anatomic crown *(TP2 p543)*. So bone loss makes the "crown" longer.
+                "content": """> **Crown-root ratio:** "This ratio is the measure of the length of tooth **occlusal to the alveolar crest** of the bone, to the length of the root **embedded in the bone**." *(TPR p1842)*
+
+It is **not** the clinical or anatomic crown *(TP2 p543)*. So bone loss makes the "crown" longer.
 
 | Ratio | Verdict |
 | :--- | :--- |
@@ -1054,7 +1058,7 @@ The grooves improve the **resistance and structural durability** of the retainer
             },
             {
                 "title": "6. Double Abutments (question-bank short note)",
-                "content": """**Meaning** *(TPR p1862)*: use of **two adjacent teeth** at one or both ends of the FPD.
+                "content": """> **Double abutments:** "This refers to the use of **two adjacent teeth** at one or both ends of the FPD as abutments." *(TPR p1862)*
 
 * **Primary abutment:** next to the edentulous space.
 * **Secondary abutment:** the tooth beside it.
@@ -1392,8 +1396,8 @@ A pier is also called an **intermediate abutment** *(TPR p1864)*."""
 | **1. Orthodontic uprighting** | **Treatment of choice** *(TPR p1852)*. Better position for preparation and for occlusal force; **removes the mesial bony defect**. Then a conventional FPD |
 | **2. Proximal stripping** (mesial reduction of the third molar) | **Slight** encroachment. Recontour the mesial surface of the third molar. The second molar is over-tapered, so add **facial and lingual grooves** *(TPR p1851)* |
 | **3. Proximal half crown** (modified partial veneer) | Retainer on the tilted abutment; the **distal surface is not covered** *(extra explanation)* |
-| **4. Telescopic crown** | Section 5 |
-| **5. Nonrigid connector** | Section 6 |
+| **4. Telescopic crown** | See "Telescopic Crown" |
+| **5. Nonrigid connector** | See "Nonrigid Connector for a Tilted Molar" |
 
 Methods 3 to 5 are used if orthodontics cannot be done and the long axes converge by **not more than 25-30 degrees** *(TPR p1853)*."""
             },
@@ -1407,7 +1411,9 @@ The preparation is in Chapter 35."""
             },
             {
                 "title": "5. Telescopic Crown (question-bank short note)",
-                "content": """**Meaning:** the crown that fits over a **coping** on the prepared tooth *(TPR p1854)*. The coping changes the contour, and so the **path of insertion** *(TP2 p573)*.
+                "content": """> **Telescopic crown:** "The proximal one half crown (any crown) which fits over the **coping** is called 'telescopic crown'." *(TPR p1854)*
+
+The coping changes the contour, and so the **path of insertion** *(TP2 p573)*.
 
 **Steps** *(TPR p1854)*
 

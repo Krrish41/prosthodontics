@@ -9524,7 +9524,7 @@ def generate_svg_schematic(ch_id, title):
     else:
         return '''<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0b1329; border-radius:12px;">
             <rect width="820" height="340" fill="#0b1329" rx="12"/>
-            <text x="410" y="36" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="middle">COMPLETE DENTURES CH 2: HIGH-YIELD DIAGNOSTIC NUMBERS &amp; CLASSIFICATIONS</text>
+            <text x="410" y="36" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="middle">COMPLETE DENTURES CH 2: DIAGNOSTIC NUMBERS &amp; CLASSIFICATIONS</text>
             <rect x="40" y="60" width="230" height="230" fill="#101a33" stroke="#38bdf8" rx="8"/>
             <text x="155" y="88" fill="#7dd3fc" font-size="12" font-weight="700" text-anchor="middle">PATIENT &amp; HISTORY</text>
             <text x="55" y="120" fill="#cbd5e1" font-size="11">• House Attitude: I-IV (1950)</text>

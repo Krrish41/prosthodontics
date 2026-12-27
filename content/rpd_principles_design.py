@@ -495,11 +495,11 @@ The impression methods are described in Chapter 26."""
 * **Long Essays:** (a) Define direct retainer. Write the various principles of designing a clasp. Add a note on various types of clasps. (b) Discuss direct and indirect retention in RPD.
 * **Short Notes:** Requirements of clasp design; Compare between direct versus indirect retention in RPD.
 
-The definition of **direct retainer**, the clasp assembly and the types of clasp are in the **Direct Retainers** topics (Chapter 21). This topic adds how the clasp is used to control stress.
-
 **Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Quadrilateral configuration; (2) Why avoid a simple circlet in distal extension? (3) Fixed splinting; (4) Adhesion vs cohesion; (5) Disadvantage of a mesial rest.
+
+The definition of **direct retainer**, the clasp assembly and the types of clasp are in the **Direct Retainers** topics (Chapter 21). This topic adds how the clasp is used to control stress.
 
 > **Adhesion:** "The physical attraction of unlike molecules for one another" (GPT). *(TP2 Reference, p406)*
 
@@ -968,11 +968,11 @@ Rest forms are in Chapter 21. Rest seat preparation is in Chapter 25."""
 * **Long Essays:** (a) Discuss in detail the principles and philosophies of designing a cast partial denture. (b) Discuss the indications for RPD. Discuss the advantages, disadvantages and principles in designing an RPD.
 * **Short Notes:** Stress breakers; Design philosophies.
 
-For essay (b), the indications are in the topic **Removable Partial Dentures II: Indications & Contraindications** (Chapter 18).
-
 **Predicted** (no past university papers available):
 
 * **Brief Answers (2 Marks each):** (1) Who gave the principles of design? (2) Two types of stress breaker; (3) Two hinge attachments; (4) What is physiologic basing? (5) Broad stress distribution.
+
+The indications for RPD are in the topic **Removable Partial Dentures II: Indications & Contraindications** (Chapter 18).
 
 > **Stress breaker:** "A device which relieves the abutment teeth of all or part of the occlusal forces" (GPT). *(TP2 Reference, p413)*
 

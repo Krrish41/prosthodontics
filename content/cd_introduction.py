@@ -248,7 +248,7 @@ Residual ridge resorption is discussed in the next topic."""
 * **Short Notes (5 Marks each):** (a) Atwood's classification; (b) Aetiology of RRR; (c) Consequences of RRR; (d) Pattern of resorption in the maxilla and mandible; (e) Mandibular rotation after resorption.
 * **Brief Answers (2 Marks each):** (1) Define RRR; (2) Rate of RRR in the first year; (3) What is a pseudo-class 3 relation? (4) Two bone-resorbing factors; (5) Best method to prevent RRR.
 
-### Verbatim Definition
+### Definition
 > **Residual ridge resorption:** "The diminishing quantity and quality of the residual ridge after teeth are removed (GPT8)." *(TPR Reference, p45)*
 
 TP2 describes RRR as **alveolar remodelling** that occurs due to a change in the functional stimulus of bone tissue. It is "a chronic progressive change in the bone structure, which results in severe impairment in the fit and function of the prosthesis" *(TP2 p253)*. TP2 calls it the **most common and important sequel** of wearing complete dentures.
@@ -404,7 +404,7 @@ RRR varies **directly** with bone-resorbing factors and **inversely** with bone-
             },
             {
                 "title": "8. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Definition:** diminishing quantity **and quality**.
+                "content": """* **RRR:** diminishing quantity **and quality** of the residual ridge.
 * **Atwood:** pre, post, high round, knife, low round, depressed.
 * **First year:** maxilla 2-3 mm, mandible 4-5 mm. **Then:** mandible 0.1-0.2 mm a year, four times the maxilla.
 * **Fastest:** first 6 months (TP2).
@@ -493,7 +493,7 @@ RRR varies **directly** with bone-resorbing factors and **inversely** with bone-
 * **Short Notes (5 Marks each):** (a) Surfaces of a complete denture; (b) Denture flanges; (c) Denture base materials; (d) Objectives of complete denture treatment; (e) Denture border.
 * **Brief Answers (2 Marks each):** (1) Define complete denture prosthodontics; (2) Synonyms of the impression and polished surfaces; (3) Two effects of an overextended border; (4) Why is a V-shaped notch given? (5) Two disadvantages of a metal base.
 
-### Verbatim Definitions: General Terms
+### General Terms
 
 > **Denture:** "An artificial substitute for missing natural teeth and adjacent tissues (GPT8)." *(TPR Reference, p55)*
 
@@ -505,7 +505,7 @@ RRR varies **directly** with bone-resorbing factors and **inversely** with bone-
 
 > **Complete denture prosthodontics or full denture prosthetics:** "The replacement of the natural teeth in the arch and their associated parts by artificial substitutes" - GPT. *(TP2 Reference, p24)*
 
-> **Also defined as:** "The art and science of the restoration of an edentulous mouth" - GPT. *(TP2 Reference, p24)*
+> **Complete denture prosthodontics or full denture prosthetics:** "The art and science of the restoration of an edentulous mouth" - GPT. *(TP2 Reference, p24)*
 
 **Classification** *(TP2 p24)*: removable complete dentures and fixed complete dentures."""
             },
@@ -530,7 +530,7 @@ RRR varies **directly** with bone-resorbing factors and **inversely** with bone-
                 "title": "3. Surfaces of a Complete Denture",
                 "content": """**Sir Wilfred Fish (1948)** described three surfaces. Each plays an independent and important role in fit, stability and comfort *(TPR p55)*.
 
-### Verbatim Definitions
+### Definitions
 
 > **Impression surface (intaglio surface):** "The portion of the denture surface that has its contour determined by the impression (GPT8)." *(TPR Reference, p56)*
 
@@ -578,7 +578,7 @@ TP2 quotes the same definitions for the impression and polished surfaces, tagged
             },
             {
                 "title": "5. Denture Flanges",
-                "content": """### Verbatim Definitions
+                "content": """### Definitions
 
 > **Denture flange:** "The part of the denture base that extends from the cervical ends of the teeth to the denture border (GPT8)." *(TPR Reference, p61)*
 
@@ -717,7 +717,7 @@ TP2 quotes the same definitions for the impression and polished surfaces, tagged
 * **Short Notes (5 Marks each):** (a) Classification of denture teeth; (b) Anatomic versus non-anatomic teeth; (c) Acrylic versus porcelain teeth; (d) IPN resin teeth; (e) Metal insert teeth.
 * **Brief Answers (2 Marks each):** (1) Define cusp angle; (2) Who designed the channel tooth? (3) Define zero degree teeth; (4) What are amalgam stops? (5) List the laboratory steps.
 
-### Verbatim Definitions *(all GPT, as quoted in TP2)*
+### Definitions
 
 > **Anatomic teeth:** "Teeth which have prominent pointed or rounded cusps on the masticating surfaces and which are designed to occlude with the teeth of the opposing denture or natural dentition." *(TP2 Reference, p28)*
 
@@ -728,6 +728,8 @@ TP2 quotes the same definitions for the impression and polished surfaces, tagged
 > **Cuspless teeth:** "They are teeth designed without cuspal prominences on the occlusal surfaces." *(TP2 Reference, p29)*
 
 > **Zero degree teeth:** "Artificial posterior teeth having no cusp angles in relation to the horizontal occlusal surfaces." *(TP2 Reference, p29)*
+
+All five come from the GPT, as TP2 quotes them.
 
 Selection of teeth is covered fully in Chapter 9. This topic is the introductory account from Chapter 1 of both books."""
             },

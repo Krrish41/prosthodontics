@@ -918,7 +918,7 @@ An embrasure clasp is **two clasps joined at the body**, in one embrasure.
 * **Short Note:** Rest seat preparation.
 * **Long Essay (part of):** Discuss mouth preparation in removable partial denture.
 
-The forms and choice of canine rests are in **Rests & Rest Seats II** (Chapter 21).
+The forms and choice of canine rests are in the topic **Rests & Rest Seats II** (Chapter 21).
 
 **Predicted** (no past university papers available):
 

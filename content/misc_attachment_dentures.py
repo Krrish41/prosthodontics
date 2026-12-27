@@ -47,11 +47,11 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """**Attachment:** "Attachment is a mechanical device for the fixation, retention, and stabilization of a prosthesis" (GPT8). *(TPR p2750)*
+                "content": """> **Attachment:** "Attachment is a mechanical device for the fixation, retention, and stabilization of a prosthesis" (GPT8). *(TPR p2750)*
 
-**Precision attachment:** "A retainer consisting of a metal receptacle (matrix) and a closely fitting part (patrix); matrix is usually contained within the normal or expanded contours of the crown on the abutment/dental implant and the patrix is attached to a pontic or the removable dental prostheses framework" (GPT8). *(TPR p2755)*
+> **Precision attachment:** "A retainer consisting of a metal receptacle (matrix) and a closely fitting part (patrix); matrix is usually contained within the normal or expanded contours of the crown on the abutment/dental implant and the patrix is attached to a pontic or the removable dental prostheses framework" (GPT8). *(TPR p2755)*
 
-**Semiprecision attachment:** "A laboratory fabricated rigid metallic extension (patrix) of a fixed or removable dental prosthesis that fits into a slot-type keyway (matrix) in a cast restoration, allowing some movement between the components." *(TPR p2757)*
+> **Semiprecision attachment:** "A laboratory fabricated rigid metallic extension (patrix) of a fixed or removable dental prosthesis that fits into a slot-type keyway (matrix) in a cast restoration, allowing some movement between the components." *(TPR p2757)*
 
 **Other names** *(TPR p2750)*: in general all attachments are called **precision** attachments. Also **parallel**, **frictional**, **internal**, **key and keyway**, and **slotted** attachments."""
             },

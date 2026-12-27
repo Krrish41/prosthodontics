@@ -42,7 +42,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Spacer and tissue stops; (b) Custom tray with window for a flabby ridge; (c) Sprinkle-on versus dough method of autopolymerizing resin tray fabrication; (d) Light-polymerized and thermoplastic tray materials.
 * **Brief Answers (2 Marks each):** (1) What is a close fitting tray? (2) Give the dimensions of a maxillary tray handle; (3) How many handles does a mandibular custom tray need and why? (4) Why should a self-cure acrylic tray be used only 24 h after fabrication? (5) Where does the distal outline of the maxillary custom tray run?
 
-### Formal Verbatim Definitions
+### Definitions
 > **Custom Tray (TPR Reference, GPT8):** "An individualized impression tray made from a cast recovered from a preliminary impression. It is used in making a final impression (GPT8)." *(TPR Reference, p257)*
 
 > **Special Tray (TP2 Reference):** "A custom made device prepared for a particular patient which is used to carry, confine and control an impression material while making an impression." *(TP2 Reference, p90; tray preparation is detailed in the Part 1 topic on TP2 Ch 6)*
@@ -93,7 +93,7 @@ CHAPTERS = [
 * It **allows free movement of muscle attachments**.
 
 ### Advantages of a Special Tray
-> This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
+This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
 
 1. **Even thickness** of the impression material *(TP2 p91)*.
 2. **Supports the greenstick compound**, so the sulcus is recorded in function and the denture border is not overextended *(TP2 p90-91)*.
@@ -275,14 +275,14 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Sectional versus single-step border moulding; (b) Border moulding of the lingual flange of the mandibular tray; (c) Greenstick compound in border moulding; (d) Ideal requisites of a material for simultaneous border moulding.
 * **Brief Answers (2 Marks each):** (1) What is the purpose of border moulding? (2) How is the masseteric notch recorded? (3) Which muscles determine the retromylohyoid curtain? (4) Why is greenstick compound not used for single-step moulding? (5) How is retromolar pad extension verified?
 
-### Formal Verbatim Definitions
-> **Border Moulding, definition 1 (TPR Reference):** "The shaping of the border areas of an impression material by functional or manual manipulation of the soft tissue adjacent to the borders to duplicate the contour and size of the vestibule." *(TPR Reference, p280)*
+### Definitions
+> **Border Moulding:** "The shaping of the border areas of an impression material by functional or manual manipulation of the soft tissue adjacent to the borders to duplicate the contour and size of the vestibule." *(TPR Reference, p280)*
 
-> **Border Moulding, definition 2 (TPR Reference, GPT8):** "Determining the extension of a prosthesis by using tissue function or manual manipulation of the tissues to shape the border areas of an impression material (GPT8)." *(TPR Reference, p280)*
+> **Border Moulding:** "Determining the extension of a prosthesis by using tissue function or manual manipulation of the tissues to shape the border areas of an impression material (GPT8)." *(TPR Reference, p280)*
 
-> **Border Moulding (TP2 Reference, GPT):** "The shaping of an impression material by the manipulation or action of the tissues adjacent to the borders of the impression" *(TP2 Reference, p100)*
+> **Border Moulding:** "The shaping of an impression material by the manipulation or action of the tissues adjacent to the borders of the impression" *(TP2 Reference, GPT, p100)*
 
-> **Border Moulding (TP2 Reference, Ch 5):** "The shaping of the borders of an impression tray to conform accurately to vestibular areas and border seal areas." *(TP2 Reference, p66; quoted in Part 1)*
+> **Border Moulding:** "The shaping of the borders of an impression tray to conform accurately to vestibular areas and border seal areas." *(TP2 Reference, p66; quoted in Part 1)*
 
 * **Synonyms:** peripheral tracing *(TPR p280; TP2 p100)*; muscle trimming *(TP2 p66)*.
 * **Purpose:** the main purpose of border moulding is to **create a peripheral seal** *(TPR p280)*.
@@ -514,12 +514,12 @@ Whichever technique, the **anterior portion is moulded before the posterior**, a
 * **Short Notes (5 Marks each):** (a) Final impression of a flabby ridge with a window tray; (b) Final impression with record bases and occlusal rims; (c) Fluid wax technique for the posterior palatal seal; (d) Causes for remaking an impression.
 * **Brief Answers (2 Marks each):** (1) Why is the PPS border material not trimmed? (2) Where are escape holes placed? (3) How is a final impression disinfected? (4) Name four fluid waxes and their proponents; (5) Why do old denture wearers leave their dentures out before the final impression?
 
-### Formal Verbatim Definitions
+### Definitions
 > **Final Impression (TPR Reference):** "The impression that represents the completion of registration of the surface or object." *(TPR Reference, p279)*
 
-> **Final Impression (TPR Reference, introductory list):** "An impression that represents completion of registration of the surface or object, made for the purpose of fabricating a prosthesis; also referred to as 'secondary impression' or 'master impression'." *(TPR Reference, p150; quoted in Part 1)*
+> **Final Impression:** "An impression that represents completion of registration of the surface or object, made for the purpose of fabricating a prosthesis; also referred to as 'secondary impression' or 'master impression'." *(TPR Reference, p150; quoted in Part 1)*
 
-> **Posterior Palatal Seal (TP2 Reference, GPT):** "The soft tissues along the junction of the hard and soft palates on which pressure within the physiological limits of the tissues can be applied by a denture to aid in the retention of the denture" *(TP2 Reference, p104)*
+> **Posterior Palatal Seal:** "The soft tissues along the junction of the hard and soft palates on which pressure within the physiological limits of the tissues can be applied by a denture to aid in the retention of the denture" *(TP2 Reference, GPT, p104)*
 
 > **Selective pressure impression making (TP2 Reference):** "This concept of applying pressure on certain area and relieving the others is called selective pressure impression making." *(TP2 Reference, p100)*
 
@@ -795,7 +795,7 @@ Fluid wax: **glossy = contact**; greenstick compound: the opposite reading *(TP2
 * **Short Notes (5 Marks each):** (a) Wax beading and boxing; (b) Plaster-pumice boxing; (c) Split remounting plates; (d) Requirements of a cast index.
 * **Brief Answers (2 Marks each):** (1) Define beading and boxing; (2) Why is pumice added to plaster in boxing? (3) Give the height of boxing above the impression; (4) Why is stone preferred over plaster for the master cast? (5) Name the purposes of indexing.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Definitive Cast (TPR Reference):** "Definitive cast is a replica of the tooth surfaces, residual ridge areas, and/or other parts of the dental arch and/or facial structures used to fabricate a dental restoration or prosthesis. It is also called 'final cast'." *(TPR Reference, p321)*
 
 > **Beading and Boxing (TPR Reference):** "Beading preserves the depth and width of the sulcus, while boxing produces the desired form and size of the base of the cast." *(TPR Reference, p321)*

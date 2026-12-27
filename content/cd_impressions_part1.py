@@ -44,7 +44,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Theories of impression making (mucostatic, mucocompressive, selective pressure); (b) Stephan's law / interfacial surface tension and why it acts mainly in the maxillary denture; (c) Rigid versus elastic impression materials used in complete dentures.
 * **Brief Answers (2 Marks each):** (1) Define complete denture impression (GPT); (2) State the maxillary and mandibular denture-bearing areas; (3) What is the snowshoe effect? (4) Quote Muller De Van's (1952) statement; (5) Why are suction chambers and discs avoided?
 
-### Formal Verbatim Definitions (TPR Reference & TP2 Reference)
+### Definitions (TPR Reference & TP2 Reference)
 > **Impression (TPR Reference, GPT8, p150):** "A negative likeness or copy in reverse of the surface of an object, an imprint of the teeth and adjacent structures for use in dentistry (GPT8)."
 
 > **Impression (TP2 Reference, GPT, p65):** "an imprint or negative likeness of the teeth and/or edentulous areas where the teeth have been removed, made in a plastic material which becomes relatively hard or set while in contact with these tissues. Impressions may be made of full complements of teeth, of areas where some teeth have been removed, or in mouth from which all teeth have been removed."
@@ -91,7 +91,7 @@ CHAPTERS = [
 
 > **Neutral Zone (TP2 Reference, GPT, p84):** "The potential space between the lips and cheeks on one side and the tongue on the other. Natural or artificial teeth in this zone are subject to equal and opposite forces from the surrounding musculature."
 
-> **Preservation Dictum (Muller De Van, 1952; TP2 Reference, p85):** "the preservation of that which remains is of utmost importance and not the meticulous replacement of that which has been lost." """
+> **Preservation Dictum (Muller De Van, 1952):** "the preservation of that which remains is of utmost importance and not the meticulous replacement of that which has been lost." *(TP2 Reference, p85)*"""
             },
             {
                 "title": "2. Classification of Complete Denture Impressions",
@@ -146,7 +146,7 @@ CHAPTERS = [
 Maximizing denture-bearing coverage distributes vertical occlusal forces over the widest possible area, reducing force per unit area, known as the **snowshoe effect**. Confine loads to stress-bearing areas and relieve non-stress-bearing areas.
 
 ### How the Impression Surface & the Periphery Retain a Maxillary Denture
-> This is a question bank essay. Neither book answers it in one place, so the points are collected from the pages shown.
+This is a question bank essay. Neither book answers it in one place, so the points are collected from the pages shown.
 
 | Part | What it contributes | What spoils it |
 | :--- | :--- | :--- |
@@ -156,7 +156,7 @@ Maximizing denture-bearing coverage distributes vertical occlusal forces over th
 The two work together: without the seal, air enters and the forces of the impression surface are lost.
 
 ### Pascal's Law
-> Extra, not in the source. The question bank asks for a short note, but neither book explains the law. Their account of the mucostatic impression is on *TPR p168* and *TP2 p65*.
+Extra, not in the source. The question bank asks for a short note, but neither book explains the law. Their account of the mucostatic impression is on *TPR p168* and *TP2 p65*.
 
 * **The law:** pressure applied to a confined fluid is transmitted equally and undiminished in all directions.
 * **Use in prosthodontics:** it is the basis of the **mucostatic theory** (Page). The mucosa is mostly water. Held under a closely adapted base, it is said to behave like a confined fluid and spread the load evenly over the bone. The tissues are therefore recorded at rest, without pressure.
@@ -315,7 +315,7 @@ The two work together: without the seal, air enters and the forces of the impres
 * **Short Notes (5 Marks each):** (a) Anterior vs posterior vibrating line and Valsalva manoeuvre; (b) Functional scraping vs fluid wax technique for recording PPS; (c) Relief areas in the edentulous maxilla (incisive papilla, midpalatine raphe, torus palatinus).
 * **Brief Answers (2 Marks each):** (1) What is the incidence of torus palatinus? (2) What is the pterygomaxillary seal length? (3) Give the head position for the fluid wax PPS technique; (4) How do you test for under-postdamming clinically? (5) What pressure and time are used when adding a PPS in a pressure pot?
 
-### Formal Verbatim Definitions (TPR Reference & TP2 Reference)
+### Definitions (TPR Reference & TP2 Reference)
 > **Residual Ridge (TPR Reference, GPT8, p183):** "The portion of the residual bone and its soft tissue covering that remain after the removal of teeth (GPT8)."
 
 > **Residual Ridge (TP2 Reference, GPT, p73):** "The portion of the alveolar ridge and its soft tissue covering which remains following the removal of teeth."
@@ -394,7 +394,7 @@ The two work together: without the seal, air enters and the forces of the impres
 * **Special rules (TP2 p72):** Do **not** place posterior border over midpalatine raphe or posterior nasal spine; if a **midpalatine fissure** exists, extend PPS into it for seal; remove interfering torus palatinus.
 
 ### Muscles of the Soft Palate
-> The question bank asks for a short note, but neither book describes these muscles as a group. The sources say only that the **aponeurosis of tensor veli palatini** marks the posterior vibrating line *(TPR p188)*, that a few of its fibres lie in the hamular notch *(TP2 p72)*, and that **palatoglossus** bounds the retromylohyoid space posteromedially *(TP2 p77)*. The table is extra, from general anatomy.
+The question bank asks for a short note, but neither book describes these muscles as a group. The sources say only that the **aponeurosis of tensor veli palatini** marks the posterior vibrating line *(TPR p188)*, that a few of its fibres lie in the hamular notch *(TP2 p72)*, and that **palatoglossus** bounds the retromylohyoid space posteromedially *(TP2 p77)*. The table is extra, from general anatomy.
 
 | Muscle | Action | Significance for the denture |
 | :--- | :--- | :--- |
@@ -538,10 +538,10 @@ The two work together: without the seal, air enters and the forces of the impres
 * **Short Notes (5 Marks each):** (a) Buccal shelf area: boundaries and why it is the primary stress-bearing area; (b) Retromolar pad versus pear-shaped pad and retromolar papilla; (c) Alveololingual sulcus and the S-shape of the lingual flange.
 * **Brief Answers (2 Marks each):** (1) What forms the masseteric notch? (2) What is the extent of mandibular denture coverage over the retromolar pad? (3) Name the muscles attaching to the superior and inferior genial tubercles; (4) Why does the mental foramen need relief in severe resorption? (5) Contrast maxillary and mandibular resorption directions.
 
-### Formal Verbatim Definitions (TPR Reference & TP2 Reference)
+### Definitions (TPR Reference & TP2 Reference)
 > **Retromylohyoid Space (TPR Reference, GPT8, p213-214):** "An anatomic area in the alveololingual sulcus just lingual to the retromolar pad bounded anteriorly by the mylohyoid ridge, posteriorly by the retromylohyoid curtain, inferiorly by the floor of the alveololingual sulcus, and lingually by the anterior tonsillar pillar when the tongue is in a relaxed position (GPT8)."
 
-> **Retromolar Pad, Sicher's Description (cited in TP2 Reference, p77):** "a triangular soft elevation of mucosa that lies distal to the third molar. It is nothing but a collection of loose connective tissues with an aggregate of mucosal glands."
+> **Retromolar Pad (Sicher):** "a triangular soft elevation of mucosa that lies distal to the third molar. It is nothing but a collection of loose connective tissues with an aggregate of mucosal glands." *(TP2 Reference, p77)*
 
 > **Pterygomandibular Raphe (TP2 Reference, p78):** "A raphe is a tendinous insertion of two muscles. In this case, the superior constrictor is inserted posteromedially and the buccinator is inserted anterolaterally." """
             },
@@ -684,7 +684,7 @@ The two work together: without the seal, air enters and the forces of the impres
 * **Short Notes (5 Marks each):** (a) Why is the mandibular preliminary impression made before the maxillary? (George Alexander Lamme); (b) Stock tray sizing and wax modifications; (c) Ideal dimensions of a trimmed preliminary cast.
 * **Brief Answers (2 Marks each):** (1) Define an impression tray (GPT); (2) What is the clearance required for alginate vs impression compound in a stock tray? (3) Within what time should an impression compound impression be poured? (4) How is a compound impression retrieved from the set plaster cast? (5) Why are elastic impressions removed in a snap?
 
-### Formal Verbatim Definitions (TPR Reference & TP2 Reference)
+### Definitions (TPR Reference & TP2 Reference)
 > **Impression Tray (TPR Reference, p218-219):** "A receptacle or device used to carry the impression material to the mouth, confine the material in apposition to the surface to be recorded, and control the impression material, while it sets to form the impression."
 
 > **Impression Tray (TP2 Reference, GPT, p85):** "a receptacle into which a suitable material is placed to make an impression." / "A device which is used to carry, confine and control an impression material while making an impression."
@@ -852,7 +852,6 @@ The two work together: without the seal, air enters and the forces of the impres
         "category": "Complete Dentures: Impressions and Casts (Part 1)",
         "reading_time": "12 min read",
         "key_points": [
-            "Scope note: This topic captures **TP2 Reference Chapter 6 (p90-98)** completely. **TPR Reference Chapter 4 Custom Trays (p257-278)** will be merged in Batch B2.",
             "Special tray borders end **2-4 mm short** of the sulcus on the conditioned cast (p91; note shellac finishing later trims **1-2 mm deficient**, p94; Ch 5 p67 also states **2 mm short**) to provide space for greenstick border moulding.",
             "Spacer & stoppers: **2 mm thick spacer** (needed for elastomers, usually not for ZOE wash, p92); **2-4 stoppers** (typically 4: two canine eminences, two posterior ridge), sized **2 mm square** or **2 x 4 mm**.",
             "Cold Mould Seal (most common separating medium) = **2% aqueous sodium alginate** + glycerin + alcohol + sodium phosphate + preservatives; reacts with cast calcium to form **insoluble calcium alginate** (p92).",
@@ -863,10 +862,8 @@ The two work together: without the seal, air enters and the forces of the impres
         "clinical_pearl": "Never use modelling wax as a spacer under **shellac** or **vacuum-formed vinyl/polystyrene** special trays, the heat melts it! Use **non-asbestos casting liner** instead. Also remember storage opposites: **acrylic trays in water**, **shellac trays in a cool dry place**.",
         "sections": [
             {
-                "title": "1. Likely Exam Questions, Definitions & Scope Note",
-                "content": """*Batch note:* Covers **TP2 Reference Chapter 6 (p90-98)** in full. Cross-source comparison with **TPR Reference Custom Trays (p257-278)** is scheduled for **Batch B2**.
-
-**From the textbook's question bank** (TPR p3140; not a past university paper):
+                "title": "1. Likely Exam Questions & Definition",
+                "content": """**From the textbook's question bank** (TPR p3140; not a past university paper):
 
 * **Short Note:** Fabrication of custom tray for completely edentulous arches.
 
@@ -875,7 +872,9 @@ The two work together: without the seal, air enters and the forces of the impres
 * **Short Notes (5 Marks each):** (a) Composition and mechanism of Cold Mould Seal; (b) Shellac composition, advantages, disadvantages, and handle fabrication; (c) Stages of acrylic polymerization and Dresen vs Merkerly handles.
 * **Brief Answers (2 Marks each):** (1) Define a special tray; (2) What is the powder-to-liquid ratio of cold-cure acrylic? (3) Give the dimensions of a special tray handle; (4) Why is non-asbestos liner used instead of wax for shellac/vinyl trays? (5) How are acrylic vs shellac trays stored?
 
-### Formal Verbatim Definition
+This topic is TP2 Chapter 6 (p90-98). The custom trays of TPR (p257-278) are the next topic.
+
+### Definition
 > **Special Tray (TP2 Reference, p90):** "A custom made device prepared for a particular patient which is used to carry, confine and control an impression material while making an impression." """
             },
             {

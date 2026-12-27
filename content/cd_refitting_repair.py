@@ -372,7 +372,7 @@ Soft liners work well as temporary tissue conditioners. As a **definitive base f
 * **Short Notes (5 Marks each):** (a) Relining versus rebasing; (b) Contraindications of relining; (c) Tissue changes under complete dentures; (d) Preparation of dentures for relining.
 * **Brief Answers (2 Marks each):** (1) Define reline; (2) Define rebase; (3) When is an immediate denture relined? (4) How long are dentures left out before the impression? (5) Two disadvantages of relining.
 
-### Formal Verbatim Definitions
+### Definitions
 
 | Term | TPR Reference | TP2 Reference |
 | :--- | :--- | :--- |
@@ -818,7 +818,7 @@ Similar to tissue conditioners. Controlled by the choice of **viscosity** and by
 * **Short Notes (5 Marks each):** (a) Hooper's duplicator (TP2 calls it a favourite university short note); (b) Jig method; (c) Flask method of relining; (d) Articulator method.
 * **Brief Answers (2 Marks each):** (1) Define jig; (2) Depth of the tooth index; (3) Difference between Hooper's duplicator and the Jectron jig; (4) How much base is left in rebasing? (5) Two causes of occlusal error after relining.
 
-### Formal Verbatim Definition
+### Definition
 > **Jig (GPT8):** "A device used to maintain mechanically the correct positional relationship between a piece of work and a tool or between components during assembly or alteration." *(TPR Reference, p915)*
 
 ### Principle

@@ -14,8 +14,8 @@ CHAPTERS = [
         "category": "Cheat sheet",
         "reading_time": "8 min read",
         "key_points": [
-            "Verbatim Diagnosis (p68): Determination of the nature of a disease; clinically, the examination and evaluation of the physical and psychological state and understanding the needs of each patient to ensure a predictable result.",
-            "Verbatim Treatment Planning (Zarb & Bolender, 12th edn, p99): The process of matching possible treatment options with patient needs and systematically arranging the treatment in order of priority but in keeping with a logical or technically necessary sequence.",
+            "Diagnosis (p68): Determination of the nature of a disease; clinically, the examination and evaluation of the physical and psychological state and understanding the needs of each patient to ensure a predictable result.",
+            "Treatment Planning (Zarb & Bolender, 12th edn, p99): The process of matching possible treatment options with patient needs and systematically arranging the treatment in order of priority but in keeping with a logical or technically necessary sequence.",
             "House Mental Attitude (1950): Class I Philosophical (best), Class II Exacting (good if intelligent), Class III Indifferent (questionable/unfavourable), Class IV Hysterical (unfavourable; psychiatric counselling first).",
             "Resorption vectors: Maxilla resorbs upwards and inwards; Mandible resorbs downwards, forwards, and laterally.",
             "Wical & Swoope (p97): Original alveolar crest height = 3 x distance from inferior mandibular border to inferior margin of mental foramen.",
@@ -279,7 +279,7 @@ CHAPTERS = [
             },
             {
                 "title": "19. Immediate Dentures (TPR Ch 17 p961-993; TP2 Ch 15 p275-278)",
-                "content": """* **Definition (GPT8):** for placement **immediately following** the removal of a natural tooth or teeth.
+                "content": """* **Immediate denture (GPT8):** for placement **immediately following** the removal of a natural tooth or teeth.
 * **Conventional:** anterior teeth remain, **relined**, one denture. **Interim:** all extracted together, **new dentures at 4-6 months**, two dentures.
 * **For:** no day without teeth, splint, height and muscle tone kept, less resorption. **Against:** no anterior try-in, cost, shrinkage.
 * **Avoid in:** cardiac disease, uncontrolled diabetes, blood dyscrasia, psychological disorder, no cooperation.

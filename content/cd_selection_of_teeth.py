@@ -260,7 +260,7 @@ Size of the face; interarch spacing; distance between the distal ends of the max
 * **Short Notes (5 Marks each):** (a) SPA factors; (b) Shade selection in the edentulous patient; (c) Leon Williams' classification; (d) Effect of age on teeth.
 * **Brief Answers (2 Marks each):** (1) Define colour; (2) Name the dimensions of colour; (3) What is the squint test? (4) Which tooth material suits a smoker? (5) Why are extracted teeth not used for shade?
 
-### Verbatim Definition
+### Definition
 > **Colour:** "A phenomenon of light or visual perception that enables one to differentiate otherwise identical objects (GPT8)." *(TPR Reference, p611)*
 
 **Factors for form:** form and contour of the face, dentogenic concept, pre-extraction records *(TPR p608)*. TP2 lists facial form, profile, and dentogenic concept with **dynesthetics** *(TP2 p193)*."""
@@ -313,7 +313,7 @@ Size of the face; interarch spacing; distance between the distal ends of the max
   * Enamel is abraded and yellow dentine shows more.
 
 ### Selection of Teeth for a Geriatric Patient
-> This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
+This is a question bank short note. Neither book answers it in one place, so the points are collected from the pages shown.
 
 | Feature | Choice |
 | :--- | :--- |
@@ -473,7 +473,7 @@ With the eyelids partly closed to reduce light, compare the tabs held along the 
 * **Short Notes (5 Marks each):** (a) Buccolingual width of posterior teeth; (b) Nonanatomic teeth; (c) Semi-anatomic teeth; (d) Factors controlling posterior tooth form.
 * **Brief Answers (2 Marks each):** (1) Cusp angle of anatomic teeth; (2) Other names for cuspless teeth; (3) Why are teeth not set on the retromolar pad? (4) Cusp angle of anatoline teeth; (5) Name two indications for 0 deg teeth.
 
-### Terms
+### Terminology
 * **Anatomic teeth (cusp teeth):** simulate the occlusal surface of natural teeth; standard cusp angle about **33 deg** *(TPR p621)*.
 * **Modified anatomic or semi-anatomic teeth:** cusp incline less than 33 deg *(TPR p621)*.
 * **Nonanatomic teeth:** also **cuspless, monoplane, flat or zero degree** teeth; the occlusal surface is essentially flat *(TPR p623; TP2 p200)*."""
@@ -678,7 +678,7 @@ With the eyelids partly closed to reduce light, compare the tabs held along the 
 * **Short Notes (5 Marks each):** (a) Resin versus porcelain teeth; (b) Historical development of posterior tooth forms; (c) Nonanatomic tooth designs; (d) Crossblade teeth.
 * **Brief Answers (2 Marks each):** (1) Define diatoric; (2) Expand IPN and VO; (3) How do porcelain teeth attach to the base? (4) Who designed channel teeth? (5) Give three indications for resin teeth.
 
-### Verbatim Definition
+### Definition
 > **Diatoric:** "A channel placed in denture teeth to serve as a mechanical means of retaining the teeth in a chemically dissimilar denture base material (GPT8)" *(TPR Reference, p627)*"""
             },
             {

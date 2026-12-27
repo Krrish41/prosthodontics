@@ -46,7 +46,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Advantages of immediate dentures; (b) Conventional versus interim immediate denture; (c) Contraindications of immediate dentures; (d) Interim denture.
 * **Brief Answers (2 Marks each):** (1) Define immediate denture; (2) Define interim denture; (3) Why is it called a splint? (4) Why is no anterior try-in possible? (5) Which type is relined and which is replaced?
 
-### Verbatim Definitions
+### Definitions
 > **Immediate denture:** "Any removable dental prosthesis fabricated for placement immediately following the removal of a natural tooth/teeth (GPT8)." *(TPR Reference, p965)*
 
 > **Immediate denture:** "A complete or removable partial denture constructed for insertion immediately following the removal of natural teeth" - GPT. *(TP2 Reference, p275)*
@@ -568,7 +568,7 @@ The anterior teeth are broken away, trimmed up to the **cervical margin** and sm
 * **Periodontally involved** natural teeth that can be removed **without any surgical trauma** *(TPR p985)*.
 * Periodontal disease needing **total extraction** *(TP2 p275)*.
 
-It is an immediate denture used **temporarily** during healing, to preserve the **ridge contour** until the permanent denture can be made *(TP2 p275)*. The verbatim definitions are in the first topic of this chapter."""
+It is an immediate denture used **temporarily** during healing, to preserve the **ridge contour** until the permanent denture can be made *(TP2 p275)*. The definitions are in the first topic of this chapter."""
             },
             {
                 "title": "2. Advantages",

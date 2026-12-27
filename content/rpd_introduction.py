@@ -44,7 +44,7 @@ CHAPTERS = [
 
 The textbook's question bank asks indications and steps in fabrication from this chapter; see the next two topics *(TPR p3151)*.
 
-### Verbatim Definitions
+### Definitions
 > **Removable prosthodontics:** "The branch of prosthodontics concerned with the replacement of teeth and contiguous structures for edentulous or partially edentulous patients by artificial substitutes that are readily removable from the mouth (GPT8)." *(TPR Reference, p999)*
 
 > **Removable prosthodontics:** "The replacement of missing teeth and supporting tissues with a prosthesis designed to be removed by the wearer" - GPT. *(TP2 Reference, p286)*
@@ -150,7 +150,7 @@ A treatment denture may also be used after surgery to **protect a surgical site*
 
 > **Centric occlusion:** "It is the maximum intercuspation between the upper and lower teeth." *(TP2 Reference, p287)*
 
-The latest term for centric occlusion is **intercuspal position (ICP)** or **maximal intercuspal position** *(TP2 p287)*. Centric relation is discussed in the Maxillomandibular Relations topics of Section 1, where the newer definitions are given."""
+The latest term for centric occlusion is **intercuspal position (ICP)** or **maximal intercuspal position** *(TP2 p287)*. Centric relation is discussed in the Maxillomandibular Relations topics of complete dentures, where the newer definitions are given."""
             },
             {
                 "title": "7. Common Errors in Use of Terms",
@@ -617,7 +617,7 @@ The stages resemble a complete denture, with a few additional procedures *(TP2 p
 
 The textbook's question bank asks "Write the components of removable partial dentures" as the opening part of its essays on Chapter 21 *(TPR p3152)*. This topic is that opening; the detail of each part is in the Component Parts topics.
 
-### Verbatim Definitions *(all GPT, TP2 Reference, p310-311)*
+### Definitions *(TP2 Reference, p310-311)*
 > **Major connector:** "A part of a removable partial denture which connects the components on one side of the arch to the components on the opposite side of the arch."
 
 > **Minor connector:** "The connecting link between the major connector or base of a removable partial denture and other units of the prosthesis, such as clasps, indirect retainers and occlusal rests."
@@ -628,7 +628,9 @@ The textbook's question bank asks "Write the components of removable partial den
 
 > **Attachment:** "A mechanical device for the fixation, retention and stabilization of a dental prosthesis."
 
-> **Indirect retainer:** "A part of a removable partial denture which assists the direct retainers in preventing displacement of distal extension denture bases by functioning through lever action on the opposite side of the fulcrum line." """
+> **Indirect retainer:** "A part of a removable partial denture which assists the direct retainers in preventing displacement of distal extension denture bases by functioning through lever action on the opposite side of the fulcrum line."
+
+All six come from the GPT."""
             },
             {
                 "title": "2. Classification of the Parts",

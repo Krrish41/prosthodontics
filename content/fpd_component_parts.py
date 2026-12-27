@@ -39,10 +39,12 @@ CHAPTERS = [
                 "title": "1. Likely Exam Questions",
                 "content": """**From the textbook's question bank** (TPR p3161; not a past university paper):
 
-* **Essays:** Describe the component parts of FPD. Discuss the component parts of FPD. Describe in detail retainers and their selection. Name various types of bridges. Diagrammatically name the parts of bridge. Classify retainers. Discuss in detail about radicular retainers.
+* **Essay:** Describe the component parts of FPD.
+* **Essay:** Discuss the component parts of FPD. Describe in detail retainers and their selection.
+* **Essay:** Name various types of bridges. Diagrammatically name the parts of bridge. Classify retainers. Discuss in detail about radicular retainers.
 * **Short Notes:** Selection of retainers in FPD; Extracoronal retainers in FPD.
 
-For an essay on all component parts, use sections 2 to 7 here with the topics on pontics and connectors.
+For an essay on all component parts, add the topics on pontics and connectors to this one.
 
 **Predicted** (no past university papers available):
 
@@ -89,11 +91,13 @@ For an essay on all component parts, use sections 2 to 7 here with the topics on
 * They grip the **outside** of the prepared crown. Parallel walls and cement give **frictional resistance** *(TPR p1727)*.
 * **Full veneer** type: most retentive; needs more reduction. **Partial veneer** type: conserves tooth and the facial surface, but is less retentive.
 * They may be all metal, metal-ceramic, all ceramic, or acrylic (temporary).
-* Selection follows section 7."""
+* How to choose one: see "Selection of Retainers"."""
             },
             {
                 "title": "5. Radicular Retainers",
-                "content": """**Definition:** they obtain retention from **within the root** of the abutment *(TPR p1737)*. They are **posts** with a **core**, used in **endodontically treated** teeth. This section is an overview for the essay question; the full account belongs to Chapter 45.
+                "content": """> **Radicular retainers:** "Obtain retention from **within the root** of the abutment." *(TPR p1737)*
+
+They are **posts** with a **core**, used in **endodontically treated** teeth. This section is an overview for the essay question; the full account belongs to Chapter 45.
 
 **Purpose** *(TPR p2622)*: the basic purpose of a post is to **retain a core**.
 
@@ -269,7 +273,8 @@ The copings must be accurately **parallel**. This is obtained with a **milling m
                 "title": "1. Likely Exam Questions",
                 "content": """**From the textbook's question bank** (TPR p3161-3162; not a past university paper):
 
-* **Essays:** Define pontic. Explain various types of pontic used in FPD. Describe the method of classifying fixed bridge. Explain the various design of pontics and their indications in bridges.
+* **Essay:** Define pontic. Explain various types of pontic used in FPD.
+* **Essay:** Describe the method of classifying fixed bridge. Explain the various design of pontics and their indications in bridges.
 * **Short Notes:** Hygienic pontic; Sanitary pontic; Ovate pontic; Ridge lap pontics; Pontic in fixed partial denture.
 
 **Predicted** (no past university papers available):
@@ -528,7 +533,7 @@ The modified sanitary pontic adds **strength to the connectors** and still leave
                 "title": "1. Likely Exam Questions",
                 "content": """**From the textbook's question bank** (TPR p3161-3162; not a past university paper):
 
-* **Essays:** Define pontic. Explain various types of pontic used in FPD. (The material and fabrication groups are answered here.)
+* **Essay:** Define pontic. Explain various types of pontic used in FPD. (The material and fabrication groups are answered here.)
 * **Short Note:** Pontic in fixed partial denture.
 
 **Predicted** (no past university papers available):
@@ -807,7 +812,7 @@ In a heavily resorbed ridge, **large open gingival embrasures** between pontics 
             },
             {
                 "title": "5. Factor 3: Occlusal Load (TP2)",
-                "content": """> **Stein:** "the basic requirement of a pontic is that it should be able to restore proper function". *(TP2 Reference, p527)*
+                "content": """> **Pontic (Stein):** "the basic requirement of a pontic is that it should be able to restore proper function". *(TP2 Reference, p527)*
 
 * The load decides the **material** and the **design**.
 * The most critical consideration is the relation of the **pontic cusps to the opposing teeth**.
